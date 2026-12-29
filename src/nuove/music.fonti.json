@@ -16201,5 +16201,901 @@
 "musicbrainz": "5021ee69-a944-4b31-966c-73d8918a47f3"
 },
 "n": 24
+},
+"mulatu-of-ethiopia": {
+"q": "Q112270278",
+"creator": "Q382901",
+"ty": [
+"album"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"en": "Mulatu of Ethiopia"
+},
+"ids": {
+"musicbrainz": "eec0dc49-b8b0-3480-9f37-2e67e4571252"
+},
+"n": 1
+},
+"chega-de-saudade": {
+"q": "Q1174281",
+"creator": "Q192359",
+"ty": [
+"album"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"pt": "Chega de Saudade"
+},
+"ids": {
+"musicbrainz": "9e4072b4-11c3-3fe6-be4f-4a607bbb94f9"
+},
+"n": 8
+},
+"acabou-chorare": {
+"q": "Q189403",
+"creator": "Q76825",
+"ty": [
+"album"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"pt-br": "Acabou Chorare"
+},
+"ids": {
+"musicbrainz": "65790705-6d7b-3596-a427-fe5b8ab6481d"
+},
+"n": 5
+},
+"a-tabua-de-esmeralda": {
+"q": "Q13581255",
+"creator": "Q119015",
+"ty": [
+"album"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {
+"pt": "A Tábua de Esmeralda"
+},
+"ids": {
+"musicbrainz": "a29259f6-8623-34b8-b7d0-fa6461f31f6b"
+},
+"n": 3
+},
+"elis-tom": {
+"q": "Q2517108",
+"creator": "Q200131",
+"ty": [
+"album"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {
+"pt": "Elis & Tom"
+},
+"ids": {
+"musicbrainz": "f9520003-6075-310e-b650-bbaa8aaeab4d"
+},
+"n": 13
+},
+"secos-molhados": {
+"q": "Q10369195",
+"creator": "Q7443916",
+"ty": [
+"album"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"os-mutantes": {
+"q": "Q650681",
+"creator": "Q1325248",
+"ty": [
+"album"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "f3578417-4c90-3891-a2cf-d1eab06cc084"
+},
+"n": 11
+},
+"expresso-2222": {
+"q": "Q10278784",
+"creator": "Q221479",
+"ty": [
+"album"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"pt": "Expresso 2222"
+},
+"ids": {
+"musicbrainz": "24c322d2-aa12-3def-85b3-693fa3f1629f"
+},
+"n": 3
+},
+"cartola": {
+"q": "Q9697894",
+"creator": "Q2710419",
+"ty": [
+"album"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"pt": "Cartola"
+},
+"ids": {
+"musicbrainz": "4d1bd640-e295-37c7-839e-e000c4e93910"
+},
+"n": 2
+},
+"artaud": {
+"q": "Q4797360",
+"creator": "Q5638010",
+"ty": [
+"album"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"es": "Artaud"
+},
+"ids": {
+"musicbrainz": "8e50433a-c1d5-3019-a48d-0d6b97a5f32b"
+},
+"n": 4
+},
+"libertango": {
+"q": "Q116059883",
+"creator": "Q172505",
+"ty": [
+"album"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"cancion-animal": {
+"q": "Q5031525",
+"creator": "Q1816849",
+"ty": [
+"album"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"es": "Canción animal"
+},
+"ids": {
+"musicbrainz": "fdf231ee-2d2b-3238-8adc-352475606e6a"
+},
+"n": 4
+},
+"re": {
+"q": "Q1765895",
+"creator": "Q951620",
+"ty": [
+"album"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "05548ae5-6e3d-3e7b-baee-5e03a80fe5d2"
+},
+"n": 5
+},
+"amor-prohibido": {
+"q": "Q474026",
+"creator": "Q23543",
+"ty": [
+"album"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"es": "Amor prohibido"
+},
+"ids": {
+"musicbrainz": "bc5e0495-4db9-3dae-9883-104d5df6b2cc"
+},
+"n": 23
+},
+"mediterraneo": {
+"q": "Q6008926",
+"creator": "Q312753",
+"ty": [
+"album"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"es": "Mediterráneo"
+},
+"ids": {
+"musicbrainz": "7c6dc4b6-c408-3225-95e6-9b902f9e4d79"
+},
+"n": 2
+},
+"la-leyenda-del-tiempo": {
+"q": "Q3282607",
+"creator": "Q312093",
+"ty": [
+"album"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {
+"es": "La leyenda del tiempo"
+},
+"ids": {
+"musicbrainz": "568acacf-e205-3c28-9bb5-bf7374564f6f"
+},
+"n": 6
+},
+"las-ultimas-composiciones": {
+"q": "Q5971376",
+"creator": "Q230499",
+"ty": [
+"album"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"es": "Las últimas composiciones de Violeta Parra"
+},
+"ids": {
+"musicbrainz": "705e96ab-3515-37d1-b3ce-629edc53ee16"
+},
+"n": 3
+},
+"nightclubbing": {
+"q": "Q677127",
+"creator": "Q450429",
+"ty": [
+"album"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"en": "Nightclubbing"
+},
+"ids": {
+"musicbrainz": "8a0fff99-479d-3fe3-849f-0ddc8d22d304"
+},
+"n": 11
+},
+"natty-dread": {
+"q": "Q913435",
+"creator": "Q383016",
+"ty": [
+"album"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {
+"en": "Natty Dread"
+},
+"ids": {
+"musicbrainz": "e776533c-4132-3b63-bfaa-94fe901951b5"
+},
+"n": 16
+},
+"rastaman-vibration": {
+"q": "Q920660",
+"creator": "Q2525354",
+"ty": [
+"album"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"en": "Rastaman Vibration"
+},
+"ids": {
+"musicbrainz": "9e64450d-608d-3d85-b881-9b1de24f9195"
+},
+"n": 16
+},
+"burnin": {
+"q": "Q852213",
+"creator": "Q383016",
+"ty": [
+"album"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"en": "Burnin'"
+},
+"ids": {
+"musicbrainz": "af83674d-066a-3e24-8c84-97099dfe9333"
+},
+"n": 17
+},
+"legalize-it": {
+"q": "Q179912",
+"creator": "Q273049",
+"ty": [
+"album"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "3f4929bc-c88d-3f41-910b-5c1c308da8f2"
+},
+"n": 10
+},
+"marcus-garvey": {
+"q": "Q1164988",
+"creator": "Q361646",
+"ty": [
+"album"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "2b649670-7d2d-3287-9b40-5b88fb4e1f35"
+},
+"n": 5
+},
+"super-ape": {
+"q": "Q719189",
+"creator": "Q286596",
+"ty": [
+"album"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"en": "Super Ape"
+},
+"ids": {
+"musicbrainz": "da6b3ef9-3a02-364a-b0ed-698fdab7dc4d"
+},
+"n": 7
+},
+"heart-of-the-congos": {
+"q": "Q1643080",
+"creator": "Q1725152",
+"ty": [
+"album"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "1543cae7-b7c8-36d4-a43b-931216846b0f"
+},
+"n": 7
+},
+"funky-kingston": {
+"q": "Q723201",
+"creator": "Q845465",
+"ty": [
+"album"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"en": "Funky Kingston"
+},
+"ids": {
+"musicbrainz": "dc7f2fc9-19ff-33e9-aa0d-3c81f91ca633"
+},
+"n": 6
+},
+"two-sevens-clash": {
+"q": "Q1763258",
+"creator": "Q729495",
+"ty": [
+"album"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "04bedda9-4ba9-3a19-8fe3-922b86557d8a"
+},
+"n": 6
+},
+"welcome-to-jamrock": {
+"q": "Q922738",
+"creator": "Q310796",
+"ty": [
+"album"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"mul": "Welcome to Jamrock"
+},
+"ids": {
+"musicbrainz": "e2db6d09-2710-3ec9-b34e-d1a167a62ff1"
+},
+"n": 11
+},
+"clandestino": {
+"q": "Q867788",
+"creator": "Q207898",
+"ty": [
+"album"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"fr": "Clandestino"
+},
+"ids": {
+"musicbrainz": "24a451c9-a8f3-33f9-a4fc-5e2d00cb7816"
+},
+"n": 17
+},
+"moffou": {
+"q": "Q3318222",
+"creator": "Q313318",
+"ty": [
+"album"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "e9c77cc3-c085-333a-a4a8-6e7f7c0b0ff7"
+},
+"n": 3
+},
+"savane": {
+"q": "Q3474454",
+"creator": "Q334947",
+"ty": [
+"album"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "4d484e44-90eb-364a-8175-b9afe668a716"
+},
+"n": 3
+},
+"in-the-heart-of-the-moon": {
+"q": "Q6012284",
+"creator": "Q334947",
+"ty": [
+"album"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "5b523d11-661c-3b73-8a54-dcbfcfdade3f"
+},
+"n": 3
+},
+"dimanche-a-bamako": {
+"q": "Q3028049",
+"creator": "Q452258",
+"ty": [
+"album"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"fr": "Dimanche à Bamako"
+},
+"ids": {
+"musicbrainz": "9d539a6e-3426-3c87-94f0-347a9b657f7a"
+},
+"n": 4
+},
+"djam-leelii": {
+"q": "Q906848",
+"creator": "Q684021",
+"ty": [
+"album"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "4c5e106d-a6bd-30d1-a946-879b267287e8"
+},
+"n": 3
+},
+"immigres": {
+"q": "Q1096637",
+"creator": "Q210734",
+"ty": [
+"album"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "73cd8eec-b315-45c1-beb4-ca71207d3c0a"
+},
+"n": 3
+},
+"egypt": {
+"q": "Q5348317",
+"creator": "Q210734",
+"ty": [
+"album"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "3bc55a2f-5fe9-3394-b4c7-4d8e56639e58"
+},
+"n": 4
+},
+"shaka-zulu": {
+"q": "Q1287477",
+"creator": "Q258686",
+"ty": [
+"album"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "d666c369-961a-305c-b599-6ee2c61fdf43"
+},
+"n": 3
+},
+"gentleman": {
+"q": "Q17006238",
+"creator": "Q313868",
+"ty": [
+"album"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "d23c4512-1ef6-3adb-8c4d-f4c13ed096e2"
+},
+"n": 3
+},
+"miss-perfumado": {
+"q": "Q10330950",
+"creator": "Q103759",
+"ty": [
+"album"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "be6e9478-a32d-3a5f-9ad0-f0be447ac42d"
+},
+"n": 4
+},
+"amassakoul": {
+"q": "Q2841307",
+"creator": "Q262317",
+"ty": [
+"album"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"mis": "ⵎⵙⵘⵍ"
+},
+"ids": {
+"musicbrainz": "6cdb9d95-8b54-34d4-a68e-7af11f766d88"
+},
+"n": 4
+},
+"tassili": {
+"q": "Q3515974",
+"creator": "Q262317",
+"ty": [
+"album"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "c52a29bf-df84-4990-a686-aab2063b57db"
+},
+"n": 4
+},
+"kutche": {
+"q": "Q3200686",
+"creator": "Q312609",
+"ty": [
+"album"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "fb9ee85c-dc4e-351a-ac21-6e0571bd2e84"
+},
+"n": 6
+},
+"khaled": {
+"q": "Q6399289",
+"creator": "Q312609",
+"ty": [
+"album"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "d34aac50-01d1-3614-bffc-d6e9d9c165e2"
+},
+"n": 5
+},
+"al-atlal": {
+"q": "Q765543",
+"creator": "Q2384166",
+"ty": [
+"musical work/composition"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"passages": {
+"q": "Q7142488",
+"creator": "Q189729",
+"ty": [
+"album"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "56a0ff7e-6448-32c4-816e-55670854b41c"
+},
+"n": 3
+},
+"alturas-de-machu-picchu": {
+"q": "Q446228",
+"creator": "Q1870545",
+"ty": [
+"album"
+],
+"years": [
+1980
+],
+"d": 1,
+"titles": {
+"es": "Alturas de Machu Picchu"
+},
+"ids": {
+"musicbrainz": "cb1a3247-849c-3696-8afe-c96fe834d729"
+},
+"n": 3
+},
+"manifiesto": {
+"q": "Q4405296",
+"creator": "Q125133",
+"ty": [
+"album"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {
+"es": "Manifiesto"
+},
+"ids": {},
+"n": 4
+},
+"pongo-en-tus-manos-abiertas": {
+"q": "Q7227810",
+"creator": "Q125133",
+"ty": [
+"album"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"es": "Pongo en tus manos abiertas"
+},
+"ids": {
+"musicbrainz": "ed3956d3-1317-4143-bc39-70e035052d46"
+},
+"n": 2
+},
+"la-voz-de-los-80": {
+"q": "Q6466516",
+"creator": "Q783578",
+"ty": [
+"album"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"es": "La voz de los '80"
+},
+"ids": {
+"musicbrainz": "1fd43e5e-aaa4-3603-9f53-bd0c16ab6400"
+},
+"n": 2
+},
+"bachata-rosa": {
+"q": "Q4838723",
+"creator": "Q158753",
+"ty": [
+"album"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"es": "Bachata rosa"
+},
+"ids": {
+"musicbrainz": "acb01f0a-5c5a-35d3-adbf-08697accd6c9"
+},
+"n": 5
+},
+"the-rhythm-of-the-saints": {
+"q": "Q2270237",
+"creator": "Q4028",
+"ty": [
+"album"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"en": "The Rhythm of the Saints"
+},
+"ids": {
+"musicbrainz": "9c08260c-d558-391b-ae2b-aba11b9793d8"
+},
+"n": 12
+},
+"azucar-negra": {
+"q": "Q4833206",
+"creator": "Q474045",
+"ty": [
+"album"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {
+"es": "Azúcar Negra"
+},
+"ids": {
+"musicbrainz": "e42c7fd7-03cd-30d8-93f6-c9850daeb2c1"
+},
+"n": 2
+},
+"cosa-nuestra": {
+"q": "Q5173832",
+"creator": "Q1388336",
+"ty": [
+"album"
+],
+"years": [
+1970
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 3
 }
 }

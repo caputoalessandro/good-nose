@@ -21699,5 +21699,1252 @@
 },
 "ids": {},
 "n": 87
+},
+"the-beautyful-ones-are-not-yet-born": {
+"q": "Q7716212",
+"creator": "Q792956",
+"ty": [
+"literary work"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"en": "The Beautyful Ones Are Not Yet Born"
+},
+"ids": {
+"openlibrary": "OL2334845W"
+},
+"n": 1
+},
+"arrow-of-god": {
+"q": "Q4796152",
+"creator": "Q155845",
+"ty": [
+"literary work"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {
+"en": "Arrow of God"
+},
+"ids": {
+"openlibrary": "OL5549636M"
+},
+"n": 9
+},
+"no-longer-at-ease": {
+"q": "Q3886052",
+"creator": "Q155845",
+"ty": [
+"literary work"
+],
+"years": [
+1960,
+1969
+],
+"d": 0,
+"titles": {
+"en": "No Longer at Ease"
+},
+"ids": {
+"openlibrary": "OL891817W"
+},
+"n": 10
+},
+"death-and-the-kings-horseman": {
+"q": "Q5247287",
+"creator": "Q41488",
+"ty": [
+"literary work"
+],
+"years": [
+1993
+],
+"d": 18,
+"titles": {},
+"ids": {
+"openlibrary": "OL21363425M"
+},
+"n": 9
+},
+"ake-the-years-of-childhood": {
+"q": "Q19902624",
+"creator": "Q41488",
+"ty": [
+"literary work"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"en": "Ake: the years of childhood"
+},
+"ids": {},
+"n": 2
+},
+"purple-hibiscus": {
+"q": "Q7261426",
+"creator": "Q230141",
+"ty": [
+"literary work"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "Purple Hibiscus"
+},
+"ids": {
+"openlibrary": "OL5731538W"
+},
+"n": 16
+},
+"americanah": {
+"q": "Q16154159",
+"creator": "Q230141",
+"ty": [
+"literary work"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL16805415W"
+},
+"n": 16
+},
+"the-joys-of-motherhood": {
+"q": "Q7743726",
+"creator": "Q461675",
+"ty": [
+"literary work"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {
+"en": "The Joys of Motherhood"
+},
+"ids": {},
+"n": 3
+},
+"second-class-citizen": {
+"q": "Q3678378",
+"creator": "Q461675",
+"ty": [
+"literary work"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {
+"fr": "Citoyen de seconde zone",
+"en": "Second-class Citizen",
+"pt-br": "Cidadã de segunda classe"
+},
+"ids": {
+"openlibrary": "OL2504683W"
+},
+"n": 7
+},
+"gods-bits-of-wood": {
+"q": "Q3231133",
+"creator": "Q314966",
+"ty": [
+"written work"
+],
+"years": [
+1960
+],
+"d": 0,
+"titles": {
+"fr": "Les bouts de bois de Dieu"
+},
+"ids": {
+"openlibrary": "OL1407863W"
+},
+"n": 2
+},
+"ambiguous-adventure": {
+"q": "Q3202704",
+"creator": "Q782380",
+"ty": [
+"written work"
+],
+"years": [
+1961
+],
+"d": 0,
+"titles": {
+"fr": "L'Aventure ambiguë"
+},
+"ids": {},
+"n": 4
+},
+"allah-is-not-obliged": {
+"q": "Q2837645",
+"creator": "Q401023",
+"ty": [
+"literary work"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"fr": "Allah n'est pas obligé"
+},
+"ids": {
+"openlibrary": "OL661946W"
+},
+"n": 5
+},
+"waiting-for-the-wild-beasts-to-vote": {
+"q": "Q3053480",
+"creator": "Q401023",
+"ty": [
+"literary work"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"fr": "En attendant le vote des bêtes sauvages"
+},
+"ids": {
+"openlibrary": "OL661940W"
+},
+"n": 2
+},
+"efuru": {
+"q": "Q5347656",
+"creator": "Q5460344",
+"ty": [
+"literary work"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"en": "Efuru"
+},
+"ids": {
+"openlibrary": "OL17246317M"
+},
+"n": 4
+},
+"the-river-between": {
+"q": "Q7760989",
+"creator": "Q302910",
+"ty": [
+"literary work"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"en": "The River Between"
+},
+"ids": {
+"openlibrary": "OL10246W"
+},
+"n": 4
+},
+"petals-of-blood": {
+"q": "Q7171660",
+"creator": "Q302910",
+"ty": [
+"literary work"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"en": "Petals of Blood"
+},
+"ids": {
+"openlibrary": "OL10243W"
+},
+"n": 5
+},
+"weep-not-child": {
+"q": "Q3953479",
+"creator": "Q302910",
+"ty": [
+"literary work"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL10245W"
+},
+"n": 8
+},
+"song-of-lawino": {
+"q": "Q1809068",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"en": "Song of Lawino"
+},
+"ids": {},
+"n": 4
+},
+"paradise": {
+"q": "Q20875782",
+"creator": "Q317877",
+"ty": [
+"literary work"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"en": "Paradise"
+},
+"ids": {
+"openlibrary": "OL3958403W"
+},
+"n": 10
+},
+"by-the-sea": {
+"q": "Q108829372",
+"creator": "Q317877",
+"ty": [
+"literary work"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"en": "By the Sea"
+},
+"ids": {},
+"n": 5
+},
+"afterlives": {
+"q": "Q108830528",
+"creator": "Q317877",
+"ty": [
+"literary work"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL34954166W"
+},
+"n": 6
+},
+"cry-the-beloved-country": {
+"q": "Q2916551",
+"creator": "Q361623",
+"ty": [
+"literary work"
+],
+"years": [
+1948
+],
+"d": 0,
+"titles": {
+"en": "Cry, the Beloved Country"
+},
+"ids": {
+"openlibrary": "OL2384132W"
+},
+"n": 13
+},
+"burgers-daughter": {
+"q": "Q4998526",
+"creator": "Q47619",
+"ty": [
+"literary work"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {
+"en": "Burger's Daughter"
+},
+"ids": {
+"openlibrary": "OL118275W"
+},
+"n": 11
+},
+"julys-people": {
+"q": "Q6310424",
+"creator": "Q47619",
+"ty": [
+"literary work"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"en": "July's People"
+},
+"ids": {
+"openlibrary": "OL10471901W"
+},
+"n": 7
+},
+"waiting-for-the-barbarians": {
+"q": "Q1565837",
+"creator": "Q43293",
+"ty": [
+"literary work"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"en": "Waiting for the Barbarians"
+},
+"ids": {
+"openlibrary": "OL500449W"
+},
+"n": 22
+},
+"life-times-of-michael-k": {
+"q": "Q761474",
+"creator": "Q43293",
+"ty": [
+"literary work"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "Life & Times of Michael K"
+},
+"ids": {
+"openlibrary": "OL500448W"
+},
+"n": 19
+},
+"the-grass-is-singing": {
+"q": "Q428339",
+"creator": "Q40874",
+"ty": [
+"written work"
+],
+"years": [
+1950
+],
+"d": 0,
+"titles": {
+"en": "The Grass Is Singing"
+},
+"ids": {
+"openlibrary": "OL17037134W"
+},
+"n": 11
+},
+"sleepwalking-land": {
+"q": "Q3280735",
+"creator": "Q382101",
+"ty": [
+"literary work"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"pt": "Terra Sonâmbula"
+},
+"ids": {
+"openlibrary": "OL15967981W"
+},
+"n": 4
+},
+"the-book-of-chameleons": {
+"q": "Q10339922",
+"creator": "Q363927",
+"ty": [
+"literary work"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL8931220W"
+},
+"n": 1
+},
+"nedjma": {
+"q": "Q600650",
+"creator": "Q379962",
+"ty": [
+"written work"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {
+"fr": "Nedjma"
+},
+"ids": {
+"openlibrary": "OL793980W"
+},
+"n": 5
+},
+"for-bread-alone": {
+"q": "Q3225152",
+"creator": "Q335436",
+"ty": [
+"literary work"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL8389399W"
+},
+"n": 9
+},
+"the-sand-child": {
+"q": "Q3203006",
+"creator": "Q334989",
+"ty": [
+"literary work"
+],
+"years": [
+1985
+],
+"d": 0,
+"titles": {
+"fr": "L'Enfant de sable"
+},
+"ids": {
+"openlibrary": "OL456668W"
+},
+"n": 5
+},
+"midaq-alley": {
+"q": "Q510850",
+"creator": "Q7176",
+"ty": [
+"written work"
+],
+"years": [
+1947
+],
+"d": 0,
+"titles": {
+"ar": "زقاق المدق,"
+},
+"ids": {
+"openlibrary": "OL1599712W"
+},
+"n": 9
+},
+"children-of-gebelawi": {
+"q": "Q2275911",
+"creator": "Q7176",
+"ty": [
+"literary work"
+],
+"years": [
+1967
+],
+"d": 8,
+"titles": {
+"ar": "أولاد حارتنا"
+},
+"ids": {
+"openlibrary": "OL1599698W"
+},
+"n": 16
+},
+"woman-at-point-zero": {
+"q": "Q8030711",
+"creator": "Q238514",
+"ty": [
+"literary work"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"ar": "Emra'a enda noktat el sifr"
+},
+"ids": {
+"openlibrary": "OL8303563W"
+},
+"n": 11
+},
+"the-yacoubian-building": {
+"q": "Q2614675",
+"creator": "Q467869",
+"ty": [
+"written work"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"ar": "Imarat Yaqubian"
+},
+"ids": {
+"openlibrary": "OL33715609W"
+},
+"n": 9
+},
+"my-uncle-napoleon": {
+"q": "Q3119212",
+"creator": "Q2388709",
+"ty": [
+"literary work"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"fa": "دایی جان ناپلئون"
+},
+"ids": {
+"openlibrary": "OL969676M"
+},
+"n": 7
+},
+"savushun": {
+"q": "Q7428461",
+"creator": "Q263807",
+"ty": [
+"literary work"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"missing-soluch": {
+"q": "Q6878389",
+"creator": "Q1373235",
+"ty": [
+"literary work"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"women-without-men": {
+"q": "Q138590379",
+"creator": "Q290306",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"reading-lolita-in-tehran": {
+"q": "Q2260452",
+"creator": "Q258753",
+"ty": [
+"literary work"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "Reading Lolita in Tehran"
+},
+"ids": {
+"openlibrary": "OL5959824W"
+},
+"n": 13
+},
+"huasipungo": {
+"q": "Q1632884",
+"creator": "Q961263",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"es": "Huasipungo"
+},
+"ids": {
+"openlibrary": "OL1189299W"
+},
+"n": 6
+},
+"conversation-in-the-cathedral": {
+"q": "Q1519372",
+"creator": "Q39803",
+"ty": [
+"literary work"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"es": "Conversación en La Catedral"
+},
+"ids": {
+"openlibrary": "OL34995594W"
+},
+"n": 15
+},
+"the-time-of-the-hero": {
+"q": "Q763199",
+"creator": "Q39803",
+"ty": [
+"literary work"
+],
+"years": [
+1958,
+1963
+],
+"d": 0,
+"titles": {
+"es": "La ciudad y los perros"
+},
+"ids": {
+"openlibrary": "OL857544W"
+},
+"n": 19
+},
+"the-green-house": {
+"q": "Q463698",
+"creator": "Q39803",
+"ty": [
+"written work"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"es": "La casa verde"
+},
+"ids": {
+"openlibrary": "OL857541W"
+},
+"n": 15
+},
+"aunt-julia-and-the-scriptwriter": {
+"q": "Q2296752",
+"creator": "Q39803",
+"ty": [
+"literary work"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"es": "La tía Julia y el escribidor"
+},
+"ids": {
+"openlibrary": "OL857606W"
+},
+"n": 14
+},
+"trilce": {
+"q": "Q5850823",
+"creator": "Q222744",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"es": "Trilce"
+},
+"ids": {
+"openlibrary": "OL990922W"
+},
+"n": 5
+},
+"the-obscene-bird-of-night": {
+"q": "Q3204388",
+"creator": "Q439761",
+"ty": [
+"literary work"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"on-heroes-and-tombs": {
+"q": "Q3436977",
+"creator": "Q186630",
+"ty": [
+"literary work"
+],
+"years": [
+1961
+],
+"d": 0,
+"titles": {
+"es": "Sobre Héroes y Tumbas"
+},
+"ids": {
+"openlibrary": "OL16024300W"
+},
+"n": 12
+},
+"don-segundo-sombra": {
+"q": "Q3035906",
+"creator": "Q629931",
+"ty": [
+"literary work"
+],
+"years": [
+1926
+],
+"d": 0,
+"titles": {
+"es": "Don Segundo Sombra"
+},
+"ids": {
+"openlibrary": "OL9246572W"
+},
+"n": 8
+},
+"zama": {
+"q": "Q28163003",
+"creator": "Q606149",
+"ty": [
+"literary work"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {
+"es": "Zama"
+},
+"ids": {},
+"n": 3
+},
+"macunaima": {
+"q": "Q1339270",
+"creator": "Q203623",
+"ty": [
+"literary work"
+],
+"years": [
+1928
+],
+"d": 0,
+"titles": {
+"pt": "Macunaíma"
+},
+"ids": {},
+"n": 10
+},
+"the-devil-to-pay-in-the-backlands": {
+"q": "Q1891393",
+"creator": "Q13012",
+"ty": [
+"literary work"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"dona-flor-and-her-two-husbands": {
+"q": "Q139879",
+"creator": "Q184440",
+"ty": [
+"literary work"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"pt": "Dona Flor e Seus Dois Maridos"
+},
+"ids": {
+"openlibrary": "OL34860487W"
+},
+"n": 13
+},
+"dom-casmurro": {
+"q": "Q1236531",
+"creator": "Q311145",
+"ty": [
+"literary work"
+],
+"years": [
+1899
+],
+"d": 0,
+"titles": {
+"pt": "Dom Casmurro"
+},
+"ids": {
+"openlibrary": "OL1003040W"
+},
+"n": 16
+},
+"paradiso": {
+"q": "Q3363301",
+"creator": "Q366949",
+"ty": [
+"written work"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"es": "Paradiso"
+},
+"ids": {},
+"n": 4
+},
+"a-house-for-mr-biswas": {
+"q": "Q4657437",
+"creator": "Q44593",
+"ty": [
+"written work"
+],
+"years": [
+1961
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL9920252W"
+},
+"n": 10
+},
+"in-the-castle-of-my-skin": {
+"q": "Q23307454",
+"creator": "Q1340511",
+"ty": [
+"literary work"
+],
+"years": [
+1953
+],
+"d": 0,
+"titles": {
+"en": "In the Castle of My Skin"
+},
+"ids": {
+"openlibrary": "OL152303W"
+},
+"n": 1
+},
+"annie-john": {
+"q": "Q4769320",
+"creator": "Q275601",
+"ty": [
+"literary work"
+],
+"years": [
+1985
+],
+"d": 0,
+"titles": {
+"en": "Annie John"
+},
+"ids": {
+"openlibrary": "OL2664661W"
+},
+"n": 1
+},
+"texaco": {
+"q": "Q3519318",
+"creator": "Q470515",
+"ty": [
+"literary work"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"fr": "Texaco"
+},
+"ids": {
+"openlibrary": "OL137561W"
+},
+"n": 2
+},
+"segu": {
+"q": "Q42195439",
+"creator": "Q464371",
+"ty": [
+"literary work"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"fr": "Ségou"
+},
+"ids": {
+"openlibrary": "OL470801W"
+},
+"n": 3
+},
+"the-farming-of-bones": {
+"q": "Q7733468",
+"creator": "Q450346",
+"ty": [
+"written work"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"en": "The Farming of Bones"
+},
+"ids": {
+"openlibrary": "OL1806977W"
+},
+"n": 1
+},
+"before-night-falls": {
+"q": "Q15094143",
+"creator": "Q315024",
+"ty": [
+"literary work"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"es": "Antes que anochezca"
+},
+"ids": {
+"openlibrary": "OL15841513W"
+},
+"n": 6
+},
+"beauty-is-a-wound": {
+"q": "Q19751413",
+"creator": "Q2321261",
+"ty": [
+"literary work"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"id": "Cantik Itu Luka"
+},
+"ids": {},
+"n": 3
+},
+"the-year-of-living-dangerously": {
+"q": "Q3202091",
+"creator": "Q1086776",
+"ty": [
+"written work"
+],
+"years": [
+1973
+],
+"d": 5,
+"titles": {
+"en": "The Year of Living Dangerously"
+},
+"ids": {
+"openlibrary": "OL3508295W"
+},
+"n": 4
+},
+"dumb-luck": {
+"q": "Q3716215",
+"creator": "Q1611010",
+"ty": [
+"written work"
+],
+"years": [
+1936
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"the-tale-of-kieu": {
+"q": "Q1301168",
+"creator": "Q313322",
+"ty": [
+"narrative poetry"
+],
+"years": [
+1820
+],
+"d": 0,
+"titles": {
+"vi": "Đoạn Trường Tân Thanh",
+"zh": "斷腸新聲"
+},
+"ids": {},
+"n": 21
+},
+"el-filibusterismo": {
+"q": "Q1249199",
+"creator": "Q1500",
+"ty": [
+"literary work"
+],
+"years": [
+1891
+],
+"d": 0,
+"titles": {
+"es-mx": "El filibusterismo"
+},
+"ids": {
+"openlibrary": "OL1622748W"
+},
+"n": 17
+},
+"four-reigns": {
+"q": "Q4920006",
+"creator": "Q959588",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL15742355W"
+},
+"n": 4
+},
+"ali-and-nino-said": {
+"q": "Q4062236",
+"creator": "Q1792967",
+"ty": [
+"literary work"
+],
+"years": [
+1937
+],
+"d": 0,
+"titles": {
+"de": "Ali und Nino"
+},
+"ids": {},
+"n": 18
+},
+"the-forty-days-of-musa-dagh": {
+"q": "Q699107",
+"creator": "Q78514",
+"ty": [
+"literary work"
+],
+"years": [
+1933
+],
+"d": 0,
+"titles": {
+"de": "Die vierzig Tage des Musa Dagh"
+},
+"ids": {
+"openlibrary": "OL1219873W"
+},
+"n": 21
+},
+"kim-ji-young-born-1982": {
+"q": "Q54216228",
+"creator": "Q60713260",
+"ty": [
+"literary work"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"ko": "82년생 김지영"
+},
+"ids": {
+"openlibrary": "OL19723551W"
+},
+"n": 16
+},
+"the-square": {
+"q": "Q136750251",
+"creator": "Q11274314",
+"ty": [
+"literary work"
+],
+"years": [
+1960
+],
+"d": 0,
+"titles": {
+"ko": "광장"
+},
+"ids": {},
+"n": 0
 }
 }

@@ -18,8 +18,20 @@ node build.mjs
 
 Test (il terzo richiede Playwright): `node test/engine.test.cjs`, `node test/contrast.cjs`, `node test/e2e.cjs`.
 
+## Come sceglie
+Ogni opera ha in media 13 etichette (metodo, temi, tono, sensazione, movimento, genere…) e 6 scale. Il gusto è la somma delle etichette delle opere amate, e il motore (`src/engine.js`) misura quanto ogni opera gli somiglia.
+
+- **Etichette**: contano di più quelle rare, la prima di ogni famiglia, e quelle usate con coerenza (`clarity` in `src/labels.json`, calcolata: se le opere con quell'etichetta non si somigliano nel resto, pesa meno).
+- **Calamite**: `hub` dice quanto un'opera somiglia un po' a tutto; chi ha un valore alto parte svantaggiato.
+- **Pari merito**: fra le opere della fascia alta si sorteggia, con più probabilità a chi è più in alto; quelle mostrate di recente non tornano, quelle viste tempo fa vengono dopo.
+- **Fuoco**: ogni consiglio parte da una delle opere amate, a rotazione, non dalla media di tutte. Se un'alternativa vicina è fra quelle che compaiono di rado, ha un posto riservato.
+- **Legami**: prima i richiami veri, cioè le opere citate per nome nel contesto di un'altra (`tools/richiami.py`; le coppie dubbie controllate a mano stanno in `tools/richiami_si.txt`), poi quelli calcolati. Ogni opera ne riceve almeno uno, salvo pochissime eccezioni.
+- **Vedere, ascoltare, leggere**: `tools/dove.py` prende da Wikidata immagini su Commons, video YouTube, album Spotify e testi di Project Gutenberg (`src/dove.json`); per le altre l'app apre una ricerca.
+
+`clarity`, `hub` e legami li ricalcola `tools/aggiungi.mjs` a ogni aggiunta.
+
 ## Il catalogo
-5855 schede. 263 vengono dal catalogo iniziale; le altre 5592 da `src/nuove/<arte>.txt`, una riga per opera.
+6067 schede. 263 vengono dal catalogo iniziale; le altre 5804 da `src/nuove/<arte>.txt`, una riga per opera.
 
 1. `python3 tools/verifica-fonti.py film` cerca ogni opera su Wikidata: titolo e autore devono coincidere, e segnala le date lontane o assenti. Le corrispondenze indicate a mano stanno in `src/nuove/indicati.json`.
 2. `python3 tools/candidati.py film` propone alternative per quelle senza riscontro.
@@ -27,4 +39,4 @@ Test (il terzo richiede Playwright): `node test/engine.test.cjs`, `node test/con
 
 I testi della sezione “Background / Il contesto” stanno in `src/contesto/<arte>.txt` (`id|inglese|italiano`); per le opere senza un testo proprio la scheda usa quello generale di epoca e movimento, in `comuni.txt`. `python3 tools/contesto.py <arte>` elenca le opere che non hanno ancora un testo proprio.
 
-Titoli, autori e anni sono fatti; frasi, etichette, scale e legami "Our reading" sono letture. I legami delle 5592 schede nuove sono calcolati dai tratti in comune (frasi in `tools/legami.json`).
+Titoli, autori e anni sono fatti; frasi, etichette, scale e legami "Our reading" sono letture. I legami delle 5804 schede nuove sono calcolati dai tratti in comune (frasi in `tools/legami.json`).

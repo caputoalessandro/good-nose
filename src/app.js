@@ -2,7 +2,7 @@
 const $ = s => document.querySelector(s), S0 = STR[LANG];
 const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const t = (s, v = {}) => s.replace(/\{(\w+)\}/g, (m, k) => v[k] ?? m);
-const CAT = JSON.parse($('#cat').textContent), LAB = JSON.parse($('#lab').textContent), CTX = JSON.parse($('#ctx').textContent), E = makeEngine(CAT, LAB);
+const CAT = JSON.parse($('#cat').textContent), LAB = JSON.parse($('#lab').textContent), CTX = JSON.parse($('#ctx').textContent), DOVE = JSON.parse($('#dove').textContent), E = makeEngine(CAT, LAB);
 const L = o => o[LANG] || o.it, ent = id => E.byId[id], lab = k => L(E.label[k]), low = s => s.charAt(0).toLowerCase() + s.slice(1);
 const T = e => L(e.title), lowLab = k => /^(method|theme|tone|sensation|goal|genre)/.test(k) ? low(lab(k)) : lab(k), names = ks => ks.map(lowLab).join(S0.and);
 const KEY = 'goodnose.v1', SKEY = 'goodnose.s';
@@ -131,9 +131,9 @@ const V = {
     const e = ent(r.id), alts = r.alts.map(ent);
     return { g: LOOK[e.art], nonav: 1, title: T(e), bar: answerBar(e), html: topBar(start) + `<article class="wrap"><div class="hero">${collage(e, E.W)}<div class="txt">${head(e)}
       ${r.notes.map(n => `<p class="note">${S0[{ feel: 'relaxFeel', dist: 'relaxDist', recent: 'relaxRecent' }[n]]}</p>`).join('')}
-      <section class="card gap why" aria-labelledby="w"><h3 id="w" style="margin-bottom:9px">${S0.why}</h3><ul>${r.reasons.map(x => `<li>${reason(x, e)}</li>`).join('')}</ul></section>
+      <section class="card gap why" aria-labelledby="w"><h3 id="w" style="margin-bottom:9px">${S0.why}</h3><ul>${r.reasons.map(x => `<li>${reason(x, e)}</li>`).join('')}</ul></section>${where(e)}
       <div class="list gap"><button class="go" data-do="another" data-f="more">${S0.more}</button><a class="go line" href="#work-${e.id}" data-e="${e.id}" data-f="full">${S0.full}</a></div></div></div>
-      <section class="sec"><h2>${S0.alts}</h2>${alts.length ? `<div class="list cols">${alts.map(a => `<button class="card row" data-do="alt" data-v="${a.id}" data-f="a${a.id}">${thumb(a, E.W)}<span><b>${esc(T(a))}</b><small>${esc(kindOf(a))}. ${esc(by(a))}</small><small>${esc(L(a.hook))}</small></span></button>`).join('')}</div>` : `<p>${S0.noAlt}</p>`}</section>
+      <section class="sec"><h2>${S0.alts}</h2>${alts.length ? `<div class="list cols">${alts.map(a => `<button class="card row" data-do="alt" data-v="${a.id}" data-f="a${a.id}">${thumb(a, E.W)}<span><b>${esc(T(a))}</b><small>${esc(kindOf(a))}. ${esc(by(a))}</small><small>${esc(L(a.hook))}</small>${a.rare && a.scales.fame <= 2 ? `<small><b>${S0.rare}</b></small>` : ''}</span></button>`).join('')}</div>` : `<p>${S0.noAlt}</p>`}</section>
       ${r.conn.length ? `<section class="sec"><h2>${S0.conn}</h2><div class="list cols">${r.conn.map(i => { const l = e.links[i]; return `<div class="card">${row(ent(l.to), `<small style="margin-top:4px">${esc(L(l))}</small>`)}</div>`; }).join('')}</div></section>` : ''}</article>` };
   },
   cat(p) {
@@ -152,7 +152,7 @@ const V = {
       <section class="card gap" style="margin-top:20px"><h3 id="ya" style="margin-bottom:11px">${S0.hers}</h3><div class="sts" role="group" aria-labelledby="ya">${['totry', 'liked', 'soso', 'disliked'].map(ch).join('')}</div>${s === 'known' || s === 'notnow' ? `<p style="margin-top:9px">${S0.st[s]}</p>` : ''}<div class="fb" style="padding:0;max-height:none">${reasonsUI(e.id) ? '<div style="height:12px"></div>' + reasonsUI(e.id) : ''}</div>${s ? `<button class="lnk" data-do="unset" data-id="${e.id}" data-f="un">${S0.removeA}</button>` : ''}</section>
       <section class="card"><h3 style="margin-bottom:9px"><label for="note">${S0.note}</label></h3><textarea class="field" id="note" data-f="note" data-in="note" data-id="${e.id}" maxlength="${E.MAXNOTE}" placeholder="${S0.noteP}" aria-describedby="nst">${esc(S.notes[e.id] || '')}</textarea><small id="nst" role="status">${S0.noteS}</small></section>
       <button class="go gap" data-do="near" data-v="${e.id}" data-f="near">${S0.near}</button></div></div>
-      ${background(e)}<section class="sec"><h2>${S0.links}</h2><div class="list cols">${e.links.map(link).join('')}</div>${relations(e)}</section>
+      ${where(e)}${background(e)}<section class="sec"><h2>${S0.links}</h2><div class="list cols">${e.links.map(link).join('')}</div>${relations(e)}</section>
       <div class="cols sec"><section class="card"><h2 style="margin-bottom:16px">${S0.scales}</h2><div class="sc">${E.SCALES.map(k => scale(k, e.scales[k])).join('')}</div></section>
       <section class="card"><h2 style="margin-bottom:16px">${S0.tags}</h2><div class="tg">${facets.map(([f, v]) => `<div><h3>${S0.facet[f]}</h3><div class="chips">${v.map(x => `<button class="chip" data-do="tag" data-v="${esc(lab(f + ':' + x))}" data-f="t${f + x}">${esc(lab(f + ':' + x))}</button>`).join('')}</div></div>`).join('')}</div></section></div>
       <section class="sec"><h2>${S0.source}</h2><p><a class="lnk" href="https://www.wikidata.org/wiki/${e.source.wikidata}" target="_blank" rel="noopener noreferrer">${S0.wd}</a></p>${e.image ? `<p><a class="lnk" href="${esc(e.image.page)}" target="_blank" rel="noopener noreferrer">${esc(t(S0.img, { s: e.image.source }))}</a><br>${esc(t(S0.lic, { l: nameL(e.image.licence) }))}</p>` : ''}<p style="margin-top:8px;max-width:36em">${S0.imgNote}</p></section></article>` };
@@ -192,6 +192,17 @@ function reason(x, e) {
     case 'time': return S0.whyTime;
     default: return S0[x.y];
   }
+}
+/* Dove vederla, ascoltarla o leggerla. Indirizzi sicuri se Wikidata ne ha uno (src/dove.json), altrimenti una ricerca.
+   Niente si apre o si scarica finché non si tocca il link. */
+function where(e) {
+  const d = DOVE[e.id] || {}, u = encodeURIComponent, name = e.creator && e.creator.name !== 'Autore ignoto' ? e.creator.name.split(',')[0] : '', q = u((T(e) + ' ' + name).trim()), l = [];
+  const tube = x => 'https://www.youtube.com/results?search_query=' + x, vid = d.yt && 'https://www.youtube.com/watch?v=' + u(d.yt);
+  if (e.art === 'film') { if (vid) l.push(['video', vid]); l.push(['trailer', tube(u(`${T(e)} ${e.year || ''} trailer`))]); }
+  else if (e.art === 'music') { if (vid) l.push(['video', vid]); if (d.sp) l.push(['spotify', 'https://open.spotify.com/album/' + u(d.sp)]); l.push(['listen', tube(q)]); }
+  else if (e.art === 'book' || e.art === 'comic') { if (d.gut) l.push(['free', 'https://www.gutenberg.org/ebooks/' + u(d.gut)]); l.push(['book', 'https://openlibrary.org/search?q=' + u((e.title.en + ' ' + name).trim())]); }
+  else l.push(d.img ? ['see', 'https://commons.wikimedia.org/wiki/File:' + u(d.img)] : ['image', 'https://www.google.com/search?udm=2&q=' + q]);
+  return `<section class="card gap where"><h3 style="margin-bottom:4px">${S0.whereT[e.art] || S0.whereT.see}</h3>${l.map(([k, h]) => `<p><a class="lnk" href="${esc(h)}" target="_blank" rel="noopener noreferrer">${S0.where[k]}</a></p>`).join('')}</section>`;
 }
 function link(l) {
   const k = l.kind, h = [...new Set(l.history.map(([f, v]) => lab(f + ':' + v)))];
@@ -252,7 +263,8 @@ function ask(title, text, yes, cb) {
 
 /* ---------- consigli ---------- */
 function recommend(req, replace) {
-  const r = E.recommend(req, S); r.k = ++Z.k;
+  const r = E.recommend(req, { ...S, aside: Z.aside }); r.k = ++Z.k;
+  if (r.alts) Z.aside = [...(Z.aside || []), ...r.alts].slice(-60); // alternative già viste in questa visita: non si ripetono
   if (r.id) { S.shown = [...S.shown, r.id].slice(-200); save(); }
   Z.recs = [...Z.recs, r].slice(-40); Z.edit = null; go('rec', { k: r.k }, replace);
 }

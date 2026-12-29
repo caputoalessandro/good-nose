@@ -13,14 +13,20 @@ function makeEngine(CAT, LAB) {
   const arr = v => v == null ? [] : Array.isArray(v) ? v : [v];
   const facet = k => k.slice(0, k.indexOf(':'));
 
-  const tags = {}, df = {};
+  // in ogni famiglia la prima etichetta è la principale: le altre contano meno
+  const POS = [1, .8, .65];
+  const tags = {}, tw = {}, df = {};
   for (const e of CAT) {
-    tags[e.id] = Object.keys(FW).flatMap(f => arr(e[f]).map(t => f + ':' + t));
+    const w = tw[e.id] = {};
+    tags[e.id] = Object.keys(FW).flatMap(f => arr(e[f]).map((t, i) => (w[f + ':' + t] = POS[Math.min(i, 2)], f + ':' + t)));
     for (const k of tags[e.id]) df[k] = (df[k] || 0) + 1;
   }
-  // i tag rari pesano di più
+  // i tag rari pesano di più; quelli usati in modo vago (LAB.clarity, calcolata da tools/aggiungi.mjs) di meno
   const W = {};
-  for (const k in df) W[k] = FW[facet(k)] * Math.log(1 + N / df[k]);
+  for (const k in df) W[k] = FW[facet(k)] * Math.log(1 + N / df[k]) * (LAB.clarity?.[k] ?? 1);
+  // e.hub: quanto un'opera somiglia un po' a tutto (0-100, da tools/aggiungi.mjs). Chi somiglia a tutto parte svantaggiato
+  const HUB = CAT.reduce((a, e) => a + (e.hub || 0), 0) / N, HW = .6;
+  const hub = e => HW * ((e.hub ?? HUB) - HUB) / 100;
 
   const stat = {};
   const setStat = (s, val) => {
@@ -34,13 +40,11 @@ function makeEngine(CAT, LAB) {
 
   const normOf = p => { let s = 0; for (const k in p) s += (W[k] || 0) * p[k] * p[k]; return Math.sqrt(s); };
   const own = {};
-  for (const e of CAT) { const p = {}; tags[e.id].forEach(k => p[k] = 1); own[e.id] = normOf(p); }
+  for (const e of CAT) own[e.id] = normOf(tw[e.id]);
   const AVG = CAT.reduce((a, e) => a + own[e.id], 0) / N;
-  const cos = (p, e, n) => { let s = 0; for (const k of tags[e.id]) if (p[k]) s += W[k] * p[k]; return s / (n * own[e.id]); };
-  const ones = {}; // tratti di ogni opera, preparati una volta sola
-  const onesOf = a => ones[a.id] ??= Object.fromEntries(tags[a.id].map(k => [k, 1]));
-  const sim = (a, b) => cos(onesOf(a), b, own[a.id]);
-  const shared = (a, b) => { const s = new Set(tags[b.id]); return tags[a.id].filter(k => s.has(k)).sort((x, y) => W[y] - W[x]); };
+  const cos = (p, e, n) => { let s = 0; const w = tw[e.id]; for (const k of tags[e.id]) if (p[k]) s += W[k] * p[k] * w[k]; return s / (n * own[e.id]); };
+  const sim = (a, b) => cos(tw[a.id], b, own[a.id]);
+  const shared = (a, b) => { const s = new Set(tags[b.id]); const v = k => W[k] * tw[a.id][k] * tw[b.id][k]; return tags[a.id].filter(k => s.has(k)).sort((x, y) => v(y) - v(x)); };
 
   const reasonById = Object.fromEntries(LAB.reasons.map(r => [r.id, r]));
 
@@ -53,7 +57,7 @@ function makeEngine(CAT, LAB) {
       const rs = ev.r || [];
       const w = ev.a === 'liked' ? 1 : ev.a === 'totry' ? .35 : 0;
       if (w) {
-        tags[e.id].forEach(k => { add(k, w); (support[k] ||= []).push(e.id); });
+        tags[e.id].forEach(k => { add(k, w * tw[e.id][k]); (support[k] ||= []).push(e.id); });
         sw += w; SCALES.forEach(s => dev[s] = (dev[s] || 0) + w * z(e, s));
       }
       // rifiuto: indebolisce appena, e solo i tratti profondi. "Momento sbagliato" non dice niente dell'opera.
@@ -105,7 +109,7 @@ function makeEngine(CAT, LAB) {
     const status = {}, when = {}; st.log.forEach(ev => { status[ev.id] = ev.a; when[ev.id] = ev.t; });
     const T = taste(st.log, st.muted);
     const anchors = [req.near, req.love, ...(req.picks || [])].filter(id => id && byId[id]);
-    const q = {}; anchors.forEach(id => tags[id].forEach(k => { if (!(st.muted || []).includes(k) || req.near) q[k] = (q[k] || 0) + 1; }));
+    const q = {}; anchors.forEach(id => tags[id].forEach(k => { if (!(st.muted || []).includes(k) || req.near) q[k] = (q[k] || 0) + tw[id][k]; }));
     const nq = normOf(q), nt = Math.max(normOf(T.p), AVG);
     const a = !nq ? 0 : !T.positive ? 1 : req.near ? .9 : req.love ? .6 : .7;
     const P = {};
@@ -136,10 +140,16 @@ function makeEngine(CAT, LAB) {
     const changes = e => [!refArts.has(e.art) && 'art', !arr(e.movement).some(m => refMov.has(m)) && 'movement', !arr(e.scene).some(m => refScene.has(m)) && 'scene'].filter(Boolean);
     const novelty = e => { let o = 0, all = 0; for (const k of tags[e.id]) { all += W[k]; if (!(P[k] > 0)) o += W[k]; } return o / all; };
 
-    const memo = {};
+    /* Fuoco: ogni consiglio parte da una delle opere amate, a rotazione, e non dalla media di tutte.
+       La media di gusti diversi non somiglia a nessuno di loro, e porterebbe sempre alle stesse opere. */
+    const fw = refIds.map(id => anchors.includes(id) || status[id] === 'liked' ? 1 : .35);
+    let fx = rnd() * fw.reduce((a, w) => a + w, 0), fi = 0; while (fi < refIds.length - 1 && (fx -= fw[fi]) > 0) fi++;
+    const focus = byId[refIds[fi]];
+    const memo = {}, before = new Set((st.shown || []).slice(0, -RECENT));
     const score = e => memo[e.id] ??= (() => {
       let s = 0;
       for (const k of [...SCALES, 'time']) s += T.scales[k] * z(e, k) * .035;
+      if (before.has(e.id)) s -= .06; // già vista tempo fa: prima le altre
       if (req.feel) s += Math.min(feelPts(e, req.feel), 6) * .035;
       const c = cos(P, e, nP);
       if (!informed) {
@@ -147,14 +157,14 @@ function makeEngine(CAT, LAB) {
         s += c + e.scales.accessibility * .08 + e.scales.fame * .04 + (dist === 'leap' ? .1 : dist === 'step' ? .03 : -.04) * e.scales.strangeness;
         return s + rnd() * .45;
       }
-      const best = refIds.length ? Math.max(...refIds.map(id => sim(byId[id], e))) : 0;
-      const linked = refIds.some(id => linkBetween(byId[id], e));
-      if (dist === 'close') return s + c * .65 + best * .35 + (linked ? .08 : 0) + rnd() * .05;
+      const best = focus ? sim(focus, e) : 0, lk = refIds.map(id => linkBetween(byId[id], e)).find(Boolean);
+      const linked = !lk ? 0 : lk.l.kind === 'reading' ? .05 : .09;
+      if (dist === 'close') return s + c * .55 + best * .45 - hub(e) + linked;
       const nov = novelty(e);
-      if (dist === 'step') return s + c * .45 + .45 * (1 - Math.min(1, Math.abs(nov - .55) * 2.2)) + (linked ? .05 : 0) + rnd() * .12;
+      if (dist === 'step') return s + c * .45 - hub(e) * .5 + .45 * (1 - Math.min(1, Math.max(0, Math.abs(nov - .55) - .06) * 2.2)) + best * .15 + linked;
       const ch = changes(e), dk = deepKeys(e);
       return s + (ch.includes('art') ? .22 : 0) + (ch.includes('movement') ? .16 : 0) + (ch.includes('scene') ? .16 : 0)
-        + (dk.some(k => facet(k) === 'method') ? .14 : 0) + nov * .25 + rnd() * .2;
+        + (dk.some(k => facet(k) === 'method') ? .06 : 0) + (dk.length > 1 ? .1 : 0) + Math.min(nov, .8) * .25;
     })();
 
     const shown = st.shown || [], recent = shown.slice(-RECENT), last = byId[shown[shown.length - 1]];
@@ -174,15 +184,32 @@ function makeEngine(CAT, LAB) {
     const age = e => recent.lastIndexOf(e.id);
     // serve solo la prima: un passaggio, senza ordinare tutto il catalogo
     const top = (l, cmp) => l.reduce((b, e) => b === undefined || cmp(e, b) < 0 ? e : b, undefined);
-    const main = req.force && byId[req.force] || top(cand, (x, y) => off.includes('recent') && age(x) !== age(y) ? age(x) - age(y) : score(y) - score(x));
+    /* Fra opere quasi a pari merito non vince sempre la stessa: si sorteggia nella fascia alta,
+       con più probabilità a chi è più in alto. Fuori dalla fascia non si pesca mai. */
+    const [WIDE, TEMP] = { close: [.09, .045], step: [.11, .06], leap: [.15, .08] }[dist];
+    const draw = l => {
+      if (!l.length) return undefined;
+      const b = Math.max(...l.map(score)); if (!informed) return l.find(e => score(e) === b);
+      let near = l.filter(e => score(e) >= b - WIDE);
+      if (near.length < 12) near = l.filter(e => score(e) >= b - 3 * WIDE).sort((x, y) => score(y) - score(x)).slice(0, 12); // un vincitore solitario non basta
+      const ws = near.map(e => Math.exp((score(e) - b) / TEMP));
+      let x = rnd() * ws.reduce((a, w) => a + w, 0), i = 0; while (i < near.length - 1 && (x -= ws[i]) > 0) i++;
+      return near[i];
+    };
+    const main = req.force && byId[req.force] || (off.includes('recent') ? top(cand, (x, y) => age(x) - age(y) || score(y) - score(x)) : draw(cand));
 
     // alternative: arti diverse tra loro e dalla principale, se si può
-    const alts = [], ok = e => e !== main && !alts.includes(e) && rule.recent(e) && (!creatorKey(e) || ![main, ...alts].some(m => creatorKey(m) === creatorKey(e)));
-    const pickAlt = f => top(pool.filter(e => ok(e) && f(e)), (x, y) => score(y) - score(x));
+    const aside = new Set(st.aside || []), alts = [], ok = e => e !== main && !aside.has(e.id) && !alts.includes(e) && rule.recent(e) && (!creatorKey(e) || ![main, ...alts].some(m => creatorKey(m) === creatorKey(e)));
+    const pickAlt = f => draw(pool.filter(e => ok(e) && f(e)));
     const feelOk = e => off.includes('feel') || rule.feel(e), distOk = e => off.includes('dist') || rule.dist(e);
+    // un posto è riservato a chi non arriverebbe mai in cima da solo, se resta vicino al gusto
+    const seat = informed && draw(pool.filter(e => e.rare && ok(e) && feelOk(e) && distOk(e) && score(e) > score(main) - .12 && e.art !== main.art))
+      || informed && draw(pool.filter(e => e.rare && ok(e) && feelOk(e) && distOk(e) && score(e) > score(main) - .12));
+    if (seat) alts.push(seat);
     while (alts.length < 2) {
       const e = pickAlt(e => feelOk(e) && distOk(e) && ![main, ...alts].some(m => m.art === e.art)) || pickAlt(e => feelOk(e) && distOk(e)) || pickAlt(distOk) || pickAlt(() => true);
-      if (!e) break; alts.push(e);
+      if (!e && aside.size) { aside.clear(); continue; }
+      if (!e) break; seat ? alts.unshift(e) : alts.push(e);
     }
 
     const notes = [];
@@ -279,6 +306,6 @@ function makeEngine(CAT, LAB) {
   }
   const makeBackup = st => JSON.stringify({ app: 'goodnose', ...st }, null, 1);
 
-  return { byId, tags, W, FEELS, DISTANCES, SCALES, STATUSES, TIMES, MAXNOTE, label, arr, facet, taste, traits, scalePrefs, recommend, connected, pairs, search, findWork, feels, sim, shared, linkBetween, parseBackup, makeBackup, norm, fits, creatorKey };
+  return { byId, tags, weights: tw, W, FEELS, DISTANCES, SCALES, STATUSES, TIMES, MAXNOTE, label, arr, facet, taste, traits, scalePrefs, recommend, connected, pairs, search, findWork, feels, sim, shared, linkBetween, parseBackup, makeBackup, norm, fits, creatorKey };
 }
 if (typeof module !== 'undefined') module.exports = makeEngine;

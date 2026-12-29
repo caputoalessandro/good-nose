@@ -25730,5 +25730,1612 @@
 "imdb": "tt0175142"
 },
 "n": 56
+},
+"tilai": {
+"q": "Q947596",
+"creator": "Q113628",
+"ty": [
+"film"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"mis": "Tilaï"
+},
+"ids": {
+"imdb": "tt0100784"
+},
+"n": 12
+},
+"yaaba": {
+"q": "Q3571220",
+"creator": "Q113628",
+"ty": [
+"film"
+],
+"years": [
+1989,
+1990
+],
+"d": 0,
+"titles": {
+"fr": "Yaaba"
+},
+"ids": {
+"imdb": "tt0098684"
+},
+"n": 12
+},
+"moolaade": {
+"q": "Q1131452",
+"creator": "Q314966",
+"ty": [
+"film"
+],
+"years": [
+2004,
+2006
+],
+"d": 0,
+"titles": {
+"fr": "Moolaadé"
+},
+"ids": {
+"imdb": "tt0416991"
+},
+"n": 17
+},
+"xala": {
+"q": "Q1538018",
+"creator": "Q314966",
+"ty": [
+"film"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"fr": "Xala"
+},
+"ids": {
+"imdb": "tt0073915"
+},
+"n": 14
+},
+"ceddo": {
+"q": "Q5057031",
+"creator": "Q314966",
+"ty": [
+"film"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"fr": "Ceddo"
+},
+"ids": {
+"imdb": "tt0077309"
+},
+"n": 14
+},
+"camp-de-thiaroye": {
+"q": "Q2935278",
+"creator": "Q314966",
+"ty": [
+"film"
+],
+"years": [
+1987
+],
+"d": 1,
+"titles": {
+"fr": "camp de Thiaroye"
+},
+"ids": {
+"imdb": "tt0092716"
+},
+"n": 12
+},
+"bamako": {
+"q": "Q178070",
+"creator": "Q308097",
+"ty": [
+"film"
+],
+"years": [
+2006,
+2007
+],
+"d": 0,
+"titles": {
+"fr": "Bamako"
+},
+"ids": {
+"imdb": "tt0814666"
+},
+"n": 17
+},
+"waiting-for-happiness": {
+"q": "Q3625296",
+"creator": "Q308097",
+"ty": [
+"film"
+],
+"years": [
+2002,
+2004
+],
+"d": 0,
+"titles": {
+"fr": "En attendant le bonheur"
+},
+"ids": {
+"imdb": "tt0308363"
+},
+"n": 14
+},
+"abouna": {
+"q": "Q3192690",
+"creator": "Q725722",
+"ty": [
+"film"
+],
+"years": [
+2002,
+2004
+],
+"d": 0,
+"titles": {
+"fr": "Abouna"
+},
+"ids": {
+"imdb": "tt0307913"
+},
+"n": 16
+},
+"a-screaming-man": {
+"q": "Q781927",
+"creator": "Q725722",
+"ty": [
+"film"
+],
+"years": [
+2010,
+2011
+],
+"d": 0,
+"titles": {
+"fr": "Un homme qui crie"
+},
+"ids": {
+"imdb": "tt1639901"
+},
+"n": 16
+},
+"atlantics": {
+"q": "Q63212985",
+"creator": "Q3299073",
+"ty": [
+"film"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"fr": "Atlantique"
+},
+"ids": {
+"imdb": "tt10199586"
+},
+"n": 28
+},
+"felicite": {
+"q": "Q28222427",
+"creator": "Q2829867",
+"ty": [
+"film"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"mul": "Félicité"
+},
+"ids": {
+"imdb": "tt5980798"
+},
+"n": 29
+},
+"rafiki": {
+"q": "Q52272990",
+"creator": "Q3566180",
+"ty": [
+"film"
+],
+"years": [
+2018,
+2019
+],
+"d": 0,
+"titles": {
+"en": "Rafiki"
+},
+"ids": {
+"imdb": "tt8286894"
+},
+"n": 22
+},
+"viva-riva": {
+"q": "Q3066607",
+"creator": "Q5285358",
+"ty": [
+"film"
+],
+"years": [
+2010,
+2012
+],
+"d": 0,
+"titles": {
+"ln": "Viva Riva !"
+},
+"ids": {
+"imdb": "tt1723120"
+},
+"n": 12
+},
+"teza": {
+"q": "Q1453226",
+"creator": "Q2274006",
+"ty": [
+"film"
+],
+"years": [
+2008,
+2011
+],
+"d": 0,
+"titles": {
+"en": "Teza"
+},
+"ids": {
+"imdb": "tt1284592"
+},
+"n": 16
+},
+"sankofa": {
+"q": "Q7418735",
+"creator": "Q2274006",
+"ty": [
+"film"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {
+"en": "Sankofa"
+},
+"ids": {
+"imdb": "tt0108041"
+},
+"n": 16
+},
+"i-am-not-a-witch": {
+"q": "Q29514875",
+"creator": "Q38054072",
+"ty": [
+"film"
+],
+"years": [
+2017,
+2018
+],
+"d": 0,
+"titles": {
+"en": "I Am Not a Witch"
+},
+"ids": {
+"imdb": "tt6213284"
+},
+"n": 16
+},
+"mapantsula": {
+"q": "Q6753775",
+"creator": "Q822240",
+"ty": [
+"film"
+],
+"years": [
+1988,
+1989
+],
+"d": 0,
+"titles": {
+"en": "Mapantsula"
+},
+"ids": {
+"imdb": "tt0095587"
+},
+"n": 8
+},
+"chronicle-of-the-years-of-fire": {
+"q": "Q2713929",
+"creator": "Q921687",
+"ty": [
+"film"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"ar": "Chronique des années de braise"
+},
+"ids": {
+"imdb": "tt0072782"
+},
+"n": 27
+},
+"the-night-of-counting-the-years": {
+"q": "Q2527271",
+"creator": "Q3481156",
+"ty": [
+"film"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"ar": "المومياء"
+},
+"ids": {
+"imdb": "tt0064703"
+},
+"n": 19
+},
+"destiny": {
+"q": "Q1170237",
+"creator": "Q312611",
+"ty": [
+"film"
+],
+"years": [
+1997,
+1999
+],
+"d": 0,
+"titles": {
+"arz": "المصير"
+},
+"ids": {
+"imdb": "tt0119629"
+},
+"n": 18
+},
+"the-land": {
+"q": "Q4120222",
+"creator": "Q312611",
+"ty": [
+"film"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"ar": "ⴰⴽⴰⵍ (ⴰⴼⵉⵍⵎ)"
+},
+"ids": {
+"imdb": "tt0064038"
+},
+"n": 13
+},
+"alexandria-why": {
+"q": "Q2060541",
+"creator": "Q312611",
+"ty": [
+"film"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {
+"arz": "إسكندريه ليه"
+},
+"ids": {
+"imdb": "tt0077751"
+},
+"n": 12
+},
+"the-wind-will-carry-us": {
+"q": "Q1198097",
+"creator": "Q55210",
+"ty": [
+"film"
+],
+"years": [
+1999,
+2000
+],
+"d": 0,
+"titles": {
+"fa": "باد ما را خواهد برد"
+},
+"ids": {
+"imdb": "tt0209463"
+},
+"n": 26
+},
+"through-the-olive-trees": {
+"q": "Q2485167",
+"creator": "Q55210",
+"ty": [
+"film"
+],
+"years": [
+1994,
+1995,
+2019
+],
+"d": 0,
+"titles": {
+"fa": "زیر درختان زیتون"
+},
+"ids": {
+"imdb": "tt0111845"
+},
+"n": 23
+},
+"ten-kiarostami": {
+"q": "Q920374",
+"creator": "Q55210",
+"ty": [
+"film"
+],
+"years": [
+2002,
+2003
+],
+"d": 0,
+"titles": {
+"fa": "ده"
+},
+"ids": {
+"imdb": "tt0301978"
+},
+"n": 16
+},
+"children-of-heaven": {
+"q": "Q339804",
+"creator": "Q81770",
+"ty": [
+"film"
+],
+"years": [
+1997,
+1999
+],
+"d": 0,
+"titles": {
+"fa": "بچههای آسمان"
+},
+"ids": {
+"imdb": "tt0118849"
+},
+"n": 38
+},
+"the-color-of-paradise": {
+"q": "Q80608",
+"creator": "Q81770",
+"ty": [
+"film"
+],
+"years": [
+1999,
+2001
+],
+"d": 0,
+"titles": {
+"fa": "رنگ خدا"
+},
+"ids": {
+"imdb": "tt0191043"
+},
+"n": 27
+},
+"the-white-balloon": {
+"q": "Q2355570",
+"creator": "Q31637",
+"ty": [
+"film"
+],
+"years": [
+1994,
+1995
+],
+"d": 0,
+"titles": {
+"fa": "بادکنک سفید"
+},
+"ids": {
+"imdb": "tt0112445"
+},
+"n": 24
+},
+"offside": {
+"q": "Q1753074",
+"creator": "Q31637",
+"ty": [
+"film"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "Offside",
+"fa": "آفساید"
+},
+"ids": {
+"imdb": "tt0499537"
+},
+"n": 21
+},
+"the-circle": {
+"q": "Q1194947",
+"creator": "Q31637",
+"ty": [
+"film"
+],
+"years": [
+2000,
+2001
+],
+"d": 0,
+"titles": {
+"fa": "دایره"
+},
+"ids": {
+"imdb": "tt0255094"
+},
+"n": 25
+},
+"taxi-panahi": {
+"q": "Q18844625",
+"creator": "Q31637",
+"ty": [
+"film"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"fa": "تاکسی"
+},
+"ids": {
+"imdb": "tt4359416"
+},
+"n": 30
+},
+"a-moment-of-innocence": {
+"q": "Q2666300",
+"creator": "Q55211",
+"ty": [
+"film"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"fa": "نون و گلدون"
+},
+"ids": {
+"imdb": "tt0117214"
+},
+"n": 15
+},
+"gabbeh": {
+"q": "Q3288099",
+"creator": "Q55211",
+"ty": [
+"film"
+],
+"years": [
+1996,
+1998
+],
+"d": 0,
+"titles": {
+"fa": "گبه"
+},
+"ids": {
+"imdb": "tt0116384"
+},
+"n": 16
+},
+"kandahar": {
+"q": "Q785496",
+"creator": "Q55211",
+"ty": [
+"film"
+],
+"years": [
+2001,
+2002
+],
+"d": 0,
+"titles": {
+"en": "Kandahar"
+},
+"ids": {
+"imdb": "tt0283431"
+},
+"n": 24
+},
+"the-cow": {
+"q": "Q1214152",
+"creator": "Q1166019",
+"ty": [
+"film"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"fa": "گاو"
+},
+"ids": {
+"imdb": "tt0064356"
+},
+"n": 19
+},
+"about-elly": {
+"q": "Q1311890",
+"creator": "Q334242",
+"ty": [
+"film"
+],
+"years": [
+2009,
+2011,
+2017
+],
+"d": 0,
+"titles": {
+"fa": "درباره الی"
+},
+"ids": {
+"imdb": "tt1360860"
+},
+"n": 28
+},
+"turtles-can-fly": {
+"q": "Q1278929",
+"creator": "Q31923",
+"ty": [
+"film"
+],
+"years": [
+2004,
+2005
+],
+"d": 0,
+"titles": {
+"ckb": "کیسەڵەکانیش دەفڕن"
+},
+"ids": {
+"imdb": "tt0424227"
+},
+"n": 27
+},
+"leila-and-the-wolves": {
+"q": "Q30689109",
+"creator": "Q21473966",
+"ty": [
+"film"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"ar": "ليلى والذئاب"
+},
+"ids": {
+"imdb": "tt0087608"
+},
+"n": 5
+},
+"caramel": {
+"q": "Q544992",
+"creator": "Q266539",
+"ty": [
+"film"
+],
+"years": [
+2007,
+2008
+],
+"d": 0,
+"titles": {
+"ar": "سكر بنات"
+},
+"ids": {
+"imdb": "tt0825236"
+},
+"n": 25
+},
+"capernaum": {
+"q": "Q51803319",
+"creator": "Q266539",
+"ty": [
+"film"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"ar": "كفرناحوم"
+},
+"ids": {
+"imdb": "tt8267604"
+},
+"n": 42
+},
+"paradise-now": {
+"q": "Q309459",
+"creator": "Q727108",
+"ty": [
+"film"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"ar": "الجنة الآن"
+},
+"ids": {
+"imdb": "tt0445620"
+},
+"n": 28
+},
+"omar": {
+"q": "Q13475554",
+"creator": "Q727108",
+"ty": [
+"film"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {
+"ar": "عمر"
+},
+"ids": {
+"imdb": "tt2852406"
+},
+"n": 22
+},
+"divine-intervention": {
+"q": "Q1388799",
+"creator": "Q577569",
+"ty": [
+"film"
+],
+"years": [
+2002,
+2003
+],
+"d": 0,
+"titles": {
+"ar": "يد إلهية"
+},
+"ids": {
+"imdb": "tt0274428"
+},
+"n": 18
+},
+"wedding-in-galilee": {
+"q": "Q3342585",
+"creator": "Q2917365",
+"ty": [
+"film"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"ar": "عرس الجليل",
+"fr": "Noce en Galilée"
+},
+"ids": {
+"imdb": "tt0094229"
+},
+"n": 9
+},
+"repentance": {
+"q": "Q80227",
+"creator": "Q319486",
+"ty": [
+"film"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"ka": "მონანიება",
+"ru": "Покаяние"
+},
+"ids": {
+"imdb": "tt0093754"
+},
+"n": 28
+},
+"the-wishing-tree": {
+"q": "Q2379008",
+"creator": "Q319486",
+"ty": [
+"film"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"ka": "ნატვრის ხე",
+"ru": "Древо желания"
+},
+"ids": {
+"imdb": "tt0075963"
+},
+"n": 20
+},
+"falling-leaves": {
+"q": "Q1963971",
+"creator": "Q321365",
+"ty": [
+"film"
+],
+"years": [
+1966,
+1968
+],
+"d": 0,
+"titles": {
+"ka": "გიორგობისთვე",
+"ru": "Листопад"
+},
+"ids": {
+"imdb": "tt0171343"
+},
+"n": 10
+},
+"ashik-kerib": {
+"q": "Q2018550",
+"creator": "Q311311",
+"ty": [
+"film"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"ka": "აშიკ-ქერიბი",
+"ru": "Ашик-Кериб"
+},
+"ids": {
+"imdb": "tt0094681"
+},
+"n": 25
+},
+"the-legend-of-suram-fortress": {
+"q": "Q2996571",
+"creator": "Q311311",
+"ty": [
+"film"
+],
+"years": [
+1985
+],
+"d": 0,
+"titles": {
+"ka": "ამბავი სურამის ციხისა",
+"ru": "Легенда о Сурамской крепости"
+},
+"ids": {
+"imdb": "tt0087606"
+},
+"n": 23
+},
+"in-bloom": {
+"q": "Q12863443",
+"creator": "Q15958698",
+"ty": [
+"film"
+],
+"years": [
+2013,
+2014
+],
+"d": 0,
+"titles": {
+"ka": "გრძელი ნათელი დღეები"
+},
+"ids": {
+"imdb": "tt2741806"
+},
+"n": 8
+},
+"embrace-of-the-serpent": {
+"q": "Q19824642",
+"creator": "Q2974216",
+"ty": [
+"film"
+],
+"years": [
+2015,
+2016
+],
+"d": 0,
+"titles": {
+"es": "El abrazo de la serpiente"
+},
+"ids": {
+"imdb": "tt4285496"
+},
+"n": 34
+},
+"birds-of-passage": {
+"q": "Q51998716",
+"creator": "Q22977280",
+"ty": [
+"film"
+],
+"years": [
+2018,
+2019
+],
+"d": 0,
+"titles": {
+"es": "Pájaros de verano"
+},
+"ids": {
+"imdb": "tt6386748"
+},
+"n": 19
+},
+"the-strategy-of-the-snail": {
+"q": "Q127376",
+"creator": "Q503610",
+"ty": [
+"film"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {
+"es": "La estrategia del caracol"
+},
+"ids": {
+"imdb": "tt0109747"
+},
+"n": 12
+},
+"rodrigo-d-no-future": {
+"q": "Q7357318",
+"creator": "Q3564457",
+"ty": [
+"film"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"es": "Rodrigo D: no futuro"
+},
+"ids": {
+"imdb": "tt0100508"
+},
+"n": 5
+},
+"the-battle-of-chile": {
+"q": "Q3206516",
+"creator": "Q2057315",
+"ty": [
+"film",
+"film series"
+],
+"years": [
+1975,
+1976,
+1979
+],
+"d": 0,
+"titles": {
+"es": "La batalla de Chile"
+},
+"ids": {},
+"n": 10
+},
+"the-pearl-button": {
+"q": "Q18959449",
+"creator": "Q2057315",
+"ty": [
+"film"
+],
+"years": [
+2015,
+2016
+],
+"d": 0,
+"titles": {
+"es": "El botón de nácar"
+},
+"ids": {
+"imdb": "tt4377864"
+},
+"n": 13
+},
+"no": {
+"q": "Q2620241",
+"creator": "Q1985090",
+"ty": [
+"film"
+],
+"years": [
+2012,
+2013
+],
+"d": 0,
+"titles": {
+"es": "No"
+},
+"ids": {
+"imdb": "tt2059255"
+},
+"n": 28
+},
+"tony-manero": {
+"q": "Q1608079",
+"creator": "Q1985090",
+"ty": [
+"film"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"es": "Tony Manero"
+},
+"ids": {
+"imdb": "tt1223975"
+},
+"n": 11
+},
+"a-fantastic-woman": {
+"q": "Q28127580",
+"creator": "Q4250213",
+"ty": [
+"film"
+],
+"years": [
+2017,
+2018
+],
+"d": 0,
+"titles": {
+"es": "Una mujer fantástica"
+},
+"ids": {
+"imdb": "tt5639354"
+},
+"n": 39
+},
+"the-official-story": {
+"q": "Q1219153",
+"creator": "Q611429",
+"ty": [
+"film"
+],
+"years": [
+1985
+],
+"d": 0,
+"titles": {
+"es": "La historia oficial"
+},
+"ids": {
+"imdb": "tt0089276"
+},
+"n": 30
+},
+"zama-film": {
+"q": "Q22931120",
+"creator": "Q254152",
+"ty": [
+"film"
+],
+"years": [
+2016,
+2018
+],
+"d": 1,
+"titles": {
+"es": "Zama"
+},
+"ids": {
+"imdb": "tt3409848"
+},
+"n": 20
+},
+"the-headless-woman": {
+"q": "Q2636960",
+"creator": "Q254152",
+"ty": [
+"film"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"es": "La mujer sin cabeza"
+},
+"ids": {
+"imdb": "tt1221141"
+},
+"n": 14
+},
+"nine-queens": {
+"q": "Q1404323",
+"creator": "Q532444",
+"ty": [
+"film"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"es": "Nueve reinas"
+},
+"ids": {
+"imdb": "tt0247586"
+},
+"n": 26
+},
+"wild-tales": {
+"q": "Q16672466",
+"creator": "Q5212638",
+"ty": [
+"film"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"es": "Relatos salvajes"
+},
+"ids": {
+"imdb": "tt3011894"
+},
+"n": 41
+},
+"entranced-earth": {
+"q": "Q1848967",
+"creator": "Q55426",
+"ty": [
+"film"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"pt": "Terra em Transe"
+},
+"ids": {
+"imdb": "tt0062352"
+},
+"n": 12
+},
+"barren-lives": {
+"q": "Q2192521",
+"creator": "Q737762",
+"ty": [
+"film"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"pt": "Vidas Secas"
+},
+"ids": {
+"imdb": "tt0057654"
+},
+"n": 9
+},
+"pixote": {
+"q": "Q736916",
+"creator": "Q538608",
+"ty": [
+"film"
+],
+"years": [
+1980,
+1981,
+1982,
+1983,
+1984,
+1988
+],
+"d": 0,
+"titles": {
+"pt": "Pixote, a Lei do Mais Fraco"
+},
+"ids": {
+"imdb": "tt0082912"
+},
+"n": 14
+},
+"limite": {
+"q": "Q6549483",
+"creator": "Q2748268",
+"ty": [
+"film"
+],
+"years": [
+1931
+],
+"d": 0,
+"titles": {
+"pt": "Limite"
+},
+"ids": {
+"imdb": "tt0022080"
+},
+"n": 14
+},
+"bacurau": {
+"q": "Q63246555",
+"creator": "Q14940022",
+"ty": [
+"film"
+],
+"years": [
+2019,
+2020
+],
+"d": 0,
+"titles": {
+"pt": "Bacurau"
+},
+"ids": {
+"imdb": "tt2762506"
+},
+"n": 18
+},
+"aquarius": {
+"q": "Q23833608",
+"creator": "Q14940022",
+"ty": [
+"film"
+],
+"years": [
+2015,
+2016
+],
+"d": 0,
+"titles": {
+"pt": "Aquarius"
+},
+"ids": {
+"imdb": "tt5221584"
+},
+"n": 14
+},
+"im-still-here": {
+"q": "Q124262351",
+"creator": "Q458696",
+"ty": [
+"film"
+],
+"years": [
+2024,
+2025
+],
+"d": 0,
+"titles": {
+"pt-br": "Ainda Estou Aqui"
+},
+"ids": {
+"imdb": "tt14961016"
+},
+"n": 34
+},
+"lucia": {
+"q": "Q4269760",
+"creator": "Q1386197",
+"ty": [
+"film"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"es": "Lucía"
+},
+"ids": {
+"imdb": "tt0064609"
+},
+"n": 11
+},
+"strawberry-and-chocolate": {
+"q": "Q925448",
+"creator": "Q722461",
+"ty": [
+"film"
+],
+"years": [
+1993,
+1994
+],
+"d": 0,
+"titles": {
+"es": "Fresa y chocolate"
+},
+"ids": {
+"imdb": "tt0106966"
+},
+"n": 29
+},
+"sugar-cane-alley": {
+"q": "Q3447332",
+"creator": "Q440423",
+"ty": [
+"film"
+],
+"years": [
+1983,
+1984,
+1985
+],
+"d": 0,
+"titles": {
+"fr": "Rue Cases-Nègres"
+},
+"ids": {
+"imdb": "tt0086213"
+},
+"n": 11
+},
+"lumumba": {
+"q": "Q3267400",
+"creator": "Q1357018",
+"ty": [
+"film"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"fr": "Lumumba"
+},
+"ids": {
+"imdb": "tt0246765"
+},
+"n": 14
+},
+"insiang": {
+"q": "Q950142",
+"creator": "Q983322",
+"ty": [
+"film"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {},
+"ids": {
+"imdb": "tt0077740"
+},
+"n": 6
+},
+"norte-the-end-of-history": {
+"q": "Q13099348",
+"creator": "Q129619",
+"ty": [
+"film"
+],
+"years": [
+2013,
+2014
+],
+"d": 0,
+"titles": {
+"en": "Norte, Hangganan ng Kasaysayan"
+},
+"ids": {
+"imdb": "tt2852432"
+},
+"n": 11
+},
+"cemetery-of-splendour": {
+"q": "Q19892219",
+"creator": "Q445198",
+"ty": [
+"film"
+],
+"years": [
+2015,
+2016
+],
+"d": 0,
+"titles": {
+"th": "รักที่ขอนแก่น"
+},
+"ids": {
+"imdb": "tt2818654"
+},
+"n": 11
+},
+"tropical-malady": {
+"q": "Q594131",
+"creator": "Q445198",
+"ty": [
+"film"
+],
+"years": [
+2004,
+2005
+],
+"d": 0,
+"titles": {
+"th": "สัตว์ประหลาด"
+},
+"ids": {
+"imdb": "tt0381668"
+},
+"n": 17
+},
+"blissfully-yours": {
+"q": "Q1987132",
+"creator": "Q445198",
+"ty": [
+"film"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"th": "สุดเสน่หา"
+},
+"ids": {
+"imdb": "tt0317171"
+},
+"n": 12
+},
+"the-look-of-silence": {
+"q": "Q17586651",
+"creator": "Q6290103",
+"ty": [
+"film"
+],
+"years": [
+2014,
+2015
+],
+"d": 0,
+"titles": {
+"en": "The Look of Silence"
+},
+"ids": {
+"imdb": "tt3521134"
+},
+"n": 16
+},
+"the-raid": {
+"q": "Q1573662",
+"creator": "Q4207234",
+"ty": [
+"film"
+],
+"years": [
+2011,
+2012
+],
+"d": 0,
+"titles": {
+"id": "Serbuan Maut"
+},
+"ids": {
+"imdb": "tt1899353"
+},
+"n": 31
+},
+"ong-bak-muay-thai-warrior": {
+"q": "Q831437",
+"creator": "Q948543",
+"ty": [
+"film"
+],
+"years": [
+2003,
+2005
+],
+"d": 0,
+"titles": {
+"th": "องค์บาก"
+},
+"ids": {
+"imdb": "tt0368909"
+},
+"n": 27
+},
+"s-21-the-khmer-rouge-killing-machine": {
+"q": "Q1141615",
+"creator": "Q1683688",
+"ty": [
+"film"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"fr": "S-21, la machine de mort Khmère rouge"
+},
+"ids": {
+"imdb": "tt0368954"
+},
+"n": 7
+},
+"marlina-the-murderer-in-four-acts": {
+"q": "Q29832008",
+"creator": "Q12499071",
+"ty": [
+"film"
+],
+"years": [
+2017,
+2018
+],
+"d": 0,
+"titles": {
+"id": "Marlina si Pembunuh dalam Empat Babak"
+},
+"ids": {
+"imdb": "tt5923026"
+},
+"n": 12
 }
 }
