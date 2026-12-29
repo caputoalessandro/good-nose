@@ -11859,5 +11859,825 @@
 "titles": {},
 "ids": {},
 "n": 5
+},
+"angelus-novus": {
+"q": "Q537640",
+"creator": "Q44007",
+"ty": [
+"painting"
+],
+"years": [
+1920
+],
+"d": 0,
+"titles": {
+"en": "Angelus Novus"
+},
+"ids": {},
+"n": 14
+},
+"golconda": {
+"q": "Q663481",
+"creator": "Q7836",
+"ty": [
+"painting"
+],
+"years": [
+1953
+],
+"d": 0,
+"titles": {
+"fr": "Golconde",
+"en": "Golconda"
+},
+"ids": {},
+"n": 14
+},
+"the-chocolate-girl": {
+"q": "Q445627",
+"creator": "Q123757",
+"ty": [
+"painting"
+],
+"years": [
+1744
+],
+"d": 0,
+"titles": {
+"fr": "La Belle Chocolatière"
+},
+"ids": {},
+"n": 14
+},
+"malle-babbe": {
+"q": "Q474198",
+"creator": "Q167654",
+"ty": [
+"painting"
+],
+"years": [
+1640
+],
+"d": 7,
+"titles": {
+"en": "Malle Babbe",
+"nl": "Malle Babbe"
+},
+"ids": {},
+"n": 14
+},
+"in-the-conservatory": {
+"q": "Q481454",
+"creator": "Q40599",
+"ty": [
+"painting"
+],
+"years": [
+1878
+],
+"d": 1,
+"titles": {
+"en": "In the Conservatory",
+"de": "Im Wintergarten"
+},
+"ids": {},
+"n": 14
+},
+"the-city-rises": {
+"q": "Q587514",
+"creator": "Q152797",
+"ty": [
+"painting"
+],
+"years": [
+1910
+],
+"d": 0,
+"titles": {
+"en": "The City Rises"
+},
+"ids": {},
+"n": 14
+},
+"self-portrait-in-a-convex-mirror": {
+"q": "Q699319",
+"creator": "Q9348",
+"ty": [
+"painting"
+],
+"years": [
+1523
+],
+"d": 1,
+"titles": {
+"de": "Selbstbildnis im Konvexspiegel"
+},
+"ids": {},
+"n": 14
+},
+"the-conspiracy-of-claudius-civilis": {
+"q": "Q2234397",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1661
+],
+"d": 0,
+"titles": {
+"nl": "De samenzwering van de batavieren onder Claudius Civilis"
+},
+"ids": {},
+"n": 14
+},
+"the-blinding-of-samson": {
+"q": "Q1211651",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1636
+],
+"d": 0,
+"titles": {
+"en": "The Blinding of Samson",
+"de": "Die Blendung Simsons"
+},
+"ids": {},
+"n": 14
+},
+"jacob-blessing-the-sons-of-joseph": {
+"q": "Q1679544",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1656
+],
+"d": 0,
+"titles": {
+"en": "Jacob Blessing the Children of Joseph"
+},
+"ids": {},
+"n": 14
+},
+"the-sacrifice-of-isaac": {
+"q": "Q10749451",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1635
+],
+"d": 0,
+"titles": {
+"nl": "Het offer van Isaac"
+},
+"ids": {},
+"n": 14
+},
+"nativity-with-saint-francis-and-saint-la": {
+"q": "Q1433194",
+"creator": "Q42207",
+"ty": [
+"lost artwork",
+"painting"
+],
+"years": [
+1600
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"the-raising-of-lazarus": {
+"q": "Q2277635",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1609
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"madonna-and-child-with-saint-anne": {
+"q": "Q2715302",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1605
+],
+"d": 0,
+"titles": {
+"it": "Madonna dei Palafrenieri"
+},
+"ids": {},
+"n": 14
+},
+"magdalene-with-the-smoking-flame": {
+"q": "Q3210253",
+"creator": "Q203371",
+"ty": [
+"painting"
+],
+"years": [
+1642
+],
+"d": 2,
+"titles": {
+"de": "Büßende Maria Magdalena mit dem Öllicht",
+"en": "Madeleine à la veilleuse",
+"fr": "La Madeleine à la veilleuse dite La Madeleine Terff"
+},
+"ids": {},
+"n": 14
+},
+"the-dance-of-life": {
+"q": "Q3208135",
+"creator": "Q41406",
+"ty": [
+"painting"
+],
+"years": [
+1900
+],
+"d": 0,
+"titles": {
+"nb": "Livets dans"
+},
+"ids": {},
+"n": 14
+},
+"interior": {
+"q": "Q6046671",
+"creator": "Q46373",
+"ty": [
+"painting"
+],
+"years": [
+1868
+],
+"d": 0,
+"titles": {
+"en": "Interior",
+"fr": "Intérieur"
+},
+"ids": {},
+"n": 14
+},
+"luncheon-in-the-studio": {
+"q": "Q1245431",
+"creator": "Q40599",
+"ty": [
+"painting"
+],
+"years": [
+1868
+],
+"d": 0,
+"titles": {
+"de": "Le Déjeuner",
+"en": "Luncheon in the Studio"
+},
+"ids": {},
+"n": 14
+},
+"hip-hip-hurrah": {
+"q": "Q3135789",
+"creator": "Q365068",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"en": "Hip, Hip, Hurrah! Artists’ Party, Skagen",
+"da": "Hip, hip, hurra! Kunstnerfest på Skagen",
+"sv": "Hipp, hipp, hurra! Konstnärsfest på Skagen"
+},
+"ids": {},
+"n": 14
+},
+"the-rooks-have-returned": {
+"q": "Q1993685",
+"creator": "Q353008",
+"ty": [
+"painting"
+],
+"years": [
+1871
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"rejtan-or-the-fall-of-poland": {
+"q": "Q938115",
+"creator": "Q189117",
+"ty": [
+"painting"
+],
+"years": [
+1866
+],
+"d": 0,
+"titles": {
+"en": "Rejtan"
+},
+"ids": {},
+"n": 14
+},
+"slave-market-in-rome": {
+"q": "Q536395",
+"creator": "Q212499",
+"ty": [
+"painting"
+],
+"years": [
+1884
+],
+"d": 0,
+"titles": {
+"en": "Slave Market in Ancient Rome"
+},
+"ids": {},
+"n": 14
+},
+"portrait-of-a-young-woman": {
+"q": "Q919861",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1507
+],
+"d": 0,
+"titles": {
+"it": "La Muta"
+},
+"ids": {},
+"n": 14
+},
+"laura": {
+"q": "Q595707",
+"creator": "Q8459",
+"ty": [
+"painting"
+],
+"years": [
+1506
+],
+"d": 0,
+"titles": {
+"it": "Laura",
+"en": "Young Woman (“Laura”)"
+},
+"ids": {},
+"n": 14
+},
+"infanta-margarita-teresa-in-a-pink-dress": {
+"q": "Q1130759",
+"creator": "Q771658",
+"ty": [
+"painting"
+],
+"years": [
+1665
+],
+"d": 0,
+"titles": {
+"en": "Infanta Margarita Teresa in a Pink Dress",
+"es": "La infanta doña Margarita de Austria"
+},
+"ids": {},
+"n": 14
+},
+"the-farm": {
+"q": "Q1192436",
+"creator": "Q152384",
+"ty": [
+"painting"
+],
+"years": [
+1920
+],
+"d": 1,
+"titles": {
+"en": "The Farm"
+},
+"ids": {},
+"n": 14
+},
+"still-life-with-old-shoe": {
+"q": "Q1781689",
+"creator": "Q152384",
+"ty": [
+"painting"
+],
+"years": [
+1937
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"pigeon-with-green-peas": {
+"q": "Q1571678",
+"creator": "Q5593",
+"ty": [
+"painting"
+],
+"years": [
+1911
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"the-open-window": {
+"q": "Q3745698",
+"creator": "Q5589",
+"ty": [
+"painting"
+],
+"years": [
+1905
+],
+"d": 0,
+"titles": {
+"fr": "Fenêtre ouverte, Collioure"
+},
+"ids": {},
+"n": 14
+},
+"two-tahitian-women": {
+"q": "Q3235403",
+"creator": "Q37693",
+"ty": [
+"painting"
+],
+"years": [
+1899
+],
+"d": 0,
+"titles": {
+"fr": "Les Seins aux fleurs rouges"
+},
+"ids": {},
+"n": 14
+},
+"view-of-arles-flowering-orchards": {
+"q": "Q3314658",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1889
+],
+"d": 0,
+"titles": {
+"de": "Blick auf Arles"
+},
+"ids": {},
+"n": 14
+},
+"view-of-the-village": {
+"q": "Q2786992",
+"creator": "Q207298",
+"ty": [
+"painting"
+],
+"years": [
+1868
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"the-windmill-at-wijk-bij-duurstede": {
+"q": "Q2881603",
+"creator": "Q213612",
+"ty": [
+"painting"
+],
+"years": [
+1670
+],
+"d": 0,
+"titles": {
+"nl": "De molen bij Wijk bij Duurstede"
+},
+"ids": {},
+"n": 14
+},
+"the-adoration-of-the-golden-calf": {
+"q": "Q377810",
+"creator": "Q41554",
+"ty": [
+"painting"
+],
+"years": [
+1634
+],
+"d": 0,
+"titles": {
+"fr": "L'Adoration du Veau d'or",
+"en": "The Adoration of the Golden Calf"
+},
+"ids": {},
+"n": 14
+},
+"portrait-of-a-princess": {
+"q": "Q2478403",
+"creator": "Q311082",
+"ty": [
+"painting"
+],
+"years": [
+1437
+],
+"d": 0,
+"titles": {
+"fr": "Portrait d'une jeune princesse"
+},
+"ids": {},
+"n": 14
+},
+"rucellai-madonna": {
+"q": "Q948745",
+"creator": "Q15792",
+"ty": [
+"painting"
+],
+"years": [
+1285
+],
+"d": 0,
+"titles": {
+"en": "Rucellai Madonna",
+"it": "Maestà"
+},
+"ids": {},
+"n": 14
+},
+"san-zaccaria-altarpiece": {
+"q": "Q2269343",
+"creator": "Q17169",
+"ty": [
+"painting"
+],
+"years": [
+1505
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"the-abduction-of-ganymede": {
+"q": "Q939962",
+"creator": "Q8457",
+"ty": [
+"painting"
+],
+"years": [
+1530
+],
+"d": 1,
+"titles": {
+"it": "Il ratto di Ganimede",
+"en": "The Abduction of Ganymede"
+},
+"ids": {},
+"n": 14
+},
+"portrait-of-lucrezia-panciatichi": {
+"q": "Q1990128",
+"creator": "Q7803",
+"ty": [
+"painting"
+],
+"years": [
+1545
+],
+"d": 4,
+"titles": {
+"it": "Ritratto di Lucrezia Panciatichi"
+},
+"ids": {},
+"n": 14
+},
+"madonna-of-the-harpies": {
+"q": "Q1235695",
+"creator": "Q5571",
+"ty": [
+"painting"
+],
+"years": [
+1517
+],
+"d": 0,
+"titles": {
+"it": "Madonna delle Arpie"
+},
+"ids": {},
+"n": 14
+},
+"cestello-annunciation": {
+"q": "Q2714237",
+"creator": "Q5669",
+"ty": [
+"devotional panel",
+"painting"
+],
+"years": [
+1489
+],
+"d": 0,
+"titles": {
+"it": "Annunciazione"
+},
+"ids": {},
+"n": 14
+},
+"madonna-of-the-pomegranate": {
+"q": "Q2269291",
+"creator": "Q5669",
+"ty": [
+"painting"
+],
+"years": [
+1487
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"tobias-and-the-angel": {
+"q": "Q1635039",
+"creator": "Q183458",
+"ty": [
+"painting"
+],
+"years": [
+1470
+],
+"d": 0,
+"titles": {
+"en": "Tobias and the Angel"
+},
+"ids": {},
+"n": 14
+},
+"manchester-madonna": {
+"q": "Q1684762",
+"creator": "Q5592",
+"ty": [
+"painting",
+"unfinished creative work"
+],
+"years": [
+1494
+],
+"d": 3,
+"titles": {
+"en": "\\"
+},
+"ids": {},
+"n": 14
+},
+"leonidas-at-thermopylae": {
+"q": "Q972295",
+"creator": "Q83155",
+"ty": [
+"painting"
+],
+"years": [
+1814
+],
+"d": 0,
+"titles": {
+"fr": "Léonidas aux Thermopyles",
+"en": "Leonidas at Thermopylae"
+},
+"ids": {},
+"n": 14
+},
+"the-apotheosis-of-homer": {
+"q": "Q3202169",
+"creator": "Q23380",
+"ty": [
+"painting"
+],
+"years": [
+1827
+],
+"d": 0,
+"titles": {
+"fr": "Homère déifié, dit aussi L'apothéose d'Homère"
+},
+"ids": {},
+"n": 14
+},
+"entry-of-the-crusaders-in-constantinople": {
+"q": "Q3055367",
+"creator": "Q33477",
+"ty": [
+"painting"
+],
+"years": [
+1840
+],
+"d": 0,
+"titles": {
+"fr": "Prise de Constantinople par les croisés (12 avril 1204), dit aussi Entrée des Croisés à Constantinople"
+},
+"ids": {},
+"n": 14
+},
+"the-battle-of-trafalgar": {
+"q": "Q1772871",
+"creator": "Q159758",
+"ty": [
+"painting"
+],
+"years": [
+1823
+],
+"d": 1,
+"titles": {
+"en": "The Battle of Trafalgar, 21 October 1805"
+},
+"ids": {},
+"n": 14
+},
+"suprematist-composition": {
+"q": "Q1523466",
+"creator": "Q130777",
+"ty": [
+"painting"
+],
+"years": [
+1916
+],
+"d": 0,
+"titles": {
+"ru": "Супрематическая композиция (синий прямоугольник поверх красного луча)"
+},
+"ids": {},
+"n": 14
+},
+"the-fall-of-the-damned": {
+"q": "Q203259",
+"creator": "Q5599",
+"ty": [
+"painting"
+],
+"years": [
+1621
+],
+"d": 1,
+"titles": {
+"de": "Der Höllensturz der Verdammten",
+"en": "The Fall of the Damned"
+},
+"ids": {},
+"n": 14
+},
+"the-garden-of-love": {
+"q": "Q1195238",
+"creator": "Q5599",
+"ty": [
+"painting"
+],
+"years": [
+1630
+],
+"d": 3,
+"titles": {
+"en": "The Garden of Love"
+},
+"ids": {},
+"n": 14
 }
 }
