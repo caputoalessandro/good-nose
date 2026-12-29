@@ -7402,5 +7402,539 @@
 "titles": {},
 "ids": {},
 "n": 10
+},
+"tokyo-mew-mew": {
+"q": "Q392125",
+"creator": "Q1851836",
+"ty": [
+"manga series"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"ja": "東京ミュウミュウ"
+},
+"ids": {},
+"n": 36
+},
+"hetalia-axis-powers": {
+"q": "Q518169",
+"creator": "Q3269998",
+"ty": [
+"anime television series",
+"conflation",
+"manga series"
+],
+"years": [
+2009,
+2010,
+2013
+],
+"d": 3,
+"titles": {
+"ja": "ヘタリア"
+},
+"ids": {
+"imdb": "tt1356878"
+},
+"n": 35
+},
+"lucky-star": {
+"q": "Q839091",
+"creator": "Q320818",
+"ty": [
+"manga series"
+],
+"years": [
+2003
+],
+"d": 1,
+"titles": {
+"ja": "らき☆すた"
+},
+"ids": {},
+"n": 30
+},
+"the-quintessential-quintuplets": {
+"q": "Q38277250",
+"creator": "Q22127650",
+"ty": [
+"manga series"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"ja": "五等分の花嫁"
+},
+"ids": {},
+"n": 30
+},
+"kakegurui": {
+"q": "Q18700981",
+"creator": "Q11464798",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "賭󠄀ケグルイ"
+},
+"ids": {},
+"n": 29
+},
+"akame-ga-kill": {
+"q": "Q1525793",
+"creator": "Q11315962",
+"ty": [
+"manga series"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"ja": "アカメが斬る!"
+},
+"ids": {},
+"n": 28
+},
+"tsubasa-reservoir-chronicle": {
+"q": "Q696006",
+"creator": "Q334471",
+"ty": [
+"manga series"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"ja": "ツバサ-RESERVoir CHRoNiCLE-"
+},
+"ids": {},
+"n": 28
+},
+"ninja-hattori-kun": {
+"q": "Q2318999",
+"creator": "Q3376801",
+"ty": [
+"manga series"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {
+"ja": "忍者ハットリくん"
+},
+"ids": {},
+"n": 28
+},
+"magic-kaito": {
+"q": "Q113329",
+"creator": "Q313945",
+"ty": [
+"manga series"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"ja": "まじっく快斗"
+},
+"ids": {},
+"n": 27
+},
+"school-rumble": {
+"q": "Q482472",
+"creator": "Q1063594",
+"ty": [
+"manga series"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"ja-kana": "スクールランブル"
+},
+"ids": {},
+"n": 27
+},
+"reborn": {
+"q": "Q862850",
+"creator": "Q242697",
+"ty": [
+"manga series"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"ja": "家庭教師ヒットマンREBORN!"
+},
+"ids": {},
+"n": 27
+},
+"highschool-of-the-dead": {
+"q": "Q830771",
+"creator": "Q503748",
+"ty": [
+"manga series"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"ja": "学園黙示録 HIGHSCHOOL OF THE DEAD"
+},
+"ids": {},
+"n": 26
+},
+"negima-magister-negi-magi": {
+"q": "Q642944",
+"creator": "Q311589",
+"ty": [
+"manga series"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"ja": "魔法先生ネギま!"
+},
+"ids": {},
+"n": 25
+},
+"seraph-of-the-end": {
+"q": "Q11606274",
+"creator": "Q7677458",
+"ty": [
+"manga series"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"ja": "終わりのセラフ"
+},
+"ids": {},
+"n": 25
+},
+"prison-school": {
+"q": "Q15392994",
+"creator": "Q11483043",
+"ty": [
+"manga series"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"ja": "監獄学園"
+},
+"ids": {},
+"n": 25
+},
+"chrono-crusade": {
+"q": "Q715519",
+"creator": "Q2723165",
+"ty": [
+"manga series"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"ja": "クロノクルセイド"
+},
+"ids": {},
+"n": 24
+},
+"miss-kobayashis-dragon-maid": {
+"q": "Q17991408",
+"creator": "Q17129767",
+"ty": [
+"manga series"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {
+"ja": "小林さんちのメイドラゴン"
+},
+"ids": {},
+"n": 24
+},
+"hayate-the-combat-butler": {
+"q": "Q116122",
+"creator": "Q1143876",
+"ty": [
+"manga series"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"ja": "ハヤテのごとく!"
+},
+"ids": {},
+"n": 23
+},
+"d-n-angel": {
+"q": "Q643266",
+"creator": "Q433101",
+"ty": [
+"manga series"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"ja": "D・N・ANGEL"
+},
+"ids": {},
+"n": 23
+},
+"land-of-the-lustrous": {
+"q": "Q17217234",
+"creator": "Q11480318",
+"ty": [
+"manga series"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"ja-hani": "宝石の国"
+},
+"ids": {},
+"n": 16
+},
+"after-the-rain": {
+"q": "Q20044164",
+"creator": "Q22126225",
+"ty": [
+"manga series"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"ja": "恋は雨上がりのように"
+},
+"ids": {},
+"n": 16
+},
+"flying-witch": {
+"q": "Q20926303",
+"creator": "Q24666112",
+"ty": [
+"manga series"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"ja": "ふらいんぐうぃっち"
+},
+"ids": {},
+"n": 16
+},
+"forest-of-piano": {
+"q": "Q1324584",
+"creator": "Q7494264",
+"ty": [
+"manga series"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"ja": "ピアノの森"
+},
+"ids": {},
+"n": 16
+},
+"rainbow-nisha-rokubo-no-shichinin": {
+"q": "Q2578794",
+"creator": "Q11535004",
+"ty": [
+"manga series"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"ja": "RAINBOW-二舎六房の七人-"
+},
+"ids": {},
+"n": 16
+},
+"knights-of-sidonia": {
+"q": "Q3815924",
+"creator": "Q504482",
+"ty": [
+"manga series"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"ja": "シドニアの騎士"
+},
+"ids": {},
+"n": 16
+},
+"my-neighbor-seki": {
+"q": "Q4403765",
+"creator": "Q11540232",
+"ty": [
+"manga series"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"ja": "となりの関くん"
+},
+"ids": {},
+"n": 16
+},
+"astra-lost-in-space": {
+"q": "Q28683258",
+"creator": "Q6487870",
+"ty": [
+"manga series"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"ja": "彼方のアストラ"
+},
+"ids": {},
+"n": 16
+},
+"burn-the-witch": {
+"q": "Q55237911",
+"creator": "Q295073",
+"ty": [
+"manga series"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"ja": "バーン・ザ・ウィッチ"
+},
+"ids": {},
+"n": 16
+},
+"ya-boy-kongming": {
+"q": "Q97278000",
+"creator": "Q97161516",
+"ty": [
+"manga series"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"ja": "パリピ孔明"
+},
+"ids": {},
+"n": 16
+},
+"medalist": {
+"q": "Q106392491",
+"creator": "Q130118388",
+"ty": [
+"manga series"
+],
+"years": [
+2020,
+2021,
+2022,
+2023,
+2024,
+2025,
+2026
+],
+"d": 0,
+"titles": {
+"ja-kana": "メダリスト"
+},
+"ids": {},
+"n": 16
+},
+"a-witchs-life-in-mongol": {
+"q": "Q114430089",
+"creator": "Q114818158",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "天幕のジャードゥーガル"
+},
+"ids": {},
+"n": 15
+},
+"smoking-behind-the-supermarket-with-you": {
+"q": "Q113945900",
+"creator": "Q116763397",
+"ty": [
+"manga series"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"ja": "スーパーの裏でヤニ吸うふたり"
+},
+"ids": {},
+"n": 17
+},
+"chiikawa": {
+"q": "Q106093778",
+"creator": "Q88725863",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "なんか小さくてかわいいやつ"
+},
+"ids": {},
+"n": 16
 }
 }

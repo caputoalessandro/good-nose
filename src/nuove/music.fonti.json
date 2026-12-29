@@ -15469,5 +15469,737 @@
 "musicbrainz": "b23d3137-df51-3047-a6a5-b5efbde50f22"
 },
 "n": 24
+},
+"jazz": {
+"q": "Q270083",
+"creator": "Q15862",
+"ty": [
+"album"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {
+"en": "Jazz"
+},
+"ids": {
+"musicbrainz": "c192ea46-7377-34f0-b332-dd9810edd560"
+},
+"n": 47
+},
+"flash-gordon": {
+"q": "Q275834",
+"creator": "Q15862",
+"ty": [
+"album"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"en": "Flash Gordon"
+},
+"ids": {
+"musicbrainz": "70bd9521-c3ea-38c9-9d67-a6a6100bfa48"
+},
+"n": 42
+},
+"got-to-be-there": {
+"q": "Q19060",
+"creator": "Q2831",
+"ty": [
+"album"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"en": "Got to Be There"
+},
+"ids": {
+"musicbrainz": "97e0014d-a267-33a0-a868-bb4e2552918a"
+},
+"n": 41
+},
+"aphrodite": {
+"q": "Q206848",
+"creator": "Q11998",
+"ty": [
+"album"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"en": "Aphrodite"
+},
+"ids": {
+"musicbrainz": "51d7f0a3-f6f2-4875-8297-7c71f312eb60"
+},
+"n": 40
+},
+"britney": {
+"q": "Q208207",
+"creator": "Q11975",
+"ty": [
+"album"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"en": "Britney"
+},
+"ids": {
+"musicbrainz": "f850adcc-4f9f-365c-bc44-fdc0d5eaa565"
+},
+"n": 39
+},
+"in-the-zone": {
+"q": "Q27166",
+"creator": "Q11975",
+"ty": [
+"album"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "In the Zone"
+},
+"ids": {
+"musicbrainz": "add6cf16-f4c1-3d50-9b28-633b35ca8189"
+},
+"n": 38
+},
+"christina-aguilera": {
+"q": "Q243789",
+"creator": "Q41594",
+"ty": [
+"album"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"en": "Christina Aguilera"
+},
+"ids": {
+"musicbrainz": "6f47450a-6f77-3af2-80bb-4e7012c07180"
+},
+"n": 35
+},
+"justified": {
+"q": "Q513151",
+"creator": "Q43432",
+"ty": [
+"album"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"en": "Justified"
+},
+"ids": {
+"musicbrainz": "424620c6-e416-3ce8-bfcc-d5c59952456d"
+},
+"n": 30
+},
+"abba": {
+"q": "Q286672",
+"creator": "Q18233",
+"ty": [
+"album"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"en": "ABBA"
+},
+"ids": {
+"musicbrainz": "5ee43a5f-94eb-3f0c-a1ec-e0476251d95f"
+},
+"n": 29
+},
+"abba-the-album": {
+"q": "Q832259",
+"creator": "Q18233",
+"ty": [
+"album"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"en": "ABBA: The Album"
+},
+"ids": {
+"musicbrainz": "819a08ac-170e-3c0e-8a1d-8e3138d56f77"
+},
+"n": 26
+},
+"voulez-vous": {
+"q": "Q755085",
+"creator": "Q18233",
+"ty": [
+"album"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {
+"fr": "Voulez-Vous"
+},
+"ids": {
+"musicbrainz": "7401fb97-46e6-32cd-bd59-6c49debaa3ae"
+},
+"n": 26
+},
+"the-immaculate-collection": {
+"q": "Q642470",
+"creator": "Q1744",
+"ty": [
+"album"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"en": "The Immaculate Collection"
+},
+"ids": {
+"musicbrainz": "b14e9927-081e-4a07-b0f7-8ddf22319b27"
+},
+"n": 29
+},
+"goats-head-soup": {
+"q": "Q938642",
+"creator": "Q11036",
+"ty": [
+"album"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"en": "Goats Head Soup"
+},
+"ids": {
+"musicbrainz": "e82ba8db-3712-3de0-bbe5-0311b89db7e2"
+},
+"n": 29
+},
+"fireball": {
+"q": "Q215427",
+"creator": "Q101505",
+"ty": [
+"album"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"en": "Fireball"
+},
+"ids": {
+"musicbrainz": "b9547871-240a-3ca4-97d7-9f2dfffe471c"
+},
+"n": 30
+},
+"in-the-wake-of-poseidon": {
+"q": "Q521754",
+"creator": "Q189382",
+"ty": [
+"album"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"en": "In the Wake of Poseidon"
+},
+"ids": {
+"musicbrainz": "ef9dfb95-3217-3006-84e2-92037460eb27"
+},
+"n": 28
+},
+"lizard": {
+"q": "Q250146",
+"creator": "Q189382",
+"ty": [
+"album"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"en": "Lizard"
+},
+"ids": {
+"musicbrainz": "abe5a8ec-20c9-3d49-bb2d-4c371bf1ef25"
+},
+"n": 25
+},
+"nursery-cryme": {
+"q": "Q834410",
+"creator": "Q151012",
+"ty": [
+"album"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"en": "Nursery Cryme"
+},
+"ids": {
+"musicbrainz": "863a205e-07c3-3930-8561-a23045719466"
+},
+"n": 25
+},
+"foxtrot": {
+"q": "Q745724",
+"creator": "Q151012",
+"ty": [
+"album"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"en": "Foxtrot"
+},
+"ids": {
+"musicbrainz": "81d890d2-e71a-3e96-b3f1-4ddb3b6feb81"
+},
+"n": 24
+},
+"tarkus": {
+"q": "Q920627",
+"creator": "Q273171",
+"ty": [
+"album"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"en": "Tarkus"
+},
+"ids": {
+"musicbrainz": "e940f4e4-1b0a-3d83-9ccd-6ed712a55b3c"
+},
+"n": 25
+},
+"brain-salad-surgery": {
+"q": "Q572651",
+"creator": "Q273171",
+"ty": [
+"album"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"en": "Brain Salad Surgery"
+},
+"ids": {
+"musicbrainz": "94e2aefb-d3f8-37bd-8412-130b158ab40b"
+},
+"n": 24
+},
+"the-yes-album": {
+"q": "Q3295988",
+"creator": "Q184386",
+"ty": [
+"album"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"en": "The Yes Album"
+},
+"ids": {
+"musicbrainz": "0fa03925-736c-3537-b0c6-201091543177"
+},
+"n": 25
+},
+"90125": {
+"q": "Q276033",
+"creator": "Q184386",
+"ty": [
+"album"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "90125"
+},
+"ids": {
+"musicbrainz": "11267884-baaa-38e5-a11c-0a4907ec1b98"
+},
+"n": 24
+},
+"discipline": {
+"q": "Q920501",
+"creator": "Q189382",
+"ty": [
+"album"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"en": "Discipline"
+},
+"ids": {
+"musicbrainz": "d498c31d-3b72-3748-a142-df0bf774a920"
+},
+"n": 25
+},
+"dire-straits": {
+"q": "Q731870",
+"creator": "Q50040",
+"ty": [
+"album"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {
+"en": "Dire Straits"
+},
+"ids": {
+"musicbrainz": "0c9bc273-a9e9-3290-b423-c61b9f8d20bc"
+},
+"n": 28
+},
+"making-movies": {
+"q": "Q840272",
+"creator": "Q50040",
+"ty": [
+"album"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"en": "Making Movies"
+},
+"ids": {
+"musicbrainz": "5b0a15ce-8aa9-323b-8fb6-02b657756ba9"
+},
+"n": 24
+},
+"love-over-gold": {
+"q": "Q836697",
+"creator": "Q50040",
+"ty": [
+"album"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {
+"en": "Love over Gold"
+},
+"ids": {
+"musicbrainz": "935dde7e-8390-39fa-8e0d-1350db96bc3f"
+},
+"n": 25
+},
+"honky-chateau": {
+"q": "Q1753042",
+"creator": "Q2808",
+"ty": [
+"album"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"en": "Honky Château"
+},
+"ids": {
+"musicbrainz": "e17f2d6e-7849-37f9-a6d8-cda4d59cea28"
+},
+"n": 24
+},
+"madman-across-the-water": {
+"q": "Q852014",
+"creator": "Q2808",
+"ty": [
+"album"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"en": "Madman Across the Water"
+},
+"ids": {
+"musicbrainz": "9c371adb-37de-308c-88ea-8e52248ab1a1"
+},
+"n": 24
+},
+"the-velvet-underground": {
+"q": "Q848781",
+"creator": "Q103550",
+"ty": [
+"album"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"en": "The Velvet Underground"
+},
+"ids": {
+"musicbrainz": "a616dcf5-7a1f-3afe-a53b-27281c2bf75e"
+},
+"n": 24
+},
+"back-to-bedlam": {
+"q": "Q762563",
+"creator": "Q130799",
+"ty": [
+"album"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"en": "Back to Bedlam"
+},
+"ids": {
+"musicbrainz": "aa0f8959-1f47-3f9d-9a7d-28de21ab3956"
+},
+"n": 25
+},
+"tragic-kingdom": {
+"q": "Q262981",
+"creator": "Q43259",
+"ty": [
+"album"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {
+"en": "Tragic Kingdom"
+},
+"ids": {
+"musicbrainz": "04b0b075-bed7-388b-b44b-cf34077ad96c"
+},
+"n": 24
+},
+"badmotorfinger": {
+"q": "Q507515",
+"creator": "Q174817",
+"ty": [
+"album"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"en": "Badmotorfinger"
+},
+"ids": {
+"musicbrainz": "85766188-9484-333e-b8ae-a5cab5e5167b"
+},
+"n": 24
+},
+"vitalogy": {
+"q": "Q826834",
+"creator": "Q142701",
+"ty": [
+"album"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"en": "Vitalogy"
+},
+"ids": {
+"musicbrainz": "6e384e83-6cb1-36bd-813c-ca7d4cf4b9ba"
+},
+"n": 24
+},
+"weezer-blue-album": {
+"q": "Q1346351",
+"creator": "Q209956",
+"ty": [
+"album"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "c7b245c9-8099-32ea-af95-893acedde2cf"
+},
+"n": 24
+},
+"antichrist-superstar": {
+"q": "Q575007",
+"creator": "Q485893",
+"ty": [
+"album"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"en": "Antichrist Superstar"
+},
+"ids": {
+"musicbrainz": "6cb17389-101a-3f0a-8864-bea548465406"
+},
+"n": 27
+},
+"follow-the-leader": {
+"q": "Q256447",
+"creator": "Q80304",
+"ty": [
+"album"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"en": "Follow the Leader"
+},
+"ids": {
+"musicbrainz": "e47ad139-89f6-39e8-aa84-fe84c45aeb7d"
+},
+"n": 28
+},
+"slipknot": {
+"q": "Q743725",
+"creator": "Q254138",
+"ty": [
+"album"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"en": "Slipknot"
+},
+"ids": {
+"musicbrainz": "5140eef4-5b5d-309c-a3aa-5c5da107b1da"
+},
+"n": 27
+},
+"nightfall-in-middle-earth": {
+"q": "Q170262",
+"creator": "Q152540",
+"ty": [
+"album"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "3a5d9bb8-8e19-379d-b294-ee8fcf743f77"
+},
+"n": 24
+},
+"true": {
+"q": "Q14125950",
+"creator": "Q505476",
+"ty": [
+"album"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {
+"en": "True"
+},
+"ids": {
+"musicbrainz": "61180839-f4a7-407f-b86f-24c48eef4066"
+},
+"n": 25
+},
+"electra-heart": {
+"q": "Q657672",
+"creator": "Q234174",
+"ty": [
+"album"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "ada981ac-5687-4526-b94d-daeeaef863cd"
+},
+"n": 24
+},
+"the-album": {
+"q": "Q97775949",
+"creator": "Q25056945",
+"ty": [
+"album"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "The Album"
+},
+"ids": {
+"musicbrainz": "5021ee69-a944-4b31-966c-73d8918a47f3"
+},
+"n": 24
 }
 }
