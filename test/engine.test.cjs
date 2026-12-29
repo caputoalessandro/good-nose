@@ -1,13 +1,15 @@
 const mk=require('../src/engine.js'),CAT=require('../src/catalogue.json'),LAB=require('../src/labels.json'),A=require('assert');
 const E=mk(CAT,LAB);let s=7;const rnd=()=>(s=(s*16807)%2147483647)/2147483647;
 const st=(log=[],x={})=>({v:1,log,notes:{},muted:[],shown:[],opt:{distance:'close'},...x});
-const ev=(id,a,r=[])=>({id,a,t:Date.now(),r});let n=0;const T=(name,f)=>{f();n++;console.log('ok',name)};
+const ev=(id,a,r=[])=>({id,a,t:Date.now(),r});let n=0;// node test/engine.test.cjs        tutto;   node test/engine.test.cjs 0/3   una parte su tre (0, 1, 2 insieme = tutto)
+const [PART,OF]=(process.argv[2]||'0/1').split('/').map(Number),mine=l=>l.filter((x,i)=>i%OF===PART);let seen=0;
+const T=(name,f,split)=>{if(!split&&seen++%OF!==PART)return;f();n++;console.log('ok',name)};
 const liked=['la-jetee','pedro-paramo','austerlitz','disintegration'].map(i=>ev(i,'liked'));
-T('filtri arte/tempo sempre rispettati, mai opere già risposte',()=>{for(const art of [null,...LAB.tags.art.map(a=>a.id)])for(const time of [null,'t10','t60','t120'])for(const feel of [null,...E.FEELS])for(const distance of E.DISTANCES)for(const S of [st(),st(liked)]){
+T('filtri arte/tempo sempre rispettati, mai opere già risposte',()=>{for(const art of mine([null,...LAB.tags.art.map(a=>a.id)]))for(const time of [null,'t10','t60','t120'])for(const feel of [null,...E.FEELS])for(const distance of E.DISTANCES)for(const S of [st(),st(liked)]){
   const r=E.recommend({art,time,feel,distance},S,rnd);if(r.fail){A(r.loosen.length||!art&&!time,JSON.stringify(r));continue}
   for(const id of [r.id,...r.alts]){A(E.fits(E.byId[id],art,time));A(!S.log.some(l=>l.id===id))}
   A(r.reasons.length>=1&&r.reasons.length<=3);A(new Set([r.id,...r.alts]).size===1+r.alts.length);
-  if(feel&&!E.feels(E.byId[r.id],feel))A(r.notes.includes('feel'))}});
+  if(feel&&!E.feels(E.byId[r.id],feel))A(r.notes.includes('feel'))}},1);
 T('filtro impossibile: fallisce e suggerisce',()=>{const r=mk(CAT.filter(e=>!(e.art==='film'&&e.time==='t10')),LAB).recommend({art:'film',time:'t10'},st(),rnd);A.equal(r.fail,'filters');A.equal(r.loosen.length,2)});
 T('tutto già risposto',()=>{const r=E.recommend({},st(CAT.map(e=>ev(e.id,'soso'))),rnd);A.equal(r.fail,'answered');A.equal(r.loosen.length,0)});
 T('togliere una risposta annulla tutto',()=>{const a=E.taste(liked),b=E.taste([...liked,ev('great-wave','disliked',['too-slow','theme'])].slice(0,4));A.deepEqual(a,b)});
@@ -19,7 +21,7 @@ T('distanza: vicino > passo > salto',()=>{const m={};for(const d of E.DISTANCES)
 T('100 di fila: niente ripetizioni entro 40, mai stessa arte di seguito, né stesso autore vicino',()=>{const S=st(liked);for(let i=0;i<100;i++){const r=E.recommend({distance:'close'},S,rnd);A(!S.shown.slice(-40).includes(r.id));const l=S.shown.at(-1);if(l)A(E.byId[l].art!==E.byId[r.id].art);S.shown.push(r.id)}});
 T('non ora: escluso oggi, può tornare',()=>{const log=CAT.map(e=>ev(e.id,e.id==='la-jetee'?'notnow':e.id==='great-wave'?'x':'soso')).filter(x=>x.a!=='x');A.equal(E.recommend({},st(log),rnd).id,'great-wave');log.find(l=>l.a==='notnow').t-=5*864e5;const g=new Set();for(let i=0;i<40;i++)g.add(E.recommend({},st(log),rnd).id);A(g.has('la-jetee'))});
 T('gusto vuoto: dice che è un tentativo',()=>{A.equal(E.recommend({},st(),rnd).reasons[0].y,'guess')});
-T('vicino a questa',()=>{for(const e of CAT){const r=E.recommend({near:e.id,distance:'close'},st(),rnd);A(r.id&&r.id!==e.id);A(['link','like'].includes(r.reasons[0].y),e.id+JSON.stringify(r.reasons))}});
+T('vicino a questa',()=>{for(const e of mine(CAT)){const r=E.recommend({near:e.id,distance:'close'},st(),rnd);A(r.id&&r.id!==e.id);A(['link','like'].includes(r.reasons[0].y),e.id+JSON.stringify(r.reasons))}},1);
 T('sensazioni: copertura',()=>{for(const f of E.FEELS){const c=CAT.filter(e=>E.feels(e,f)).length;console.log(' ',f,c);A(c>20&&c<CAT.length*.6)}});
 T('coppie',()=>{for(let i=0;i<50;i++){const p=E.pairs(st(),rnd);A.equal(p.length,6);A.equal(new Set(p.flat()).size,12);p.forEach(([a,b])=>A(E.byId[a].art!==E.byId[b].art))}});
 T('ricerca',()=>{const q=(x,f)=>E.search(x,f).map(e=>e.id);A(q('JETEE marker').includes('la-jetee'));A(q('brancusi').length===3);A(q('la jetée')[0]==='la-jetee');A.equal(q('zzzz').length,0);A.equal(q('').length,CAT.length);A(q('memoria film').length>0);A(q('Тарковский').includes('tarkovsky'));A(q('giappone',{art:'photo'}).every(i=>E.byId[i].art==='photo'))});
