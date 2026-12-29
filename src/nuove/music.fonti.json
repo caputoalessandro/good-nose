@@ -11898,5 +11898,522 @@
 "musicbrainz": "99004d46-0033-3a7e-af3e-4de2a5ed57dd"
 },
 "n": 10
+},
+"thriller-song": {
+"q": "Q380825",
+"creator": "Q2831",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1982,
+1983,
+1984
+],
+"d": 0,
+"titles": {
+"en": "Thriller"
+},
+"ids": {},
+"n": 40
+},
+"knockin-on-heavens-door": {
+"q": "Q743986",
+"creator": "Q392",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"en": "Knockin' on Heaven's Door"
+},
+"ids": {},
+"n": 33
+},
+"smoke-on-the-water": {
+"q": "Q636399",
+"creator": "Q101505",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1973
+],
+"d": 1,
+"titles": {
+"en": "Smoke on the Water"
+},
+"ids": {},
+"n": 33
+},
+"whole-lotta-love": {
+"q": "Q643423",
+"creator": "Q2331",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"en": "Whole Lotta Love"
+},
+"ids": {},
+"n": 33
+},
+"shine-on-you-crazy-diamond": {
+"q": "Q1122893",
+"creator": "Q2306",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"en": "Shine On You Crazy Diamond"
+},
+"ids": {},
+"n": 34
+},
+"lucy-in-the-sky-with-diamonds": {
+"q": "Q723178",
+"creator": "Q1299",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"en": "Lucy in the Sky with Diamonds"
+},
+"ids": {},
+"n": 32
+},
+"help-song": {
+"q": "Q839842",
+"creator": "Q1299",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"en": "Help!"
+},
+"ids": {},
+"n": 32
+},
+"norwegian-wood-this-bird-has-flown": {
+"q": "Q965926",
+"creator": "Q1299",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"en": "Norwegian Wood"
+},
+"ids": {},
+"n": 32
+},
+"while-my-guitar-gently-weeps": {
+"q": "Q548046",
+"creator": "Q1299",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"en": "While My Guitar Gently Weeps"
+},
+"ids": {},
+"n": 31
+},
+"i-want-to-hold-your-hand": {
+"q": "Q609104",
+"creator": "Q1299",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"en": "I Want to Hold Your Hand"
+},
+"ids": {},
+"n": 31
+},
+"penny-lane": {
+"q": "Q842168",
+"creator": "Q1299",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"en": "Penny Lane"
+},
+"ids": {},
+"n": 30
+},
+"now-and-then": {
+"q": "Q3293037",
+"creator": "Q1299",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en-gb": "Now and Then"
+},
+"ids": {
+"musicbrainz": "25336263-093a-463f-86f6-63196f3185ba"
+},
+"n": 32
+},
+"comfortably-numb": {
+"q": "Q643167",
+"creator": "Q2306",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {
+"en": "Comfortably Numb"
+},
+"ids": {},
+"n": 31
+},
+"kashmir": {
+"q": "Q978391",
+"creator": "Q2331",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"en": "Kashmir"
+},
+"ids": {},
+"n": 31
+},
+"happy-xmas-war-is-over": {
+"q": "Q889240",
+"creator": "Q117012",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"en": "Happy Xmas (War Is Over)"
+},
+"ids": {},
+"n": 29
+},
+"dont-cry-for-me-argentina": {
+"q": "Q954934",
+"creator": "Q298295",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"en": "Don't Cry for Me Argentina"
+},
+"ids": {},
+"n": 30
+},
+"o-holy-night": {
+"q": "Q59653365",
+"creator": "Q189544",
+"ty": [
+"musical work/composition"
+],
+"years": [],
+"d": null,
+"titles": {
+"fr": "La nuit sacrée"
+},
+"ids": {},
+"n": 33
+},
+"hatikvah": {
+"q": "Q130865",
+"creator": "Q983703",
+"ty": [
+"musical work/composition",
+"national anthem"
+],
+"years": [
+1878
+],
+"d": 10,
+"titles": {
+"he": "התקווה"
+},
+"ids": {},
+"n": 89
+},
+"march-of-the-volunteers": {
+"q": "Q156136",
+"creator": "Q527143",
+"ty": [
+"musical work/composition",
+"national anthem"
+],
+"years": [
+1934
+],
+"d": 1,
+"titles": {
+"zh-hans": "义勇军进行曲"
+},
+"ids": {},
+"n": 90
+},
+"indonesia-raya": {
+"q": "Q142260",
+"creator": "Q1144049",
+"ty": [
+"musical work/composition",
+"national anthem"
+],
+"years": [
+1945
+],
+"d": 17,
+"titles": {},
+"ids": {},
+"n": 68
+},
+"salve-regina": {
+"q": "Q301934",
+"creator": null,
+"ty": [
+"Christian prayer",
+"musical work/composition"
+],
+"years": [],
+"d": null,
+"titles": {
+"la": "Salve Regina"
+},
+"ids": {},
+"n": 46
+},
+"o-tannenbaum": {
+"q": "Q1046985",
+"creator": "Q214280",
+"ty": [
+"musical work/composition"
+],
+"years": [],
+"d": null,
+"titles": {
+"de": "O Tannenbaum"
+},
+"ids": {},
+"n": 39
+},
+"farewell-of-slavianka": {
+"q": "Q331969",
+"creator": "Q2585526",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1912
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 39
+},
+"viva-la-vida": {
+"q": "Q626490",
+"creator": "Q45188",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"es": "Viva la vida"
+},
+"ids": {},
+"n": 37
+},
+"skyfall-song": {
+"q": "Q326790",
+"creator": "Q23215",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"en": "Skyfall"
+},
+"ids": {},
+"n": 36
+},
+"rolling-in-the-deep": {
+"q": "Q170165",
+"creator": "Q23215",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"en": "Rolling in the Deep"
+},
+"ids": {},
+"n": 33
+},
+"poker-face": {
+"q": "Q153029",
+"creator": "Q19848",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "Poker Face"
+},
+"ids": {},
+"n": 44
+},
+"baby-one-more-time-spears": {
+"q": "Q155016",
+"creator": "Q11975",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"en": "…Baby One More Time"
+},
+"ids": {
+"musicbrainz": "1df6c8f7-331d-3219-9eca-1df97816a937"
+},
+"n": 33
+},
+"satellite": {
+"q": "Q156562",
+"creator": "Q7013",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"en": "Satellite"
+},
+"ids": {
+"musicbrainz": "f033fad1-423f-4f44-9e74-70abdd986d0d"
+},
+"n": 43
+},
+"dragostea-din-tei": {
+"q": "Q161407",
+"creator": "Q4562",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2003,
+2004
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "2887b831-4c5c-3a01-8cf6-8e06f9e6d991"
+},
+"n": 32
+},
+"the-final-countdown": {
+"q": "Q1165771",
+"creator": "Q185144",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"en": "The Final Countdown"
+},
+"ids": {},
+"n": 30
+},
+"lets-dance-song": {
+"q": "Q113189",
+"creator": "Q5383",
+"ty": [
+"album"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "Let's Dance"
+},
+"ids": {
+"musicbrainz": "75c2bddf-1799-3eda-b6b3-a0cf5189d8ed"
+},
+"n": 27
 }
 }

@@ -10881,5 +10881,381 @@
 },
 "ids": {},
 "n": 15
+},
+"solly-madonna": {
+"q": "Q602813",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1500,
+1501
+],
+"d": 0,
+"titles": {
+"de": "Maria mit dem Kind / Madonna Solly",
+"en": "Mary with the Christ-child",
+"nl": "Maria met Christuskind"
+},
+"ids": {},
+"n": 20
+},
+"resurrection-of-christ": {
+"q": "Q677682",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1500
+],
+"d": 0,
+"titles": {
+"en": "Resurrection of Christ"
+},
+"ids": {},
+"n": 17
+},
+"christ-falling-on-the-way-to-calvary": {
+"q": "Q2664637",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1515
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"saint-sebastian": {
+"q": "Q2343939",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1501
+],
+"d": 1,
+"titles": {
+"it": "San Sebastiano"
+},
+"ids": {},
+"n": 17
+},
+"venus-mars-and-vulcan": {
+"q": "Q2393412",
+"creator": "Q9319",
+"ty": [
+"painting"
+],
+"years": [
+1555
+],
+"d": 4,
+"titles": {
+"de": "Vulkan überrascht Venus und Mars"
+},
+"ids": {},
+"n": 17
+},
+"venus-anadyomene": {
+"q": "Q3498655",
+"creator": "Q23380",
+"ty": [
+"painting"
+],
+"years": [
+1808
+],
+"d": 40,
+"titles": {
+"fr": "Vénus Anadyomène"
+},
+"ids": {},
+"n": 16
+},
+"aha-oe-feii": {
+"q": "Q1627187",
+"creator": "Q37693",
+"ty": [
+"painting"
+],
+"years": [
+1892
+],
+"d": 0,
+"titles": {
+"ty": "Aha Oe Feii?",
+"en": "What? Are You Jealous?"
+},
+"ids": {},
+"n": 16
+},
+"romulus-and-remus": {
+"q": "Q3940915",
+"creator": "Q5599",
+"ty": [
+"painting"
+],
+"years": [
+1615
+],
+"d": 0,
+"titles": {
+"en": "Romulus and Remus"
+},
+"ids": {},
+"n": 16
+},
+"adoration-of-the-magi-velazquez": {
+"q": "Q2273943",
+"creator": "Q297",
+"ty": [
+"painting"
+],
+"years": [
+1619
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"portrait-of-the-artists-mother": {
+"q": "Q7232350",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"fr": "Portrait de la mère de l'artiste",
+"en": "Portrait of the Artist's Mother",
+"nl": "Portret van de moeder van de kunstenaar"
+},
+"ids": {},
+"n": 16
+},
+"portrait-of-andrea-doria-as-neptune": {
+"q": "Q493792",
+"creator": "Q7803",
+"ty": [
+"painting"
+],
+"years": [
+1545
+],
+"d": 5,
+"titles": {
+"it": "Ritratto di Andrea Doria nelle vesti di Nettuno"
+},
+"ids": {},
+"n": 15
+},
+"regatta-at-sainte-adresse": {
+"q": "Q734082",
+"creator": "Q296",
+"ty": [
+"painting"
+],
+"years": [
+1867
+],
+"d": 0,
+"titles": {
+"en": "Regatta at Sainte-Adresse"
+},
+"ids": {},
+"n": 15
+},
+"balaam-and-the-ass": {
+"q": "Q650086",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1626
+],
+"d": 0,
+"titles": {
+"fr": "L'Ânesse du prophète Balaam",
+"en": "Balaam and the Ass"
+},
+"ids": {},
+"n": 15
+},
+"martha-and-mary-magdalene": {
+"q": "Q2734679",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1598
+],
+"d": 0,
+"titles": {
+"it": "Marta e Maria Maddalena",
+"en": "Martha and Mary Magdalene"
+},
+"ids": {},
+"n": 15
+},
+"the-surprised-nymph": {
+"q": "Q3088614",
+"creator": "Q40599",
+"ty": [
+"painting"
+],
+"years": [
+1861
+],
+"d": 0,
+"titles": {
+"en": "La Nymphe surprise"
+},
+"ids": {},
+"n": 15
+},
+"madonna-of-the-meadow": {
+"q": "Q1115613",
+"creator": "Q17169",
+"ty": [
+"painting"
+],
+"years": [
+1500
+],
+"d": 5,
+"titles": {
+"en": "Madonna of the Meadow"
+},
+"ids": {},
+"n": 15
+},
+"the-parable-of-the-sower": {
+"q": "Q1434332",
+"creator": "Q43270",
+"ty": [
+"painting"
+],
+"years": [
+1557
+],
+"d": 0,
+"titles": {
+"nl": "Landschap met de parabel van de zaaier (Mattheüs 13:3-9)",
+"en": "Landscape with the parable of the sower (Matthew 13:3-9)"
+},
+"ids": {},
+"n": 16
+},
+"the-procuress-honthorst": {
+"q": "Q1897389",
+"creator": "Q314548",
+"ty": [
+"painting"
+],
+"years": [
+1625
+],
+"d": 0,
+"titles": {
+"es": "La alcahueta",
+"nl": "De koppelaarster",
+"en": "The procuress",
+"it": "La mezzana"
+},
+"ids": {},
+"n": 15
+},
+"susanna-and-the-elders-tintoretto": {
+"q": "Q3978277",
+"creator": "Q9319",
+"ty": [
+"painting"
+],
+"years": [
+1555
+],
+"d": 0,
+"titles": {
+"de": "Susanna im Bade"
+},
+"ids": {},
+"n": 15
+},
+"self-portrait-with-a-friend": {
+"q": "Q2275653",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1518
+],
+"d": 1,
+"titles": {
+"fr": "Portrait de l'artiste avec un ami"
+},
+"ids": {},
+"n": 15
+},
+"sleeping-cupid": {
+"q": "Q2429754",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1608
+],
+"d": 0,
+"titles": {
+"it": "Amorino dormiente"
+},
+"ids": {},
+"n": 15
+},
+"the-tribute-money": {
+"q": "Q2459887",
+"creator": "Q47551",
+"ty": [
+"painting"
+],
+"years": [
+1516
+],
+"d": 0,
+"titles": {
+"de": "Der Zinsgroschen"
+},
+"ids": {},
+"n": 15
+},
+"saint-martin-and-the-beggar": {
+"q": "Q6119366",
+"creator": "Q301",
+"ty": [
+"painting"
+],
+"years": [
+1597
+],
+"d": 2,
+"titles": {
+"en": "Saint Martin and the Beggar"
+},
+"ids": {},
+"n": 15
 }
 }

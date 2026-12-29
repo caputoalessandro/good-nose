@@ -16075,5 +16075,594 @@
 "titles": {},
 "ids": {},
 "n": 35
+},
+"the-valley-of-fear": {
+"q": "Q863438",
+"creator": "Q35610",
+"ty": [
+"literary work"
+],
+"years": [
+1915
+],
+"d": 0,
+"titles": {
+"en": "The Valley of Fear"
+},
+"ids": {
+"openlibrary": "OL262505W"
+},
+"n": 39
+},
+"the-return-of-sherlock-holmes": {
+"q": "Q725752",
+"creator": "Q35610",
+"ty": [
+"literary work"
+],
+"years": [
+1905
+],
+"d": 0,
+"titles": {
+"en": "The Return of Sherlock Holmes"
+},
+"ids": {
+"openlibrary": "OL262477W"
+},
+"n": 36
+},
+"his-last-bow": {
+"q": "Q733582",
+"creator": "Q35610",
+"ty": [
+"literary work"
+],
+"years": [
+1917
+],
+"d": 0,
+"titles": {
+"en": "His Last Bow"
+},
+"ids": {
+"musicbrainz": "4b29a243-9ea8-410f-8248-dd0fbaa2fc82"
+},
+"n": 36
+},
+"the-murder-at-the-vicarage": {
+"q": "Q693559",
+"creator": "Q35064",
+"ty": [
+"literary work"
+],
+"years": [
+1930
+],
+"d": 0,
+"titles": {
+"en": "The Murder at the Vicarage"
+},
+"ids": {
+"imdb": "tt0170266",
+"openlibrary": "OL471895W"
+},
+"n": 37
+},
+"hercule-poirots-christmas": {
+"q": "Q377710",
+"creator": "Q35064",
+"ty": [
+"literary work"
+],
+"years": [
+1938
+],
+"d": 0,
+"titles": {
+"ru": "Рождество Эркюля Пуаро",
+"en": "Hercule Poirot's Christmas",
+"pt": "O Natal de Poirot"
+},
+"ids": {
+"openlibrary": "OL471841W"
+},
+"n": 30
+},
+"murder-on-the-links": {
+"q": "Q542293",
+"creator": "Q35064",
+"ty": [
+"literary work"
+],
+"years": [
+1923
+],
+"d": 0,
+"titles": {
+"pt": "Poirot, O Golfe e o Crime",
+"en": "Murder on the links",
+"en-gb": "The murder on the links",
+"pt-br": "Assassinato no Campo de Golfe"
+},
+"ids": {
+"openlibrary": "OL472073W"
+},
+"n": 30
+},
+"foundation-and-empire": {
+"q": "Q839800",
+"creator": "Q34981",
+"ty": [
+"literary work"
+],
+"years": [
+1945,
+1952
+],
+"d": 0,
+"titles": {
+"en": "Foundation and Empire"
+},
+"ids": {
+"openlibrary": "OL46224W"
+},
+"n": 29
+},
+"second-foundation": {
+"q": "Q853927",
+"creator": "Q34981",
+"ty": [
+"literary work"
+],
+"years": [
+1948,
+1953
+],
+"d": 0,
+"titles": {
+"en": "Second Foundation"
+},
+"ids": {
+"openlibrary": "OL46309W"
+},
+"n": 28
+},
+"the-robots-of-dawn": {
+"q": "Q440784",
+"creator": "Q34981",
+"ty": [
+"literary work"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "The Robots of Dawn"
+},
+"ids": {
+"openlibrary": "OL46377W"
+},
+"n": 32
+},
+"children-of-dune": {
+"q": "Q437365",
+"creator": "Q7934",
+"ty": [
+"literary work"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"en": "Children of Dune",
+"fr": "Les Enfants de Dune",
+"es": "Hijos de Dune"
+},
+"ids": {
+"openlibrary": "OL893516W"
+},
+"n": 29
+},
+"god-emperor-of-dune": {
+"q": "Q401619",
+"creator": "Q7934",
+"ty": [
+"literary work"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"en": "God Emperor of Dune",
+"ja": "デューン砂漠の神皇帝"
+},
+"ids": {
+"musicbrainz": "44737466-1852-446b-b64c-20bd3941356c",
+"openlibrary": "OL893515W"
+},
+"n": 28
+},
+"the-light-fantastic": {
+"q": "Q469969",
+"creator": "Q46248",
+"ty": [
+"literary work"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"en": "The Light Fantastic"
+},
+"ids": {
+"openlibrary": "OL453680W"
+},
+"n": 28
+},
+"life-the-universe-and-everything": {
+"q": "Q721",
+"creator": "Q42",
+"ty": [
+"literary work"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {
+"en": "Life, the Universe and Everything"
+},
+"ids": {
+"openlibrary": "OL2163623W"
+},
+"n": 31
+},
+"live-and-let-die": {
+"q": "Q368432",
+"creator": "Q82104",
+"ty": [
+"literary work"
+],
+"years": [
+1954
+],
+"d": 0,
+"titles": {
+"en": "Live and Let Die"
+},
+"ids": {
+"openlibrary": "OL85746W"
+},
+"n": 29
+},
+"goldfinger": {
+"q": "Q1777426",
+"creator": "Q82104",
+"ty": [
+"literary work"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"en": "Goldfinger"
+},
+"ids": {
+"openlibrary": "OL85750W"
+},
+"n": 27
+},
+"the-black-arrow": {
+"q": "Q1196792",
+"creator": "Q1512",
+"ty": [
+"literary work"
+],
+"years": [
+1889
+],
+"d": 1,
+"titles": {
+"en": "The Black Arrow: A Tale of the Two Roses"
+},
+"ids": {
+"openlibrary": "OL24161W"
+},
+"n": 29
+},
+"the-mystery-of-marie-roget": {
+"q": "Q1167993",
+"creator": "Q16867",
+"ty": [
+"literary work"
+],
+"years": [
+1842
+],
+"d": 0,
+"titles": {
+"en": "The Mystery of Marie Rogêt"
+},
+"ids": {},
+"n": 29
+},
+"an-antarctic-mystery": {
+"q": "Q1212137",
+"creator": "Q33977",
+"ty": [
+"literary work"
+],
+"years": [
+1897
+],
+"d": 0,
+"titles": {
+"fr": "Le Sphinx des glaces"
+},
+"ids": {
+"openlibrary": "OL35080560W"
+},
+"n": 31
+},
+"robur-the-conqueror": {
+"q": "Q978723",
+"creator": "Q33977",
+"ty": [
+"literary work"
+],
+"years": [
+1886
+],
+"d": 0,
+"titles": {
+"fr": "Robur le Conquérant"
+},
+"ids": {
+"openlibrary": "OL1099693W"
+},
+"n": 30
+},
+"the-child-of-the-cavern": {
+"q": "Q143707",
+"creator": "Q33977",
+"ty": [
+"literary work"
+],
+"years": [
+1877
+],
+"d": 0,
+"titles": {
+"fr": "Les Indes noires"
+},
+"ids": {
+"openlibrary": "OL34613285W"
+},
+"n": 27
+},
+"tribulations-of-a-chinaman-in-china": {
+"q": "Q1214433",
+"creator": "Q33977",
+"ty": [
+"literary work"
+],
+"years": [
+1879
+],
+"d": 0,
+"titles": {
+"fr": "Les Tribulations d'un Chinois en Chine"
+},
+"ids": {
+"openlibrary": "OL1099995W"
+},
+"n": 28
+},
+"off-on-a-comet": {
+"q": "Q966572",
+"creator": "Q33977",
+"ty": [
+"literary work"
+],
+"years": [
+1877
+],
+"d": 0,
+"titles": {
+"fr": "Hector Servadac"
+},
+"ids": {
+"openlibrary": "OL1100005W"
+},
+"n": 26
+},
+"farmer-giles-of-ham": {
+"q": "Q471398",
+"creator": "Q892",
+"ty": [
+"literary work"
+],
+"years": [
+1938,
+1949
+],
+"d": 0,
+"titles": {
+"en": "Farmer Giles of Ham"
+},
+"ids": {
+"openlibrary": "OL19063406W"
+},
+"n": 27
+},
+"smith-of-wootton-major": {
+"q": "Q478250",
+"creator": "Q892",
+"ty": [
+"literary work"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"en": "Smith of Wootton Major"
+},
+"ids": {
+"openlibrary": "OL27510W"
+},
+"n": 25
+},
+"the-adventures-of-tom-bombadil": {
+"q": "Q331804",
+"creator": "Q892",
+"ty": [
+"literary work"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"en": "The Adventures of Tom Bombadil"
+},
+"ids": {
+"openlibrary": "OL27503W"
+},
+"n": 37
+},
+"night-shift": {
+"q": "Q262540",
+"creator": "Q39829",
+"ty": [
+"literary work"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {
+"en": "Night Shift"
+},
+"ids": {
+"openlibrary": "OL81608W"
+},
+"n": 26
+},
+"firestarter": {
+"q": "Q828031",
+"creator": "Q39829",
+"ty": [
+"literary work"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"en": "Firestarter"
+},
+"ids": {
+"openlibrary": "OL81623W"
+},
+"n": 31
+},
+"bag-of-bones": {
+"q": "Q302960",
+"creator": "Q39829",
+"ty": [
+"literary work"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"en": "Bag of Bones"
+},
+"ids": {
+"openlibrary": "OL81609W"
+},
+"n": 27
+},
+"under-the-dome": {
+"q": "Q435722",
+"creator": "Q39829",
+"ty": [
+"literary work"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "Under the Dome"
+},
+"ids": {
+"openlibrary": "OL14917748W"
+},
+"n": 29
+},
+"the-eyes-of-the-dragon": {
+"q": "Q471926",
+"creator": "Q39829",
+"ty": [
+"literary work"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"en": "The Eyes of the Dragon"
+},
+"ids": {
+"openlibrary": "OL81602W"
+},
+"n": 28
+},
+"why-didnt-they-ask-evans": {
+"q": "Q1141184",
+"creator": "Q35064",
+"ty": [
+"literary work"
+],
+"years": [
+1934
+],
+"d": 0,
+"titles": {
+"en": "The Boomerang Clue",
+"pt": "Perguntem a Evans"
+},
+"ids": {
+"openlibrary": "OL472388W"
+},
+"n": 27
+},
+"the-hollow": {
+"q": "Q833775",
+"creator": "Q35064",
+"ty": [
+"literary work"
+],
+"years": [
+1946
+],
+"d": 0,
+"titles": {
+"pt": "Poirot, o teatro e a morte",
+"en": "The Hollow"
+},
+"ids": {
+"openlibrary": "OL472526W"
+},
+"n": 29
 }
 }

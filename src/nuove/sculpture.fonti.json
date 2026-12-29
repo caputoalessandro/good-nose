@@ -5522,5 +5522,149 @@
 "titles": {},
 "ids": {},
 "n": 10
+},
+"athena-of-velletri": {
+"q": "Q3361505",
+"creator": "Q450661",
+"ty": [
+"statue"
+],
+"years": [
+100
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"strangford-apollo": {
+"q": "Q1814369",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-489
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"piccolomini-altarpiece": {
+"q": "Q3613121",
+"creator": "Q493515",
+"ty": [
+"altar",
+"sculpture"
+],
+"years": [
+1480
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"ludovisi-hermes": {
+"q": "Q5741412",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+100
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"plutei-of-trajan": {
+"q": "Q7205660",
+"creator": null,
+"ty": [
+"baluster",
+"sculpture"
+],
+"years": [
+200
+],
+"d": 80,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"statue-of-equality": {
+"q": "Q30668287",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+2018
+],
+"d": 4,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"japanese-american-memorial-to-patriotism": {
+"q": "Q1967392",
+"creator": "Q384359",
+"ty": [
+"National Memorial of the United States",
+"sculpture"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"matthias-corvinus-monument": {
+"q": "Q368963",
+"creator": "Q995552",
+"ty": [
+"sculpture"
+],
+"years": [
+1902
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"fountain-of-justice": {
+"q": "Q686056",
+"creator": "Q679296",
+"ty": [
+"drinking fountain",
+"statue"
+],
+"years": [
+1543
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"akdeniz-mediterranean": {
+"q": "Q17379799",
+"creator": "Q1658432",
+"ty": [
+"statue"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
 }
 }

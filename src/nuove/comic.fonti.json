@@ -5061,5 +5061,254 @@
 "openlibrary": "OL5759714W"
 },
 "n": 22
+},
+"yakitate-japan": {
+"q": "Q696934",
+"creator": "Q1385951",
+"ty": [
+"manga series"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"ja": "焼きたて!!ジャぱん"
+},
+"ids": {},
+"n": 20
+},
+"hotarubi-no-mori-e": {
+"q": "Q1116103",
+"creator": "Q1064194",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "蛍火の杜へ"
+},
+"ids": {},
+"n": 22
+},
+"lovely-complex": {
+"q": "Q696278",
+"creator": "Q434041",
+"ty": [
+"manga series"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"ja": "ラブ★コン"
+},
+"ids": {},
+"n": 21
+},
+"itazura-na-kiss": {
+"q": "Q699003",
+"creator": "Q272314",
+"ty": [
+"manga series"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"ja": "イタズラなKiss"
+},
+"ids": {},
+"n": 19
+},
+"codename-sailor-v": {
+"q": "Q868170",
+"creator": "Q229724",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "コードネームはセーラーV"
+},
+"ids": {},
+"n": 20
+},
+"3-3-eyes": {
+"q": "Q229817",
+"creator": "Q1970474",
+"ty": [
+"conflation",
+"manga series",
+"original video animation"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "3×3 EYES"
+},
+"ids": {},
+"n": 20
+},
+"black-cat": {
+"q": "Q880172",
+"creator": "Q958249",
+"ty": [
+"manga series"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"ja": "BLACK CAT"
+},
+"ids": {},
+"n": 20
+},
+"toriko": {
+"q": "Q1200095",
+"creator": "Q1040463",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "トリコ"
+},
+"ids": {},
+"n": 20
+},
+"wotakoi-love-is-hard-for-otaku": {
+"q": "Q24535016",
+"creator": "Q108292501",
+"ty": [
+"manga series"
+],
+"years": [
+2014,
+2018
+],
+"d": 0,
+"titles": {
+"ja": "ヲタクに恋は難しい"
+},
+"ids": {},
+"n": 18
+},
+"phantom-thief-jeanne": {
+"q": "Q697671",
+"creator": "Q232660",
+"ty": [
+"manga series"
+],
+"years": [
+1997
+],
+"d": 1,
+"titles": {
+"ja": "神風怪盗ジャンヌ"
+},
+"ids": {},
+"n": 19
+},
+"full-moon-o-sagashite": {
+"q": "Q696283",
+"creator": "Q232660",
+"ty": [
+"manga series"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"ja": "満月をさがして"
+},
+"ids": {},
+"n": 17
+},
+"hana-kimi": {
+"q": "Q1087824",
+"creator": "Q119292",
+"ty": [
+"manga series"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"ja": "花ざかりの君たちへ"
+},
+"ids": {},
+"n": 18
+},
+"insomniacs-after-school": {
+"q": "Q97377083",
+"creator": "Q11291945",
+"ty": [
+"manga series"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"ja": "君は放課後インソムニア"
+},
+"ids": {},
+"n": 17
+},
+"one-pound-gospel": {
+"q": "Q699823",
+"creator": "Q219948",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "1ポンドの福音"
+},
+"ids": {},
+"n": 17
+},
+"school-live": {
+"q": "Q17751436",
+"creator": "Q11558985",
+"ty": [
+"manga series"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"ja": "がっこうぐらし!"
+},
+"ids": {},
+"n": 18
+},
+"maid-sama": {
+"q": "Q1141838",
+"creator": "Q2737541",
+"ty": [
+"manga series"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"ja": "会長はメイド様!"
+},
+"ids": {},
+"n": 23
 }
 }
