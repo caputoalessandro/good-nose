@@ -7072,5 +7072,43 @@
 "titles": {},
 "ids": {},
 "n": 9
+},
+"roundabout-dog": {
+"q": "Q929169",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"bull-of-osuna": {
+"q": "Q3516172",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-500
+],
+"d": 50,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"totem-pole": {
+"q": "Q83809",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 35
 }
 }

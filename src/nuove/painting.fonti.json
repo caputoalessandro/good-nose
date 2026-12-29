@@ -14766,5 +14766,212 @@
 },
 "ids": {},
 "n": 12
+},
+"the-potato-harvest": {
+"q": "Q3212566",
+"creator": "Q148458",
+"ty": [
+"painting"
+],
+"years": [
+1855
+],
+"d": 0,
+"titles": {
+"fr": "La Récolte des pommes de terre"
+},
+"ids": {},
+"n": 9
+},
+"the-knitting-girl": {
+"q": "Q7744868",
+"creator": "Q483992",
+"ty": [
+"painting"
+],
+"years": [
+1869
+],
+"d": 0,
+"titles": {
+"fr": "La tricoteuse"
+},
+"ids": {},
+"n": 9
+},
+"resurrection-of-christ-bellini": {
+"q": "Q48383869",
+"creator": "Q17169",
+"ty": [
+"painting",
+"reredos"
+],
+"years": [
+1475
+],
+"d": 4,
+"titles": {
+"de": "Die Auferstehung Christi"
+},
+"ids": {},
+"n": 9
+},
+"dona-antonia-zarate": {
+"q": "Q15880867",
+"creator": "Q5432",
+"ty": [
+"painting"
+],
+"years": [
+1805
+],
+"d": 0,
+"titles": {
+"en": "Portrait of Doña Antonia Zárate",
+"es": "Retrato de Doña Antonia Zárate"
+},
+"ids": {},
+"n": 8
+},
+"cashmere": {
+"q": "Q16956048",
+"creator": "Q155626",
+"ty": [
+"painting"
+],
+"years": [
+1908
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"portrait-of-a-young-man-in-his-study": {
+"q": "Q605863",
+"creator": "Q310973",
+"ty": [
+"painting"
+],
+"years": [
+1530
+],
+"d": 0,
+"titles": {
+"en": "Portrait of a gentleman in his studio"
+},
+"ids": {},
+"n": 9
+},
+"allegory-of-music": {
+"q": "Q100539958",
+"creator": "Q296265",
+"ty": [
+"painting"
+],
+"years": [
+1500
+],
+"d": 0,
+"titles": {
+"it": "Allegoria della Musica"
+},
+"ids": {},
+"n": 1
+},
+"aldobrandini-madonna": {
+"q": "Q2503581",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1510
+],
+"d": 0,
+"titles": {
+"en": "The Garvagh Madonna"
+},
+"ids": {},
+"n": 15
+},
+"temptation-of-saint-thomas-aquinas": {
+"q": "Q1113846",
+"creator": "Q297",
+"ty": [
+"painting"
+],
+"years": [
+1630
+],
+"d": 2,
+"titles": {
+"en": "Temptation of St. Thomas"
+},
+"ids": {},
+"n": 9
+},
+"coronation-of-the-virgin": {
+"q": "Q1215717",
+"creator": "Q5664",
+"ty": [
+"altarpiece",
+"painting"
+],
+"years": [
+1500
+],
+"d": 68,
+"titles": {
+"fr": "Le Couronnement de la Vierge"
+},
+"ids": {},
+"n": 9
+},
+"bonaparte-first-consul": {
+"q": "Q2909911",
+"creator": "Q23380",
+"ty": [
+"painting"
+],
+"years": [
+1803
+],
+"d": 1,
+"titles": {
+"fr": "Portrait de Napoléon Bonaparte en premier consul"
+},
+"ids": {},
+"n": 9
+},
+"the-funeral-of-patroclus": {
+"q": "Q3232845",
+"creator": "Q83155",
+"ty": [
+"painting"
+],
+"years": [
+1778
+],
+"d": 0,
+"titles": {
+"en": "The Funeral of Patroclus"
+},
+"ids": {},
+"n": 9
+},
+"the-return-of-judith-to-bethulia": {
+"q": "Q2267509",
+"creator": "Q5669",
+"ty": [
+"painting"
+],
+"years": [
+1470
+],
+"d": 2,
+"titles": {},
+"ids": {},
+"n": 9
 }
 }

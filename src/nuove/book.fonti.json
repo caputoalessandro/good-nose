@@ -20944,5 +20944,760 @@
 "openlibrary": "OL17732840W"
 },
 "n": 39
+},
+"the-horse-and-his-boy": {
+"q": "Q157360",
+"creator": "Q9204",
+"ty": [
+"literary work"
+],
+"years": [
+1954
+],
+"d": 0,
+"titles": {
+"en": "The Horse and His Boy"
+},
+"ids": {
+"openlibrary": "OL71168W"
+},
+"n": 43
+},
+"the-silver-chair": {
+"q": "Q331669",
+"creator": "Q9204",
+"ty": [
+"literary work"
+],
+"years": [
+1953
+],
+"d": 0,
+"titles": {
+"en": "The Silver Chair"
+},
+"ids": {
+"openlibrary": "OL71171W"
+},
+"n": 42
+},
+"a-feast-for-crows": {
+"q": "Q1764445",
+"creator": "Q181677",
+"ty": [
+"literary work"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "A Feast for Crows"
+},
+"ids": {
+"openlibrary": "OL1955939W"
+},
+"n": 40
+},
+"a-dance-with-dragons": {
+"q": "Q28306",
+"creator": "Q181677",
+"ty": [
+"literary work"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"en": "A Dance with Dragons"
+},
+"ids": {
+"openlibrary": "OL1955906W"
+},
+"n": 41
+},
+"eclipse": {
+"q": "Q212473",
+"creator": "Q160219",
+"ty": [
+"literary work"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"en": "Eclipse"
+},
+"ids": {
+"openlibrary": "OL5720035W"
+},
+"n": 49
+},
+"breaking-dawn": {
+"q": "Q53945",
+"creator": "Q160219",
+"ty": [
+"literary work"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "Breaking dawn"
+},
+"ids": {
+"openlibrary": "OL5720022W"
+},
+"n": 49
+},
+"inferno": {
+"q": "Q4845793",
+"creator": "Q7345",
+"ty": [
+"literary work"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {
+"en": "Inferno"
+},
+"ids": {
+"openlibrary": "OL17048419W"
+},
+"n": 46
+},
+"the-lost-symbol": {
+"q": "Q211006",
+"creator": "Q7345",
+"ty": [
+"literary work"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "The Lost Symbol"
+},
+"ids": {
+"openlibrary": "OL14873315W"
+},
+"n": 49
+},
+"deception-point": {
+"q": "Q202531",
+"creator": "Q7345",
+"ty": [
+"literary work"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"en": "Deception Point"
+},
+"ids": {
+"openlibrary": "OL76835W"
+},
+"n": 45
+},
+"digital-fortress": {
+"q": "Q207964",
+"creator": "Q7345",
+"ty": [
+"literary work"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"en": "Digital Fortress"
+},
+"ids": {
+"openlibrary": "OL76836W"
+},
+"n": 43
+},
+"fantastic-beasts-and-where-to-find-them-rowling": {
+"q": "Q194424",
+"creator": "Q34660",
+"ty": [
+"literary work"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"en": "Fantastic Beasts and Where to Find Them",
+"uk": "Чарівні звірі і де їх знайти"
+},
+"ids": {
+"openlibrary": "OL27967470W"
+},
+"n": 55
+},
+"quidditch-through-the-ages": {
+"q": "Q192258",
+"creator": "Q34660",
+"ty": [
+"literary work"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"en": "Quidditch Through the Ages"
+},
+"ids": {
+"openlibrary": "OL8119615W"
+},
+"n": 50
+},
+"universal-declaration-of-human-rights": {
+"q": "Q7813",
+"creator": null,
+"ty": [
+"customary international law",
+"declaration",
+"non-binding resolution",
+"statute",
+"written work"
+],
+"years": [
+1940,
+1948
+],
+"d": 0,
+"titles": {
+"zh-hant": "世界人權宣言",
+"dag": "Zal'shɛŋa ŋan kpaŋsir' zɔsimdi ni naŋbaŋ yini andunia tiŋgbana sunsuuni",
+"zh-hans": "世界人权宣言",
+"ar": "الإعلان العالمي لحقوق الإنسان",
+"fr": "Déclaration universelle des droits de l'homme",
+"en": "Universal Declaration of Human Rights",
+"es": "Declaración Universal de los Derechos Humanos",
+"ru": "Всеобщая декларация прав человека"
+},
+"ids": {},
+"n": 241
+},
+"how-to-win-friends-and-influence-people": {
+"q": "Q960077",
+"creator": "Q230762",
+"ty": [
+"written work"
+],
+"years": [
+1936
+],
+"d": 0,
+"titles": {
+"en": "How to Win Friends and Influence People"
+},
+"ids": {
+"openlibrary": "OL1063267W"
+},
+"n": 33
+},
+"discourse-on-the-arts-and-sciences": {
+"q": "Q129450",
+"creator": "Q6527",
+"ty": [
+"written work"
+],
+"years": [
+1750
+],
+"d": 0,
+"titles": {
+"fr": "Discours sur les sciences et les arts"
+},
+"ids": {
+"openlibrary": "OL80725W"
+},
+"n": 25
+},
+"the-antichrist": {
+"q": "Q538396",
+"creator": "Q9358",
+"ty": [
+"written work"
+],
+"years": [
+1889
+],
+"d": 1,
+"titles": {
+"de": "Der Antichrist"
+},
+"ids": {
+"openlibrary": "OL28765991W"
+},
+"n": 39
+},
+"civilization-and-its-discontents": {
+"q": "Q1170621",
+"creator": "Q9215",
+"ty": [
+"literary redaction",
+"written work"
+],
+"years": [
+1930
+],
+"d": 0,
+"titles": {
+"de": "Das Unbehagen in der Kultur"
+},
+"ids": {
+"openlibrary": "OL1069203W"
+},
+"n": 24
+},
+"the-german-ideology": {
+"q": "Q470600",
+"creator": "Q34787",
+"ty": [
+"written work"
+],
+"years": [
+1840,
+1932
+],
+"d": 0,
+"titles": {
+"de": "Die deutsche Ideologie"
+},
+"ids": {
+"openlibrary": "OL16231770W"
+},
+"n": 34
+},
+"the-decline-of-the-west": {
+"q": "Q854921",
+"creator": "Q57112",
+"ty": [
+"literary work"
+],
+"years": [
+1918
+],
+"d": 0,
+"titles": {
+"de": "Der Untergang des Abendlandes"
+},
+"ids": {
+"openlibrary": "OL3392002W"
+},
+"n": 36
+},
+"der-judenstaat": {
+"q": "Q1141090",
+"creator": "Q44003",
+"ty": [
+"written work"
+],
+"years": [
+1896
+],
+"d": 0,
+"titles": {
+"de": "Der Judenstaat"
+},
+"ids": {
+"openlibrary": "OL1573592W"
+},
+"n": 39
+},
+"kunstformen-der-natur": {
+"q": "Q1423459",
+"creator": "Q48246",
+"ty": [
+"written work"
+],
+"years": [
+1904
+],
+"d": 0,
+"titles": {
+"de": "Kunstformen der Natur"
+},
+"ids": {
+"openlibrary": "OL22553808W"
+},
+"n": 25
+},
+"astronomia-nova": {
+"q": "Q779311",
+"creator": "Q8963",
+"ty": [
+"written work"
+],
+"years": [
+1609
+],
+"d": 0,
+"titles": {
+"la": "Astronomia Nova ΑΙΤΙΟΛΟΓΗΤΟΣ, sev physica coelestis, tradita commentariis de motibvs stellæ Martis, ex obſervationibus G.V. Tychonis Brahe"
+},
+"ids": {},
+"n": 25
+},
+"species-plantarum": {
+"q": "Q849308",
+"creator": "Q1043",
+"ty": [
+"written work"
+],
+"years": [
+1753
+],
+"d": 0,
+"titles": {
+"la": "Species plantarum"
+},
+"ids": {
+"openlibrary": "OL21074822W"
+},
+"n": 41
+},
+"theatrum-orbis-terrarum": {
+"q": "Q1368633",
+"creator": "Q232916",
+"ty": [
+"atlas",
+"cartographic work",
+"written work"
+],
+"years": [
+1550,
+1570
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 29
+},
+"tabula-rogeriana": {
+"q": "Q1089336",
+"creator": "Q173441",
+"ty": [
+"atlas",
+"written work"
+],
+"years": [
+1154
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 36
+},
+"landnamabok": {
+"q": "Q217835",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [
+1200
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 43
+},
+"akbarnama": {
+"q": "Q2577614",
+"creator": "Q334752",
+"ty": [
+"written work"
+],
+"years": [
+1590
+],
+"d": 0,
+"titles": {
+"fa": "اکبر نامہ"
+},
+"ids": {},
+"n": 28
+},
+"records-of-the-three-kingdoms": {
+"q": "Q247318",
+"creator": "Q468890",
+"ty": [
+"history book",
+"written work"
+],
+"years": [
+280
+],
+"d": 0,
+"titles": {
+"zh-hant": "三國志"
+},
+"ids": {
+"openlibrary": "OL5400943W"
+},
+"n": 43
+},
+"tuesdays-with-morrie": {
+"q": "Q1154340",
+"creator": "Q378878",
+"ty": [
+"written work"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"en": "Tuesdays with Morrie``"
+},
+"ids": {
+"openlibrary": "OL1822336W"
+},
+"n": 24
+},
+"the-garden-of-eden": {
+"q": "Q2616425",
+"creator": "Q23434",
+"ty": [
+"written work"
+],
+"years": [
+1950,
+1986
+],
+"d": 0,
+"titles": {
+"en": "The Garden of Eden"
+},
+"ids": {
+"openlibrary": "OL63055W"
+},
+"n": 24
+},
+"go-dog-go": {
+"q": "Q16385821",
+"creator": "Q7117193",
+"ty": [
+"literary work"
+],
+"years": [
+1961
+],
+"d": 0,
+"titles": {
+"en": "Go, Dog. Go!"
+},
+"ids": {
+"openlibrary": "OL517220W"
+},
+"n": 38
+},
+"moonraker": {
+"q": "Q603310",
+"creator": "Q82104",
+"ty": [
+"written work"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {
+"en": "Moonraker"
+},
+"ids": {
+"openlibrary": "OL32126719M"
+},
+"n": 26
+},
+"cratylus": {
+"q": "Q1347394",
+"creator": "Q859",
+"ty": [
+"Platonic dialogue",
+"written work"
+],
+"years": [
+-500
+],
+"d": 115,
+"titles": {
+"el": "Κρατύλος"
+},
+"ids": {},
+"n": 34
+},
+"laches": {
+"q": "Q1243625",
+"creator": "Q859",
+"ty": [
+"Platonic dialogue",
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Λάχης"
+},
+"ids": {
+"openlibrary": "OL51790W"
+},
+"n": 29
+},
+"lysis": {
+"q": "Q924977",
+"creator": "Q859",
+"ty": [
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Λύσις"
+},
+"ids": {
+"openlibrary": "OL380107W"
+},
+"n": 27
+},
+"critias": {
+"q": "Q1335321",
+"creator": "Q859",
+"ty": [
+"Platonic dialogue",
+"written work"
+],
+"years": [
+-359
+],
+"d": 1,
+"titles": {
+"el": "Κριτίας"
+},
+"ids": {},
+"n": 28
+},
+"history-of-animals": {
+"q": "Q1620799",
+"creator": "Q868",
+"ty": [
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Τῶν περὶ τὰ ζῷα ἱστοριῶν"
+},
+"ids": {},
+"n": 32
+},
+"periplus-of-the-erythraean-sea": {
+"q": "Q664162",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [
+100,
+300
+],
+"d": 50,
+"titles": {
+"grc": "Περίπλους τῆς Ἐρυθράς Θαλάσσης",
+"la": "Periplus Maris Erythraei"
+},
+"ids": {
+"openlibrary": "OL18339912W"
+},
+"n": 43
+},
+"corpus-hermeticum": {
+"q": "Q205612",
+"creator": null,
+"ty": [
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 27
+},
+"kama-sutra": {
+"q": "Q47228",
+"creator": "Q380234",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"sa": "कामसूत्र"
+},
+"ids": {
+"openlibrary": "OL239940W"
+},
+"n": 101
+},
+"book-of-esther": {
+"q": "Q131068",
+"creator": null,
+"ty": [
+"book of the Bible",
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"hbo": "מגלת אסתר"
+},
+"ids": {},
+"n": 106
+},
+"book-of-judges": {
+"q": "Q81240",
+"creator": null,
+"ty": [
+"book of the Bible",
+"literary work",
+"religious text"
+],
+"years": [],
+"d": null,
+"titles": {
+"hbo": "ספר שופטים"
+},
+"ids": {},
+"n": 118
+},
+"first-book-of-samuel": {
+"q": "Q1975029",
+"creator": null,
+"ty": [
+"book of the Bible",
+"literary work",
+"religious text"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "ΒΑΣΙΛΕΙΩΝ Α"
+},
+"ids": {},
+"n": 87
 }
 }

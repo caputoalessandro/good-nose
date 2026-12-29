@@ -2381,5 +2381,126 @@
 "titles": {},
 "ids": {},
 "n": 3
+},
+"queen-of-may": {
+"q": "Q29973418",
+"creator": "Q38082",
+"ty": [
+"photograph"
+],
+"years": [
+1860
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"little-red-riding-hood": {
+"q": "Q29881723",
+"creator": "Q38082",
+"ty": [
+"photograph"
+],
+"years": [
+1857
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"disaster-girl": {
+"q": "Q106687028",
+"creator": null,
+"ty": [
+"exploitable meme",
+"internet meme",
+"photograph"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"the-last-jew-in-vinnitsa": {
+"q": "Q28059513",
+"creator": null,
+"ty": [
+"photograph"
+],
+"years": [
+1941
+],
+"d": 0,
+"titles": {
+"ca": "L'últim jueu de Vínnitsia",
+"de": "Der letzte Jude von Winniza",
+"en": "Last Jew in Vinnitsa",
+"lt": "Paskutinis žydas Vinicoje"
+},
+"ids": {},
+"n": 20
+},
+"ivanhorod-einsatzgruppen-photograph": {
+"q": "Q55424114",
+"creator": null,
+"ty": [
+"photograph"
+],
+"years": [
+1942,
+1959
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"nude-1925": {
+"q": "Q96396748",
+"creator": "Q346988",
+"ty": [
+"photograph"
+],
+"years": [
+1925
+],
+"d": 0,
+"titles": {
+"en": "Nude, 1925"
+},
+"ids": {},
+"n": 4
+},
+"arthur-rimbaud": {
+"q": "Q2865319",
+"creator": "Q2442116",
+"ty": [
+"photograph"
+],
+"years": [
+1872
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"farrah-fawcetts-red-swimsuit-poster": {
+"q": "Q67169417",
+"creator": "Q67169476",
+"ty": [
+"photograph",
+"poster"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
 }
 }
