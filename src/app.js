@@ -169,9 +169,11 @@ const V = {
       <section class="sec"><h2>${S0.erase}</h2><p style="margin-bottom:14px">${S0.eraseS}</p><button class="go plain line" style="max-width:420px" data-do="erase" data-f="era">${S0.erase}</button></section></div>` };
   }
 };
+/* nel riquadro «Da dove iniziare» ogni opera nominata porta alla sua scheda */
+const stepHtml = st => (st.refs || []).reduce((h, r) => h.replace(esc(L(r)), () => `<a href="#work-${r.to}" data-e="${r.to}" data-f="st${r.to}">${esc(L(r))}</a>`), esc(L(st)));
 function head(e, full) {
   const o = e.title.original, st = e.step;
-  return taped(220, kindOf(e) + ', ' + low(lab('time:' + e.time)), e.id) + h1(T(e), size(T(e))) + `<p class="who">${esc(by(e))}</p>${full && o && o !== T(e) ? `<p>${e.type === 'creator' ? S0.origN : S0.origT}: ${esc(o)}</p>` : ''}<p class="hook">${esc(L(e.hook))}</p>${st ? `<div class="tipb"><b>${S0.stepK[st.kind] || S0.stepK.tip}</b>${esc(L(st))}</div>` : ''}`;
+  return taped(220, kindOf(e) + ', ' + low(lab('time:' + e.time)), e.id) + h1(T(e), size(T(e))) + `<p class="who">${esc(by(e))}</p>${full && o && o !== T(e) ? `<p>${e.type === 'creator' ? S0.origN : S0.origT}: ${esc(o)}</p>` : ''}<p class="hook">${esc(L(e.hook))}</p>${st ? `<div class="tipb"><b>${S0.stepK[st.kind] || S0.stepK.tip}</b>${stepHtml(st)}</div>` : ''}`;
 }
 function reason(x, e) {
   const lk = id => `<a href="#work-${id}" data-e="${id}">${esc(T(ent(id)))}</a>`, from = () => t(esc(S0.from[x.role] || S0.from.liked), { t: lk(x.from) });

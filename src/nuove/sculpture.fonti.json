@@ -3252,5 +3252,19 @@
 "titles": {},
 "ids": {},
 "n": 23
+},
+"steilneset-memorial": {
+"q": "Q1260955",
+"creator": "Q159409",
+"ty": [
+"memorial"
+],
+"years": [
+2100
+],
+"d": 89,
+"titles": {},
+"ids": {},
+"n": 9
 }
 }

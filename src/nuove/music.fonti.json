@@ -4020,5 +4020,23 @@
 },
 "ids": {},
 "n": 24
+},
+"ptah-the-el-daoud": {
+"q": "Q7256618",
+"creator": "Q238243",
+"ty": [
+"album"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"en": "Ptah, the El Daoud"
+},
+"ids": {
+"musicbrainz": "fff2cc9b-1747-321d-8dff-6addb7c3ce96"
+},
+"n": 3
 }
 }

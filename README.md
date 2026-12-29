@@ -19,10 +19,10 @@ node build.mjs
 Test (il terzo richiede Playwright): `node test/engine.test.cjs`, `node test/contrast.cjs`, `node test/e2e.cjs`.
 
 ## Il catalogo
-1779 schede. 263 vengono dal catalogo iniziale; le altre 1516 da `src/nuove/<arte>.txt`, una riga per opera.
+2171 schede. 263 vengono dal catalogo iniziale; le altre 1908 da `src/nuove/<arte>.txt`, una riga per opera.
 
 1. `python3 tools/verifica-fonti.py film` cerca ogni opera su Wikidata: titolo e autore devono coincidere, e segnala le date lontane o assenti. Le corrispondenze indicate a mano stanno in `src/nuove/indicati.json`.
 2. `python3 tools/candidati.py film` propone alternative per quelle senza riscontro.
 3. `node tools/aggiungi.mjs` controlla le etichette, crea i legami e aggiorna `src/catalogue.json`. Ciò che non ha riscontro resta fuori.
 
-Titoli, autori e anni sono fatti; frasi, etichette, scale e legami "Our reading" sono letture. I legami delle 1516 schede nuove sono calcolati dai tratti in comune (frasi in `tools/legami.json`).
+Titoli, autori e anni sono fatti; frasi, etichette, scale e legami "Our reading" sono letture. I legami delle 1908 schede nuove sono calcolati dai tratti in comune (frasi in `tools/legami.json`).

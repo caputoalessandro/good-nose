@@ -36,6 +36,7 @@ for (const e of add) if (q0[e.creator.wikidata] && !e.creator.name.includes(',')
 const all = [...base, ...add], E = req('../src/engine.js')(all, LAB), inc = {};
 const uniq = (k, m) => { const s = new Set(); for (const e of all) { const v = k(e); if (!v) continue; if (s.has(v)) err.push(m + ' ripetuto: ' + v); s.add(v); } };
 uniq(e => e.id, 'id'); uniq(e => e.source.wikidata, 'wikidata');
+for (const e of all) for (const r of e.step?.refs || []) if (!E.byId[r.to] || !e.step.it.includes(r.it) || !e.step.en.includes(r.en)) err.push(`${e.id}: collegamento ${r.to}`);
 for (const e of add) {
   const used = new Set(), sameArt = () => e.links.filter(l => E.byId[l.to].art === e.art).length;
   const cand = all.filter(x => x !== e && (!E.creatorKey(x) || E.creatorKey(x) !== E.creatorKey(e))).map(x => {

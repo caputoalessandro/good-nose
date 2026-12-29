@@ -54,7 +54,7 @@ main.vsm{padding-bottom:0}
 /* opera */
 .hero .col{margin:-6px auto 0;max-width:560px}.hero .txt{position:relative;margin-top:-26px}.hero h1{margin:9px 0 9px}.who{font-weight:800;font-size:18px}.hook{font-size:19px;line-height:1.4;margin-top:8px;max-width:36em}
 .card{background:var(--paper);color:var(--ink);--x:#151515;border-radius:6px;padding:16px}.card+.card,.gap{margin-top:12px}.sec{margin-top:36px}.sec>h2{margin-bottom:14px}
-.why li+li{border-top:2px solid #15151522;margin-top:9px;padding-top:9px}.tipb{border:2.5px solid currentColor;border-radius:6px;padding:11px 14px;margin-top:14px}.tipb b{display:block}
+.why li+li{border-top:2px solid #15151522;margin-top:9px;padding-top:9px}.tipb{border:2.5px solid currentColor;border-radius:6px;padding:11px 14px;margin-top:14px}.tipb b{display:block}.tipb a{font-weight:700;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
 .note{font-weight:700;border-left:0;background:var(--ink);color:var(--paper);border-radius:6px;padding:12px 15px;margin-top:14px}
 .p{transform-box:fill-box;transform-origin:center;animation:paste .3s steps(3) both;animation-delay:calc(var(--i)*90ms)}@keyframes paste{from{opacity:0;transform:scale(1.18) rotate(5deg)}}
 .vs .p,.grid .p,.still .p{animation:none}
