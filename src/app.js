@@ -2,7 +2,7 @@
 const $ = s => document.querySelector(s), S0 = STR[LANG];
 const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const t = (s, v = {}) => s.replace(/\{(\w+)\}/g, (m, k) => v[k] ?? m);
-const CAT = JSON.parse($('#cat').textContent), LAB = JSON.parse($('#lab').textContent), E = makeEngine(CAT, LAB);
+const CAT = JSON.parse($('#cat').textContent), LAB = JSON.parse($('#lab').textContent), CTX = JSON.parse($('#ctx').textContent), E = makeEngine(CAT, LAB);
 const L = o => o[LANG] || o.it, ent = id => E.byId[id], lab = k => L(E.label[k]), low = s => s.charAt(0).toLowerCase() + s.slice(1);
 const T = e => L(e.title), lowLab = k => /^(method|theme|tone|sensation|goal|genre)/.test(k) ? low(lab(k)) : lab(k), names = ks => ks.map(lowLab).join(S0.and);
 const KEY = 'goodnose.v1', SKEY = 'goodnose.s';
@@ -82,6 +82,11 @@ function reasonsUI(id) {
 }
 
 /* ---------- schermate ---------- */
+/* Contesto: il testo scritto per la scheda o, se manca, quello generale di epoca e movimento */
+const background = e => {
+  const own = CTX[e.id], gen = own ? [] : ['context', 'movement'].flatMap(f => E.arr(e[f]).map(x => f + ':' + x)).filter(k => CTX[k]).slice(0, 2);
+  return own || gen.length ? `<section class="card sec ctx"><h2 style="margin-bottom:10px">${S0.ctx}</h2>${own ? `<p>${esc(L(own))}</p>` : gen.map(k => `<p><b>${esc(lab(k))}.</b> ${esc(L(CTX[k]))}</p>`).join('')}</section>` : '';
+};
 const V = {
   home() {
     const last = Z.recs.find(r => r.k === Z.k && r.id), nW = CAT.filter(e => e.type !== 'creator').length.toLocaleString(LANG);
@@ -147,7 +152,7 @@ const V = {
       <section class="card gap" style="margin-top:20px"><h3 id="ya" style="margin-bottom:11px">${S0.hers}</h3><div class="sts" role="group" aria-labelledby="ya">${['totry', 'liked', 'soso', 'disliked'].map(ch).join('')}</div>${s === 'known' || s === 'notnow' ? `<p style="margin-top:9px">${S0.st[s]}</p>` : ''}<div class="fb" style="padding:0;max-height:none">${reasonsUI(e.id) ? '<div style="height:12px"></div>' + reasonsUI(e.id) : ''}</div>${s ? `<button class="lnk" data-do="unset" data-id="${e.id}" data-f="un">${S0.removeA}</button>` : ''}</section>
       <section class="card"><h3 style="margin-bottom:9px"><label for="note">${S0.note}</label></h3><textarea class="field" id="note" data-f="note" data-in="note" data-id="${e.id}" maxlength="${E.MAXNOTE}" placeholder="${S0.noteP}" aria-describedby="nst">${esc(S.notes[e.id] || '')}</textarea><small id="nst" role="status">${S0.noteS}</small></section>
       <button class="go gap" data-do="near" data-v="${e.id}" data-f="near">${S0.near}</button></div></div>
-      <section class="sec"><h2>${S0.links}</h2><div class="list cols">${e.links.map(link).join('')}</div>${relations(e)}</section>
+      ${background(e)}<section class="sec"><h2>${S0.links}</h2><div class="list cols">${e.links.map(link).join('')}</div>${relations(e)}</section>
       <div class="cols sec"><section class="card"><h2 style="margin-bottom:16px">${S0.scales}</h2><div class="sc">${E.SCALES.map(k => scale(k, e.scales[k])).join('')}</div></section>
       <section class="card"><h2 style="margin-bottom:16px">${S0.tags}</h2><div class="tg">${facets.map(([f, v]) => `<div><h3>${S0.facet[f]}</h3><div class="chips">${v.map(x => `<button class="chip" data-do="tag" data-v="${esc(lab(f + ':' + x))}" data-f="t${f + x}">${esc(lab(f + ':' + x))}</button>`).join('')}</div></div>`).join('')}</div></section></div>
       <section class="sec"><h2>${S0.source}</h2><p><a class="lnk" href="https://www.wikidata.org/wiki/${e.source.wikidata}" target="_blank" rel="noopener noreferrer">${S0.wd}</a></p>${e.image ? `<p><a class="lnk" href="${esc(e.image.page)}" target="_blank" rel="noopener noreferrer">${esc(t(S0.img, { s: e.image.source }))}</a><br>${esc(t(S0.lic, { l: nameL(e.image.licence) }))}</p>` : ''}<p style="margin-top:8px;max-width:36em">${S0.imgNote}</p></section></article>` };

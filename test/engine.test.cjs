@@ -8,7 +8,7 @@ T('filtri arte/tempo sempre rispettati, mai opere già risposte',()=>{for(const 
   for(const id of [r.id,...r.alts]){A(E.fits(E.byId[id],art,time));A(!S.log.some(l=>l.id===id))}
   A(r.reasons.length>=1&&r.reasons.length<=3);A(new Set([r.id,...r.alts]).size===1+r.alts.length);
   if(feel&&!E.feels(E.byId[r.id],feel))A(r.notes.includes('feel'))}});
-T('filtro impossibile: fallisce e suggerisce',()=>{const r=E.recommend({art:'film',time:'t10'},st(),rnd);A.equal(r.fail,'filters');A.equal(r.loosen.length,2)});
+T('filtro impossibile: fallisce e suggerisce',()=>{const r=mk(CAT.filter(e=>!(e.art==='film'&&e.time==='t10')),LAB).recommend({art:'film',time:'t10'},st(),rnd);A.equal(r.fail,'filters');A.equal(r.loosen.length,2)});
 T('tutto già risposto',()=>{const r=E.recommend({},st(CAT.map(e=>ev(e.id,'soso'))),rnd);A.equal(r.fail,'answered');A.equal(r.loosen.length,0)});
 T('togliere una risposta annulla tutto',()=>{const a=E.taste(liked),b=E.taste([...liked,ev('great-wave','disliked',['too-slow','theme'])].slice(0,4));A.deepEqual(a,b)});
 T('rifiuto: solo tratti profondi, poco; soso/notnow neutri',()=>{const t=E.taste([ev('la-jetee','disliked')]);for(const k in t.p){A(/^(method|theme|tone|sensation):/.test(k));A(t.p[k]<0&&t.p[k]>-.5)}
@@ -24,7 +24,7 @@ T('sensazioni: copertura',()=>{for(const f of E.FEELS){const c=CAT.filter(e=>E.f
 T('coppie',()=>{for(let i=0;i<50;i++){const p=E.pairs(st(),rnd);A.equal(p.length,6);A.equal(new Set(p.flat()).size,12);p.forEach(([a,b])=>A(E.byId[a].art!==E.byId[b].art))}});
 T('ricerca',()=>{const q=(x,f)=>E.search(x,f).map(e=>e.id);A(q('JETEE marker').includes('la-jetee'));A(q('brancusi').length===3);A(q('la jetée')[0]==='la-jetee');A.equal(q('zzzz').length,0);A.equal(q('').length,CAT.length);A(q('memoria film').length>0);A(q('Тарковский').includes('tarkovsky'));A(q('giappone',{art:'photo'}).every(i=>E.byId[i].art==='photo'))});
 T('backup',()=>{const S=st(liked,{notes:{'la-jetee':'ciao "x"'},muted:['theme:love','scale:pace']});A.deepEqual(E.parseBackup(E.makeBackup(S)).ok,S);
-  for(const bad of ['','{}','[]','null','ciao','{"app":"goodnose","v":9}',E.makeBackup({...S,log:[{id:'nope',a:'liked',t:1,r:[]}]}),E.makeBackup({...S,log:[{id:'constructor',a:'liked',t:1,r:[]}]}),E.makeBackup({...S,log:[...liked,liked[0]]}),E.makeBackup({...S,notes:[]}),E.makeBackup({...S,muted:['x:y']}),E.makeBackup(S).slice(0,-5)])A(E.parseBackup(bad).err,bad)});
+  for(const bad of ['','{}','[]','null','ciao','{"app":"goodnose","v":9}',E.makeBackup({...S,log:[{id:'opera-che-non-esiste',a:'liked',t:1,r:[]}]}),E.makeBackup({...S,log:[{id:'constructor',a:'liked',t:1,r:[]}]}),E.makeBackup({...S,log:[...liked,liked[0]]}),E.makeBackup({...S,notes:[]}),E.makeBackup({...S,muted:['x:y']}),E.makeBackup(S).slice(0,-5)])A(E.parseBackup(bad).err,bad)});
 T('tratto rimosso',()=>{A(!('theme:memory' in E.taste(liked,['theme:memory']).p));A(E.traits(E.taste(liked)).length>3)});
 T('catalogo: identificativi unici, etichette valide, due lingue, epoca giusta, legami vivi',()=>{const ids=new Set(),wd=new Set(),W=Object.fromEntries(Object.entries(LAB.tags).map(([f,l])=>[f,new Set(l.map(t=>t.id))]));
   const per=y=>y<1800?'pre1800':y<1900?'1800s':y<1919?'1900-18':y<1946?'1919-45':y<1960?'1946-59':y<2000?Math.floor(y/10)*10+'s':y<2015?'2000-14':'2015on';

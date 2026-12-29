@@ -1470,5 +1470,113 @@
 },
 "ids": {},
 "n": 17
+},
+"weeping-frenchman": {
+"q": "Q63568994",
+"creator": "Q142277341",
+"ty": [
+"photograph"
+],
+"years": [
+1940
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"winter-sunrise-the-sierra-nevada-from-lo": {
+"q": "Q64144819",
+"creator": "Q60809",
+"ty": [
+"photograph"
+],
+"years": [
+1944
+],
+"d": 0,
+"titles": {
+"en": "Winter Sunrise, the Sierra Nevada, from Lone Pine, California"
+},
+"ids": {},
+"n": 2
+},
+"aspens-northern-new-mexico": {
+"q": "Q64144821",
+"creator": "Q60809",
+"ty": [
+"photograph"
+],
+"years": [
+1958
+],
+"d": 0,
+"titles": {
+"en": "Aspens, Northern New Mexico"
+},
+"ids": {},
+"n": 2
+},
+"the-white-fence": {
+"q": "Q64158612",
+"creator": "Q453839",
+"ty": [
+"photograph"
+],
+"years": [
+1916
+],
+"d": 0,
+"titles": {
+"en": "The White Fence"
+},
+"ids": {},
+"n": 2
+},
+"whipped-peter": {
+"q": "Q55813583",
+"creator": "Q44479920",
+"ty": [
+"photograph"
+],
+"years": [
+1863
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"homecoming": {
+"q": "Q124255568",
+"creator": "Q5326407",
+"ty": [
+"photograph"
+],
+"years": [
+1943
+],
+"d": 0,
+"titles": {
+"en": "Homecoming"
+},
+"ids": {},
+"n": 1
+},
+"buzz-aldrins-footprint-on-the-moon": {
+"q": "Q135445852",
+"creator": "Q2252",
+"ty": [
+"photograph"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"en": "Buzz Aldrin's footprint on the Moon"
+},
+"ids": {},
+"n": 1
 }
 }
