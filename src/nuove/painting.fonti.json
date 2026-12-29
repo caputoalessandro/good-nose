@@ -13227,5 +13227,1071 @@
 },
 "ids": {},
 "n": 14
+},
+"the-lovers": {
+"q": "Q3230453",
+"creator": "Q7836",
+"ty": [
+"painting"
+],
+"years": [
+1928,
+1930
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"the-third-class-carriage": {
+"q": "Q3228340",
+"creator": "Q187506",
+"ty": [
+"painting"
+],
+"years": [
+1864
+],
+"d": 0,
+"titles": {
+"en": "The Third-Class Carriage",
+"fr": "Le Wagon de troisième classe"
+},
+"ids": {},
+"n": 9
+},
+"bathing-of-a-red-horse": {
+"q": "Q4247398",
+"creator": "Q364226",
+"ty": [
+"painting"
+],
+"years": [
+1912
+],
+"d": 0,
+"titles": {
+"ru": "Купание красного коня"
+},
+"ids": {},
+"n": 9
+},
+"postman-joseph-roulin": {
+"q": "Q1117805",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"en": "Postman Joseph Roulin"
+},
+"ids": {},
+"n": 9
+},
+"the-fairy-fellers-master-stroke": {
+"q": "Q931407",
+"creator": "Q449519",
+"ty": [
+"painting"
+],
+"years": [
+1900
+],
+"d": 36,
+"titles": {
+"en": "The Fairy Feller's Master-Stroke"
+},
+"ids": {},
+"n": 9
+},
+"light-and-colour-goethes-theory": {
+"q": "Q219271",
+"creator": "Q159758",
+"ty": [
+"painting"
+],
+"years": [
+1843
+],
+"d": 0,
+"titles": {
+"en": "Light and Colour (Goethe’s Theory)  - the Morning after the Deluge - Moses Writing the Book of Genesis"
+},
+"ids": {},
+"n": 9
+},
+"severan-tondo": {
+"q": "Q469722",
+"creator": null,
+"ty": [
+"painting",
+"tondo"
+],
+"years": [
+200
+],
+"d": 0,
+"titles": {
+"en": "Severan Tondo"
+},
+"ids": {},
+"n": 9
+},
+"portrait-of-luca-pacioli": {
+"q": "Q732821",
+"creator": "Q927350",
+"ty": [
+"painting"
+],
+"years": [
+1497
+],
+"d": 3,
+"titles": {
+"en": "Portrait of Luca Pacioli",
+"it": "Ritratto di Luca Pacioli"
+},
+"ids": {},
+"n": 9
+},
+"portrait-of-jakob-fugger-the-rich": {
+"q": "Q738242",
+"creator": "Q5580",
+"ty": [
+"painting"
+],
+"years": [
+1520
+],
+"d": 1,
+"titles": {
+"de": "Bildnis Jakob Fugger der Reiche",
+"en": "Portrait of Jakob Fugger the Rich"
+},
+"ids": {},
+"n": 9
+},
+"midvinterblot": {
+"q": "Q761681",
+"creator": "Q187310",
+"ty": [
+"painting"
+],
+"years": [
+1915
+],
+"d": 0,
+"titles": {
+"sv": "Midvinterblot",
+"en": "Midwinter's Sacrifice"
+},
+"ids": {},
+"n": 9
+},
+"the-shop-sign-of-gersaint": {
+"q": "Q766011",
+"creator": "Q183221",
+"ty": [
+"painting"
+],
+"years": [
+1720
+],
+"d": 0,
+"titles": {
+"en": "The Shop Sign of Gersaint"
+},
+"ids": {},
+"n": 9
+},
+"saint-matthew-and-the-angel": {
+"q": "Q577248",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1602
+],
+"d": 0,
+"titles": {
+"de": "Der Evangelist Matthäus",
+"en": "Saint Matthew and the Angel"
+},
+"ids": {},
+"n": 9
+},
+"the-conversion-of-saint-paul": {
+"q": "Q1448203",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1600
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"the-descent-from-the-cross-rembrandt": {
+"q": "Q568100",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1633
+],
+"d": 0,
+"titles": {
+"de": "Kreuzabnahme Christi",
+"en": "The Descent from the Cross"
+},
+"ids": {},
+"n": 9
+},
+"self-portrait-as-zeuxis-laughing": {
+"q": "Q2267594",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1668
+],
+"d": 0,
+"titles": {
+"nl": "Zelfportret als Zeuxis"
+},
+"ids": {},
+"n": 9
+},
+"self-portrait-as-the-apostle-paul": {
+"q": "Q2267759",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1661
+],
+"d": 0,
+"titles": {
+"nl": "Zelfportret als de apostel Paulus"
+},
+"ids": {},
+"n": 9
+},
+"camille": {
+"q": "Q829572",
+"creator": "Q296",
+"ty": [
+"painting"
+],
+"years": [
+1866
+],
+"d": 0,
+"titles": {
+"fr": "Camille, ou La Femme à la robe verte",
+"en": "Camille"
+},
+"ids": {},
+"n": 9
+},
+"la-tirana": {
+"q": "Q2944272",
+"creator": "Q5432",
+"ty": [
+"painting"
+],
+"years": [
+1800
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"the-duke-and-duchess-of-osuna-and-their": {
+"q": "Q3937421",
+"creator": "Q5432",
+"ty": [
+"painting"
+],
+"years": [
+1787
+],
+"d": 1,
+"titles": {
+"es": "Los duques de Osuna y sus hijos"
+},
+"ids": {},
+"n": 9
+},
+"majas-on-a-balcony": {
+"q": "Q109442292",
+"creator": "Q5432",
+"ty": [
+"painting"
+],
+"years": [
+1900
+],
+"d": 90,
+"titles": {
+"es": "Majas en el balcón"
+},
+"ids": {},
+"n": 9
+},
+"the-spanish-wedding": {
+"q": "Q4892369",
+"creator": "Q380052",
+"ty": [
+"painting"
+],
+"years": [
+1900
+],
+"d": 30,
+"titles": {
+"de": "Besuchstag im Pfarrhaus, Detail",
+"en": "The Spanish Wedding",
+"es": "La Vicaría",
+"ca": "La vicaria"
+},
+"ids": {},
+"n": 9
+},
+"boys-on-the-beach": {
+"q": "Q6043567",
+"creator": "Q351746",
+"ty": [
+"painting"
+],
+"years": [
+1909
+],
+"d": 0,
+"titles": {
+"es": "Chicos en la playa"
+},
+"ids": {},
+"n": 9
+},
+"still-life-with-lemons-oranges-and-a-ros": {
+"q": "Q7617092",
+"creator": "Q209615",
+"ty": [
+"painting"
+],
+"years": [
+1633
+],
+"d": 0,
+"titles": {
+"en": "Still Life with Lemons, Oranges and a Rose"
+},
+"ids": {},
+"n": 9
+},
+"miniature-self-portrait": {
+"q": "Q3630761",
+"creator": "Q236038",
+"ty": [
+"painting"
+],
+"years": [
+1556
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"the-death-of-julius-caesar": {
+"q": "Q3863241",
+"creator": "Q718795",
+"ty": [
+"painting"
+],
+"years": [
+1806
+],
+"d": 0,
+"titles": {
+"de": "der Tod Cäsars"
+},
+"ids": {},
+"n": 9
+},
+"the-princess-from-the-land-of-porcelain": {
+"q": "Q4290303",
+"creator": "Q203643",
+"ty": [
+"painting"
+],
+"years": [
+1864
+],
+"d": 0,
+"titles": {
+"fr": "La Princesse du pays de la porcelaine"
+},
+"ids": {},
+"n": 9
+},
+"daughters-of-revolution": {
+"q": "Q5227954",
+"creator": "Q217434",
+"ty": [
+"painting"
+],
+"years": [
+1932
+],
+"d": 0,
+"titles": {
+"en": "Daughters of Revolution"
+},
+"ids": {},
+"n": 9
+},
+"the-midnight-ride-of-paul-revere": {
+"q": "Q19920734",
+"creator": "Q217434",
+"ty": [
+"painting"
+],
+"years": [
+1931
+],
+"d": 0,
+"titles": {
+"en": "The Midnight Ride of Paul Revere"
+},
+"ids": {},
+"n": 9
+},
+"i-saw-the-figure-5-in-gold": {
+"q": "Q6622215",
+"creator": "Q380494",
+"ty": [
+"painting"
+],
+"years": [
+1928
+],
+"d": 0,
+"titles": {
+"en": "I Saw the Figure 5 in Gold",
+"pl": "Widziałem cyfrę pięć w złocie"
+},
+"ids": {},
+"n": 9
+},
+"looking-down-yosemite-valley-california": {
+"q": "Q6675297",
+"creator": "Q77132",
+"ty": [
+"painting"
+],
+"years": [
+1865
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"the-subsiding-of-the-waters-of-the-delug": {
+"q": "Q7767151",
+"creator": "Q334001",
+"ty": [
+"painting"
+],
+"years": [
+1829
+],
+"d": 0,
+"titles": {
+"en": "The Subsiding of the Waters of the Deluge"
+},
+"ids": {},
+"n": 9
+},
+"the-boating-party": {
+"q": "Q15876324",
+"creator": "Q173223",
+"ty": [
+"painting"
+],
+"years": [
+1893
+],
+"d": 0,
+"titles": {
+"en": "The Boating Party"
+},
+"ids": {},
+"n": 9
+},
+"girl-arranging-her-hair": {
+"q": "Q3633620",
+"creator": "Q173223",
+"ty": [
+"painting"
+],
+"years": [
+1886
+],
+"d": 0,
+"titles": {
+"en": "Girl Arranging Her Hair",
+"pl": "Dziewczyna układająca włosy"
+},
+"ids": {},
+"n": 9
+},
+"the-judgement-of-paris": {
+"q": "Q1194202",
+"creator": "Q94851",
+"ty": [
+"painting"
+],
+"years": [
+1904
+],
+"d": 0,
+"titles": {
+"es": "El juicio de Paris"
+},
+"ids": {},
+"n": 9
+},
+"the-muse-inspiring-the-poet": {
+"q": "Q59511250",
+"creator": "Q156386",
+"ty": [
+"painting"
+],
+"years": [
+1909
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"lake-russia": {
+"q": "Q4332076",
+"creator": "Q211356",
+"ty": [
+"painting"
+],
+"years": [
+1900
+],
+"d": 0,
+"titles": {
+"ru": "Озеро. Русь"
+},
+"ids": {},
+"n": 9
+},
+"low-marks-again": {
+"q": "Q4335602",
+"creator": "Q2528539",
+"ty": [
+"painting"
+],
+"years": [
+1952
+],
+"d": 0,
+"titles": {
+"ru": "Опять двойка"
+},
+"ids": {},
+"n": 9
+},
+"equality-before-death": {
+"q": "Q17491284",
+"creator": "Q483992",
+"ty": [
+"painting"
+],
+"years": [
+1848
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"sunrise-with-sea-monsters": {
+"q": "Q1652056",
+"creator": "Q159758",
+"ty": [
+"painting"
+],
+"years": [
+1845
+],
+"d": 0,
+"titles": {
+"en": "Sunrise with Sea Monsters"
+},
+"ids": {},
+"n": 9
+},
+"moonrise-over-the-sea": {
+"q": "Q1423223",
+"creator": "Q104884",
+"ty": [
+"painting"
+],
+"years": [
+1822
+],
+"d": 0,
+"titles": {
+"de": "Mondaufgang am Meer"
+},
+"ids": {},
+"n": 9
+},
+"cairn-in-snow": {
+"q": "Q1652361",
+"creator": "Q104884",
+"ty": [
+"painting"
+],
+"years": [
+1807
+],
+"d": 0,
+"titles": {
+"de": "Hünengrab im Schnee"
+},
+"ids": {},
+"n": 9
+},
+"the-portrait": {
+"q": "Q2918824",
+"creator": "Q7836",
+"ty": [
+"painting"
+],
+"years": [
+1935
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"the-discovery-of-america-by-christopher": {
+"q": "Q335403",
+"creator": "Q5577",
+"ty": [
+"painting"
+],
+"years": [
+1958
+],
+"d": 0,
+"titles": {
+"en": "The Discovery of America by Christopher Columbus"
+},
+"ids": {},
+"n": 9
+},
+"the-hallucinogenic-toreador": {
+"q": "Q2136474",
+"creator": "Q5577",
+"ty": [
+"painting"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"es": "El Torero Alucinógeno",
+"ca": "El Torero Al·lucinogen"
+},
+"ids": {},
+"n": 9
+},
+"the-street-enters-the-house": {
+"q": "Q934482",
+"creator": "Q152797",
+"ty": [
+"painting"
+],
+"years": [
+1911
+],
+"d": 0,
+"titles": {
+"de": "La Strada entra nella casa",
+"en": "Die Straße dringt in das Haus / The Road Enters Into the House",
+"it": "La strada entra nella casa",
+"pl": "Hałas uliczny wdziera się do domu"
+},
+"ids": {},
+"n": 9
+},
+"danse-macabre-notke": {
+"q": "Q377394",
+"creator": "Q450490",
+"ty": [
+"painting"
+],
+"years": [
+1463
+],
+"d": 17,
+"titles": {
+"en": "Dance of the Death"
+},
+"ids": {},
+"n": 9
+},
+"pieta-of-villeneuve-les-avignon": {
+"q": "Q521671",
+"creator": "Q966851",
+"ty": [
+"painting",
+"reredos"
+],
+"years": [
+1455
+],
+"d": 0,
+"titles": {
+"fr": "Pietà de Villeneuve-lès-Avignon"
+},
+"ids": {},
+"n": 9
+},
+"madonna-of-the-dry-tree": {
+"q": "Q3213777",
+"creator": "Q312616",
+"ty": [
+"painting"
+],
+"years": [
+1465
+],
+"d": 0,
+"titles": {
+"nl": "Onze-Lieve-Vrouwe van de droge boom"
+},
+"ids": {},
+"n": 9
+},
+"santa-lucia-de-magnoli-altarpiece": {
+"q": "Q2350980",
+"creator": "Q368546",
+"ty": [
+"painting",
+"panel"
+],
+"years": [
+1445
+],
+"d": 0,
+"titles": {
+"en": "Santa Lucia de’ Magnoli Altarpiece (St. Lucy Altarpiece)",
+"it": "Pala di Santa Lucia dei Magnoli"
+},
+"ids": {},
+"n": 9
+},
+"portrait-of-francesco-delle-opere": {
+"q": "Q945250",
+"creator": "Q5827",
+"ty": [
+"painting"
+],
+"years": [
+1494
+],
+"d": 0,
+"titles": {
+"it": "Ritratto di Francesco delle Opere"
+},
+"ids": {},
+"n": 9
+},
+"self-portrait-with-a-hat": {
+"q": "Q2872722",
+"creator": "Q37693",
+"ty": [
+"painting"
+],
+"years": [
+1890
+],
+"d": 3,
+"titles": {
+"en": "Self-portrait with a hat",
+"fr": "Portrait de l'artiste au chapeau"
+},
+"ids": {},
+"n": 9
+},
+"the-monarch-of-the-glen": {
+"q": "Q3320114",
+"creator": "Q328369",
+"ty": [
+"painting"
+],
+"years": [
+1851
+],
+"d": 0,
+"titles": {
+"en": "The Monarch of the Glen"
+},
+"ids": {},
+"n": 9
+},
+"the-seine-at-port-marly-piles-of-sand": {
+"q": "Q3212767",
+"creator": "Q175130",
+"ty": [
+"painting"
+],
+"years": [
+1875
+],
+"d": 0,
+"titles": {
+"en": "The Seine at Port-Marly, Piles of Sand"
+},
+"ids": {},
+"n": 9
+},
+"the-regatta-at-molesey": {
+"q": "Q3235227",
+"creator": "Q175130",
+"ty": [
+"painting"
+],
+"years": [
+1874
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"around-the-piano": {
+"q": "Q2873059",
+"creator": "Q310715",
+"ty": [
+"painting"
+],
+"years": [
+1885
+],
+"d": 0,
+"titles": {
+"fr": "Autour du piano"
+},
+"ids": {},
+"n": 9
+},
+"studio-in-the-rue-de-furstenberg": {
+"q": "Q2868852",
+"creator": "Q207298",
+"ty": [
+"painting"
+],
+"years": [
+1866
+],
+"d": 1,
+"titles": {
+"fr": "L'Atelier de la rue de Furstenberg"
+},
+"ids": {},
+"n": 9
+},
+"the-races-at-longchamp": {
+"q": "Q942276",
+"creator": "Q40599",
+"ty": [
+"painting"
+],
+"years": [
+1866
+],
+"d": 0,
+"titles": {
+"en": "The Races at Longchamp",
+"de": "Rennen in Longchamp"
+},
+"ids": {},
+"n": 9
+},
+"moonlight-over-the-port-of-boulogne": {
+"q": "Q2974978",
+"creator": "Q40599",
+"ty": [
+"painting"
+],
+"years": [
+1869
+],
+"d": 1,
+"titles": {
+"fr": "Clair de lune sur le port de Boulogne"
+},
+"ids": {},
+"n": 9
+},
+"la-premiere-sortie": {
+"q": "Q3211900",
+"creator": "Q39931",
+"ty": [
+"painting"
+],
+"years": [
+1870
+],
+"d": 6,
+"titles": {
+"en": "At the Theatre (La Première Sortie)"
+},
+"ids": {},
+"n": 9
+},
+"the-death-of-young-bara": {
+"q": "Q3210859",
+"creator": "Q83155",
+"ty": [
+"painting",
+"sketch"
+],
+"years": [
+1794
+],
+"d": 0,
+"titles": {
+"fr": "La Mort du jeune Bara"
+},
+"ids": {},
+"n": 9
+},
+"cimabues-celebrated-madonna": {
+"q": "Q1230842",
+"creator": "Q160252",
+"ty": [
+"painting"
+],
+"years": [
+1854
+],
+"d": 1,
+"titles": {
+"en": "Cimabue's Madonna Carried in Procession"
+},
+"ids": {},
+"n": 9
+},
+"italia-and-germania": {
+"q": "Q1675032",
+"creator": "Q169311",
+"ty": [
+"painting"
+],
+"years": [
+1828
+],
+"d": 0,
+"titles": {
+"de": "Sulamith und Maria"
+},
+"ids": {},
+"n": 9
+},
+"juno-and-argus": {
+"q": "Q1713690",
+"creator": "Q5599",
+"ty": [
+"painting"
+],
+"years": [
+1610
+],
+"d": 0,
+"titles": {
+"en": "Juno and Argus",
+"de": "Juno und Argus"
+},
+"ids": {},
+"n": 9
+},
+"girl-eating-oysters": {
+"q": "Q653607",
+"creator": "Q205863",
+"ty": [
+"painting"
+],
+"years": [
+1700
+],
+"d": 40,
+"titles": {
+"nl": "‘Het oestereetstertje’",
+"en": "Girl Eating Oysters"
+},
+"ids": {},
+"n": 9
+},
+"virgin-of-the-councillors": {
+"q": "Q607598",
+"creator": "Q723863",
+"ty": [
+"painting"
+],
+"years": [
+1440
+],
+"d": 5,
+"titles": {
+"en": "Virgin of the «Consellers»"
+},
+"ids": {},
+"n": 9
+},
+"saint-george-in-the-forest": {
+"q": "Q1807195",
+"creator": "Q153746",
+"ty": [
+"painting"
+],
+"years": [
+1510
+],
+"d": 0,
+"titles": {
+"en": "St. George and the Dragon",
+"pl": "Święty Jerzy",
+"de": "Drachenkampf des hl. Georg"
+},
+"ids": {},
+"n": 9
 }
 }

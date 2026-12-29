@@ -6148,5 +6148,610 @@
 "titles": {},
 "ids": {},
 "n": 32
+},
+"ombra-della-sera": {
+"q": "Q253254",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-300
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"lo-zuccone": {
+"q": "Q1636061",
+"creator": "Q37562",
+"ty": [
+"statue"
+],
+"years": [
+1430
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"saint-george": {
+"q": "Q3947208",
+"creator": "Q37562",
+"ty": [
+"statue"
+],
+"years": [
+1410
+],
+"d": 7,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"saint-mark": {
+"q": "Q1626816",
+"creator": "Q37562",
+"ty": [
+"marble sculpture",
+"prime version",
+"statue"
+],
+"years": [
+1410
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"muisca-raft": {
+"q": "Q1276292",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+2000
+],
+"d": 800,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"nuragic-bronze-statuettes": {
+"q": "Q928345",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"lanzon": {
+"q": "Q1444526",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-500
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"etant-donnes": {
+"q": "Q1750656",
+"creator": "Q5912",
+"ty": [
+"installation artwork",
+"painting",
+"sculpture"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"another-place": {
+"q": "Q2254357",
+"creator": "Q360371",
+"ty": [
+"installation artwork",
+"statue"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"flamingo": {
+"q": "Q3073296",
+"creator": "Q151580",
+"ty": [
+"sculpture",
+"stabile"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"oscar-wildes-tomb": {
+"q": "Q12432989",
+"creator": "Q354779",
+"ty": [
+"grave",
+"sculpture"
+],
+"years": [
+1914
+],
+"d": 2,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"kindred-spirits": {
+"q": "Q23490309",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"keyboard-monument": {
+"q": "Q2037145",
+"creator": "Q23655505",
+"ty": [
+"sculpture"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"pisa-griffin": {
+"q": "Q3776728",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+2000
+],
+"d": 900,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"desert-breath": {
+"q": "Q3538709",
+"creator": "Q2297038",
+"ty": [
+"sculpture"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"bust-of-ankhhaf": {
+"q": "Q5736086",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-3000
+],
+"d": 480,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"sleeping-ariadne": {
+"q": "Q7539835",
+"creator": null,
+"ty": [
+"sculpture",
+"statue",
+"work of art"
+],
+"years": [
+200
+],
+"d": 350,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"dancing-girl": {
+"q": "Q17008494",
+"creator": null,
+"ty": [
+"figurine"
+],
+"years": [
+-2499
+],
+"d": 199,
+"titles": {},
+"ids": {},
+"n": 24
+},
+"venus-of-lespugue": {
+"q": "Q510876",
+"creator": null,
+"ty": [
+"Venus figurine",
+"figurine"
+],
+"years": [
+-23000
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 27
+},
+"venus-of-savignano": {
+"q": "Q724710",
+"creator": null,
+"ty": [
+"Venus figurine",
+"sculpture"
+],
+"years": [
+-22000
+],
+"d": 3000,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"idol-of-pomos": {
+"q": "Q1229156",
+"creator": null,
+"ty": [
+"archaeological artefact",
+"cult image",
+"figurine"
+],
+"years": [
+-3000
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 22
+},
+"william-the-hippopotamus": {
+"q": "Q137836",
+"creator": null,
+"ty": [
+"figurine"
+],
+"years": [
+-1920
+],
+"d": 20,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"emerald-buddha": {
+"q": "Q1502138",
+"creator": null,
+"ty": [
+"archaeological artefact",
+"sculpture",
+"statue"
+],
+"years": [
+1500
+],
+"d": 66,
+"titles": {},
+"ids": {},
+"n": 30
+},
+"yaz-l-kaya": {
+"q": "Q529923",
+"creator": null,
+"ty": [
+"archaeological site",
+"sculpture"
+],
+"years": [
+-1300
+],
+"d": 70,
+"titles": {},
+"ids": {},
+"n": 28
+},
+"manneken-pis": {
+"q": "Q152072",
+"creator": "Q638870",
+"ty": [
+"heritage site",
+"sculpture"
+],
+"years": [
+1619
+],
+"d": 0,
+"titles": {
+"nl-be": "Manneken Pis"
+},
+"ids": {},
+"n": 68
+},
+"berlin-victory-column": {
+"q": "Q154987",
+"creator": "Q514178",
+"ty": [
+"sculpture",
+"victory column",
+"war memorial"
+],
+"years": [
+1873
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 45
+},
+"colonne-vendome": {
+"q": "Q1111051",
+"creator": null,
+"ty": [
+"sculpture",
+"victory column"
+],
+"years": [
+1900
+],
+"d": 90,
+"titles": {},
+"ids": {},
+"n": 26
+},
+"world-clock": {
+"q": "Q186173",
+"creator": "Q1352515",
+"ty": [
+"sculpture",
+"world clock"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 22
+},
+"crystal-skull": {
+"q": "Q254170",
+"creator": null,
+"ty": [
+"sculpture",
+"work of art"
+],
+"years": [
+1881
+],
+"d": 0,
+"titles": {
+"en": "The Crystal Skull"
+},
+"ids": {},
+"n": 31
+},
+"barberini-ivory": {
+"q": "Q807809",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+600
+],
+"d": 70,
+"titles": {
+"en": "The Barberini Ivory"
+},
+"ids": {},
+"n": 15
+},
+"great-cameo-of-france": {
+"q": "Q949076",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+100
+],
+"d": 77,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"black-nazarene": {
+"q": "Q1408400",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+1700
+],
+"d": 94,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"antinous-farnese": {
+"q": "Q2245630",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+200
+],
+"d": 70,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"fountain-of-cybele": {
+"q": "Q2736564",
+"creator": "Q5865924",
+"ty": [
+"fountain",
+"sculpture"
+],
+"years": [
+1782
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"talking-statues-of-rome": {
+"q": "Q3968684",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 18
+},
+"caganer": {
+"q": "Q36029",
+"creator": null,
+"ty": [
+"figurine",
+"nativity scene figure"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 33
+},
+"baptistere-de-saint-louis": {
+"q": "Q2883691",
+"creator": "Q16665492",
+"ty": [
+"baptismal font",
+"sculpture"
+],
+"years": [
+1400
+],
+"d": 70,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"serpent-labret-with-articulated-tongue": {
+"q": "Q52624955",
+"creator": null,
+"ty": [
+"goldwork",
+"labret",
+"lip plate",
+"mechanism",
+"sculpture"
+],
+"years": [
+2000
+],
+"d": 600,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"statue-of-sveta-sofia": {
+"q": "Q14550946",
+"creator": "Q1509263",
+"ty": [
+"built structure",
+"sculpture"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"floralis-generica": {
+"q": "Q5240318",
+"creator": "Q1290871",
+"ty": [
+"sculpture"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"royal-artillery-memorial": {
+"q": "Q7373706",
+"creator": "Q5082353",
+"ty": [
+"sculpture",
+"war memorial"
+],
+"years": [
+1925
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
 }
 }

@@ -5,7 +5,7 @@ const lat = 'U+0-FF,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+2000-206F,U+20
 const json = f => JSON.stringify(JSON.parse(R(f))).replace(/</g, '\\u003c');
 // contesti: src/contesto/*.txt, righe  id|inglese|italiano
 const CTX = {}; for (const f of fs.readdirSync(new URL('src/contesto/', import.meta.url)).sort()) for (const l of (R('contesto/' + f) + '').split('\n').filter(Boolean)) {
-  const [id, en, it, x] = l.split('|'); if (!en || !it || x || CTX[id] || en.length > 260 || it.length > 280) throw Error('contesto ' + f + ': ' + id + ' ' + en?.length + ' ' + it?.length); CTX[id] = { en, it };
+  const [id, en, it, x] = l.split('|'); if (!en || !it || x || CTX[id] || en.length > 300 || it.length > 300) throw Error('contesto ' + f + ': ' + id + ' ' + en?.length + ' ' + it?.length); CTX[id] = { en, it };
 }
 const put = { FONTS: [['GN Titoli', 'titoli'], ['GN Testo', 'testo']].map(([n, f]) => face(n, f + '.woff2', lat) + face(n, f + '-ext.woff2', ext)).join('\n'), CSS: R('style.css') + '', CAT: json('catalogue.json'), LAB: json('labels.json'), CTX: JSON.stringify(CTX).replace(/</g, '\\u003c'), JS: ['strings.js', 'engine.js', 'collage.js', 'app.js'].map(f => R(f) + '').join('\n') };
 let h = R('shell.html') + ''; for (const k in put) h = h.replace(`/*${k}*/`, () => put[k]);
