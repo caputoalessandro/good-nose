@@ -1,0 +1,279 @@
+/* Motore di Good Nose: funzioni pure, nessun accesso al DOM. */
+function makeEngine(CAT, LAB) {
+  const byId = Object.fromEntries(CAT.map(e => [e.id, e]));
+  const N = CAT.length;
+  const TIMES = LAB.tags.time.map(x => x.id);
+  // peso di ogni famiglia di tag: "method" conta più di tutto
+  const FW = { method: 3, theme: 1.6, tone: 1.5, sensation: 1.5, movement: 1.3, genre: 1, context: 1, goal: .7, scene: .7, period: .4 };
+  const DEEP = ['method', 'theme', 'sensation', 'tone'];
+  const SCALES = Object.keys(LAB.scales);
+  const STATUSES = ['totry', 'liked', 'soso', 'disliked', 'known', 'notnow'];
+  const DISTANCES = ['close', 'step', 'leap'];
+  const NOTNOW_MS = 3 * 864e5, RECENT = 40;
+  const arr = v => v == null ? [] : Array.isArray(v) ? v : [v];
+  const facet = k => k.slice(0, k.indexOf(':'));
+
+  const tags = {}, df = {};
+  for (const e of CAT) {
+    tags[e.id] = Object.keys(FW).flatMap(f => arr(e[f]).map(t => f + ':' + t));
+    for (const k of tags[e.id]) df[k] = (df[k] || 0) + 1;
+  }
+  // i tag rari pesano di più
+  const W = {};
+  for (const k in df) W[k] = FW[facet(k)] * Math.log(1 + N / df[k]);
+
+  const stat = {};
+  const setStat = (s, val) => {
+    const m = CAT.reduce((a, e) => a + val(e), 0) / N;
+    stat[s] = { m, sd: Math.sqrt(CAT.reduce((a, e) => a + (val(e) - m) ** 2, 0) / N) || 1, val };
+  };
+  SCALES.forEach(s => setStat(s, e => e.scales[s]));
+  setStat('time', e => TIMES.indexOf(e.time));
+  const z = (e, s) => (stat[s].val(e) - stat[s].m) / stat[s].sd;
+
+  const normOf = p => { let s = 0; for (const k in p) s += (W[k] || 0) * p[k] * p[k]; return Math.sqrt(s); };
+  const own = {};
+  for (const e of CAT) { const p = {}; tags[e.id].forEach(k => p[k] = 1); own[e.id] = normOf(p); }
+  const AVG = CAT.reduce((a, e) => a + own[e.id], 0) / N;
+  const cos = (p, e, n) => { let s = 0; for (const k of tags[e.id]) if (p[k]) s += W[k] * p[k]; return s / (n * own[e.id]); };
+  const sim = (a, b) => { const p = {}; tags[a.id].forEach(k => p[k] = 1); return cos(p, b, own[a.id]); };
+  const shared = (a, b) => { const s = new Set(tags[b.id]); return tags[a.id].filter(k => s.has(k)).sort((x, y) => W[y] - W[x]); };
+
+  const reasonById = Object.fromEntries(LAB.reasons.map(r => [r.id, r]));
+
+  /* Il profilo si ricalcola sempre da zero dal registro delle risposte. */
+  function taste(log, muted = []) {
+    const p = {}, support = {}, dev = {}, shift = {}; let sw = 0;
+    const add = (k, v) => p[k] = (p[k] || 0) + v;
+    for (const ev of log) {
+      const e = byId[ev.id]; if (!e) continue;
+      const rs = ev.r || [];
+      const w = ev.a === 'liked' ? 1 : ev.a === 'totry' ? .35 : 0;
+      if (w) {
+        tags[e.id].forEach(k => { add(k, w); (support[k] ||= []).push(e.id); });
+        sw += w; SCALES.forEach(s => dev[s] = (dev[s] || 0) + w * z(e, s));
+      }
+      // rifiuto: indebolisce appena, e solo i tratti profondi. "Momento sbagliato" non dice niente dell'opera.
+      if (ev.a === 'disliked' && !rs.includes('wrong-moment'))
+        tags[e.id].forEach(k => { if (DEEP.includes(facet(k))) add(k, -.2); });
+      if (ev.a === 'liked' || ev.a === 'totry' || ev.a === 'disliked')
+        for (const r of rs) for (const [m, d] of Object.entries(reasonById[r]?.moves || {})) {
+          if (stat[m]) shift[m] = (shift[m] || 0) + d * .45;
+          else arr(e[m]).forEach(t => add(m + ':' + t, .5 * d));
+        }
+    }
+    const scales = {};
+    for (const s of [...SCALES, 'time'])
+      scales[s] = muted.includes('scale:' + s) ? 0 : Math.max(-1.5, Math.min(1.5, (dev[s] || 0) / (sw + 3) + (shift[s] || 0)));
+    muted.forEach(k => { delete p[k]; delete support[k]; });
+    const positive = Object.values(p).some(v => v > 0);
+    return { p, support, scales, positive, any: positive || Object.values(scales).some(v => Math.abs(v) > .05) };
+  }
+
+  function traits(t, n = 10) {
+    const l = Object.keys(t.p).filter(k => t.p[k] > 0).map(k => ({ k, v: t.p[k] * W[k] })).sort((a, b) => b.v - a.v).slice(0, n);
+    return l.map(x => ({ ...x, rel: x.v / l[0].v }));
+  }
+  const scalePrefs = t => SCALES.filter(s => Math.abs(t.scales[s]) >= .2).map(s => ({ s, v: t.scales[s] })).sort((a, b) => Math.abs(b.v) - Math.abs(a.v));
+
+  /* Sensazioni chieste dall'utente -> tag del catalogo */
+  const FEEL = {
+    calm: { t: { sensation: ['calm', 'consolation'], goal: ['slow-down', 'comfort'], tone: ['contemplative'] }, ok: e => e.scales.intensity <= 3 },
+    moved: { t: { goal: ['be-moved', 'cry'], sensation: ['tenderness', 'loss'], tone: ['tender'] } },
+    energised: { t: { goal: ['energy'], sensation: ['elation', 'freedom'], tone: ['joyful', 'rebellious', 'feverish'] } },
+    amazed: { t: { sensation: ['wonder', 'awe', 'vertigo'], tone: ['visionary'] } },
+    amused: { t: { goal: ['laugh'], tone: ['playful', 'ironic', 'joyful'], genre: ['comedy', 'satire'] }, ok: e => e.scales.darkness <= 3 },
+    unsettled: { t: { sensation: ['unease', 'tension', 'disorientation'], goal: ['be-scared'], tone: ['menacing', 'grotesque'] } }
+  };
+  const FEELS = Object.keys(FEEL);
+  function feelKeys(e, f) {
+    const d = FEEL[f]; if (d.ok && !d.ok(e)) return [];
+    const ks = []; for (const x in d.t) arr(e[x]).forEach(t => d.t[x].includes(t) && ks.push(x + ':' + t));
+    return ks;
+  }
+  const feelPts = (e, f) => feelKeys(e, f).reduce((a, k) => a + (/^(sensation|goal)/.test(k) ? 2 : 1), 0);
+  const feels = (e, f) => feelPts(e, f) >= 2;
+
+  const linkBetween = (a, b) => { const l = a.links.find(l => l.to === b.id); return l ? { l, of: a.id } : (l2 => l2 ? { l: l2, of: b.id } : null)(b.links.find(l => l.to === a.id)); };
+  const fits = (e, art, time) => (!art || e.art === art) && (!time || TIMES.indexOf(e.time) <= TIMES.indexOf(time));
+
+  /* req: { distance, feel, time, art, near, love, picks[], exclude[], force } */
+  function recommend(req, st, rnd = Math.random, now = Date.now()) {
+    const status = {}, when = {}; st.log.forEach(ev => { status[ev.id] = ev.a; when[ev.id] = ev.t; });
+    const T = taste(st.log, st.muted);
+    const anchors = [req.near, req.love, ...(req.picks || [])].filter(id => id && byId[id]);
+    const q = {}; anchors.forEach(id => tags[id].forEach(k => { if (!(st.muted || []).includes(k) || req.near) q[k] = (q[k] || 0) + 1; }));
+    const nq = normOf(q), nt = Math.max(normOf(T.p), AVG);
+    const a = !nq ? 0 : !T.positive ? 1 : req.near ? .9 : req.love ? .6 : .7;
+    const P = {};
+    for (const k in q) P[k] = a * q[k] / nq;
+    for (const k in T.p) P[k] = (P[k] || 0) + (a === 1 ? 1 : 1 - a) * T.p[k] / nt;
+    const nP = normOf(P) || 1, informed = T.positive || nq > 0;
+    const dist = DISTANCES.includes(req.distance) ? req.distance : 'close';
+
+    const base = CAT.filter(e => fits(e, req.art, req.time));
+    const taken = e => status[e.id] && status[e.id] !== 'notnow' || e.id === req.near;
+    const pool = base.filter(e => !taken(e) && !(req.exclude || []).includes(e.id));
+    const free = (art, time) => CAT.filter(e => fits(e, art, time) && !taken(e)).length;
+    if (!pool.length) {
+      const loosen = [];
+      if (req.time && free(req.art, null)) loosen.push({ drop: ['time'], n: free(req.art, null) });
+      if (req.art && free(null, req.time)) loosen.push({ drop: ['art'], n: free(null, req.time) });
+      if (!loosen.length && (req.art || req.time) && free(null, null)) loosen.push({ drop: ['art', 'time'], n: free(null, null) });
+      return { fail: base.length ? 'answered' : 'filters', loosen, req };
+    }
+
+    // riferimento per il "salto": da cosa ci si allontana
+    const refIds = anchors.length ? anchors : st.log.filter(ev => ev.a === 'liked' || ev.a === 'totry').map(ev => ev.id);
+    const artN = {}; refIds.forEach(id => artN[byId[id].art] = (artN[byId[id].art] || 0) + 1);
+    const refArts = new Set(Object.keys(artN).filter(x => artN[x] >= Math.max(...Object.values(artN)) / 2));
+    const has = f => new Set(refIds.flatMap(id => arr(byId[id][f])));
+    const refMov = has('movement'), refScene = has('scene');
+    const deepKeys = e => tags[e.id].filter(k => DEEP.includes(facet(k)) && P[k] > 0).sort((x, y) => P[y] * W[y] - P[x] * W[x]);
+    const changes = e => [!refArts.has(e.art) && 'art', !arr(e.movement).some(m => refMov.has(m)) && 'movement', !arr(e.scene).some(m => refScene.has(m)) && 'scene'].filter(Boolean);
+    const novelty = e => { let o = 0, all = 0; for (const k of tags[e.id]) { all += W[k]; if (!(P[k] > 0)) o += W[k]; } return o / all; };
+
+    const memo = {};
+    const score = e => memo[e.id] ??= (() => {
+      let s = 0;
+      for (const k of [...SCALES, 'time']) s += T.scales[k] * z(e, k) * .035;
+      if (req.feel) s += Math.min(feelPts(e, req.feel), 6) * .035;
+      const c = cos(P, e, nP);
+      if (!informed) {
+        // nessun gusto noto: si parte da opere accessibili; la distanza regola solo la stranezza
+        s += c + e.scales.accessibility * .08 + e.scales.fame * .04 + (dist === 'leap' ? .1 : dist === 'step' ? .03 : -.04) * e.scales.strangeness;
+        return s + rnd() * .45;
+      }
+      const best = refIds.length ? Math.max(...refIds.map(id => sim(byId[id], e))) : 0;
+      const linked = refIds.some(id => linkBetween(byId[id], e));
+      if (dist === 'close') return s + c * .65 + best * .35 + (linked ? .08 : 0) + rnd() * .05;
+      const nov = novelty(e);
+      if (dist === 'step') return s + c * .45 + .45 * (1 - Math.min(1, Math.abs(nov - .55) * 2.2)) + (linked ? .05 : 0) + rnd() * .12;
+      const ch = changes(e), dk = deepKeys(e);
+      return s + (ch.includes('art') ? .22 : 0) + (ch.includes('movement') ? .16 : 0) + (ch.includes('scene') ? .16 : 0)
+        + (dk.some(k => facet(k) === 'method') ? .14 : 0) + nov * .25 + rnd() * .2;
+    })();
+
+    const shown = st.shown || [], recent = shown.slice(-RECENT), last = byId[shown[shown.length - 1]];
+    const lastCreators = shown.slice(-6).map(id => creatorKey(byId[id])).filter(Boolean);
+    const rule = {
+      art: e => !!req.art || !last || e.art !== last.art,
+      creator: e => !lastCreators.includes(creatorKey(e)),
+      dist: e => !informed || (dist === 'leap' ? changes(e).length > 0 && deepKeys(e).length > 0 : dist === 'step' ? cos(P, e, nP) > 0 : true),
+      feel: e => !req.feel || feels(e, req.feel),
+      recent: e => !recent.includes(e.id) && !(status[e.id] === 'notnow' && now - when[e.id] < NOTNOW_MS),
+      last: e => !last || e.id !== last.id
+    };
+    const steps = [[], ['art'], ['art', 'creator'], ['art', 'creator', 'dist'], ['art', 'creator', 'dist', 'recent'],
+      ['art', 'creator', 'dist', 'feel'], ['art', 'creator', 'dist', 'feel', 'recent'], Object.keys(rule)];
+    let cand = [], off = [];
+    for (off of steps) { cand = pool.filter(e => Object.keys(rule).every(r => off.includes(r) || rule[r](e))); if (cand.length) break; }
+    const age = e => recent.lastIndexOf(e.id);
+    cand.sort((x, y) => off.includes('recent') && age(x) !== age(y) ? age(x) - age(y) : score(y) - score(x));
+    const main = req.force && byId[req.force] || cand[0];
+
+    // alternative: arti diverse tra loro e dalla principale, se si può
+    const alts = [], ok = e => e !== main && !alts.includes(e) && rule.recent(e) && (!creatorKey(e) || ![main, ...alts].some(m => creatorKey(m) === creatorKey(e)));
+    const pickAlt = f => pool.filter(e => ok(e) && f(e)).sort((x, y) => score(y) - score(x))[0];
+    const feelOk = e => off.includes('feel') || rule.feel(e), distOk = e => off.includes('dist') || rule.dist(e);
+    while (alts.length < 2) {
+      const e = pickAlt(e => feelOk(e) && distOk(e) && ![main, ...alts].some(m => m.art === e.art)) || pickAlt(e => feelOk(e) && distOk(e)) || pickAlt(distOk) || pickAlt(() => true);
+      if (!e) break; alts.push(e);
+    }
+
+    const notes = [];
+    if (req.feel && !feels(main, req.feel)) notes.push('feel');
+    if (off.includes('dist') && !rule.dist(main)) notes.push('dist');
+    if (off.includes('recent') && !rule.recent(main)) notes.push('recent');
+    return { ...describe(main, req, st, rnd), alts: alts.map(e => e.id), notes, req };
+
+    function describe(e) { return { id: e.id, reasons: why(e), conn: connected(e, st) }; }
+    function why(e) {
+      const out = [];
+      if (req.feel && feels(e, req.feel)) out.push({ y: 'feel', feel: req.feel, keys: feelKeys(e, req.feel).filter(k => facet(k) !== 'goal').sort((x, y) => W[y] - W[x]).slice(0, 2) });
+      const src = [...new Set([...anchors, ...st.log.filter(ev => ev.a === 'liked').map(ev => ev.id), ...st.log.filter(ev => ev.a === 'totry').map(ev => ev.id)])].filter(id => id !== e.id);
+      const role = id => id === req.near ? 'near' : (req.picks || []).includes(id) ? 'pick' : id === req.love ? 'liked' : status[id];
+      const li = src.find(id => linkBetween(byId[id], e));
+      if (li) out.push({ y: 'link', from: li, role: role(li), of: linkBetween(byId[li], e).of });
+      else {
+        const b = src.map(id => ({ id, v: sim(byId[id], e) + (anchors.includes(id) ? .1 : 0), ks: shared(byId[id], e).filter(k => DEEP.includes(facet(k)) || /^(movement|context)/.test(k)).filter(k => !(st.muted || []).includes(k)) }))
+          .filter(x => x.ks.length).sort((x, y) => y.v - x.v)[0];
+        if (b) out.push({ y: 'like', from: b.id, role: role(b.id), keys: b.ks.slice(0, 2) });
+      }
+      if (informed && dist === 'leap') {
+        const seen = out.flatMap(r => r.keys || []), ch = changes(e), all = deepKeys(e), dk = [...all.filter(k => !seen.includes(k)), ...all];
+        if (ch.length && dk.length) out.push({ y: 'leap', ch, key: dk[0] });
+      }
+      const used = new Set(out.flatMap(r => r.keys || [r.key]));
+      const rec = tags[e.id].filter(k => (T.support[k] || []).length >= 2 && T.p[k] > 0 && !used.has(k) && !/^(goal|period|scene)/.test(k)).sort((x, y) => T.p[y] * W[y] - T.p[x] * W[x]).slice(0, 2);
+      if (rec.length) out.push({ y: 'traits', keys: rec });
+      if (out.length < 3) { const s = SCALES.find(s => Math.abs(T.scales[s]) > .35 && T.scales[s] * z(e, s) > .4); if (s) out.push({ y: 'scale', s, up: T.scales[s] > 0 }); }
+      if (out.length < 3 && req.time) out.push({ y: 'time', time: req.time });
+      if (!T.positive && !anchors.length) { out.length = Math.min(out.length, 2); out.push({ y: out.length ? 'guess2' : 'guess' }); }
+      return out.slice(0, 3);
+    }
+  }
+  function connected(e, st, n = 3) {
+    const s = Object.fromEntries(st.log.map(ev => [ev.id, ev.a]));
+    return e.links.map((l, i) => ({ i, r: !s[l.to] ? 0 : s[l.to] === 'disliked' ? 2 : 1 })).sort((a, b) => a.r - b.r || a.i - b.i).slice(0, n).map(x => x.i);
+  }
+  // "Autore ignoto" non è un autore ricorrente
+  function creatorKey(e) { return e.type === 'creator' ? e.source.wikidata : e.creator?.wikidata || null; }
+
+  /* Sei coppie di opere molto diverse */
+  function pairs(st, rnd = Math.random, n = 6) {
+    const s = Object.fromEntries(st.log.map(ev => [ev.id, 1]));
+    let pool = CAT.filter(e => !s[e.id] && e.scales.fame >= 3 && e.scales.accessibility >= 3);
+    if (pool.length < n * 4) pool = CAT.filter(e => !s[e.id]);
+    if (pool.length < 2) pool = CAT.slice();
+    pool = pool.map(e => [rnd(), e]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+    const out = [];
+    while (out.length < n && pool.length > 1) {
+      const a = pool.shift();
+      const far = b => (a.art !== b.art ? 1 : 0) + (1 - sim(a, b)) + SCALES.reduce((t, k) => t + Math.abs(z(a, k) - z(b, k)), 0) * .12;
+      const b = pool.slice(0, 25).sort((x, y) => far(y) - far(x))[0];
+      pool.splice(pool.indexOf(b), 1); out.push([a.id, b.id]);
+    }
+    return out;
+  }
+
+  /* Ricerca */
+  const MAP = { ø: 'o', ł: 'l', đ: 'd', ß: 'ss', æ: 'ae', œ: 'oe', ı: 'i' };
+  const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[øłđßæœı]/g, c => MAP[c]).replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const label = {}; for (const f in LAB.tags) LAB.tags[f].forEach(t => label[f + ':' + t.id] = t);
+  const idx = CAT.map(e => {
+    const title = norm([e.title.it, e.title.en, e.title.original].join(' ')), who = norm(e.creator?.name || '');
+    const tg = norm([...tags[e.id], 'art:' + e.art, 'time:' + e.time].map(k => label[k] ? label[k].it + ' ' + label[k].en : '').join(' ') + ' ' + (e.year_label ? e.year_label.it + ' ' + e.year_label.en : e.year || ''));
+    return { e, title: ' ' + title, who: ' ' + who, tg: ' ' + tg };
+  });
+  const hit = (hay, w) => hay.includes(' ' + w) || (/[^\u0000-\u024f]/.test(w) && hay.includes(w));
+  function search(query, { art, time, feel } = {}) {
+    const ws = norm(query || '').split(' ').filter(Boolean);
+    return idx.filter(x => fits(x.e, art, time) && (!feel || feels(x.e, feel)) && ws.every(w => hit(x.title, w) || hit(x.who, w) || hit(x.tg, w)))
+      .map((x, i) => ({ e: x.e, i, r: ws.length ? ws.reduce((a, w) => a + (hit(x.title, w) ? 3 : hit(x.who, w) ? 2 : 0), 0) : 0 }))
+      .sort((a, b) => b.r - a.r || a.i - b.i).map(x => x.e);
+  }
+  const findWork = q => { const ws = norm(q).split(' ').filter(Boolean); return !ws.length ? [] : idx.filter(x => ws.every(w => hit(x.title, w) || hit(x.who, w))).map(x => x.e); };
+
+  /* Copia di sicurezza: o è tutta valida, o non si tocca niente */
+  const MAXNOTE = 5000;
+  const isObj = v => v && typeof v === 'object' && !Array.isArray(v);
+  const okKey = k => typeof k === 'string' && (Object.hasOwn(W, k) || (k.startsWith('scale:') && SCALES.includes(k.slice(6))));
+  function parseBackup(text) {
+    let d; try { d = JSON.parse(text); } catch { return { err: 'json' }; }
+    if (!isObj(d) || d.app !== 'goodnose') return { err: 'app' };
+    if (d.v !== 1) return { err: 'version' };
+    const seen = new Set(), isId = i => typeof i === 'string' && Object.hasOwn(byId, i);
+    const good = Array.isArray(d.log) && d.log.every(x => isObj(x) && isId(x.id) && !seen.has(x.id) && seen.add(x.id) && STATUSES.includes(x.a) && Number.isFinite(x.t) && Array.isArray(x.r) && x.r.every(r => Object.hasOwn(reasonById, r)))
+      && isObj(d.notes) && Object.entries(d.notes).every(([k, v]) => isId(k) && typeof v === 'string' && v.length <= MAXNOTE)
+      && Array.isArray(d.muted) && d.muted.every(okKey)
+      && Array.isArray(d.shown) && d.shown.every(isId)
+      && isObj(d.opt) && DISTANCES.includes(d.opt.distance);
+    if (!good) return { err: 'content' };
+    return { ok: { v: 1, log: d.log.map(({ id, a, t, r }) => ({ id, a, t, r: [...new Set(r)] })), notes: { ...d.notes }, muted: [...new Set(d.muted)], shown: d.shown.slice(-200), opt: { distance: d.opt.distance } } };
+  }
+  const makeBackup = st => JSON.stringify({ app: 'goodnose', ...st }, null, 1);
+
+  return { byId, tags, W, FEELS, DISTANCES, SCALES, STATUSES, TIMES, MAXNOTE, label, arr, facet, taste, traits, scalePrefs, recommend, connected, pairs, search, findWork, feels, sim, shared, linkBetween, parseBackup, makeBackup, norm, fits, creatorKey };
+}
+if (typeof module !== 'undefined') module.exports = makeEngine;
