@@ -5407,5 +5407,120 @@
 "titles": {},
 "ids": {},
 "n": 12
+},
+"isted-lion": {
+"q": "Q538360",
+"creator": "Q741430",
+"ty": [
+"monument",
+"sculpture"
+],
+"years": [
+1860
+],
+"d": 2,
+"titles": {
+"de": "Idstedt-Löwe"
+},
+"ids": {},
+"n": 11
+},
+"homeless-jesus": {
+"q": "Q16850111",
+"creator": "Q19161702",
+"ty": [
+"sculpture",
+"statue"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"african-renaissance-monument": {
+"q": "Q470763",
+"creator": null,
+"ty": [
+"colossal statue",
+"memorial"
+],
+"years": [
+2008
+],
+"d": 2,
+"titles": {},
+"ids": {},
+"n": 34
+},
+"ushiku-daibutsu": {
+"q": "Q542324",
+"creator": null,
+"ty": [
+"daibutsu"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 28
+},
+"benin-bronzes": {
+"q": "Q248101",
+"creator": null,
+"ty": [
+"group of sculptures"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 38
+},
+"ife-heads": {
+"q": "Q97376349",
+"creator": null,
+"ty": [
+"group of visual artworks",
+"group of works",
+"work of art"
+],
+"years": [
+1100
+],
+"d": 250,
+"titles": {
+"en": "Ife Heads"
+},
+"ids": {},
+"n": 0
+},
+"ndop": {
+"q": "Q17144276",
+"creator": null,
+"ty": [],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"poseidon-of-melos": {
+"q": "Q2334125",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-200
+],
+"d": 70,
+"titles": {},
+"ids": {},
+"n": 10
 }
 }

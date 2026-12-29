@@ -13025,5 +13025,688 @@
 "imdb": "tt0074292"
 },
 "n": 36
+},
+"the-perks-of-being-a-wallflower-chbosky": {
+"q": "Q675468",
+"creator": "Q2070360",
+"ty": [
+"film"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"en": "The Perks of Being a Wallflower"
+},
+"ids": {
+"imdb": "tt1659337"
+},
+"n": 49
+},
+"the-new-world": {
+"q": "Q28193",
+"creator": "Q215478",
+"ty": [
+"film"
+],
+"years": [
+2006
+],
+"d": 1,
+"titles": {
+"en": "The New World"
+},
+"ids": {
+"imdb": "tt0402399"
+},
+"n": 35
+},
+"hello-dolly": {
+"q": "Q475293",
+"creator": "Q73089",
+"ty": [
+"film"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"en": "Hello, Dolly!"
+},
+"ids": {
+"imdb": "tt0064418",
+"musicbrainz": "8893504e-2de1-3347-879c-cf19f1df2eeb"
+},
+"n": 35
+},
+"she-wore-a-yellow-ribbon": {
+"q": "Q849344",
+"creator": "Q51114",
+"ty": [
+"film"
+],
+"years": [
+1949
+],
+"d": 0,
+"titles": {
+"en": "She Wore a Yellow Ribbon"
+},
+"ids": {
+"imdb": "tt0041866"
+},
+"n": 35
+},
+"love-in-the-afternoon": {
+"q": "Q630855",
+"creator": "Q51547",
+"ty": [
+"film"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {
+"en": "Love in the Afternoon"
+},
+"ids": {
+"imdb": "tt0050658"
+},
+"n": 35
+},
+"the-goodbye-girl": {
+"q": "Q679746",
+"creator": "Q711415",
+"ty": [
+"film"
+],
+"years": [
+1977,
+1978
+],
+"d": 0,
+"titles": {
+"en": "The Goodbye Girl"
+},
+"ids": {
+"imdb": "tt0076095"
+},
+"n": 35
+},
+"the-sugarland-express": {
+"q": "Q432526",
+"creator": "Q8877",
+"ty": [
+"film"
+],
+"years": [
+1974,
+1975,
+1979
+],
+"d": 0,
+"titles": {
+"en": "The Sugarland Express"
+},
+"ids": {
+"imdb": "tt0072226"
+},
+"n": 35
+},
+"flashdance": {
+"q": "Q611043",
+"creator": "Q373474",
+"ty": [
+"film"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "Flashdance"
+},
+"ids": {
+"imdb": "tt0085549"
+},
+"n": 35
+},
+"where-the-wild-things-are-jonze": {
+"q": "Q622742",
+"creator": "Q259913",
+"ty": [
+"film"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "Where the Wild Things Are"
+},
+"ids": {
+"imdb": "tt0386117"
+},
+"n": 35
+},
+"margin-call": {
+"q": "Q624614",
+"creator": "Q1676295",
+"ty": [
+"film"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"en": "Margin Call"
+},
+"ids": {
+"imdb": "tt1615147"
+},
+"n": 35
+},
+"bound": {
+"q": "Q864930",
+"creator": null,
+"ty": [
+"film"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"en": "Bound"
+},
+"ids": {
+"imdb": "tt0115736"
+},
+"n": 35
+},
+"biutiful": {
+"q": "Q879174",
+"creator": "Q55215",
+"ty": [
+"film"
+],
+"years": [
+2010,
+2011
+],
+"d": 0,
+"titles": {
+"en": "Biutiful"
+},
+"ids": {
+"imdb": "tt1164999"
+},
+"n": 35
+},
+"the-doors-stone": {
+"q": "Q937087",
+"creator": "Q179497",
+"ty": [
+"film"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"en": "The Doors"
+},
+"ids": {
+"imdb": "tt0101761"
+},
+"n": 35
+},
+"dil-se": {
+"q": "Q944356",
+"creator": "Q174648",
+"ty": [
+"film"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"hi": "दिल से"
+},
+"ids": {
+"imdb": "tt0164538",
+"musicbrainz": "4fc8cb2f-cf67-3253-bac7-5419793cd342"
+},
+"n": 35
+},
+"chak-de-india": {
+"q": "Q1029548",
+"creator": "Q3482121",
+"ty": [
+"film"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"en": "Chak De! India"
+},
+"ids": {
+"imdb": "tt0871510"
+},
+"n": 35
+},
+"casualties-of-war": {
+"q": "Q1126637",
+"creator": "Q189526",
+"ty": [
+"film"
+],
+"years": [
+1989,
+1990
+],
+"d": 0,
+"titles": {
+"en": "Casualties of War"
+},
+"ids": {
+"imdb": "tt0097027"
+},
+"n": 35
+},
+"suddenly-last-summer": {
+"q": "Q1131173",
+"creator": "Q51583",
+"ty": [
+"film"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"en": "Suddenly, Last Summer"
+},
+"ids": {
+"imdb": "tt0053318"
+},
+"n": 35
+},
+"ladyhawke": {
+"q": "Q1136339",
+"creator": "Q262130",
+"ty": [
+"film"
+],
+"years": [
+1985
+],
+"d": 0,
+"titles": {
+"en": "Ladyhawke"
+},
+"ids": {
+"imdb": "tt0089457"
+},
+"n": 35
+},
+"woman-of-the-year": {
+"q": "Q1212587",
+"creator": "Q51490",
+"ty": [
+"film"
+],
+"years": [
+1942
+],
+"d": 0,
+"titles": {
+"en": "Woman of the Year"
+},
+"ids": {
+"imdb": "tt0035567"
+},
+"n": 35
+},
+"the-professionals": {
+"q": "Q1218318",
+"creator": "Q434342",
+"ty": [
+"film"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"en": "The Professionals"
+},
+"ids": {
+"imdb": "tt0060862"
+},
+"n": 35
+},
+"kiss-kiss-bang-bang": {
+"q": "Q1423695",
+"creator": "Q726126",
+"ty": [
+"film"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "Kiss Kiss Bang Bang"
+},
+"ids": {
+"imdb": "tt0373469"
+},
+"n": 35
+},
+"ryans-daughter": {
+"q": "Q1423795",
+"creator": "Q55260",
+"ty": [
+"film"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"en": "Ryan's Daughter"
+},
+"ids": {
+"imdb": "tt0066319"
+},
+"n": 35
+},
+"goodbye-mr-chips": {
+"q": "Q43228",
+"creator": "Q457269",
+"ty": [
+"film"
+],
+"years": [
+1939
+],
+"d": 0,
+"titles": {
+"en": "Goodbye, Mr. Chips"
+},
+"ids": {
+"imdb": "tt0031385"
+},
+"n": 34
+},
+"the-gendarme-of-saint-tropez": {
+"q": "Q117464",
+"creator": "Q945904",
+"ty": [
+"film"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {
+"fr": "Le Gendarme de Saint-Tropez"
+},
+"ids": {
+"imdb": "tt0058135"
+},
+"n": 34
+},
+"the-accidental-tourist": {
+"q": "Q248289",
+"creator": "Q240872",
+"ty": [
+"film"
+],
+"years": [
+1988,
+1989
+],
+"d": 0,
+"titles": {
+"en": "The Accidental Tourist"
+},
+"ids": {
+"imdb": "tt0094606"
+},
+"n": 34
+},
+"showgirls": {
+"q": "Q532264",
+"creator": "Q129079",
+"ty": [
+"film"
+],
+"years": [
+1995,
+1996
+],
+"d": 0,
+"titles": {
+"en": "Showgirls"
+},
+"ids": {
+"imdb": "tt0114436"
+},
+"n": 34
+},
+"lawless": {
+"q": "Q253901",
+"creator": "Q552814",
+"ty": [
+"film"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"en": "Lawless"
+},
+"ids": {
+"imdb": "tt1212450",
+"musicbrainz": "a49a918a-4005-439f-8507-87885a12ab19"
+},
+"n": 34
+},
+"civil-war": {
+"q": "Q111538862",
+"creator": "Q542634",
+"ty": [
+"film"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en": "Civil War"
+},
+"ids": {
+"imdb": "tt17279496"
+},
+"n": 35
+},
+"last-night-in-soho": {
+"q": "Q63969255",
+"creator": "Q522057",
+"ty": [
+"film"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "Last Night in Soho"
+},
+"ids": {
+"imdb": "tt9639470"
+},
+"n": 36
+},
+"the-trial-of-the-chicago-7": {
+"q": "Q72397975",
+"creator": "Q299194",
+"ty": [
+"film"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "The Trial of the Chicago 7"
+},
+"ids": {
+"imdb": "tt1070874"
+},
+"n": 35
+},
+"trumbo": {
+"q": "Q18692630",
+"creator": "Q524278",
+"ty": [
+"film"
+],
+"years": [
+2015,
+2016
+],
+"d": 0,
+"titles": {
+"en": "Trumbo"
+},
+"ids": {
+"imdb": "tt3203606"
+},
+"n": 35
+},
+"the-neon-demon": {
+"q": "Q19750881",
+"creator": "Q359397",
+"ty": [
+"film"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "The Neon Demon"
+},
+"ids": {
+"imdb": "tt1974419"
+},
+"n": 35
+},
+"the-king": {
+"q": "Q54801155",
+"creator": "Q3018459",
+"ty": [
+"film"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "The King"
+},
+"ids": {
+"imdb": "tt7984766"
+},
+"n": 35
+},
+"it-was-just-an-accident": {
+"q": "Q133866932",
+"creator": "Q31637",
+"ty": [
+"film"
+],
+"years": [
+2025,
+2026
+],
+"d": 0,
+"titles": {
+"en": "It Was Just an Accident",
+"fa": "یک تصادف ساده"
+},
+"ids": {
+"imdb": "tt36491653"
+},
+"n": 36
+},
+"a-woman-of-paris": {
+"q": "Q470895",
+"creator": "Q882",
+"ty": [
+"film"
+],
+"years": [
+1923
+],
+"d": 0,
+"titles": {
+"en": "A Woman of Paris"
+},
+"ids": {
+"imdb": "tt0014624"
+},
+"n": 35
+},
+"queen-of-the-gypsies": {
+"q": "Q464536",
+"creator": "Q2610508",
+"ty": [
+"film"
+],
+"years": [
+1976,
+1977,
+1979,
+1981,
+1992
+],
+"d": 0,
+"titles": {
+"ru": "Табор уходит в небо"
+},
+"ids": {
+"imdb": "tt0073781"
+},
+"n": 35
+},
+"captains-courageous": {
+"q": "Q241876",
+"creator": "Q62503",
+"ty": [
+"film"
+],
+"years": [
+1937
+],
+"d": 0,
+"titles": {
+"en": "Captains Courageous"
+},
+"ids": {
+"imdb": "tt0028691"
+},
+"n": 35
 }
 }

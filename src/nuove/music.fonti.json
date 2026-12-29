@@ -10427,5 +10427,687 @@
 },
 "ids": {},
 "n": 32
+},
+"jana-gana-mana": {
+"q": "Q83099",
+"creator": "Q7241",
+"ty": [
+"musical work/composition",
+"national anthem"
+],
+"years": [
+1911
+],
+"d": 0,
+"titles": {
+"bn": "জনগণমন-অধিনায়ক জয় হে"
+},
+"ids": {},
+"n": 89
+},
+"il-canto-degli-italiani": {
+"q": "Q187",
+"creator": "Q1407455",
+"ty": [
+"creative work",
+"musical work/composition",
+"national anthem"
+],
+"years": [
+1847,
+1859
+],
+"d": 0,
+"titles": {
+"it": "Il Canto degli Italiani"
+},
+"ids": {},
+"n": 80
+},
+"amar-sonar-bangla": {
+"q": "Q199739",
+"creator": "Q7241",
+"ty": [
+"musical work/composition",
+"national anthem"
+],
+"years": [],
+"d": null,
+"titles": {
+"bn": "আমার সোনার বাংলা"
+},
+"ids": {},
+"n": 73
+},
+"happy-birthday-to-you": {
+"q": "Q167545",
+"creator": "Q4408628",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1911
+],
+"d": 18,
+"titles": {
+"en": "Happy Birthday to You"
+},
+"ids": {},
+"n": 53
+},
+"we-are-the-champions": {
+"q": "Q238564",
+"creator": "Q15862",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"en": "We Are the Champions"
+},
+"ids": {},
+"n": 53
+},
+"we-will-rock-you": {
+"q": "Q326487",
+"creator": "Q15862",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"en": "We Will Rock You"
+},
+"ids": {},
+"n": 48
+},
+"jingle-bells": {
+"q": "Q406845",
+"creator": "Q1344188",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1857
+],
+"d": 0,
+"titles": {
+"en": "The One Horse Open Sleigh",
+"fr": "Vive le vent"
+},
+"ids": {},
+"n": 48
+},
+"waterloo": {
+"q": "Q32503",
+"creator": "Q18233",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {
+"nl": "Waterloo"
+},
+"ids": {
+"musicbrainz": "1ef433be-07a3-3784-979a-f5a3ba14491b"
+},
+"n": 46
+},
+"adeste-fideles": {
+"q": "Q356486",
+"creator": null,
+"ty": [
+"musical work/composition"
+],
+"years": [],
+"d": null,
+"titles": {
+"la": "Adeste Fideles"
+},
+"ids": {},
+"n": 44
+},
+"radio-ga-ga": {
+"q": "Q605031",
+"creator": "Q15862",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1983
+],
+"d": 1,
+"titles": {
+"en": "Radio Ga Ga"
+},
+"ids": {},
+"n": 43
+},
+"all-i-want-for-christmas-is-you": {
+"q": "Q653991",
+"creator": "Q41076",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"en": "All I Want for Christmas Is You"
+},
+"ids": {},
+"n": 43
+},
+"last-christmas": {
+"q": "Q1318118",
+"creator": "Q744087",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"en": "Last Christmas"
+},
+"ids": {},
+"n": 43
+},
+"my-heart-will-go-on": {
+"q": "Q155577",
+"creator": "Q5105",
+"ty": [
+"music track with vocals",
+"musical work/composition"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"en": "My Heart Will Go On"
+},
+"ids": {
+"musicbrainz": "a8a98e33-d70c-311e-931a-26a7b0daf7fe"
+},
+"n": 42
+},
+"let-it-go": {
+"q": "Q15282326",
+"creator": "Q6437747",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {
+"en": "Let It Go"
+},
+"ids": {},
+"n": 42
+},
+"let-it-be": {
+"q": "Q184259",
+"creator": "Q1299",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"en": "Let It Be"
+},
+"ids": {},
+"n": 41
+},
+"rule-britannia": {
+"q": "Q215729",
+"creator": "Q309709",
+"ty": [
+"musical work/composition"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "Rule, Britannia!"
+},
+"ids": {},
+"n": 40
+},
+"never-gonna-give-you-up": {
+"q": "Q57",
+"creator": "Q219237",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"en": "Never Gonna Give You Up"
+},
+"ids": {},
+"n": 39
+},
+"frere-jacques": {
+"q": "Q825728",
+"creator": null,
+"ty": [
+"musical work/composition"
+],
+"years": [
+1800
+],
+"d": 20,
+"titles": {},
+"ids": {},
+"n": 39
+},
+"all-you-need-is-love": {
+"q": "Q176098",
+"creator": "Q1299",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"en": "All You Need Is Love"
+},
+"ids": {},
+"n": 38
+},
+"kalinka": {
+"q": "Q382559",
+"creator": "Q2353026",
+"ty": [
+"musical work/composition",
+"type of dance"
+],
+"years": [
+1860
+],
+"d": 0,
+"titles": {
+"ru": "Калинка"
+},
+"ids": {},
+"n": 34
+},
+"dancing-queen": {
+"q": "Q870786",
+"creator": "Q18233",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"en": "Dancing Queen"
+},
+"ids": {},
+"n": 35
+},
+"wonderwall": {
+"q": "Q1045517",
+"creator": "Q382890",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {
+"en": "Wonderwall"
+},
+"ids": {},
+"n": 32
+},
+"despacito": {
+"q": "Q28572509",
+"creator": "Q1387726",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"es": "Despacito"
+},
+"ids": {},
+"n": 55
+},
+"1944": {
+"q": "Q22913800",
+"creator": "Q2662517",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"mul": "1944"
+},
+"ids": {},
+"n": 47
+},
+"smooth-criminal": {
+"q": "Q326287",
+"creator": "Q2831",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1987
+],
+"d": 1,
+"titles": {
+"en": "Smooth Criminal"
+},
+"ids": {},
+"n": 38
+},
+"light-my-fire": {
+"q": "Q580010",
+"creator": "Q45354",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1965
+],
+"d": 2,
+"titles": {
+"en": "Light My Fire"
+},
+"ids": {},
+"n": 38
+},
+"i-want-to-break-free": {
+"q": "Q219209",
+"creator": "Q15862",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"en": "I Want to Break Free"
+},
+"ids": {},
+"n": 37
+},
+"dont-stop-me-now": {
+"q": "Q262417",
+"creator": "Q15862",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {
+"en": "Don't Stop Me Now"
+},
+"ids": {},
+"n": 37
+},
+"nessun-dorma": {
+"q": "Q815342",
+"creator": "Q7311",
+"ty": [
+"musical work/composition"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 37
+},
+"under-pressure": {
+"q": "Q836667",
+"creator": "Q5383",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"en": "Under Pressure"
+},
+"ids": {},
+"n": 37
+},
+"yankee-doodle": {
+"q": "Q733940",
+"creator": null,
+"ty": [
+"musical work/composition",
+"state song of a state of the United States"
+],
+"years": [
+1755
+],
+"d": 15,
+"titles": {
+"en": "Yankee Doodle"
+},
+"ids": {},
+"n": 36
+},
+"another-brick-in-the-wall": {
+"q": "Q567940",
+"creator": "Q2306",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {
+"en": "Another Brick in the Wall"
+},
+"ids": {},
+"n": 36
+},
+"symphony-no-1": {
+"q": "Q163493",
+"creator": "Q255",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1799,
+1801
+],
+"d": 1,
+"titles": {
+"de": "1. Sinfonie in C-Dur"
+},
+"ids": {},
+"n": 35
+},
+"symphony-no-2": {
+"q": "Q210451",
+"creator": "Q255",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1801,
+1804
+],
+"d": 1,
+"titles": {
+"de": "2. Sinfonie in D-Dur"
+},
+"ids": {},
+"n": 33
+},
+"symphony-no-4": {
+"q": "Q231117",
+"creator": "Q255",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1806,
+1808
+],
+"d": 0,
+"titles": {
+"de": "4. Sinfonie in B-Dur"
+},
+"ids": {},
+"n": 33
+},
+"symphony-no-8": {
+"q": "Q270785",
+"creator": "Q255",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1812,
+1817
+],
+"d": 0,
+"titles": {
+"de": "Sinfonie Nr. 8 in F-Dur"
+},
+"ids": {},
+"n": 32
+},
+"love-me-do": {
+"q": "Q754877",
+"creator": "Q1299",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"en": "Love Me Do"
+},
+"ids": {},
+"n": 35
+},
+"a-mighty-fortress-is-our-god": {
+"q": "Q855575",
+"creator": "Q9554",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1529
+],
+"d": 0,
+"titles": {
+"de": "Ein feste Burg ist unser Gott"
+},
+"ids": {},
+"n": 35
+},
+"shape-of-you": {
+"q": "Q28132505",
+"creator": "Q47447",
+"ty": [
+"musical work/composition",
+"single"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "c4c16161-d211-4c71-99af-cc344d99c69d"
+},
+"n": 35
+},
+"love-of-my-life": {
+"q": "Q2572",
+"creator": "Q15862",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1979
+],
+"d": 4,
+"titles": {
+"en": "Love of My Life"
+},
+"ids": {},
+"n": 34
+},
+"crazy-in-love": {
+"q": "Q148511",
+"creator": "Q36153",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "Crazy in Love"
+},
+"ids": {
+"musicbrainz": "689d5a05-bbe7-335f-b3e0-1adb557c2393"
+},
+"n": 34
+},
+"come-together": {
+"q": "Q210482",
+"creator": "Q1299",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"en": "Come Together"
+},
+"ids": {
+"musicbrainz": "35b30301-472c-4bc5-8d7a-4a707e33337d"
+},
+"n": 34
 }
 }

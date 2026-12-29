@@ -10081,5 +10081,445 @@
 },
 "ids": {},
 "n": 21
+},
+"madonna-del-prato": {
+"q": "Q2452858",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1505
+],
+"d": 1,
+"titles": {
+"de": "Madonna im Grünen",
+"en": "Madonna in the Meadow"
+},
+"ids": {},
+"n": 21
+},
+"conestabile-madonna": {
+"q": "Q919294",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1504
+],
+"d": 0,
+"titles": {
+"en": "Madonna and Child (The Conestabile Madonna)"
+},
+"ids": {},
+"n": 20
+},
+"madonna-of-the-pinks": {
+"q": "Q1245388",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1506
+],
+"d": 1,
+"titles": {
+"en": "The Madonna of the Pinks"
+},
+"ids": {},
+"n": 20
+},
+"mond-crucifixion": {
+"q": "Q598913",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1502
+],
+"d": 1,
+"titles": {
+"en": "The Crucified Christ with the Virgin, Saints and Angels"
+},
+"ids": {},
+"n": 18
+},
+"the-farmers-lunch": {
+"q": "Q3500414",
+"creator": "Q297",
+"ty": [
+"painting"
+],
+"years": [
+1618
+],
+"d": 0,
+"titles": {
+"en": "Tavern Scene with Two Men and a Girl"
+},
+"ids": {},
+"n": 18
+},
+"a-young-woman-seated-at-the-virginals": {
+"q": "Q4660880",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1670
+],
+"d": 0,
+"titles": {
+"en": "Young Woman Seated at a Virginal"
+},
+"ids": {},
+"n": 18
+},
+"portrait-of-bindo-altoviti": {
+"q": "Q2528106",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1515
+],
+"d": 1,
+"titles": {
+"en": "Bindo Altoviti"
+},
+"ids": {},
+"n": 18
+},
+"after-the-deluge": {
+"q": "Q27157216",
+"creator": "Q183245",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 3,
+"titles": {
+"en": "After the Deluge"
+},
+"ids": {},
+"n": 18
+},
+"christ-and-the-woman-taken-in-adultery": {
+"q": "Q1087244",
+"creator": "Q43270",
+"ty": [
+"painting",
+"prime version"
+],
+"years": [
+1565
+],
+"d": 0,
+"titles": {
+"en": "Christ and the Woman taken in Adultery",
+"nl": "Christus en de overspelige vrouw"
+},
+"ids": {},
+"n": 17
+},
+"girl-interrupted-at-her-music": {
+"q": "Q1219698",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1660
+],
+"d": 1,
+"titles": {
+"en": "Girl Interrupted at her Music",
+"nl": "Een jonge vrouw en een man die bladmuziek bestuderen in een interieur"
+},
+"ids": {},
+"n": 17
+},
+"the-adoration-of-the-kings": {
+"q": "Q4680634",
+"creator": "Q43270",
+"ty": [
+"painting"
+],
+"years": [
+1563,
+1564
+],
+"d": 0,
+"titles": {
+"en": "The Adoration of the Kings"
+},
+"ids": {},
+"n": 17
+},
+"saint-praxedis": {
+"q": "Q94006",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1655
+],
+"d": 0,
+"titles": {
+"nl": "De heilige Praxedis",
+"en": "Saint Praxedis"
+},
+"ids": {},
+"n": 16
+},
+"david-with-the-head-of-goliath-caravaggio": {
+"q": "Q2721037",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1607
+],
+"d": 0,
+"titles": {
+"it": "Davide con la testa di Golia",
+"en": "David with the head of Goliath"
+},
+"ids": {},
+"n": 16
+},
+"bonaparte-before-the-sphinx": {
+"q": "Q2909909",
+"creator": "Q212499",
+"ty": [
+"painting"
+],
+"years": [
+1867
+],
+"d": 19,
+"titles": {
+"fr": "Bonaparte devant le Sphinx"
+},
+"ids": {},
+"n": 16
+},
+"the-pink-dress": {
+"q": "Q3212360",
+"creator": "Q207298",
+"ty": [
+"painting"
+],
+"years": [
+1864
+],
+"d": 0,
+"titles": {
+"fr": "La Robe rose",
+"pl": "Różowa sukienka",
+"en": "The Pink Dress"
+},
+"ids": {},
+"n": 16
+},
+"the-stolen-kiss": {
+"q": "Q3220204",
+"creator": "Q271484",
+"ty": [
+"painting"
+],
+"years": [
+1787
+],
+"d": 0,
+"titles": {
+"nl": "De gestolen kus",
+"en": "The stolen kiss"
+},
+"ids": {},
+"n": 16
+},
+"jupiter-neptune-and-pluto": {
+"q": "Q1122537",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1597
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"the-wine-of-saint-martins-day": {
+"q": "Q1198007",
+"creator": "Q43270",
+"ty": [
+"painting"
+],
+"years": [
+1566
+],
+"d": 1,
+"titles": {
+"nl": "De Wijn van het Sint-Maartensfeest"
+},
+"ids": {},
+"n": 16
+},
+"the-source-courbet": {
+"q": "Q4891521",
+"creator": "Q34618",
+"ty": [
+"painting"
+],
+"years": [
+1862
+],
+"d": 0,
+"titles": {
+"en": "The Source"
+},
+"ids": {},
+"n": 16
+},
+"la-promenade": {
+"q": "Q3823474",
+"creator": "Q39931",
+"ty": [
+"painting"
+],
+"years": [
+1870
+],
+"d": 0,
+"titles": {
+"en": "La Promenade"
+},
+"ids": {},
+"n": 16
+},
+"memory-of-the-garden-at-etten": {
+"q": "Q4126322",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"en": "Memory of the Garden at Etten (Ladies of Arles)"
+},
+"ids": {},
+"n": 16
+},
+"the-spanish-singer": {
+"q": "Q2024709",
+"creator": "Q40599",
+"ty": [
+"painting"
+],
+"years": [
+1860
+],
+"d": 0,
+"titles": {
+"es": "Le chanteur espagnol",
+"fr": "Le Chanteur espagnol"
+},
+"ids": {},
+"n": 16
+},
+"flora": {
+"q": "Q2225699",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1634
+],
+"d": 0,
+"titles": {
+"en": "Flora"
+},
+"ids": {},
+"n": 16
+},
+"saint-francis-of-assisi-in-ecstasy": {
+"q": "Q2609235",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1594
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"astronomer-copernicus-or-conversations-w": {
+"q": "Q6609114",
+"creator": "Q189117",
+"ty": [
+"painting"
+],
+"years": [
+1873
+],
+"d": 0,
+"titles": {
+"pl": "Astronom Kopernik, czyli rozmowa z Bogiem"
+},
+"ids": {},
+"n": 16
+},
+"la-grenouillere-renoir": {
+"q": "Q10908882",
+"creator": "Q39931",
+"ty": [
+"painting"
+],
+"years": [
+1875
+],
+"d": 6,
+"titles": {
+"sv": "La Grenouillère",
+"en": "La Grenouillère"
+},
+"ids": {},
+"n": 16
+},
+"in-a-roman-osteria": {
+"q": "Q16965482",
+"creator": "Q547055",
+"ty": [
+"painting"
+],
+"years": [
+1866
+],
+"d": 0,
+"titles": {
+"da": "Fra et romersk osteria"
+},
+"ids": {},
+"n": 16
 }
 }

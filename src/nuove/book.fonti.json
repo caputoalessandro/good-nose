@@ -14739,5 +14739,678 @@
 "openlibrary": "OL1089260W"
 },
 "n": 30
+},
+"mother": {
+"q": "Q169632",
+"creator": "Q12706",
+"ty": [
+"literary work"
+],
+"years": [
+1890,
+1907
+],
+"d": 1,
+"titles": {
+"ru": "МаTь"
+},
+"ids": {
+"openlibrary": "OL40004345W"
+},
+"n": 41
+},
+"germania": {
+"q": "Q428114",
+"creator": "Q2161",
+"ty": [
+"literary work"
+],
+"years": [
+98
+],
+"d": 0,
+"titles": {
+"la": "De origine et situ Germanorum"
+},
+"ids": {
+"openlibrary": "OL1108320W"
+},
+"n": 41
+},
+"samguk-yusa": {
+"q": "Q485538",
+"creator": "Q484286",
+"ty": [
+"literary work"
+],
+"years": [
+1279
+],
+"d": 2,
+"titles": {
+"lzh": "三國遺事"
+},
+"ids": {
+"openlibrary": "OL113193W"
+},
+"n": 38
+},
+"around-the-moon": {
+"q": "Q1327411",
+"creator": "Q33977",
+"ty": [
+"literary work"
+],
+"years": [
+1870
+],
+"d": 0,
+"titles": {
+"fr": "Autour de la Lune"
+},
+"ids": {
+"openlibrary": "OL1100020W"
+},
+"n": 37
+},
+"humiliated-and-insulted": {
+"q": "Q1130546",
+"creator": "Q991",
+"ty": [
+"literary work"
+],
+"years": [
+1861
+],
+"d": 0,
+"titles": {
+"ru": "Униженные и оскорблённые"
+},
+"ids": {
+"openlibrary": "OL166968W"
+},
+"n": 36
+},
+"mabinogion": {
+"q": "Q815523",
+"creator": null,
+"ty": [
+"folklore",
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 35
+},
+"the-valiant-little-tailor": {
+"q": "Q326838",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [
+1812
+],
+"d": 0,
+"titles": {
+"de": "Das tapfere Schneiderlein"
+},
+"ids": {
+"openlibrary": "OL29317553W"
+},
+"n": 34
+},
+"alcestis": {
+"q": "Q1246408",
+"creator": "Q48305",
+"ty": [
+"dramatic work",
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Ἄλκηστις",
+"el": "Alcestis"
+},
+"ids": {
+"openlibrary": "OL10306672W"
+},
+"n": 34
+},
+"new-atlantis": {
+"q": "Q1233830",
+"creator": "Q37388",
+"ty": [
+"document",
+"literary work",
+"unfinished novel"
+],
+"years": [
+1627
+],
+"d": 1,
+"titles": {
+"la": "Nova Atlantis",
+"en": "New Atlantis"
+},
+"ids": {
+"openlibrary": "OL69453W"
+},
+"n": 33
+},
+"two-years-vacation": {
+"q": "Q232055",
+"creator": "Q33977",
+"ty": [
+"literary work"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"fr": "Deux ans de vacances"
+},
+"ids": {
+"openlibrary": "OL1100004W"
+},
+"n": 32
+},
+"liezi": {
+"q": "Q434429",
+"creator": null,
+"ty": [
+"fable",
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL43542316W"
+},
+"n": 32
+},
+"kathasaritsagara": {
+"q": "Q1195043",
+"creator": "Q2997282",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"sa": "कथासरित्सागरः"
+},
+"ids": {
+"openlibrary": "OL7975534W"
+},
+"n": 32
+},
+"existentialism-is-a-humanism": {
+"q": "Q1247929",
+"creator": "Q9364",
+"ty": [
+"literary work"
+],
+"years": [
+1946
+],
+"d": 0,
+"titles": {
+"fr": "L'existentialisme est un humanisme"
+},
+"ids": {
+"openlibrary": "OL1161309W"
+},
+"n": 32
+},
+"don-carlos": {
+"q": "Q498408",
+"creator": "Q22670",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"de": "Dom Karlos. Infant von Spanien"
+},
+"ids": {
+"openlibrary": "OL33402368W"
+},
+"n": 31
+},
+"nicholas-nickleby": {
+"q": "Q847642",
+"creator": "Q5686",
+"ty": [
+"literary work"
+],
+"years": [
+1838,
+1839
+],
+"d": 0,
+"titles": {
+"en": "The Life and Adventures of Nicholas Nickleby"
+},
+"ids": {
+"openlibrary": "OL13114895W"
+},
+"n": 31
+},
+"the-begums-fortune": {
+"q": "Q929899",
+"creator": "Q33977",
+"ty": [
+"literary work"
+],
+"years": [
+1879
+],
+"d": 0,
+"titles": {
+"fr": "Les Cinq cents millions de la Bégum"
+},
+"ids": {
+"openlibrary": "OL31692949W"
+},
+"n": 31
+},
+"paper-towns": {
+"q": "Q1138063",
+"creator": "Q630446",
+"ty": [
+"literary work"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "Paper Towns"
+},
+"ids": {
+"openlibrary": "OL11822690W"
+},
+"n": 30
+},
+"the-torture-garden": {
+"q": "Q692567",
+"creator": "Q23441",
+"ty": [
+"literary work"
+],
+"years": [
+1888,
+1899
+],
+"d": 0,
+"titles": {
+"fr": "Le Jardin des supplices"
+},
+"ids": {},
+"n": 29
+},
+"the-eighteenth-brumaire-of-louis-bonapar": {
+"q": "Q1198259",
+"creator": "Q9061",
+"ty": [
+"literary work"
+],
+"years": [
+1852
+],
+"d": 0,
+"titles": {
+"de": "Der 18te Brumaire des Louis FILIPH Napoleon"
+},
+"ids": {
+"openlibrary": "OL628458W"
+},
+"n": 29
+},
+"the-green-ray": {
+"q": "Q1198883",
+"creator": "Q33977",
+"ty": [
+"literary work"
+],
+"years": [
+1882
+],
+"d": 0,
+"titles": {
+"fr": "Le Rayon vert"
+},
+"ids": {
+"openlibrary": "OL1099976W"
+},
+"n": 29
+},
+"hop-o-my-thumb": {
+"q": "Q1199243",
+"creator": "Q128460",
+"ty": [
+"literary work"
+],
+"years": [
+1697
+],
+"d": 0,
+"titles": {
+"fr": "Le Petit Poucet"
+},
+"ids": {
+"openlibrary": "OL23820W"
+},
+"n": 29
+},
+"the-carpathian-castle": {
+"q": "Q768605",
+"creator": "Q33977",
+"ty": [
+"literary work"
+],
+"years": [
+1889,
+1892
+],
+"d": 0,
+"titles": {
+"fr": "Le Château des Carpathes"
+},
+"ids": {
+"openlibrary": "OL24445679W"
+},
+"n": 28
+},
+"dagon": {
+"q": "Q1157371",
+"creator": "Q169566",
+"ty": [
+"literary work"
+],
+"years": [
+1919
+],
+"d": 0,
+"titles": {
+"en": "Dagon"
+},
+"ids": {},
+"n": 28
+},
+"mathias-sandorf": {
+"q": "Q645024",
+"creator": "Q33977",
+"ty": [
+"literary work"
+],
+"years": [
+1885
+],
+"d": 0,
+"titles": {
+"fr": "Mathias Sandorf"
+},
+"ids": {
+"openlibrary": "OL1099992W"
+},
+"n": 28
+},
+"the-end-of-history-and-the-last-man": {
+"q": "Q1340341",
+"creator": "Q186123",
+"ty": [
+"literary work"
+],
+"years": [
+1990,
+1992
+],
+"d": 0,
+"titles": {
+"en": "The End of History and the Last Man"
+},
+"ids": {
+"openlibrary": "OL2670544W"
+},
+"n": 28
+},
+"the-running-man": {
+"q": "Q25551",
+"creator": "Q39829",
+"ty": [
+"literary work"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {
+"en": "The Running Man"
+},
+"ids": {
+"openlibrary": "OL149188W"
+},
+"n": 27
+},
+"the-island-of-the-day-before": {
+"q": "Q472031",
+"creator": "Q12807",
+"ty": [
+"literary work"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"it": "L'isola del giorno prima",
+"ja": "前日島"
+},
+"ids": {
+"openlibrary": "OL14853089W"
+},
+"n": 27
+},
+"perpetual-peace": {
+"q": "Q229583",
+"creator": "Q9312",
+"ty": [
+"literary work"
+],
+"years": [
+1795
+],
+"d": 0,
+"titles": {
+"de": "Zum ewigen Frieden"
+},
+"ids": {
+"openlibrary": "OL24602520W"
+},
+"n": 27
+},
+"suicide": {
+"q": "Q384404",
+"creator": "Q15948",
+"ty": [
+"literary work"
+],
+"years": [
+1897
+],
+"d": 0,
+"titles": {
+"fr": "Le suicide"
+},
+"ids": {
+"openlibrary": "OL606917W"
+},
+"n": 27
+},
+"eneida": {
+"q": "Q1143998",
+"creator": "Q455246",
+"ty": [
+"literary work"
+],
+"years": [
+1798
+],
+"d": 0,
+"titles": {
+"ru": "Енеида. На малороссійскій языкъ перелиціованная И. Котляревскимъ.",
+"uk": "Енеїда"
+},
+"ids": {},
+"n": 27
+},
+"the-shock-doctrine": {
+"q": "Q1137556",
+"creator": "Q236606",
+"ty": [
+"literary work"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"en": "The Shock Doctrine"
+},
+"ids": {
+"openlibrary": "OL6017238W"
+},
+"n": 27
+},
+"donkeyskin": {
+"q": "Q835505",
+"creator": "Q128460",
+"ty": [
+"literary work"
+],
+"years": [
+1694
+],
+"d": 0,
+"titles": {
+"fr": "Peau d'âne"
+},
+"ids": {
+"openlibrary": "OL24154884W"
+},
+"n": 27
+},
+"with-fire-and-sword": {
+"q": "Q927292",
+"creator": "Q41502",
+"ty": [
+"literary work"
+],
+"years": [
+1883,
+1884
+],
+"d": 0,
+"titles": {
+"pl": "Ogniem i mieczem"
+},
+"ids": {
+"openlibrary": "OL503492W"
+},
+"n": 27
+},
+"history-of-the-lombards": {
+"q": "Q660642",
+"creator": "Q160424",
+"ty": [
+"literary work",
+"reference work"
+],
+"years": [
+790
+],
+"d": 0,
+"titles": {
+"la": "Historia Langobardorum"
+},
+"ids": {
+"openlibrary": "OL9965383W"
+},
+"n": 27
+},
+"the-song-of-hiawatha": {
+"q": "Q279486",
+"creator": "Q152513",
+"ty": [
+"literary work"
+],
+"years": [
+1855
+],
+"d": 0,
+"titles": {
+"en": "The Song of Hiawatha"
+},
+"ids": {
+"openlibrary": "OL495872W"
+},
+"n": 26
+},
+"escape-from-freedom": {
+"q": "Q1277598",
+"creator": "Q57085",
+"ty": [
+"literary work"
+],
+"years": [
+1941
+],
+"d": 0,
+"titles": {
+"en": "Escape from Freedom"
+},
+"ids": {
+"openlibrary": "OL1184906W"
+},
+"n": 25
+},
+"rabinal-achi": {
+"q": "Q1896961",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [
+1850,
+1900
+],
+"d": 350,
+"titles": {},
+"ids": {},
+"n": 25
+},
+"the-kingdom-of-god-is-within-you": {
+"q": "Q143931",
+"creator": "Q7243",
+"ty": [
+"literary work"
+],
+"years": [
+1893
+],
+"d": 1,
+"titles": {
+"ru": "Царство божие внутри вас"
+},
+"ids": {},
+"n": 24
 }
 }
