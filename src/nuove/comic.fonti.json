@@ -6283,5 +6283,513 @@
 },
 "ids": {},
 "n": 17
+},
+"the-amazing-spider-man": {
+"q": "Q944598",
+"creator": "Q181900",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 29
+},
+"kingdom-come": {
+"q": "Q1726645",
+"creator": "Q594438",
+"ty": [
+"comic book series",
+"limited series"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"en": "Kingdom Come"
+},
+"ids": {},
+"n": 10
+},
+"marvels": {
+"q": "Q784338",
+"creator": "Q1507300",
+"ty": [
+"limited series"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"en": "Marvels"
+},
+"ids": {},
+"n": 10
+},
+"whatever-happened-to-the-man-of-tomorrow": {
+"q": "Q565366",
+"creator": "Q205739",
+"ty": [
+"comic"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"ronin": {
+"q": "Q603842",
+"creator": "Q207676",
+"ty": [
+"limited series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL253462W"
+},
+"n": 11
+},
+"cerebus-the-aardvark": {
+"q": "Q162238",
+"creator": "Q1173345",
+"ty": [
+"limited series"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"logicomix": {
+"q": "Q2537008",
+"creator": "Q620479",
+"ty": [
+"graphic novel"
+],
+"years": [
+2008
+],
+"d": 1,
+"titles": {},
+"ids": {
+"openlibrary": "OL14996971W"
+},
+"n": 11
+},
+"locke-key": {
+"q": "Q6665339",
+"creator": "Q370377",
+"ty": [
+"comic book series"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"i-kill-giants": {
+"q": "Q83563",
+"creator": "Q2591864",
+"ty": [
+"limited series"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "I Kill Giants"
+},
+"ids": {},
+"n": 11
+},
+"sweet-tooth": {
+"q": "Q671957",
+"creator": "Q1686329",
+"ty": [
+"comic"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL15931881W"
+},
+"n": 10
+},
+"the-maxx": {
+"q": "Q57209401",
+"creator": "Q1132235",
+"ty": [
+"comic book series"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"groo-the-wanderer": {
+"q": "Q2384735",
+"creator": "Q354575",
+"ty": [
+"comic book series"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"lil-abner": {
+"q": "Q1866715",
+"creator": "Q2060191",
+"ty": [
+"comic book series",
+"comic strip"
+],
+"years": [
+1934
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"uncle-scrooge": {
+"q": "Q1770842",
+"creator": "Q11941",
+"ty": [
+"comic book",
+"comics anthology",
+"periodical"
+],
+"years": [
+1952
+],
+"d": 0,
+"titles": {
+"en": "Uncle Scrooge"
+},
+"ids": {},
+"n": 10
+},
+"classics-illustrated": {
+"q": "Q2744604",
+"creator": "Q4710612",
+"ty": [
+"comic book series",
+"periodical"
+],
+"years": [
+1941
+],
+"d": 0,
+"titles": {
+"en": "Classics Illustrated"
+},
+"ids": {},
+"n": 12
+},
+"the-authority": {
+"q": "Q2481368",
+"creator": "Q540787",
+"ty": [
+"comic book series",
+"group of fictional characters"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"marvel-zombies": {
+"q": "Q260234",
+"creator": "Q311891",
+"ty": [
+"limited series"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"the-blue-coats": {
+"q": "Q1030833",
+"creator": "Q2037254",
+"ty": [
+"comic book series"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"le-petit-spirou": {
+"q": "Q1199290",
+"creator": "Q1654509",
+"ty": [
+"comic book series"
+],
+"years": [
+1987
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"achille-talon": {
+"q": "Q953980",
+"creator": "Q559693",
+"ty": [
+"animated television series",
+"comic book series"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"gil-jourdan": {
+"q": "Q1304462",
+"creator": "Q1390636",
+"ty": [
+"comic book series"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"bernard-prince": {
+"q": "Q526821",
+"creator": "Q983344",
+"ty": [
+"comic book series"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"jeremiah": {
+"q": "Q1687532",
+"creator": "Q983344",
+"ty": [
+"comic book series"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"les-tours-de-bois-maury": {
+"q": "Q1216981",
+"creator": "Q983344",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"ric-hochet": {
+"q": "Q2151630",
+"creator": "Q516530",
+"ty": [
+"comic book series"
+],
+"years": [
+1959
+],
+"d": 4,
+"titles": {
+"fr": "Ric Hochet"
+},
+"ids": {},
+"n": 10
+},
+"clifton": {
+"q": "Q59526",
+"creator": "Q929493",
+"ty": [
+"comic book series"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"fr": "Clifton"
+},
+"ids": {},
+"n": 10
+},
+"leonard": {
+"q": "Q427480",
+"creator": "Q706630",
+"ty": [
+"comic book series"
+],
+"years": [
+1976
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"valhalla": {
+"q": "Q2602450",
+"creator": "Q1344976",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"rasmus-klump": {
+"q": "Q1771634",
+"creator": "Q15831163",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"agent-327": {
+"q": "Q377477",
+"creator": "Q935805",
+"ty": [
+"comic book series"
+],
+"years": [
+1966,
+2000
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"franka": {
+"q": "Q968626",
+"creator": "Q582239",
+"ty": [
+"comic book series"
+],
+"years": [
+1975
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"julia": {
+"q": "Q134442",
+"creator": "Q1054309",
+"ty": [
+"comic book series"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"it": "Julia - Le avventure di una criminologa"
+},
+"ids": {},
+"n": 10
+},
+"dungeon": {
+"q": "Q162328",
+"creator": "Q239897",
+"ty": [
+"comic book series"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"lanfeust-of-troy": {
+"q": "Q1758672",
+"creator": "Q1086381",
+"ty": [
+"comic book series"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"lackadaisy": {
+"q": "Q753095",
+"creator": "Q112049306",
+"ty": [
+"webcomic"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
 }
 }

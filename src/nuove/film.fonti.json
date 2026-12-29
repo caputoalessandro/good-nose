@@ -18347,5 +18347,1259 @@
 "imdb": "tt0398286"
 },
 "n": 92
+},
+"a-clockwork-orange-kubrick": {
+"q": "Q181086",
+"creator": "Q2001",
+"ty": [
+"film"
+],
+"years": [
+1971,
+1972
+],
+"d": 0,
+"titles": {
+"en": "A Clockwork Orange"
+},
+"ids": {
+"imdb": "tt0066921"
+},
+"n": 72
+},
+"one-flew-over-the-cuckoos-nest-forman": {
+"q": "Q171669",
+"creator": "Q51525",
+"ty": [
+"film"
+],
+"years": [
+1975,
+1976
+],
+"d": 0,
+"titles": {
+"en": "One Flew Over the Cuckoo's Nest"
+},
+"ids": {
+"imdb": "tt0073486"
+},
+"n": 78
+},
+"jurassic-park-spielberg": {
+"q": "Q167726",
+"creator": "Q8877",
+"ty": [
+"film"
+],
+"years": [
+1993,
+1994
+],
+"d": 0,
+"titles": {
+"en": "Jurassic Park"
+},
+"ids": {
+"imdb": "tt0107290"
+},
+"n": 99
+},
+"ben-hur-wyler": {
+"q": "Q180098",
+"creator": "Q51495",
+"ty": [
+"film"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"en": "Ben-Hur"
+},
+"ids": {
+"imdb": "tt0052618"
+},
+"n": 78
+},
+"trainspotting-boyle": {
+"q": "Q109135",
+"creator": "Q134867",
+"ty": [
+"film"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"en": "Trainspotting"
+},
+"ids": {
+"imdb": "tt0117951"
+},
+"n": 63
+},
+"breakfast-at-tiffanys-edwards": {
+"q": "Q193066",
+"creator": "Q56093",
+"ty": [
+"film"
+],
+"years": [
+1961,
+1962
+],
+"d": 0,
+"titles": {
+"en": "Breakfast at Tiffany's"
+},
+"ids": {
+"imdb": "tt0054698"
+},
+"n": 62
+},
+"doctor-zhivago-lean": {
+"q": "Q323827",
+"creator": "Q55260",
+"ty": [
+"film"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"en": "Doctor Zhivago"
+},
+"ids": {
+"imdb": "tt0059113"
+},
+"n": 61
+},
+"the-english-patient-minghella": {
+"q": "Q63026",
+"creator": "Q188726",
+"ty": [
+"film"
+],
+"years": [
+1996,
+1997
+],
+"d": 0,
+"titles": {
+"en": "The English Patient"
+},
+"ids": {
+"imdb": "tt0116209"
+},
+"n": 72
+},
+"life-of-pi-lee": {
+"q": "Q152780",
+"creator": "Q160726",
+"ty": [
+"film"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"en": "Life of Pi"
+},
+"ids": {
+"imdb": "tt0454876"
+},
+"n": 73
+},
+"the-green-mile-darabont": {
+"q": "Q208263",
+"creator": "Q295445",
+"ty": [
+"film"
+],
+"years": [
+1999,
+2000
+],
+"d": 0,
+"titles": {
+"en": "The Green Mile"
+},
+"ids": {
+"imdb": "tt0120689",
+"musicbrainz": "4c3268a2-29ec-3322-be98-1260dc480786"
+},
+"n": 79
+},
+"avatar": {
+"q": "Q24871",
+"creator": "Q42574",
+"ty": [
+"film"
+],
+"years": [
+2009,
+2022
+],
+"d": 0,
+"titles": {
+"en": "Avatar"
+},
+"ids": {
+"imdb": "tt0499549"
+},
+"n": 122
+},
+"the-avengers": {
+"q": "Q182218",
+"creator": "Q298025",
+"ty": [
+"film"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"en": "The Avengers"
+},
+"ids": {
+"imdb": "tt0848228"
+},
+"n": 96
+},
+"iron-man": {
+"q": "Q192724",
+"creator": "Q295964",
+"ty": [
+"film"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "Iron Man"
+},
+"ids": {
+"imdb": "tt0371746"
+},
+"n": 84
+},
+"batman-begins": {
+"q": "Q166262",
+"creator": "Q25191",
+"ty": [
+"film"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "Batman Begins"
+},
+"ids": {
+"imdb": "tt0372784"
+},
+"n": 85
+},
+"spider-man-2": {
+"q": "Q190145",
+"creator": "Q275402",
+"ty": [
+"film"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"en": "Spider-Man 2"
+},
+"ids": {
+"imdb": "tt0316654"
+},
+"n": 70
+},
+"guardians-of-the-galaxy": {
+"q": "Q5887360",
+"creator": "Q717015",
+"ty": [
+"film"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"en": "Guardians of the Galaxy"
+},
+"ids": {
+"imdb": "tt2015381"
+},
+"n": 72
+},
+"deadpool": {
+"q": "Q19347291",
+"creator": "Q19561563",
+"ty": [
+"film"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "Deadpool"
+},
+"ids": {
+"imdb": "tt1431045"
+},
+"n": 72
+},
+"x-men": {
+"q": "Q106182",
+"creator": "Q220751",
+"ty": [
+"film"
+],
+"years": [
+2000,
+2009
+],
+"d": 0,
+"titles": {
+"en": "X-Men"
+},
+"ids": {
+"imdb": "tt0120903"
+},
+"n": 64
+},
+"wonder-woman": {
+"q": "Q20502242",
+"creator": "Q456910",
+"ty": [
+"film"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "Wonder Woman"
+},
+"ids": {
+"imdb": "tt0451279"
+},
+"n": 71
+},
+"the-batman": {
+"q": "Q61117344",
+"creator": "Q931613",
+"ty": [
+"film"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "The Batman"
+},
+"ids": {
+"imdb": "tt1877830"
+},
+"n": 64
+},
+"return-of-the-jedi": {
+"q": "Q181803",
+"creator": "Q471402",
+"ty": [
+"film"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "Star Wars Episode VI: Return of the Jedi"
+},
+"ids": {
+"imdb": "tt0086190"
+},
+"n": 83
+},
+"indiana-jones-and-the-temple-of-doom": {
+"q": "Q179215",
+"creator": "Q8877",
+"ty": [
+"film"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"en": "Indiana Jones and the Temple of Doom"
+},
+"ids": {
+"imdb": "tt0087469"
+},
+"n": 70
+},
+"the-matrix-reloaded": {
+"q": "Q189600",
+"creator": "Q9544977",
+"ty": [
+"film"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "The Matrix Reloaded"
+},
+"ids": {
+"imdb": "tt0234215"
+},
+"n": 66
+},
+"back-to-the-future-part-ii": {
+"q": "Q109331",
+"creator": "Q187364",
+"ty": [
+"film"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {
+"en": "Back to the Future Part II"
+},
+"ids": {
+"imdb": "tt0096874"
+},
+"n": 72
+},
+"the-godfather-part-iii": {
+"q": "Q202326",
+"creator": "Q56094",
+"ty": [
+"film"
+],
+"years": [
+1990,
+1991
+],
+"d": 0,
+"titles": {
+"en": "The Godfather Part III"
+},
+"ids": {
+"imdb": "tt0099674"
+},
+"n": 76
+},
+"the-hobbit-an-unexpected-journey": {
+"q": "Q80379",
+"creator": "Q4465",
+"ty": [
+"film"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"en": "The Hobbit: An Unexpected Journey"
+},
+"ids": {
+"imdb": "tt0903624"
+},
+"n": 75
+},
+"star-wars-episode-vii-the-force-awakens": {
+"q": "Q6074",
+"creator": "Q188137",
+"ty": [
+"film"
+],
+"years": [
+2015,
+2016
+],
+"d": 0,
+"titles": {
+"en": "Star Wars: The Force Awakens"
+},
+"ids": {
+"imdb": "tt2488496"
+},
+"n": 75
+},
+"harry-potter-and-the-philosophers-stone": {
+"q": "Q102438",
+"creator": "Q75079",
+"ty": [
+"film"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"en-gb": "Harry Potter and the Philosopher's Stone",
+"en": "Harry Potter and the Sorcerer's Stone"
+},
+"ids": {
+"imdb": "tt0241527"
+},
+"n": 99
+},
+"skyfall": {
+"q": "Q4941",
+"creator": "Q223233",
+"ty": [
+"film"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"en": "Skyfall"
+},
+"ids": {
+"imdb": "tt1074638"
+},
+"n": 79
+},
+"goldfinger-hamilton": {
+"q": "Q106440",
+"creator": "Q363653",
+"ty": [
+"film"
+],
+"years": [
+1964,
+1965
+],
+"d": 0,
+"titles": {
+"en": "Goldfinger"
+},
+"ids": {
+"imdb": "tt0058150"
+},
+"n": 66
+},
+"goldeneye": {
+"q": "Q19089",
+"creator": "Q282033",
+"ty": [
+"film"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {
+"en": "GoldenEye"
+},
+"ids": {
+"imdb": "tt0113189"
+},
+"n": 68
+},
+"the-bourne-identity": {
+"q": "Q105624",
+"creator": "Q349339",
+"ty": [
+"film"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"en": "The Bourne Identity"
+},
+"ids": {
+"imdb": "tt0258463"
+},
+"n": 62
+},
+"top-gun": {
+"q": "Q110138",
+"creator": "Q193648",
+"ty": [
+"film"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"en": "Top Gun"
+},
+"ids": {
+"imdb": "tt0092099"
+},
+"n": 62
+},
+"oceans-eleven": {
+"q": "Q205447",
+"creator": "Q103917",
+"ty": [
+"film"
+],
+"years": [
+2001,
+2002
+],
+"d": 0,
+"titles": {
+"en": "Ocean's Eleven"
+},
+"ids": {
+"imdb": "tt0240772"
+},
+"n": 60
+},
+"independence-day": {
+"q": "Q105387",
+"creator": "Q60100",
+"ty": [
+"film"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"fi": "Independence day – Maailmojen sota",
+"en": "Independence Day"
+},
+"ids": {
+"imdb": "tt0116629"
+},
+"n": 71
+},
+"the-mummy": {
+"q": "Q202508",
+"creator": "Q363402",
+"ty": [
+"film"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"en": "The Mummy"
+},
+"ids": {
+"imdb": "tt0120616"
+},
+"n": 71
+},
+"sherlock-holmes": {
+"q": "Q200396",
+"creator": "Q192990",
+"ty": [
+"film"
+],
+"years": [
+2009,
+2010
+],
+"d": 0,
+"titles": {
+"en": "Sherlock Holmes"
+},
+"ids": {
+"imdb": "tt0988045"
+},
+"n": 67
+},
+"saw": {
+"q": "Q486239",
+"creator": "Q108047434",
+"ty": [
+"film"
+],
+"years": [
+2003,
+2004,
+2005
+],
+"d": 0,
+"titles": {
+"en": "Saw"
+},
+"ids": {
+"imdb": "tt0387564"
+},
+"n": 67
+},
+"the-fast-and-the-furious": {
+"q": "Q155476",
+"creator": "Q503966",
+"ty": [
+"film"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"en": "The Fast and the Furious"
+},
+"ids": {
+"imdb": "tt0232500"
+},
+"n": 67
+},
+"troy": {
+"q": "Q186587",
+"creator": "Q65321",
+"ty": [
+"film"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"en": "Troy"
+},
+"ids": {
+"imdb": "tt0332452"
+},
+"n": 75
+},
+"300-snyder": {
+"q": "Q131390",
+"creator": "Q139890",
+"ty": [
+"film"
+],
+"years": [
+2007
+],
+"d": 1,
+"titles": {
+"en": "300"
+},
+"ids": {
+"imdb": "tt0416449"
+},
+"n": 83
+},
+"sin-city-rodriguez": {
+"q": "Q192115",
+"creator": "Q207676",
+"ty": [
+"film"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "Sin City"
+},
+"ids": {
+"imdb": "tt0401792"
+},
+"n": 63
+},
+"the-curious-case-of-benjamin-button": {
+"q": "Q183239",
+"creator": "Q184903",
+"ty": [
+"film"
+],
+"years": [
+2008,
+2009
+],
+"d": 0,
+"titles": {
+"en": "The Curious Case of Benjamin Button"
+},
+"ids": {
+"imdb": "tt0421715"
+},
+"n": 64
+},
+"shakespeare-in-love": {
+"q": "Q182944",
+"creator": "Q51516",
+"ty": [
+"film"
+],
+"years": [
+1998,
+1999
+],
+"d": 0,
+"titles": {
+"en": "Shakespeare in Love"
+},
+"ids": {
+"imdb": "tt0138097"
+},
+"n": 72
+},
+"the-martian-scott": {
+"q": "Q18547944",
+"creator": "Q56005",
+"ty": [
+"film"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "The Martian"
+},
+"ids": {
+"imdb": "tt3659388"
+},
+"n": 72
+},
+"prometheus": {
+"q": "Q192686",
+"creator": "Q56005",
+"ty": [
+"film"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"en": "Prometheus"
+},
+"ids": {
+"imdb": "tt1446714"
+},
+"n": 65
+},
+"kingdom-of-heaven": {
+"q": "Q207698",
+"creator": "Q56005",
+"ty": [
+"film"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "Kingdom of Heaven"
+},
+"ids": {
+"imdb": "tt0320661"
+},
+"n": 67
+},
+"crash": {
+"q": "Q188000",
+"creator": "Q314935",
+"ty": [
+"film"
+],
+"years": [
+2004,
+2005
+],
+"d": 0,
+"titles": {
+"en": "Crash"
+},
+"ids": {
+"imdb": "tt0375679",
+"musicbrainz": "6ce759f9-3d05-3ead-94e8-7fe13edf40ea"
+},
+"n": 63
+},
+"basic-instinct": {
+"q": "Q146673",
+"creator": "Q129079",
+"ty": [
+"film"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"en": "Basic Instinct"
+},
+"ids": {
+"imdb": "tt0103772"
+},
+"n": 61
+},
+"ghost": {
+"q": "Q49003",
+"creator": "Q363666",
+"ty": [
+"film"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"en": "Ghost"
+},
+"ids": {
+"imdb": "tt0099653"
+},
+"n": 59
+},
+"dune-lynch": {
+"q": "Q114819",
+"creator": "Q2071",
+"ty": [
+"film"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"en": "Dune"
+},
+"ids": {
+"imdb": "tt0087182"
+},
+"n": 60
+},
+"dune-villeneuve": {
+"q": "Q60834962",
+"creator": "Q548823",
+"ty": [
+"film"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "Dune"
+},
+"ids": {
+"imdb": "tt1160419"
+},
+"n": 71
+},
+"the-passion-of-the-christ": {
+"q": "Q51668",
+"creator": "Q42229",
+"ty": [
+"film"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"en": "The Passion of the Christ"
+},
+"ids": {
+"imdb": "tt0335345"
+},
+"n": 60
+},
+"hacksaw-ridge": {
+"q": "Q21010856",
+"creator": "Q42229",
+"ty": [
+"film"
+],
+"years": [
+2016,
+2017
+],
+"d": 0,
+"titles": {
+"en": "Hacksaw Ridge"
+},
+"ids": {
+"imdb": "tt2119532"
+},
+"n": 60
+},
+"american-psycho-harron": {
+"q": "Q1405126",
+"creator": "Q348868",
+"ty": [
+"film"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"en": "American Psycho"
+},
+"ids": {
+"imdb": "tt0144084"
+},
+"n": 59
+},
+"tenet": {
+"q": "Q63985561",
+"creator": "Q25191",
+"ty": [
+"film"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "Tenet"
+},
+"ids": {
+"imdb": "tt6723592"
+},
+"n": 59
+},
+"the-hateful-eight": {
+"q": "Q18225084",
+"creator": "Q3772",
+"ty": [
+"film"
+],
+"years": [
+2015,
+2016
+],
+"d": 0,
+"titles": {
+"en": "The Hateful Eight"
+},
+"ids": {
+"imdb": "tt3460252"
+},
+"n": 59
+},
+"the-help-taylor": {
+"q": "Q204374",
+"creator": "Q2639828",
+"ty": [
+"film"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"en": "The Help"
+},
+"ids": {
+"imdb": "tt1454029"
+},
+"n": 59
+},
+"the-reader-daldry": {
+"q": "Q159063",
+"creator": "Q313506",
+"ty": [
+"film"
+],
+"years": [
+2008,
+2009
+],
+"d": 0,
+"titles": {
+"en": "The Reader"
+},
+"ids": {
+"imdb": "tt0976051"
+},
+"n": 59
+},
+"king-kong-jackson": {
+"q": "Q160215",
+"creator": "Q4465",
+"ty": [
+"film"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "King Kong"
+},
+"ids": {
+"imdb": "tt0360717"
+},
+"n": 59
+},
+"the-terminal-spielberg": {
+"q": "Q318766",
+"creator": "Q8877",
+"ty": [
+"film"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"en": "The Terminal"
+},
+"ids": {
+"imdb": "tt0362227",
+"musicbrainz": "5f84f68a-826e-3e9c-a723-088c4dacb776"
+},
+"n": 65
+},
+"the-great-gatsby": {
+"q": "Q892735",
+"creator": "Q250545",
+"ty": [
+"film"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {
+"en": "The Great Gatsby"
+},
+"ids": {
+"imdb": "tt1343092",
+"musicbrainz": "892b98f4-7aa1-4954-a6c9-e5ec27e025c1"
+},
+"n": 60
+},
+"the-hunger-games-ross": {
+"q": "Q212965",
+"creator": "Q598675",
+"ty": [
+"film"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"en": "The Hunger Games",
+"fr-ca": "Hunger Games : Le Film"
+},
+"ids": {
+"imdb": "tt1392170"
+},
+"n": 73
+},
+"star-trek": {
+"q": "Q213081",
+"creator": "Q188137",
+"ty": [
+"film"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "Star Trek"
+},
+"ids": {
+"imdb": "tt0796366"
+},
+"n": 61
+},
+"american-hustle": {
+"q": "Q9013673",
+"creator": "Q314342",
+"ty": [
+"film"
+],
+"years": [
+2013,
+2014
+],
+"d": 0,
+"titles": {
+"en": "American Hustle"
+},
+"ids": {
+"imdb": "tt1800241"
+},
+"n": 59
+},
+"bohemian-rhapsody-singer": {
+"q": "Q27894574",
+"creator": "Q220751",
+"ty": [
+"film"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "Bohemian Rhapsody"
+},
+"ids": {
+"imdb": "tt1727824"
+},
+"n": 64
+},
+"fantastic-beasts-and-where-to-find-them": {
+"q": "Q18199330",
+"creator": "Q312988",
+"ty": [
+"film"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "Fantastic Beasts and Where to Find Them"
+},
+"ids": {
+"imdb": "tt3183660"
+},
+"n": 66
+},
+"twilight-hardwicke": {
+"q": "Q160071",
+"creator": "Q229598",
+"ty": [
+"film"
+],
+"years": [
+2008,
+2009
+],
+"d": 0,
+"titles": {
+"en": "Twilight"
+},
+"ids": {
+"imdb": "tt1099212"
+},
+"n": 74
 }
 }

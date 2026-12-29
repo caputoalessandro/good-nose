@@ -17777,5 +17777,919 @@
 "openlibrary": "OL20024135M"
 },
 "n": 31
+},
+"nicomachean-ethics": {
+"q": "Q474537",
+"creator": "Q868",
+"ty": [
+"literary work",
+"text"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Ἠθικὰ Νικομάχεια"
+},
+"ids": {
+"openlibrary": "OL8273964W"
+},
+"n": 56
+},
+"phaedo": {
+"q": "Q244161",
+"creator": "Q859",
+"ty": [
+"Platonic dialogue",
+"written work"
+],
+"years": [
+-360
+],
+"d": 20,
+"titles": {
+"grc": "Φαίδων"
+},
+"ids": {
+"openlibrary": "OL51805W"
+},
+"n": 49
+},
+"phaedrus": {
+"q": "Q555862",
+"creator": "Q859",
+"ty": [
+"written work"
+],
+"years": [
+-369
+],
+"d": 1,
+"titles": {
+"grc": "Φαῖδρος"
+},
+"ids": {
+"openlibrary": "OL51816W"
+},
+"n": 46
+},
+"natural-history": {
+"q": "Q442",
+"creator": "Q82778",
+"ty": [
+"written work"
+],
+"years": [
+74
+],
+"d": 3,
+"titles": {
+"la": "Naturalis historia"
+},
+"ids": {
+"openlibrary": "OL8298554W"
+},
+"n": 57
+},
+"annals": {
+"q": "Q564358",
+"creator": "Q2161",
+"ty": [
+"historical non-fiction work",
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"la": "Ab excessu divi Augusti"
+},
+"ids": {
+"openlibrary": "OL1108258W"
+},
+"n": 38
+},
+"the-twelve-caesars": {
+"q": "Q1229963",
+"creator": "Q10133",
+"ty": [
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"la": "Dē vītā Caesarum"
+},
+"ids": {
+"openlibrary": "OL812798W"
+},
+"n": 35
+},
+"records-of-the-grand-historian": {
+"q": "Q272530",
+"creator": "Q9372",
+"ty": [
+"history book",
+"written work"
+],
+"years": [
+-90,
+-89
+],
+"d": 1,
+"titles": {
+"lzh": "史記"
+},
+"ids": {},
+"n": 61
+},
+"lives-and-opinions-of-eminent-philosophe": {
+"q": "Q1282359",
+"creator": "Q59138",
+"ty": [
+"written work"
+],
+"years": [
+300
+],
+"d": 70,
+"titles": {
+"grc": "Βίοι καὶ γνῶμαι τῶν ἐν φιλοσοφίᾳ εὐδοκιμησάντων"
+},
+"ids": {
+"openlibrary": "OL15234188W"
+},
+"n": 27
+},
+"the-city-of-god": {
+"q": "Q212318",
+"creator": "Q8018",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "The City of God",
+"ja": "神の国",
+"la": "De civitate Dei contra paganos"
+},
+"ids": {
+"openlibrary": "OL10726929W"
+},
+"n": 48
+},
+"the-imitation-of-christ": {
+"q": "Q670350",
+"creator": "Q220976",
+"ty": [
+"literary work"
+],
+"years": [
+1418
+],
+"d": 0,
+"titles": {
+"la": "Dē imitātiōne Christī"
+},
+"ids": {
+"openlibrary": "OL260847W"
+},
+"n": 44
+},
+"discourse-on-the-method": {
+"q": "Q731224",
+"creator": "Q9191",
+"ty": [
+"written work"
+],
+"years": [
+1637
+],
+"d": 0,
+"titles": {
+"fr": "Discours de la méthode pour bien conduire sa raison, et chercher la vérité dans les sciences"
+},
+"ids": {
+"openlibrary": "OL24261131W"
+},
+"n": 43
+},
+"critique-of-pure-reason": {
+"q": "Q220002",
+"creator": "Q9312",
+"ty": [
+"philosophical work",
+"written work"
+],
+"years": [
+1781
+],
+"d": 0,
+"titles": {
+"en": "Critique of Pure Reason",
+"de": "Kritik der reinen Vernunft"
+},
+"ids": {
+"openlibrary": "OL99844W"
+},
+"n": 60
+},
+"the-social-contract": {
+"q": "Q190126",
+"creator": "Q6527",
+"ty": [
+"written work"
+],
+"years": [
+1762
+],
+"d": 0,
+"titles": {
+"fr": "Du contrat social, ou Principes du droit politique"
+},
+"ids": {
+"openlibrary": "OL28953865W"
+},
+"n": 45
+},
+"the-spirit-of-the-laws": {
+"q": "Q514727",
+"creator": "Q15975",
+"ty": [
+"written work"
+],
+"years": [
+1748,
+1750
+],
+"d": 0,
+"titles": {
+"fr": "De l’esprit des loix"
+},
+"ids": {
+"openlibrary": "OL8970556W"
+},
+"n": 42
+},
+"on-liberty": {
+"q": "Q1055881",
+"creator": "Q50020",
+"ty": [
+"written work"
+],
+"years": [
+1859
+],
+"d": 0,
+"titles": {
+"en": "On liberty"
+},
+"ids": {
+"openlibrary": "OL1068091W"
+},
+"n": 39
+},
+"the-subjection-of-women": {
+"q": "Q3407659",
+"creator": "Q50020",
+"ty": [
+"written work"
+],
+"years": [
+1869
+],
+"d": 0,
+"titles": {
+"en": "The Subjection of Women"
+},
+"ids": {
+"openlibrary": "OL1068105W"
+},
+"n": 25
+},
+"the-protestant-ethic-and-the-spirit-of-c": {
+"q": "Q392937",
+"creator": "Q9387",
+"ty": [
+"monograph",
+"written work"
+],
+"years": [
+1905
+],
+"d": 0,
+"titles": {
+"de": "Die protestantische Ethik und der Geist des Kapitalismus"
+},
+"ids": {
+"openlibrary": "OL1362905W"
+},
+"n": 38
+},
+"the-phenomenology-of-spirit": {
+"q": "Q877510",
+"creator": "Q9235",
+"ty": [
+"creative work",
+"written work"
+],
+"years": [
+1807
+],
+"d": 0,
+"titles": {
+"de": "Phänomenologie des Geistes"
+},
+"ids": {
+"openlibrary": "OL16947849W"
+},
+"n": 38
+},
+"being-and-nothingness": {
+"q": "Q119709",
+"creator": "Q9364",
+"ty": [
+"written work"
+],
+"years": [
+1943
+],
+"d": 0,
+"titles": {
+"fr": "L'Être et le Néant"
+},
+"ids": {
+"openlibrary": "OL1161325W"
+},
+"n": 41
+},
+"a-theory-of-justice": {
+"q": "Q300588",
+"creator": "Q172544",
+"ty": [
+"written work"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"en": "A Theory of Justice"
+},
+"ids": {
+"openlibrary": "OL30310W"
+},
+"n": 29
+},
+"the-art-of-loving": {
+"q": "Q973382",
+"creator": "Q57085",
+"ty": [
+"written work"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {
+"en": "The Art of Loving"
+},
+"ids": {
+"openlibrary": "OL1184991W"
+},
+"n": 29
+},
+"the-selfish-gene": {
+"q": "Q212789",
+"creator": "Q44461",
+"ty": [
+"version, edition or translation",
+"written work"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"en-gb": "The Selfish Gene"
+},
+"ids": {
+"openlibrary": "OL1966488W"
+},
+"n": 43
+},
+"sapiens-a-brief-history-of-humankind": {
+"q": "Q12411055",
+"creator": "Q2484404",
+"ty": [
+"written work"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"he": "mamagueverria",
+"en": "Sapiens"
+},
+"ids": {
+"openlibrary": "OL17628800W"
+},
+"n": 43
+},
+"guns-germs-and-steel": {
+"q": "Q279022",
+"creator": "Q205772",
+"ty": [
+"written work"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"en": "Guns, Germs, and Steel"
+},
+"ids": {
+"openlibrary": "OL276558W"
+},
+"n": 40
+},
+"into-the-wild-krakauer": {
+"q": "Q1235125",
+"creator": "Q368337",
+"ty": [
+"written work"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"en": "Into the Wild"
+},
+"ids": {
+"openlibrary": "OL1974546W"
+},
+"n": 27
+},
+"the-history-of-the-decline-and-fall-of-t": {
+"q": "Q313030",
+"creator": "Q161841",
+"ty": [
+"literary work",
+"written work"
+],
+"years": [
+1776
+],
+"d": 0,
+"titles": {
+"en": "The History of the Decline and Fall of the Roman Empire"
+},
+"ids": {
+"openlibrary": "OL1285005W"
+},
+"n": 44
+},
+"the-city-of-the-sun": {
+"q": "Q913656",
+"creator": "Q191850",
+"ty": [
+"written work"
+],
+"years": [
+1602,
+1623
+],
+"d": 0,
+"titles": {
+"it": "La città del sole"
+},
+"ids": {
+"openlibrary": "OL752625W"
+},
+"n": 33
+},
+"on-war": {
+"q": "Q1981770",
+"creator": "Q76430",
+"ty": [
+"written work"
+],
+"years": [
+1832
+],
+"d": 0,
+"titles": {
+"de": "Vom Kriege"
+},
+"ids": {
+"openlibrary": "OL62744W"
+},
+"n": 33
+},
+"elements": {
+"q": "Q172891",
+"creator": "Q8747",
+"ty": [
+"reference work",
+"written work"
+],
+"years": [
+-300
+],
+"d": 0,
+"titles": {
+"grc": "Στοιχεῖα"
+},
+"ids": {
+"openlibrary": "OL912130W"
+},
+"n": 94
+},
+"de-humani-corporis-fabrica": {
+"q": "Q1233009",
+"creator": "Q170267",
+"ty": [
+"treatise",
+"written work"
+],
+"years": [
+1543
+],
+"d": 0,
+"titles": {
+"la": "De humani corporis fabrica libri septem"
+},
+"ids": {},
+"n": 27
+},
+"de-revolutionibus-orbium-coelestium": {
+"q": "Q845981",
+"creator": "Q619",
+"ty": [
+"written work"
+],
+"years": [
+1543
+],
+"d": 0,
+"titles": {
+"la": "De Revolutionibus Orbium Coelestium"
+},
+"ids": {
+"openlibrary": "OL17613840W"
+},
+"n": 39
+},
+"the-birds-of-america": {
+"q": "Q377817",
+"creator": "Q182882",
+"ty": [
+"written work"
+],
+"years": [
+1827
+],
+"d": 0,
+"titles": {
+"en": "The Birds of America; from original drawings by John James Audubon"
+},
+"ids": {
+"openlibrary": "OL6360245M"
+},
+"n": 27
+},
+"lady-susan": {
+"q": "Q581180",
+"creator": "Q36322",
+"ty": [
+"written work"
+],
+"years": [
+1794,
+1871
+],
+"d": 0,
+"titles": {
+"en": "Lady Susan"
+},
+"ids": {
+"openlibrary": "OL66614W"
+},
+"n": 29
+},
+"memories-of-my-melancholy-whores": {
+"q": "Q1051965",
+"creator": "Q5878",
+"ty": [
+"written work"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"es": "Memoria de mis putas tristes"
+},
+"ids": {
+"musicbrainz": "f7054fe9-aa89-413a-92c8-65a677cb2dd9",
+"openlibrary": "OL17741666W"
+},
+"n": 29
+},
+"after-dark": {
+"q": "Q2270009",
+"creator": "Q134798",
+"ty": [
+"written work"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"ar": "ما بعد الظلام",
+"ja": "アフターダーク"
+},
+"ids": {
+"openlibrary": "OL17461970W"
+},
+"n": 25
+},
+"the-da-vinci-code": {
+"q": "Q81689",
+"creator": "Q7345",
+"ty": [
+"literary work"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "The Da Vinci Code"
+},
+"ids": {
+"openlibrary": "OL15290484W"
+},
+"n": 85
+},
+"twilight": {
+"q": "Q189378",
+"creator": "Q160219",
+"ty": [
+"literary work"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "Twilight"
+},
+"ids": {
+"openlibrary": "OL5720023W"
+},
+"n": 61
+},
+"eragon": {
+"q": "Q185449",
+"creator": "Q93620",
+"ty": [
+"literary work"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "Eragon"
+},
+"ids": {
+"openlibrary": "OL5819895W"
+},
+"n": 52
+},
+"the-lightning-thief": {
+"q": "Q501514",
+"creator": "Q212727",
+"ty": [
+"literary work"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "The Lightning Thief"
+},
+"ids": {
+"openlibrary": "OL492658W"
+},
+"n": 41
+},
+"catching-fire": {
+"q": "Q837140",
+"creator": "Q228624",
+"ty": [
+"literary work"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "Catching Fire"
+},
+"ids": {
+"openlibrary": "OL5735360W"
+},
+"n": 43
+},
+"harry-potter-and-the-goblet-of-fire": {
+"q": "Q46751",
+"creator": "Q34660",
+"ty": [
+"literary work"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"en": "Harry Potter and the Goblet of Fire"
+},
+"ids": {
+"openlibrary": "OL82560W"
+},
+"n": 91
+},
+"harry-potter-and-the-deathly-hallows": {
+"q": "Q46758",
+"creator": "Q34660",
+"ty": [
+"literary work"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"en": "Harry Potter and the Deathly Hallows"
+},
+"ids": {
+"openlibrary": "OL82586W"
+},
+"n": 89
+},
+"the-magicians-nephew": {
+"q": "Q477831",
+"creator": "Q9204",
+"ty": [
+"literary work"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {
+"en": "The Magican's Nephew"
+},
+"ids": {
+"openlibrary": "OL71172W"
+},
+"n": 46
+},
+"five-weeks-in-a-balloon": {
+"q": "Q622634",
+"creator": "Q33977",
+"ty": [
+"literary work"
+],
+"years": [
+1863
+],
+"d": 0,
+"titles": {
+"fr": "Cinq semaines en ballon"
+},
+"ids": {
+"openlibrary": "OL20940863W"
+},
+"n": 43
+},
+"in-search-of-the-castaways": {
+"q": "Q1213902",
+"creator": "Q33977",
+"ty": [
+"literary work"
+],
+"years": [
+1864,
+1865,
+1868
+],
+"d": 0,
+"titles": {
+"fr": "Les Enfants du capitaine Grant"
+},
+"ids": {
+"openlibrary": "OL1100001W"
+},
+"n": 47
+},
+"rumpelstiltskin": {
+"q": "Q322188",
+"creator": "Q6714",
+"ty": [
+"literary work"
+],
+"years": [
+1812,
+1900
+],
+"d": 0,
+"titles": {
+"de": "Rumpelstilzchen"
+},
+"ids": {
+"openlibrary": "OL27738895W"
+},
+"n": 47
+},
+"town-musicians-of-bremen": {
+"q": "Q112015",
+"creator": "Q6701",
+"ty": [
+"literary work"
+],
+"years": [
+1819
+],
+"d": 0,
+"titles": {
+"de": "Die Bremer Stadtmusikanten"
+},
+"ids": {
+"openlibrary": "OL27707873W"
+},
+"n": 58
+},
+"a-scandal-in-bohemia": {
+"q": "Q265546",
+"creator": "Q35610",
+"ty": [
+"literary work"
+],
+"years": [
+1892
+],
+"d": 1,
+"titles": {
+"en": "A Scandal in Bohemia"
+},
+"ids": {
+"openlibrary": "OL14930611W"
+},
+"n": 43
+},
+"if": {
+"q": "Q1419321",
+"creator": "Q34743",
+"ty": [
+"written work"
+],
+"years": [
+1895,
+1910
+],
+"d": 0,
+"titles": {
+"en": "If—"
+},
+"ids": {},
+"n": 29
+},
+"grimms-fairy-tales": {
+"q": "Q163027",
+"creator": "Q6714",
+"ty": [
+"literary work"
+],
+"years": [
+1806,
+1812,
+1813,
+1819
+],
+"d": 0,
+"titles": {
+"de": "Kinder- und Hausmärchen"
+},
+"ids": {
+"openlibrary": "OL45361W"
+},
+"n": 49
 }
 }
