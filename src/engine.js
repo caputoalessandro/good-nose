@@ -221,11 +221,12 @@ function makeEngine(CAT, LAB) {
   function creatorKey(e) { return e.type === 'creator' ? e.source.wikidata : e.creator?.wikidata || null; }
 
   /* Sei coppie di opere molto diverse */
-  function pairs(st, rnd = Math.random, n = 6) {
+  function pairs(st, rnd = Math.random, n = 6, art) {
+    const all = CAT.filter(e => fits(e, art));
     const s = Object.fromEntries(st.log.map(ev => [ev.id, 1]));
-    let pool = CAT.filter(e => !s[e.id] && e.scales.fame >= 3 && e.scales.accessibility >= 3);
-    if (pool.length < n * 4) pool = CAT.filter(e => !s[e.id]);
-    if (pool.length < 2) pool = CAT.slice();
+    let pool = all.filter(e => !s[e.id] && e.scales.fame >= 3 && e.scales.accessibility >= 3);
+    if (pool.length < n * 4) pool = all.filter(e => !s[e.id]);
+    if (pool.length < 2) pool = all.slice();
     pool = pool.map(e => [rnd(), e]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
     const out = [];
     while (out.length < n && pool.length > 1) {
@@ -268,9 +269,9 @@ function makeEngine(CAT, LAB) {
       && isObj(d.notes) && Object.entries(d.notes).every(([k, v]) => isId(k) && typeof v === 'string' && v.length <= MAXNOTE)
       && Array.isArray(d.muted) && d.muted.every(okKey)
       && Array.isArray(d.shown) && d.shown.every(isId)
-      && isObj(d.opt) && DISTANCES.includes(d.opt.distance);
+      && isObj(d.opt) && DISTANCES.includes(d.opt.distance) && (!d.opt.art || LAB.tags.art.some(x => x.id === d.opt.art));
     if (!good) return { err: 'content' };
-    return { ok: { v: 1, log: d.log.map(({ id, a, t, r }) => ({ id, a, t, r: [...new Set(r)] })), notes: { ...d.notes }, muted: [...new Set(d.muted)], shown: d.shown.slice(-200), opt: { distance: d.opt.distance } } };
+    return { ok: { v: 1, log: d.log.map(({ id, a, t, r }) => ({ id, a, t, r: [...new Set(r)] })), notes: { ...d.notes }, muted: [...new Set(d.muted)], shown: d.shown.slice(-200), opt: { distance: d.opt.distance, ...(d.opt.art ? { art: d.opt.art } : {}) } } };
   }
   const makeBackup = st => JSON.stringify({ app: 'goodnose', ...st }, null, 1);
 

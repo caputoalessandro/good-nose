@@ -72,9 +72,7 @@ const topBar = r => `<div class="top"><button data-do="back"><span aria-hidden="
 const h1 = (s, st = '') => `<h1 tabindex="-1" style="${st}">${esc(s)}</h1>`;
 // il corpo del titolo dipende da parola più lunga e lunghezza totale
 function size(s, wide) { const w = Math.max(...s.split(/[\s-]+/).map(x => x.length)), n = s.length, cap = n < 11 ? 112 : n < 20 ? 88 : n < 34 ? 68 : 54; return `font-size:min(${cap}px,${(wide ? 95 : 178) / Math.max(w, 4)}vw)`; }
-function seg(name, val, seed) {
-  return `<fieldset class="seg"><legend class="sr">${S0.homeLead}</legend>${E.DISTANCES.map(d => `<label><input type="radio" name="${name}" value="${d}" data-ch="dist" data-f="d${d}" ${d === val ? 'checked' : ''}>${tape(116, C.giallo, seed + d)}<b>${S0.dist[d]}</b></label>`).join('')}</fieldset>`;
-}
+const kindSel = () => S.opt.art || '';
 const chipR = (id, r) => { const on = status(id)?.r.includes(r.id); return `<button class="chip" aria-pressed="${!!on}" data-do="reason" data-v="${r.id}" data-id="${id}" data-f="r${r.id}">${esc(L(r))}</button>`; };
 const POS = LAB.reasons.filter(r => ['tone', 'theme', 'movement'].some(k => k in r.moves)), NEG = LAB.reasons.filter(r => !POS.includes(r));
 function reasonsUI(id) {
@@ -86,13 +84,15 @@ function reasonsUI(id) {
 /* ---------- schermate ---------- */
 const V = {
   home() {
-    const last = Z.recs.find(r => r.k === Z.k && r.id);
+    const last = Z.recs.find(r => r.k === Z.k && r.id), nW = CAT.filter(e => e.type !== 'creator').length.toLocaleString(LANG);
     return { g: [C.verde, C.rosa, PAPER], cls: 'h', title: S0.tabHome, html: `<div class="wrap home-p">${brand()}${h1(S0.homeT)}
-      <div class="pic d-${S.opt.distance}">${homeArt()}</div>
-      <div class="ctl">${seg('dist', S.opt.distance, 'h')}<p class="hint" id="hint" aria-live="polite">${S0.distS[S.opt.distance]}</p>
-      <button class="go" data-do="surprise" data-f="go">${S0.surprise}</button>
-      <div class="doors"><button class="door" style="background:${C.arancio}" data-do="quiz" data-f="quiz"><span class="big">${S0.tailored}</span><small>${S0.tailoredS}</small></button><button class="door" style="background:${C.rosa}" data-do="vs" data-f="vs"><span class="big">${S0.this}</span><small>${S0.thisS}</small></button></div>
-      ${last ? `<a class="resume" href="#pick" data-do="resume" data-f="res">${esc(t(S0.homeResume, { t: T(ent(last.id)) }))}</a>` : ''}</div></div>` };
+      <p class="intro">${t(S0.intro, { n: `<b>${nW}</b>` })} <a href="#how" data-do="how" data-f="how">${S0.howL}</a></p>
+      <div class="pic">${homeArt()}</div>
+      <div class="ctl"><h2 class="ask" id="kq">${S0.kindQ}</h2><div class="arts" role="group" aria-labelledby="kq">${[['', S0.anyArt], ...LAB.tags.art.map(x => [x.id, L(x)])].map(([v, n]) => `<button class="chip${kindSel() === v ? ' on' : ''}" aria-pressed="${kindSel() === v}" data-do="kind" data-v="${v}" data-f="k${v}">${esc(n)}</button>`).join('')}</div>
+      <button class="go" data-do="suggest" data-f="go"><span>${S0.suggest}<small>${S0.suggestS}</small></span></button>
+      <div class="doors"><button class="door" style="background:${C.rosa}" data-do="vs" data-f="vs"><span class="big">${S0.this}</span><small>${S0.thisS}</small></button><button class="door" style="background:${C.arancio}" data-do="quiz" data-f="quiz"><span class="big">${S0.tailored}</span><small>${S0.tailoredS}</small></button></div>
+      ${last ? `<a class="resume" href="#pick" data-do="resume" data-f="res">${esc(t(S0.homeResume, { t: T(ent(last.id)) }))}</a>` : ''}</div></div>
+      <section class="wrap how" id="how"><h2 tabindex="-1">${S0.howL}</h2><ol>${S0.how.map(([a, b], i) => `<li class="card"><span class="big" aria-hidden="true">${i + 1}</span><div><h3>${a}</h3><p>${b}</p></div></li>`).join('')}</ol></section>` };
   },
   q(p) {
     const q = Z.quiz; if (!q) return V.home();
@@ -255,23 +255,24 @@ const curRec = () => Z.recs.find(r => r.k === cur.p.k);
 function nextQ() {
   const q = Z.quiz, i = cur.p.i; if (i + 1 < q.steps.length) return go('q', { i: i + 1 });
   const a = q.a; if (a.love && status(a.love)?.a !== 'liked') setAnswer(a.love, 'liked');
-  if (a.distance) { S.opt.distance = a.distance; save(); }
-  recommend({ distance: a.distance || S.opt.distance, feel: a.feel, time: a.time, art: a.art, love: a.love });
+  recommend({ distance: a.distance || 'close', feel: a.feel, time: a.time, art: a.art || q.kind, love: a.love });
 }
 const DO = {
   // i testi si leggono all'avvio: si salva la scelta e si ricarica nello stesso punto
   lang() { try { localStorage.setItem(LKEY, LANG === 'en' ? 'it' : 'en'); } catch { return toast(S0.noStore); } Z.y[cur.i] = scrollY; keep(); location.reload(); },
   back, restart: () => go('home'), tocat: () => go('cat', { ...Z.cat }), resume: () => go('rec', { k: Z.k }),
-  surprise: () => recommend({ distance: S.opt.distance }),
-  quiz() { Z.quiz = { a: {}, txt: '', steps: ['feel', 'time', ...(S.log.filter(x => x.a === 'liked').length >= 3 ? [] : ['love']), 'art', 'distance'] }; go('q', { i: 0 }); },
+  suggest: () => recommend({ distance: 'close', art: kindSel() || undefined }),
+  kind(v) { S.opt.art = v; save(); document.querySelectorAll('.ctl .chip').forEach(b => { b.setAttribute('aria-pressed', b.dataset.v === v); b.classList.toggle('on', b.dataset.v === v); }); },
+  how() { const h = $('#how'); h.scrollIntoView(); h.querySelector('h2').focus({ preventScroll: true }); },
+  quiz() { Z.quiz = { a: {}, txt: '', kind: kindSel() || undefined, steps: ['feel', 'time', ...(S.log.filter(x => x.a === 'liked').length >= 3 ? [] : ['love']), ...(kindSel() ? [] : ['art']), 'distance'] }; go('q', { i: 0 }); },
   pick(v) { const q = Z.quiz; q.a[q.steps[cur.p.i]] = v; nextQ(); },
   skipq() { const q = Z.quiz, s = q.steps[cur.p.i]; delete q.a[s]; if (s === 'love') q.txt = ''; nextQ(); }, next: nextQ,
   love(v) { Z.quiz.a.love = v; nextQ(); }, unlove() { delete Z.quiz.a.love; keep(); render(); $('#love').focus(); },
-  vs() { Z.pairs = { list: E.pairs(S), got: [] }; go('vs', { i: 0 }); },
+  vs() { Z.pairs = { list: E.pairs(S, undefined, 6, kindSel()), art: kindSel() || undefined, got: [] }; go('vs', { i: 0 }); },
   choose(v) {
     const z = Z.pairs, i = cur.p.i; z.got[i] = v;
     if (i + 1 < z.list.length) return go('vs', { i: i + 1 });
-    recommend({ distance: S.opt.distance, picks: z.got.filter(Boolean), exclude: z.list.flat() });
+    recommend({ distance: 'close', art: z.art, picks: z.got.filter(Boolean), exclude: z.list.flat() });
   },
   another() { const r = curRec(); recommend(r.req); },
   alt(v) {
@@ -318,8 +319,7 @@ document.addEventListener('click', ev => {
 });
 document.addEventListener('change', ev => {
   const d = ev.target.dataset, v = ev.target.value;
-  if (d.ch === 'dist') { S.opt.distance = v; save(); $('.pic').className = 'pic d-' + v; $('#hint').textContent = S0.distS[v]; }
-  else if (d.ch) setCat({ [d.ch]: v });
+  if (d.ch) setCat({ [d.ch]: v });
 });
 let iT; document.addEventListener('input', ev => {
   const el = ev.target, k = el.dataset.in;
