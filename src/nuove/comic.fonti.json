@@ -5910,5 +5910,378 @@
 },
 "ids": {},
 "n": 14
+},
+"understanding-comics": {
+"q": "Q1114530",
+"creator": "Q454833",
+"ty": [
+"graphic novel",
+"monograph"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL276032W"
+},
+"n": 12
+},
+"action-comics": {
+"q": "Q343615",
+"creator": "Q380113",
+"ty": [
+"comics anthology",
+"magazine"
+],
+"years": [
+1938
+],
+"d": 0,
+"titles": {
+"en": "Action Comics"
+},
+"ids": {
+"openlibrary": "OL19747912W"
+},
+"n": 26
+},
+"detective-comics": {
+"q": "Q1799866",
+"creator": "Q313048",
+"ty": [
+"comic book series"
+],
+"years": [
+1937
+],
+"d": 0,
+"titles": {
+"en": "Detective Comics"
+},
+"ids": {},
+"n": 27
+},
+"amazing-fantasy": {
+"q": "Q688263",
+"creator": "Q181900",
+"ty": [
+"comic book series"
+],
+"years": [
+1961
+],
+"d": 1,
+"titles": {
+"en": "Amazing Fantasy"
+},
+"ids": {},
+"n": 16
+},
+"marvel-super-heroes-secret-wars": {
+"q": "Q472166",
+"creator": "Q1476318",
+"ty": [
+"limited series"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"en": "Marvel Super Heroes Secret Wars"
+},
+"ids": {},
+"n": 18
+},
+"the-crow-obarr": {
+"q": "Q466708",
+"creator": "Q1353665",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"wolverine-old-man-logan": {
+"q": "Q1649084",
+"creator": "Q2543",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"runaways": {
+"q": "Q2140112",
+"creator": "Q849628",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"life-in-hell": {
+"q": "Q1503598",
+"creator": "Q43994",
+"ty": [
+"comic strip"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"bringing-up-father": {
+"q": "Q917442",
+"creator": "Q1363049",
+"ty": [
+"comic strip"
+],
+"years": [
+1913
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"mutt-and-jeff": {
+"q": "Q1955932",
+"creator": "Q1000471",
+"ty": [
+"comic strip"
+],
+"years": [
+1907
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"beetle-bailey": {
+"q": "Q814154",
+"creator": "Q719973",
+"ty": [
+"comic strip"
+],
+"years": [
+1950
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"rip-kirby": {
+"q": "Q2560785",
+"creator": "Q4018179",
+"ty": [
+"comic strip"
+],
+"years": [
+1946
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"zits": {
+"q": "Q206565",
+"creator": "Q973604",
+"ty": [
+"comic book series",
+"comic strip"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"the-crab-with-the-golden-claws": {
+"q": "Q166199",
+"creator": "Q52985",
+"ty": [
+"comic"
+],
+"years": [
+1940
+],
+"d": 1,
+"titles": {},
+"ids": {
+"openlibrary": "OL151058W"
+},
+"n": 32
+},
+"benoit-brisefer": {
+"q": "Q263986",
+"creator": "Q309945",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {
+"fr": "Benoît Brisefer"
+},
+"ids": {},
+"n": 14
+},
+"natacha": {
+"q": "Q59667",
+"creator": "Q1538469",
+"ty": [
+"comic book series"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"spike-and-suzy": {
+"q": "Q1240821",
+"creator": "Q543908",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"bamse": {
+"q": "Q252480",
+"creator": "Q1367464",
+"ty": [
+"comic book series"
+],
+"years": [
+1966,
+1972
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"megatokyo": {
+"q": "Q1249504",
+"creator": "Q1452319",
+"ty": [
+"manga series"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"nemi": {
+"q": "Q27925291",
+"creator": "Q446175",
+"ty": [
+"comic book series"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"no": "Nemi"
+},
+"ids": {},
+"n": 12
+},
+"topolino": {
+"q": "Q3532107",
+"creator": null,
+"ty": [
+"comic magazine",
+"comics anthology",
+"periodical"
+],
+"years": [
+1932,
+1949
+],
+"d": 0,
+"titles": {
+"it": "Topolino"
+},
+"ids": {},
+"n": 12
+},
+"the-mask": {
+"q": "Q1811866",
+"creator": "Q1118553",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"el-jueves": {
+"q": "Q959665",
+"creator": null,
+"ty": [
+"comics anthology",
+"magazine"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"es": "El Jueves"
+},
+"ids": {},
+"n": 12
+},
+"pif-gadget": {
+"q": "Q2094663",
+"creator": null,
+"ty": [
+"comics anthology",
+"magazine",
+"periodical"
+],
+"years": [
+1945,
+1969
+],
+"d": 0,
+"titles": {
+"fr": "Pif gadget. Hors-série"
+},
+"ids": {},
+"n": 17
 }
 }
