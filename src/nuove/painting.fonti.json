@@ -14293,5 +14293,478 @@
 },
 "ids": {},
 "n": 9
+},
+"venus-and-cupid-with-a-satyr": {
+"q": "Q1133114",
+"creator": "Q8457",
+"ty": [
+"painting"
+],
+"years": [
+1526
+],
+"d": 2,
+"titles": {
+"en": "Venus and Cupid with a Satyr",
+"fr": "Venus, Satyre et Cupidon ; dit a tort le  sommeil d'Antiope ou Jupiter et Antiope"
+},
+"ids": {},
+"n": 9
+},
+"senigallia-madonna": {
+"q": "Q1092638",
+"creator": "Q5822",
+"ty": [
+"painting"
+],
+"years": [
+1476
+],
+"d": 1,
+"titles": {
+"it": "Madonna di Senigallia"
+},
+"ids": {},
+"n": 9
+},
+"queen-zenobias-last-look-upon-palmyra": {
+"q": "Q28802866",
+"creator": "Q2380607",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"en": "Zenobia's last look on Palmyra"
+},
+"ids": {},
+"n": 2
+},
+"self-portrait-tintoretto": {
+"q": "Q18573258",
+"creator": "Q9319",
+"ty": [
+"painting"
+],
+"years": [
+1587
+],
+"d": 1,
+"titles": {
+"fr": "Autoportrait"
+},
+"ids": {},
+"n": 9
+},
+"dead-eagle-owl": {
+"q": "Q665028",
+"creator": "Q40599",
+"ty": [
+"painting"
+],
+"years": [
+1881
+],
+"d": 0,
+"titles": {
+"en": "Dead Eagle Owl",
+"de": "Le Grand Duc"
+},
+"ids": {},
+"n": 9
+},
+"chandos-portrait": {
+"q": "Q1061759",
+"creator": "Q6260388",
+"ty": [
+"painting"
+],
+"years": [
+1610
+],
+"d": 0,
+"titles": {
+"en": "Portrait of William Shakespeare (1564-1646)",
+"nl": "Potret van William Shakespeare (1564-1616)"
+},
+"ids": {},
+"n": 9
+},
+"a-mermaid": {
+"q": "Q1214779",
+"creator": "Q212754",
+"ty": [
+"painting"
+],
+"years": [
+1900
+],
+"d": 0,
+"titles": {
+"en": "A Mermaid"
+},
+"ids": {},
+"n": 9
+},
+"domine-quo-vadis": {
+"q": "Q1227679",
+"creator": "Q7824",
+"ty": [
+"painting"
+],
+"years": [
+1601
+],
+"d": 1,
+"titles": {
+"en": "Christ appearing to Saint Peter on the Appian Way (Domine, Quo Vadis?)"
+},
+"ids": {},
+"n": 9
+},
+"madonna-of-the-candelabra": {
+"q": "Q1634134",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1513
+],
+"d": 0,
+"titles": {
+"en": "Madonna of the Candelabra"
+},
+"ids": {},
+"n": 9
+},
+"brig-mercury-attacked-by-two-turkish-shi": {
+"q": "Q1982719",
+"creator": "Q181568",
+"ty": [
+"painting"
+],
+"years": [
+1892
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"a-company-of-danish-artists-in-rome": {
+"q": "Q2015484",
+"creator": "Q539474",
+"ty": [
+"painting"
+],
+"years": [
+1837
+],
+"d": 0,
+"titles": {
+"da": "Et selskab af danske kunstnere i Rom",
+"en": "A Group of Danish Artists in Rome"
+},
+"ids": {},
+"n": 9
+},
+"portrait-of-johannes-kleberger": {
+"q": "Q2130035",
+"creator": "Q5580",
+"ty": [
+"painting"
+],
+"years": [
+1526
+],
+"d": 0,
+"titles": {
+"en": "Johannes Kleberger",
+"de": "Johannes Kleberger (1486-1546)"
+},
+"ids": {},
+"n": 9
+},
+"saint-john-the-baptist-in-the-wilderness": {
+"q": "Q2453980",
+"creator": "Q130531",
+"ty": [
+"painting"
+],
+"years": [
+1495
+],
+"d": 6,
+"titles": {
+"nl": "De H. Johannes de Doper in de wildernis"
+},
+"ids": {},
+"n": 9
+},
+"a-boy-blowing-on-an-ember-to-light-a-can": {
+"q": "Q3929380",
+"creator": "Q301",
+"ty": [
+"painting"
+],
+"years": [
+1570
+],
+"d": 2,
+"titles": {
+"it": "Ragazzo che soffia su un tizzone acceso"
+},
+"ids": {},
+"n": 10
+},
+"portrait-group-with-the-artists-father-b": {
+"q": "Q21204021",
+"creator": "Q236038",
+"ty": [
+"painting"
+],
+"years": [
+1559
+],
+"d": 1,
+"titles": {
+"da": "Portrætgruppe med kunstnerens fader Amilcare Anguissola og hendes søskende Minerva og Astrubale"
+},
+"ids": {},
+"n": 10
+},
+"the-birth-of-venus": {
+"q": "Q1283024",
+"creator": "Q483992",
+"ty": [
+"painting"
+],
+"years": [
+1879
+],
+"d": 0,
+"titles": {
+"fr": "La Naissance de Vénus"
+},
+"ids": {},
+"n": 33
+},
+"madonna-of-the-carnation": {
+"q": "Q698015",
+"creator": "Q762",
+"ty": [
+"painting"
+],
+"years": [
+1475
+],
+"d": 0,
+"titles": {
+"de": "Madonna mit der Nelke"
+},
+"ids": {},
+"n": 31
+},
+"la-velata": {
+"q": "Q948034",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1513
+],
+"d": 3,
+"titles": {
+"it": "La Donna Velata"
+},
+"ids": {},
+"n": 25
+},
+"madonna-del-granduca": {
+"q": "Q2035209",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1506
+],
+"d": 1,
+"titles": {
+"it": "Madonna del Granduca"
+},
+"ids": {},
+"n": 24
+},
+"flora-titian": {
+"q": "Q2046100",
+"creator": "Q47551",
+"ty": [
+"painting"
+],
+"years": [
+1517
+],
+"d": 0,
+"titles": {
+"it": "Flora"
+},
+"ids": {},
+"n": 24
+},
+"woman-with-a-parrot": {
+"q": "Q8030760",
+"creator": "Q34618",
+"ty": [
+"painting"
+],
+"years": [
+1866
+],
+"d": 0,
+"titles": {
+"en": "Woman with a Parrot",
+"fr": "La Femme au perroquet"
+},
+"ids": {},
+"n": 24
+},
+"oddi-altarpiece": {
+"q": "Q2344357",
+"creator": "Q5597",
+"ty": [
+"painting",
+"polyptych"
+],
+"years": [
+1502
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 22
+},
+"adoration-of-the-magi-durer": {
+"q": "Q2628761",
+"creator": "Q5580",
+"ty": [
+"painting"
+],
+"years": [
+1504
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 21
+},
+"idealized-portrait-of-a-lady": {
+"q": "Q4373363",
+"creator": "Q5669",
+"ty": [
+"painting"
+],
+"years": [
+1482
+],
+"d": 2,
+"titles": {
+"de": "Weibliches Idealbildnis (Bildnis der Simonetta Vespucci als Nymphe)",
+"en": "Idealised Portrait of a Lady (Portrait of Simonetta Vespucci as Nymph)"
+},
+"ids": {},
+"n": 18
+},
+"the-battle-of-anghiari": {
+"q": "Q2045726",
+"creator": "Q762",
+"ty": [
+"fresco",
+"lost painting",
+"painting"
+],
+"years": [
+1503
+],
+"d": 2,
+"titles": {},
+"ids": {},
+"n": 26
+},
+"the-triumph-of-venus": {
+"q": "Q3227830",
+"creator": "Q180932",
+"ty": [
+"painting"
+],
+"years": [
+1740
+],
+"d": 0,
+"titles": {
+"sv": "Venus triumf",
+"fr": "Le Triomphe de Vénus",
+"en": "The Triumph of Venus"
+},
+"ids": {},
+"n": 9
+},
+"bladelin-altarpiece": {
+"q": "Q881025",
+"creator": "Q68631",
+"ty": [
+"painting",
+"triptych"
+],
+"years": [
+1500
+],
+"d": 50,
+"titles": {
+"nl": "Retable BladelinRetable de Middelburg",
+"en": "The Bladelin Triptych",
+"de": "Der Middelburger-Altar / Bladelin-Altar"
+},
+"ids": {},
+"n": 9
+},
+"cupid-making-his-bow": {
+"q": "Q892604",
+"creator": "Q9348",
+"ty": [
+"painting"
+],
+"years": [
+1536
+],
+"d": 2,
+"titles": {
+"de": "Bogenschnitzender Amor"
+},
+"ids": {},
+"n": 9
+},
+"monforte-altarpiece": {
+"q": "Q2741541",
+"creator": "Q215251",
+"ty": [
+"painting",
+"reredos"
+],
+"years": [
+1470
+],
+"d": 0,
+"titles": {
+"en": "The Adoration of the Kings (Monforte Altar)",
+"de": "Die Anbetung der Könige / Monforte-Altar"
+},
+"ids": {},
+"n": 12
 }
 }

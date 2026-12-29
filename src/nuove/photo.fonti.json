@@ -2121,5 +2121,265 @@
 "titles": {},
 "ids": {},
 "n": 5
+},
+"alice-liddell-with-fern": {
+"q": "Q29881714",
+"creator": "Q38082",
+"ty": [
+"photograph"
+],
+"years": [
+1860
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"reginald-southey-with-skeletons": {
+"q": "Q29881726",
+"creator": "Q38082",
+"ty": [
+"photograph"
+],
+"years": [
+1857
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"dancing-man": {
+"q": "Q5215482",
+"creator": null,
+"ty": [
+"photograph"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"solway-firth-spaceman": {
+"q": "Q7559051",
+"creator": "Q7381718",
+"ty": [
+"photograph"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"looking-down-sacramento-street-san-franc": {
+"q": "Q6675290",
+"creator": "Q216070",
+"ty": [
+"photograph"
+],
+"years": [
+1906
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"imogen-and-twinka-at-yosemite": {
+"q": "Q17016060",
+"creator": "Q6304405",
+"ty": [
+"photograph"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"mother-knezopoljka": {
+"q": "Q61128049",
+"creator": "Q12751808",
+"ty": [
+"photograph"
+],
+"years": [
+1944
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"the-destroyed-room": {
+"q": "Q104855662",
+"creator": "Q550428",
+"ty": [
+"photograph"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"georgia-okeeffe-torso": {
+"q": "Q106623519",
+"creator": "Q313055",
+"ty": [
+"photograph"
+],
+"years": [
+1918
+],
+"d": 0,
+"titles": {
+"en": "Georgia O'Keeffe - Torso"
+},
+"ids": {},
+"n": 3
+},
+"ford-strikers-riot": {
+"q": "Q124528435",
+"creator": "Q6861013",
+"ty": [
+"photograph"
+],
+"years": [
+1941
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"the-babe-bows-out": {
+"q": "Q80218220",
+"creator": "Q6967831",
+"ty": [
+"photograph"
+],
+"years": [
+1948
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"the-kiss-of-death": {
+"q": "Q101246833",
+"creator": null,
+"ty": [
+"photograph"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"madonna-of-kyiv": {
+"q": "Q111786554",
+"creator": "Q115037452",
+"ty": [
+"icon",
+"photograph"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"uk": "Мадонна Київська"
+},
+"ids": {},
+"n": 36
+},
+"world-record-egg": {
+"q": "Q60621480",
+"creator": null,
+"ty": [
+"Instagram account",
+"Instagram post",
+"communications media",
+"internet meme",
+"photograph",
+"user account"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 24
+},
+"distracted-boyfriend": {
+"q": "Q55691704",
+"creator": "Q55849235",
+"ty": [
+"internet meme",
+"photograph"
+],
+"years": [
+2015,
+2017
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"tourist-guy": {
+"q": "Q3020425",
+"creator": null,
+"ty": [
+"photograph"
+],
+"years": [
+1997
+],
+"d": 4,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"the-girl-in-the-blue-bra": {
+"q": "Q20635431",
+"creator": null,
+"ty": [
+"photograph"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"buchenwald-slave-laborers": {
+"q": "Q55434835",
+"creator": "Q5671099",
+"ty": [
+"photograph"
+],
+"years": [
+1945
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
 }
 }

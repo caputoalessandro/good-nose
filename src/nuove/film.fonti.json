@@ -23835,5 +23835,688 @@
 "imdb": "tt0417741"
 },
 "n": 89
+},
+"madagascar": {
+"q": "Q174555",
+"creator": "Q2630467",
+"ty": [
+"animated film"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "Madagascar"
+},
+"ids": {
+"imdb": "tt0351283"
+},
+"n": 169
+},
+"the-rescuers": {
+"q": "Q39722",
+"creator": "Q1773633",
+"ty": [
+"animated film"
+],
+"years": [
+1977,
+1978
+],
+"d": 0,
+"titles": {
+"en": "The Rescuers"
+},
+"ids": {
+"imdb": "tt0076618"
+},
+"n": 97
+},
+"toy-story-2": {
+"q": "Q187266",
+"creator": "Q269214",
+"ty": [
+"animated film"
+],
+"years": [
+1999,
+2000
+],
+"d": 0,
+"titles": {
+"en": "Toy Story 2"
+},
+"ids": {
+"imdb": "tt0120363"
+},
+"n": 89
+},
+"big-hero-6": {
+"q": "Q13091172",
+"creator": "Q18921842",
+"ty": [
+"animated film"
+],
+"years": [
+2014,
+2015
+],
+"d": 0,
+"titles": {
+"en": "Big Hero 6"
+},
+"ids": {
+"imdb": "tt2245084"
+},
+"n": 83
+},
+"cars": {
+"q": "Q182153",
+"creator": "Q269214",
+"ty": [
+"animated film"
+],
+"years": [
+2006,
+2026
+],
+"d": 0,
+"titles": {
+"en": "Cars"
+},
+"ids": {
+"imdb": "tt0317219"
+},
+"n": 82
+},
+"ice-age": {
+"q": "Q305250",
+"creator": "Q185655",
+"ty": [
+"animated film"
+],
+"years": [
+2002,
+2008
+],
+"d": 0,
+"titles": {
+"en": "Ice Age"
+},
+"ids": {
+"imdb": "tt0268380"
+},
+"n": 82
+},
+"the-princess-and-the-frog": {
+"q": "Q171300",
+"creator": "Q735440",
+"ty": [
+"animated film"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "The Princess and the Frog"
+},
+"ids": {
+"imdb": "tt0780521"
+},
+"n": 81
+},
+"brave": {
+"q": "Q126796",
+"creator": "Q1408804",
+"ty": [
+"animated film"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"en": "Brave"
+},
+"ids": {
+"imdb": "tt1217209"
+},
+"n": 78
+},
+"brother-bear": {
+"q": "Q215365",
+"creator": "Q19822599",
+"ty": [
+"animated film"
+],
+"years": [
+2003,
+2004
+],
+"d": 0,
+"titles": {
+"en": "Brother Bear"
+},
+"ids": {
+"imdb": "tt0328880"
+},
+"n": 77
+},
+"the-great-mouse-detective": {
+"q": "Q334132",
+"creator": "Q735440",
+"ty": [
+"animated film"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"en": "The Great Mouse Detective"
+},
+"ids": {
+"imdb": "tt0091149",
+"musicbrainz": "8911574e-9c56-3d34-9008-be3314e536fc"
+},
+"n": 77
+},
+"anastasia": {
+"q": "Q486609",
+"creator": "Q667959",
+"ty": [
+"animated film"
+],
+"years": [
+1997,
+1998
+],
+"d": 0,
+"titles": {
+"en": "Anastasia"
+},
+"ids": {
+"imdb": "tt0118617"
+},
+"n": 77
+},
+"pocahontas": {
+"q": "Q218894",
+"creator": "Q5386593",
+"ty": [
+"animated film"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {
+"en": "Pocahontas",
+"ja": "ポカホンタス"
+},
+"ids": {
+"imdb": "tt0114148"
+},
+"n": 76
+},
+"peter-pan-geronimi": {
+"q": "Q270470",
+"creator": "Q926614",
+"ty": [
+"animated film",
+"film"
+],
+"years": [
+1953
+],
+"d": 0,
+"titles": {
+"en": "Peter Pan"
+},
+"ids": {
+"imdb": "tt0046183"
+},
+"n": 76
+},
+"the-simpsons-movie": {
+"q": "Q182254",
+"creator": "Q919608",
+"ty": [
+"animated film"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"en": "The Simpsons Movie"
+},
+"ids": {
+"imdb": "tt0462538"
+},
+"n": 75
+},
+"wreck-it-ralph": {
+"q": "Q28891",
+"creator": "Q2499079",
+"ty": [
+"animated film"
+],
+"years": [
+2012,
+2013
+],
+"d": 0,
+"titles": {
+"en": "Wreck-It Ralph"
+},
+"ids": {
+"imdb": "tt1772341"
+},
+"n": 75
+},
+"despicable-me": {
+"q": "Q4447",
+"creator": "Q351884",
+"ty": [
+"animated film"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"en": "Despicable Me"
+},
+"ids": {
+"imdb": "tt1323594",
+"musicbrainz": "af8f5633-cebe-4627-b776-1c1be88f593c"
+},
+"n": 73
+},
+"a-bugs-life": {
+"q": "Q216153",
+"creator": "Q269214",
+"ty": [
+"animated film"
+],
+"years": [
+1998,
+1999
+],
+"d": 0,
+"titles": {
+"en": "A Bug's Life"
+},
+"ids": {
+"imdb": "tt0120623"
+},
+"n": 72
+},
+"shrek-2": {
+"q": "Q485983",
+"creator": "Q269497",
+"ty": [
+"animated film"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"en": "Shrek 2"
+},
+"ids": {
+"imdb": "tt0298148"
+},
+"n": 72
+},
+"rio": {
+"q": "Q223359",
+"creator": "Q518632",
+"ty": [
+"animated film"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"en": "Rio"
+},
+"ids": {
+"imdb": "tt1436562"
+},
+"n": 71
+},
+"the-sword-in-the-stone": {
+"q": "Q204662",
+"creator": "Q703588",
+"ty": [
+"animated film"
+],
+"years": [
+1963,
+1964
+],
+"d": 0,
+"titles": {
+"en": "The Sword in the Stone"
+},
+"ids": {
+"imdb": "tt0057546"
+},
+"n": 71
+},
+"atlantis-the-lost-empire": {
+"q": "Q318975",
+"creator": "Q1152051",
+"ty": [
+"animated film"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"en": "Atlantis: The Lost Empire"
+},
+"ids": {
+"imdb": "tt0230011"
+},
+"n": 71
+},
+"the-croods": {
+"q": "Q495850",
+"creator": "Q6415415",
+"ty": [
+"animated film"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {
+"en": "The Croods"
+},
+"ids": {
+"imdb": "tt0481499"
+},
+"n": 68
+},
+"turning-red": {
+"q": "Q104845027",
+"creator": "Q55070915",
+"ty": [
+"animated film"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Turning Red"
+},
+"ids": {
+"imdb": "tt8097030"
+},
+"n": 64
+},
+"meet-the-robinsons": {
+"q": "Q221679",
+"creator": "Q7609556",
+"ty": [
+"animated film"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"en": "Meet the Robinsons"
+},
+"ids": {
+"imdb": "tt0396555"
+},
+"n": 64
+},
+"the-black-cauldron": {
+"q": "Q329316",
+"creator": "Q1153718",
+"ty": [
+"animated film"
+],
+"years": [
+1985
+],
+"d": 0,
+"titles": {
+"en": "The Black Cauldron"
+},
+"ids": {
+"imdb": "tt0088814"
+},
+"n": 63
+},
+"fantasia-2000": {
+"q": "Q30937",
+"creator": "Q19953081",
+"ty": [
+"animated film"
+],
+"years": [
+1999,
+2000
+],
+"d": 0,
+"titles": {
+"en": "Fantasia 2000"
+},
+"ids": {
+"imdb": "tt0120910"
+},
+"n": 58
+},
+"spider-man-across-the-spider-verse": {
+"q": "Q76448600",
+"creator": "Q3247370",
+"ty": [
+"animated film"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en": "Spider-Man: Across the Spider-Verse"
+},
+"ids": {
+"imdb": "tt9362722"
+},
+"n": 61
+},
+"luca": {
+"q": "Q97925311",
+"creator": "Q1343730",
+"ty": [
+"animated film"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "Luca"
+},
+"ids": {
+"imdb": "tt12801262"
+},
+"n": 51
+},
+"onward": {
+"q": "Q59690895",
+"creator": "Q5214348",
+"ty": [
+"animated film"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "Onward"
+},
+"ids": {
+"imdb": "tt7146812"
+},
+"n": 54
+},
+"megamind": {
+"q": "Q81205",
+"creator": "Q74227",
+"ty": [
+"animated film"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"en": "Megamind"
+},
+"ids": {
+"imdb": "tt1001526"
+},
+"n": 51
+},
+"puss-in-boots-the-last-wish": {
+"q": "Q31271384",
+"creator": "Q47483950",
+"ty": [
+"animated film"
+],
+"years": [
+2022,
+2023
+],
+"d": 0,
+"titles": {
+"en": "Puss in Boots: The Last Wish"
+},
+"ids": {
+"imdb": "tt3915174"
+},
+"n": 51
+},
+"the-lego-movie": {
+"q": "Q2608065",
+"creator": "Q13638984",
+"ty": [
+"animated film"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"en": "The Lego Movie"
+},
+"ids": {
+"imdb": "tt1490017"
+},
+"n": 51
+},
+"the-adventures-of-tintin-spielberg": {
+"q": "Q980041",
+"creator": "Q8877",
+"ty": [
+"animated film"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"en": "The Adventures of Tintin"
+},
+"ids": {
+"imdb": "tt0983193"
+},
+"n": 59
+},
+"kpop-demon-hunters": {
+"q": "Q130268157",
+"creator": "Q28978215",
+"ty": [
+"animated film"
+],
+"years": [
+2025
+],
+"d": 0,
+"titles": {
+"en": "KPop Demon Hunters"
+},
+"ids": {
+"imdb": "tt14205554"
+},
+"n": 54
+},
+"inside-out-2": {
+"q": "Q113877606",
+"creator": "Q58640889",
+"ty": [
+"animated film"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en": "Inside Out 2"
+},
+"ids": {
+"imdb": "tt22022452"
+},
+"n": 52
+},
+"surfs-up": {
+"q": "Q633053",
+"creator": "Q156596",
+"ty": [
+"animated film"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"en": "Surf's Up"
+},
+"ids": {
+"imdb": "tt0423294",
+"musicbrainz": "1b9b7c4a-62e4-3d69-a139-272efcd6c624"
+},
+"n": 53
+},
+"the-three-caballeros": {
+"q": "Q736731",
+"creator": "Q2903332",
+"ty": [
+"film"
+],
+"years": [
+1944
+],
+"d": 0,
+"titles": {
+"en": "The Three Caballeros"
+},
+"ids": {
+"imdb": "tt0038166"
+},
+"n": 71
 }
 }

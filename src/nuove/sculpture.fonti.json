@@ -6753,5 +6753,324 @@
 "titles": {},
 "ids": {},
 "n": 9
+},
+"khufu-statuette": {
+"q": "Q1347779",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"saqqara-bird": {
+"q": "Q2342614",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-150
+],
+"d": 50,
+"titles": {},
+"ids": {},
+"n": 22
+},
+"habakkuk-and-the-angel": {
+"q": "Q1566690",
+"creator": "Q160538",
+"ty": [
+"statue"
+],
+"years": [
+1700
+],
+"d": 39,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"the-caress-of-a-bird": {
+"q": "Q1628251",
+"creator": "Q152384",
+"ty": [
+"sculpture"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"head-of-nefertem": {
+"q": "Q1783925",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+-1350
+],
+"d": 20,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"arrotino": {
+"q": "Q777934",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+200
+],
+"d": 250,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"hercules-the-archer": {
+"q": "Q122310355",
+"creator": "Q314350",
+"ty": [
+"sculpture"
+],
+"years": [
+1909
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"truth-unveiled-by-time": {
+"q": "Q7848306",
+"creator": "Q160538",
+"ty": [
+"sculpture",
+"statue"
+],
+"years": [
+1700
+],
+"d": 48,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"saint-longinus": {
+"q": "Q7401650",
+"creator": "Q160538",
+"ty": [
+"sculpture"
+],
+"years": [
+1700
+],
+"d": 62,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"lion-of-babylon": {
+"q": "Q16120770",
+"creator": null,
+"ty": [
+"sculpture",
+"statue"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"demeter-of-knidos": {
+"q": "Q16988597",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-349
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"portonaccio-sarcophagus": {
+"q": "Q3950482",
+"creator": null,
+"ty": [
+"sarcophagus",
+"sculpture"
+],
+"years": [
+180
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"christus": {
+"q": "Q5113613",
+"creator": "Q47812",
+"ty": [
+"statue"
+],
+"years": [
+1833
+],
+"d": 5,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"samson-slaying-a-philistine": {
+"q": "Q7410402",
+"creator": "Q220136",
+"ty": [
+"cultural property",
+"sculpture",
+"work of art"
+],
+"years": [
+1560
+],
+"d": 2,
+"titles": {
+"it": "Sansone che uccide un filisteo",
+"pl": "Samson zabijający Filistyna"
+},
+"ids": {},
+"n": 9
+},
+"baptismal-font-at-st-bartholomews-church": {
+"q": "Q3076419",
+"creator": "Q716002",
+"ty": [
+"baptismal font",
+"sculpture"
+],
+"years": [
+1200
+],
+"d": 82,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"brescia-casket": {
+"q": "Q3390834",
+"creator": null,
+"ty": [
+"box",
+"sculpture"
+],
+"years": [
+350,
+400
+],
+"d": 20,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"metopes-of-the-parthenon": {
+"q": "Q3559606",
+"creator": "Q177302",
+"ty": [
+"metopes series",
+"sculpture"
+],
+"years": [
+-500
+],
+"d": 58,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"new-york-kouros": {
+"q": "Q28810545",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+-580
+],
+"d": 10,
+"titles": {
+"en": "New York Kouros (Metropolitan Kouros)"
+},
+"ids": {},
+"n": 9
+},
+"antenor-kore": {
+"q": "Q571971",
+"creator": "Q552633",
+"ty": [
+"statue"
+],
+"years": [
+-600
+],
+"d": 75,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"lindwurm-fountain": {
+"q": "Q1826335",
+"creator": "Q1411231",
+"ty": [
+"architectural landmark",
+"fountain",
+"statue"
+],
+"years": [
+2000
+],
+"d": 407,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"jennings-dog": {
+"q": "Q25566326",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+200
+],
+"d": 50,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"apollo-barberini": {
+"q": "Q2858461",
+"creator": null,
+"ty": [
+"sculpture",
+"statue"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 9
 }
 }
