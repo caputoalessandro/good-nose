@@ -1827,5 +1827,2338 @@
 },
 "ids": {},
 "n": 11
+},
+"the-death-of-socrates": {
+"q": "Q1752990",
+"creator": "Q83155",
+"ty": [
+"painting"
+],
+"years": [
+1787
+],
+"d": 0,
+"titles": {
+"en": "The Death of Socrates"
+},
+"ids": {},
+"n": 52
+},
+"the-origin-of-the-world": {
+"q": "Q334138",
+"creator": "Q34618",
+"ty": [
+"painting"
+],
+"years": [
+1866
+],
+"d": 0,
+"titles": {
+"fr": "L'Origine du monde"
+},
+"ids": {},
+"n": 51
+},
+"salvator-mundi": {
+"q": "Q1892745",
+"creator": "Q762",
+"ty": [
+"painting"
+],
+"years": [
+1500
+],
+"d": 0,
+"titles": {
+"pl": "Zbawiciel świata",
+"la": "Salvator Mundi"
+},
+"ids": {},
+"n": 50
+},
+"lady-with-an-ermine": {
+"q": "Q474338",
+"creator": "Q762",
+"ty": [
+"painting"
+],
+"years": [
+1490
+],
+"d": 0,
+"titles": {
+"it": "Dama con l'ermellino"
+},
+"ids": {},
+"n": 50
+},
+"reply-of-the-zaporozhian-cossacks": {
+"q": "Q478271",
+"creator": "Q172911",
+"ty": [
+"painting"
+],
+"years": [
+1890
+],
+"d": 1,
+"titles": {
+"en": "Zaporozhye Cossacks",
+"ru": "Запорожцы"
+},
+"ids": {},
+"n": 46
+},
+"luncheon-on-the-grass": {
+"q": "Q152509",
+"creator": "Q40599",
+"ty": [
+"painting"
+],
+"years": [
+1863
+],
+"d": 0,
+"titles": {
+"en": "Luncheon on the Grass",
+"fr": "Le déjeuner sur l'herbe"
+},
+"ids": {},
+"n": 45
+},
+"the-naked-maja": {
+"q": "Q152867",
+"creator": "Q5432",
+"ty": [
+"painting"
+],
+"years": [
+1795
+],
+"d": 5,
+"titles": {
+"es": "La maja desnuda"
+},
+"ids": {},
+"n": 45
+},
+"the-clothed-maja": {
+"q": "Q2735507",
+"creator": "Q5432",
+"ty": [
+"painting"
+],
+"years": [
+1800
+],
+"d": 5,
+"titles": {
+"es": "La maja vestida"
+},
+"ids": {},
+"n": 28
+},
+"irises": {
+"q": "Q2282256",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1889
+],
+"d": 0,
+"titles": {
+"en": "Irises"
+},
+"ids": {},
+"n": 43
+},
+"oath-of-the-horatii": {
+"q": "Q476458",
+"creator": "Q83155",
+"ty": [
+"painting"
+],
+"years": [
+1784
+],
+"d": 0,
+"titles": {
+"fr": "Le serment des Horaces"
+},
+"ids": {},
+"n": 42
+},
+"primavera": {
+"q": "Q549847",
+"creator": "Q5669",
+"ty": [
+"painting"
+],
+"years": [
+1480
+],
+"d": 0,
+"titles": {
+"en": "La Primavera",
+"it": "La Primavera"
+},
+"ids": {},
+"n": 42
+},
+"ginevra-de-benci": {
+"q": "Q1267893",
+"creator": "Q762",
+"ty": [
+"painting"
+],
+"years": [
+1476
+],
+"d": 0,
+"titles": {
+"en": "Ginevra de' Benci"
+},
+"ids": {},
+"n": 40
+},
+"cafe-terrace-at-night": {
+"q": "Q1025704",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"en": "Café Terrace at Night",
+"fr": "Terrasse du café le soir"
+},
+"ids": {},
+"n": 40
+},
+"the-virgin-and-child-with-saint-an": {
+"q": "Q563727",
+"creator": "Q762",
+"ty": [
+"painting"
+],
+"years": [
+1511
+],
+"d": 1,
+"titles": {
+"fr": "La Vierge, l'Enfant Jésus et sainte Anne"
+},
+"ids": {},
+"n": 39
+},
+"the-blue-boy": {
+"q": "Q604761",
+"creator": "Q192720",
+"ty": [
+"painting"
+],
+"years": [
+1770
+],
+"d": 0,
+"titles": {
+"en": "The Blue Boy"
+},
+"ids": {},
+"n": 39
+},
+"benois-madonna": {
+"q": "Q1142058",
+"creator": "Q762",
+"ty": [
+"painting"
+],
+"years": [
+1480
+],
+"d": 0,
+"titles": {
+"en": "Madonna and the Child (The Benois Madonna)"
+},
+"ids": {},
+"n": 38
+},
+"the-coronation-of-napoleon": {
+"q": "Q1231009",
+"creator": "Q83155",
+"ty": [
+"painting"
+],
+"years": [
+1807
+],
+"d": 0,
+"titles": {
+"fr": "Sacre de l'empereur Napoléon Ier et couronnement de l'impératrice Joséphine dans la cathédrale Notre-Dame de Paris, le 2 décembre 1804"
+},
+"ids": {},
+"n": 38
+},
+"starry-night-over-the-rhone": {
+"q": "Q1464531",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"fr": "La Nuit étoilée",
+"en": "Starry Night"
+},
+"ids": {},
+"n": 38
+},
+"sistine-madonna": {
+"q": "Q328079",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1512
+],
+"d": 0,
+"titles": {
+"de": "Sixtinische Madonna"
+},
+"ids": {},
+"n": 38
+},
+"netherlandish-proverbs": {
+"q": "Q533619",
+"creator": "Q43270",
+"ty": [
+"painting"
+],
+"years": [
+1559
+],
+"d": 0,
+"titles": {
+"de": "Die niederländischen Sprichwörter",
+"en": "Netherlandish Proverbs (The Blue Cloak)"
+},
+"ids": {},
+"n": 38
+},
+"the-night-cafe": {
+"q": "Q674846",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"fr": "Le café de nuit"
+},
+"ids": {},
+"n": 38
+},
+"the-ninth-wave": {
+"q": "Q1070896",
+"creator": "Q181568",
+"ty": [
+"painting"
+],
+"years": [
+1850
+],
+"d": 0,
+"titles": {
+"ru": "Девятый вал",
+"en": "The Ninth Wave"
+},
+"ids": {},
+"n": 37
+},
+"the-church-at-auvers": {
+"q": "Q1213917",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1890
+],
+"d": 0,
+"titles": {
+"fr": "L'église d'Auvers-sur-Oise, vue du chevet"
+},
+"ids": {},
+"n": 37
+},
+"the-red-vineyard": {
+"q": "Q1926628",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"en": "The Red Vineyard / Red Vineyard at Arles (Montmajour)"
+},
+"ids": {},
+"n": 37
+},
+"the-yellow-house": {
+"q": "Q2200610",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"nl": "Van Gogh's woning aan de place Lamartine in Arles"
+},
+"ids": {},
+"n": 37
+},
+"sleeping-venus": {
+"q": "Q500812",
+"creator": "Q8459",
+"ty": [
+"painting"
+],
+"years": [
+1509
+],
+"d": 1,
+"titles": {
+"de": "Schlummernde Venus"
+},
+"ids": {},
+"n": 37
+},
+"portrait-of-adele-bloch-bauer-i": {
+"q": "Q354396",
+"creator": "Q34661",
+"ty": [
+"painting"
+],
+"years": [
+1907
+],
+"d": 0,
+"titles": {
+"de": "Adele Bloch-Bauer I",
+"en": "Portrait of Adele Bloch-Bauer I (Adele Bloch-Bauer I)"
+},
+"ids": {},
+"n": 36
+},
+"la-belle-ferronniere": {
+"q": "Q656434",
+"creator": "Q762",
+"ty": [
+"painting"
+],
+"years": [
+1495
+],
+"d": 0,
+"titles": {
+"fr": "Portrait de femme, dit à tort La Belle Ferronnière"
+},
+"ids": {},
+"n": 36
+},
+"adoration-of-the-magi": {
+"q": "Q1638622",
+"creator": "Q762",
+"ty": [
+"painting",
+"unfinished creative work"
+],
+"years": [
+1482
+],
+"d": 0,
+"titles": {
+"it": "Adorazione dei Re Magi"
+},
+"ids": {},
+"n": 35
+},
+"saint-john-the-baptist": {
+"q": "Q783215",
+"creator": "Q762",
+"ty": [
+"painting"
+],
+"years": [
+1514
+],
+"d": 0,
+"titles": {
+"en": "Saint John the Baptist",
+"fr": "Saint Jean Baptiste"
+},
+"ids": {},
+"n": 35
+},
+"grande-odalisque": {
+"q": "Q1978815",
+"creator": "Q23380",
+"ty": [
+"painting"
+],
+"years": [
+1814
+],
+"d": 0,
+"titles": {
+"fr": "La grande odalisque"
+},
+"ids": {},
+"n": 34
+},
+"ivan-the-terrible-and-his-son-ivan": {
+"q": "Q4195595",
+"creator": "Q172911",
+"ty": [
+"painting"
+],
+"years": [
+1883
+],
+"d": 2,
+"titles": {},
+"ids": {},
+"n": 34
+},
+"the-sleepers": {
+"q": "Q326503",
+"creator": "Q34618",
+"ty": [
+"painting"
+],
+"years": [
+1866
+],
+"d": 0,
+"titles": {
+"fr": "Le Sommeil",
+"en": "The Sleepers"
+},
+"ids": {},
+"n": 33
+},
+"the-astronomer": {
+"q": "Q544315",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1664
+],
+"d": 4,
+"titles": {
+"en": "The Astronomer",
+"de": "Der Astronom"
+},
+"ids": {},
+"n": 33
+},
+"the-art-of-painting": {
+"q": "Q588695",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1667
+],
+"d": 1,
+"titles": {
+"de": "Die Malkunst",
+"nl": "De Schilderkonst",
+"en": "The Art of Painting"
+},
+"ids": {},
+"n": 33
+},
+"the-storm-on-the-sea-of-galilee": {
+"q": "Q2246489",
+"creator": "Q5598",
+"ty": [
+"lost painting",
+"painting"
+],
+"years": [
+1633
+],
+"d": 0,
+"titles": {
+"en": "Christ in the Storm on the Sea of Galilee"
+},
+"ids": {},
+"n": 32
+},
+"the-wedding-at-cana": {
+"q": "Q185255",
+"creator": "Q9440",
+"ty": [
+"painting"
+],
+"years": [
+1562
+],
+"d": 1,
+"titles": {
+"fr": "Les Noces de Cana"
+},
+"ids": {},
+"n": 32
+},
+"the-yellow-christ": {
+"q": "Q500951",
+"creator": "Q37693",
+"ty": [
+"painting"
+],
+"years": [
+1889
+],
+"d": 0,
+"titles": {
+"en": "The Yellow Christ",
+"fr": "Le Christ jaune"
+},
+"ids": {},
+"n": 32
+},
+"sunset-at-montmajour": {
+"q": "Q14866847",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"nl": "Zonsondergang bij Montmajour"
+},
+"ids": {},
+"n": 31
+},
+"annunciation": {
+"q": "Q1217213",
+"creator": "Q762",
+"ty": [
+"painting"
+],
+"years": [
+1472
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 31
+},
+"doni-tondo": {
+"q": "Q1473546",
+"creator": "Q5592",
+"ty": [
+"painting",
+"tondo"
+],
+"years": [
+1500
+],
+"d": 6,
+"titles": {
+"it": "Tondo Doni"
+},
+"ids": {},
+"n": 31
+},
+"morning-in-a-pine-forest": {
+"q": "Q2666439",
+"creator": "Q958052",
+"ty": [
+"painting"
+],
+"years": [
+1889
+],
+"d": 0,
+"titles": {
+"ru": "Утро в сосновом лесу"
+},
+"ids": {},
+"n": 31
+},
+"when-will-you-marry": {
+"q": "Q3869871",
+"creator": "Q37693",
+"ty": [
+"painting"
+],
+"years": [
+1892
+],
+"d": 0,
+"titles": {
+"fr": "Kiedy wychodzisz za mąż?",
+"ty": "Nafea Faaipoipo"
+},
+"ids": {},
+"n": 31
+},
+"la-fornarina": {
+"q": "Q153441",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1519
+],
+"d": 0,
+"titles": {
+"it": "La Fornarina"
+},
+"ids": {},
+"n": 31
+},
+"rokeby-venus": {
+"q": "Q275349",
+"creator": "Q297",
+"ty": [
+"painting"
+],
+"years": [
+1644
+],
+"d": 6,
+"titles": {
+"es": "Venus del espejo",
+"en": "Rokeby Venus"
+},
+"ids": {},
+"n": 31
+},
+"the-little-street": {
+"q": "Q586035",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1658
+],
+"d": 0,
+"titles": {
+"en": "View of Houses in Delft, Known as ‘The Little Street’",
+"nl": "Gezicht op huizen in Delft, bekend als ‘Het straatje’"
+},
+"ids": {},
+"n": 31
+},
+"the-triumph-of-death": {
+"q": "Q644856",
+"creator": "Q43270",
+"ty": [
+"painting"
+],
+"years": [
+1560
+],
+"d": 2,
+"titles": {
+"nl": "De triomf van de Dood"
+},
+"ids": {},
+"n": 31
+},
+"whistlers-mother": {
+"q": "Q687182",
+"creator": "Q203643",
+"ty": [
+"painting"
+],
+"years": [
+1871
+],
+"d": 0,
+"titles": {
+"en": "Portrait of the Artist's Mother"
+},
+"ids": {},
+"n": 31
+},
+"the-baptism-of-christ": {
+"q": "Q1059211",
+"creator": "Q762",
+"ty": [
+"painting"
+],
+"years": [
+1470
+],
+"d": 5,
+"titles": {
+"it": "Battesimo di Cristo"
+},
+"ids": {},
+"n": 30
+},
+"the-death-of-sardanapalus": {
+"q": "Q1133821",
+"creator": "Q33477",
+"ty": [
+"painting"
+],
+"years": [
+1827
+],
+"d": 0,
+"titles": {
+"en": "Death of Sardanapalus",
+"fr": "La Mort de Sardanapale"
+},
+"ids": {},
+"n": 30
+},
+"luncheon-of-the-boating-party": {
+"q": "Q1167907",
+"creator": "Q39931",
+"ty": [
+"painting"
+],
+"years": [
+1880
+],
+"d": 1,
+"titles": {
+"fr": "Le déjeuner des canotiers",
+"en": "Luncheon of the Boating Party"
+},
+"ids": {},
+"n": 30
+},
+"the-blind-leading-the-blind": {
+"q": "Q1192570",
+"creator": "Q43270",
+"ty": [
+"painting"
+],
+"years": [
+1568
+],
+"d": 0,
+"titles": {
+"nl": "De parabel van de blinden",
+"en": "The Parable of the Blind Leading the Blind",
+"de": "Die Blinden"
+},
+"ids": {},
+"n": 30
+},
+"madonna-litta": {
+"q": "Q1327676",
+"creator": "Q762",
+"ty": [
+"painting"
+],
+"years": [
+1490
+],
+"d": 0,
+"titles": {
+"en": "The Madonna and Child (The Litta Madonna)"
+},
+"ids": {},
+"n": 30
+},
+"the-beheading-of-saint-john-the-ba": {
+"q": "Q2727560",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1608
+],
+"d": 0,
+"titles": {
+"en": "The Beheading of Saint John the Baptist"
+},
+"ids": {},
+"n": 30
+},
+"las-hilanderas": {
+"q": "Q984058",
+"creator": "Q297",
+"ty": [
+"painting"
+],
+"years": [
+1655
+],
+"d": 2,
+"titles": {
+"es": "Las hilanderas o la fábula de Aracne o los afiladores"
+},
+"ids": {},
+"n": 30
+},
+"return-of-the-prodigal-son": {
+"q": "Q512755",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1668
+],
+"d": 0,
+"titles": {
+"nl": "De terugkeer van de verloren zoon"
+},
+"ids": {},
+"n": 30
+},
+"the-peasant-wedding": {
+"q": "Q603751",
+"creator": "Q43270",
+"ty": [
+"painting"
+],
+"years": [
+1568
+],
+"d": 0,
+"titles": {
+"de": "Bauernhochzeit",
+"en": "The Peasant Wedding"
+},
+"ids": {},
+"n": 30
+},
+"charles-iv-of-spain-and-his-family": {
+"q": "Q920030",
+"creator": "Q5432",
+"ty": [
+"painting"
+],
+"years": [
+1800
+],
+"d": 1,
+"titles": {
+"en": "Charles IV of Spain and His Family",
+"es": "La familia de Carlos IV"
+},
+"ids": {},
+"n": 30
+},
+"the-source": {
+"q": "Q1215604",
+"creator": "Q23380",
+"ty": [
+"painting"
+],
+"years": [
+1856
+],
+"d": 0,
+"titles": {
+"fr": "La Source"
+},
+"ids": {},
+"n": 29
+},
+"a-philosopher-lecturing-on-the-orr": {
+"q": "Q1651874",
+"creator": "Q214062",
+"ty": [
+"painting"
+],
+"years": [
+1766
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 29
+},
+"the-marriage-of-the-virgin": {
+"q": "Q2030685",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1504
+],
+"d": 0,
+"titles": {
+"it": "Sposalizio della Vergine"
+},
+"ids": {},
+"n": 29
+},
+"the-massacre-at-chios": {
+"q": "Q2290433",
+"creator": "Q33477",
+"ty": [
+"painting"
+],
+"years": [
+1824
+],
+"d": 0,
+"titles": {
+"fr": "coupe du monde 2014"
+},
+"ids": {},
+"n": 29
+},
+"madonna-of-the-goldfinch": {
+"q": "Q2344505",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1505
+],
+"d": 1,
+"titles": {
+"it": "Madonna del cardellino"
+},
+"ids": {},
+"n": 29
+},
+"judith-beheading-holofernes": {
+"q": "Q2470123",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1599
+],
+"d": 0,
+"titles": {
+"it": "Giuditta e Oloferne"
+},
+"ids": {},
+"n": 29
+},
+"a-young-girl-reading": {
+"q": "Q2629423",
+"creator": "Q127171",
+"ty": [
+"painting"
+],
+"years": [
+1770
+],
+"d": 1,
+"titles": {
+"fr": "La Liseuse"
+},
+"ids": {},
+"n": 29
+},
+"supper-at-emmaus": {
+"q": "Q318947",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1601
+],
+"d": 0,
+"titles": {
+"en": "The Supper at Emmaus"
+},
+"ids": {},
+"n": 29
+},
+"at-eternitys-gate": {
+"q": "Q500554",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1890
+],
+"d": 0,
+"titles": {
+"nl": "Op de drempel van de eeuwigheid",
+"en": "Sorrowing Old Man ('At Eternity's Gate')"
+},
+"ids": {},
+"n": 29
+},
+"the-magpie-on-the-gallows": {
+"q": "Q1122842",
+"creator": "Q43270",
+"ty": [
+"painting"
+],
+"years": [
+1568
+],
+"d": 0,
+"titles": {
+"en": "The magpie on the gallows",
+"nl": "Landschap met dansende boeren en een ekster op een galg / De ekster op de galg , De dans onder de galg"
+},
+"ids": {},
+"n": 28
+},
+"the-kiss": {
+"q": "Q1195035",
+"creator": "Q223725",
+"ty": [
+"painting"
+],
+"years": [
+1859
+],
+"d": 0,
+"titles": {
+"en": "The Kiss",
+"it": "Il bacio"
+},
+"ids": {},
+"n": 28
+},
+"portrait-of-an-unknown-woman": {
+"q": "Q1217003",
+"creator": "Q207758",
+"ty": [
+"painting"
+],
+"years": [
+1883
+],
+"d": 0,
+"titles": {
+"ru": "Неизвестная"
+},
+"ids": {},
+"n": 28
+},
+"young-sick-bacchus": {
+"q": "Q2293936",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1595
+],
+"d": 2,
+"titles": {},
+"ids": {},
+"n": 28
+},
+"portrait-of-a-musician": {
+"q": "Q2338404",
+"creator": "Q762",
+"ty": [
+"painting"
+],
+"years": [
+1485
+],
+"d": 0,
+"titles": {
+"it": "Ritratto di musico"
+},
+"ids": {},
+"n": 28
+},
+"the-abbey-in-the-oakwood": {
+"q": "Q334360",
+"creator": "Q104884",
+"ty": [
+"painting"
+],
+"years": [
+1809
+],
+"d": 1,
+"titles": {
+"de": "Abtei im Eichwald",
+"en": "The Abbey in the Oakwood"
+},
+"ids": {},
+"n": 28
+},
+"amor-vincit-omnia": {
+"q": "Q474024",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1601
+],
+"d": 1,
+"titles": {
+"de": "Amor als Sieger"
+},
+"ids": {},
+"n": 28
+},
+"the-balcony": {
+"q": "Q775407",
+"creator": "Q40599",
+"ty": [
+"painting"
+],
+"years": [
+1868
+],
+"d": 0,
+"titles": {
+"en": "The Balcony",
+"fr": "Le Balcon"
+},
+"ids": {},
+"n": 28
+},
+"the-three-philosophers": {
+"q": "Q877191",
+"creator": "Q8459",
+"ty": [
+"painting"
+],
+"years": [
+1508
+],
+"d": 0,
+"titles": {
+"de": "Die drei Philosophen",
+"en": "Three Philosophers"
+},
+"ids": {},
+"n": 28
+},
+"view-of-toledo": {
+"q": "Q883994",
+"creator": "Q301",
+"ty": [
+"painting"
+],
+"years": [
+1596
+],
+"d": 1,
+"titles": {
+"en": "View of Toledo"
+},
+"ids": {},
+"n": 28
+},
+"madonna-of-chancellor-rolin": {
+"q": "Q1516449",
+"creator": "Q102272",
+"ty": [
+"ex-voto",
+"painting"
+],
+"years": [
+1432
+],
+"d": 3,
+"titles": {
+"fr": "La Vierge et l'Enfant au chancelier Rolin",
+"nl": "Groepsportret van Maria met Christus en kanselier Nicolas Rolin (1376-1462)",
+"en": "Group portrait of Mary with Christ and chancellor Nicolas Rolin (1376-1462)"
+},
+"ids": {},
+"n": 27
+},
+"assumption-of-the-virgin": {
+"q": "Q1899740",
+"creator": "Q47551",
+"ty": [
+"painting",
+"reredos"
+],
+"years": [
+1517
+],
+"d": 1,
+"titles": {
+"en": "Assumption of the Virgin"
+},
+"ids": {},
+"n": 27
+},
+"the-turkish-bath": {
+"q": "Q2027662",
+"creator": "Q23380",
+"ty": [
+"painting",
+"tondo"
+],
+"years": [
+1862
+],
+"d": 0,
+"titles": {
+"en": "The Turkish Bath",
+"fr": "Le Bain Turc"
+},
+"ids": {},
+"n": 27
+},
+"venus-and-mars": {
+"q": "Q2293953",
+"creator": "Q5669",
+"ty": [
+"painting",
+"spalliera"
+],
+"years": [
+1485
+],
+"d": 0,
+"titles": {
+"en": "Venus and Mars"
+},
+"ids": {},
+"n": 27
+},
+"danae": {
+"q": "Q2294441",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1636
+],
+"d": 0,
+"titles": {
+"en": "Danae"
+},
+"ids": {},
+"n": 27
+},
+"the-barque-of-dante": {
+"q": "Q2354251",
+"creator": "Q33477",
+"ty": [
+"painting"
+],
+"years": [
+1822
+],
+"d": 0,
+"titles": {
+"pl": "Łódź Dantego",
+"fr": "Dante et Virgile aux enfers, dit aussi La Barque de Dante",
+"de": "Dante und Vergil in der Hölle"
+},
+"ids": {},
+"n": 27
+},
+"the-last-day-of-pompeii": {
+"q": "Q2521909",
+"creator": "Q4768",
+"ty": [
+"painting"
+],
+"years": [
+1833
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 27
+},
+"madame-x": {
+"q": "Q2664039",
+"creator": "Q155626",
+"ty": [
+"painting"
+],
+"years": [
+1884
+],
+"d": 0,
+"titles": {
+"en": "Madame X (Virginie Amélie Avegno Gautreau)"
+},
+"ids": {},
+"n": 27
+},
+"death-of-the-virgin": {
+"q": "Q597114",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1603
+],
+"d": 3,
+"titles": {
+"it": "Morte della Vergine",
+"en": "Death of the Virgin"
+},
+"ids": {},
+"n": 27
+},
+"girl-reading-a-letter-at-an-open-w": {
+"q": "Q700251",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1658
+],
+"d": 0,
+"titles": {
+"nl": "Brieflezend meisje bij het venster",
+"de": "Brieflesendes Mädchen am offenen Fenster",
+"en": "Girl Reading a Letter by an Open Window"
+},
+"ids": {},
+"n": 27
+},
+"woman-holding-a-balance": {
+"q": "Q969367",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1665
+],
+"d": 1,
+"titles": {
+"en": "Woman Holding a Balance"
+},
+"ids": {},
+"n": 27
+},
+"an-experiment-on-a-bird-in-the-air": {
+"q": "Q1167796",
+"creator": "Q214062",
+"ty": [
+"painting"
+],
+"years": [
+1768
+],
+"d": 0,
+"titles": {
+"en": "An Experiment on a Bird in the Air Pump"
+},
+"ids": {},
+"n": 26
+},
+"belshazzars-feast": {
+"q": "Q1167932",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1636
+],
+"d": 0,
+"titles": {
+"nl": "Het feestmaal van Belsassar (Daniël 5:5)",
+"en": "Belshazzar's feast (Daniel 5:5)"
+},
+"ids": {},
+"n": 26
+},
+"landscape-with-the-fall-of-icarus": {
+"q": "Q1247110",
+"creator": "Q43270",
+"ty": [
+"painting"
+],
+"years": [
+1603
+],
+"d": 45,
+"titles": {
+"en": "Landscape with the Fall of Icarus"
+},
+"ids": {},
+"n": 26
+},
+"bacchus": {
+"q": "Q2011510",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1590
+],
+"d": 7,
+"titles": {
+"it": "Bacco",
+"en": "Bacchus"
+},
+"ids": {},
+"n": 26
+},
+"the-fortune-teller": {
+"q": "Q2610675",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1594
+],
+"d": 1,
+"titles": {
+"fr": "La diseuse de bonne aventure"
+},
+"ids": {},
+"n": 26
+},
+"music-in-the-tuileries": {
+"q": "Q210277",
+"creator": "Q40599",
+"ty": [
+"painting"
+],
+"years": [
+1862
+],
+"d": 0,
+"titles": {
+"en": "Music in the Tuileries Gardens"
+},
+"ids": {},
+"n": 26
+},
+"ship-of-fools": {
+"q": "Q405814",
+"creator": "Q130531",
+"ty": [
+"painting"
+],
+"years": [
+1500
+],
+"d": 0,
+"titles": {
+"nl": "Narrenschip",
+"en": "Ship of Fools"
+},
+"ids": {},
+"n": 26
+},
+"sacred-and-profane-love": {
+"q": "Q794077",
+"creator": "Q47551",
+"ty": [
+"painting"
+],
+"years": [
+1514
+],
+"d": 0,
+"titles": {
+"it": "Amor sacro e Amor profano"
+},
+"ids": {},
+"n": 26
+},
+"the-parsonage-garden-at-nuenen-in": {
+"q": "Q26220165",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1884
+],
+"d": 0,
+"titles": {
+"en": "The garden of the presbytery in Nuenen",
+"nl": "De tuin van de pastorie te Nuenen",
+"pl": "Ogród przy plebanii w Nuenen wiosną"
+},
+"ids": {},
+"n": 25
+},
+"the-geographer": {
+"q": "Q45130",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1668
+],
+"d": 1,
+"titles": {
+"en": "The Geographer",
+"nl": "De Geograaf",
+"de": "Der Geograf"
+},
+"ids": {},
+"n": 25
+},
+"skull-of-a-skeleton-with-burning-c": {
+"q": "Q7536969",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1886
+],
+"d": 0,
+"titles": {
+"nl": "Kop van een skelet met brandende sigaret"
+},
+"ids": {},
+"n": 25
+},
+"the-concert": {
+"q": "Q1169395",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1663
+],
+"d": 1,
+"titles": {
+"en": "The Concert"
+},
+"ids": {},
+"n": 25
+},
+"the-alchemist-discovering-phosphor": {
+"q": "Q1652023",
+"creator": "Q214062",
+"ty": [
+"painting"
+],
+"years": [
+1771
+],
+"d": 0,
+"titles": {
+"en": "The Alchymist"
+},
+"ids": {},
+"n": 25
+},
+"the-music-lesson": {
+"q": "Q2336984",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1662
+],
+"d": 0,
+"titles": {
+"en": "Lady at the Virginals with a Gentleman",
+"nl": "De muziekles"
+},
+"ids": {},
+"n": 25
+},
+"three-graces": {
+"q": "Q2360329",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1500
+],
+"d": 4,
+"titles": {
+"it": "Tre Grazie"
+},
+"ids": {},
+"n": 25
+},
+"woman-with-a-parasol": {
+"q": "Q2395218",
+"creator": "Q296",
+"ty": [
+"painting"
+],
+"years": [
+1875
+],
+"d": 0,
+"titles": {
+"en": "Woman with a Parasol - Madame Monet and Her Son"
+},
+"ids": {},
+"n": 25
+},
+"portrait-of-a-young-girl": {
+"q": "Q2409245",
+"creator": "Q312616",
+"ty": [
+"painting"
+],
+"years": [
+1470
+],
+"d": 0,
+"titles": {
+"en": "Portrait of a Young Woman",
+"de": "Porträt eines junges Mädchen",
+"pl": "Portret dziewczyny",
+"nl": "Portret van een jonge vrouw"
+},
+"ids": {},
+"n": 25
+},
+"david-with-the-head-of-goliath": {
+"q": "Q2627056",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1605
+],
+"d": 5,
+"titles": {
+"it": "Davide con la testa di Golia"
+},
+"ids": {},
+"n": 25
+},
+"the-second-of-may-1808": {
+"q": "Q2983399",
+"creator": "Q5432",
+"ty": [
+"painting"
+],
+"years": [
+1814
+],
+"d": 0,
+"titles": {
+"es": "El dos de mayo de 1808 en Madrid"
+},
+"ids": {},
+"n": 25
+},
+"road-with-cypress-and-star": {
+"q": "Q5930190",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1890
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 25
+},
+"woman-in-blue-reading-a-letter": {
+"q": "Q166937",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1664
+],
+"d": 1,
+"titles": {
+"en": "Woman in Blue Reading a Letter",
+"nl": "Brieflezende vrouw in het blauw"
+},
+"ids": {},
+"n": 25
+},
+"garden-at-sainte-adresse": {
+"q": "Q432253",
+"creator": "Q296",
+"ty": [
+"painting"
+],
+"years": [
+1867
+],
+"d": 0,
+"titles": {
+"en": "Garden at Sainte-Adresst",
+"fr": "Terrasse à Sainte-Adresse"
+},
+"ids": {},
+"n": 25
+},
+"adoration-of-the-magi-botticelli": {
+"q": "Q488825",
+"creator": "Q5669",
+"ty": [
+"painting"
+],
+"years": [
+1475
+],
+"d": 0,
+"titles": {
+"en": "Adoration of the Magi",
+"nl": "Aanbidding der Wijzen"
+},
+"ids": {},
+"n": 25
+},
+"the-cardsharps": {
+"q": "Q663133",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1596
+],
+"d": 1,
+"titles": {
+"en": "The Cardsharps",
+"it": "I bari"
+},
+"ids": {},
+"n": 25
+},
+"crucifixion-of-saint-peter": {
+"q": "Q685916",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1600
+],
+"d": 1,
+"titles": {
+"it": "Crocifissione di San Pietro"
+},
+"ids": {},
+"n": 25
+},
+"the-harvesters": {
+"q": "Q776175",
+"creator": "Q43270",
+"ty": [
+"painting"
+],
+"years": [
+1565
+],
+"d": 0,
+"titles": {
+"en": "The Harvesters"
+},
+"ids": {},
+"n": 25
+},
+"portrait-of-pere-tanguy": {
+"q": "Q13528770",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1887
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 24
+},
+"the-procuress": {
+"q": "Q63692",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1656
+],
+"d": 0,
+"titles": {
+"en": "The Procuress"
+},
+"ids": {},
+"n": 24
+},
+"the-swing-renoir": {
+"q": "Q1118456",
+"creator": "Q39931",
+"ty": [
+"painting"
+],
+"years": [
+1876
+],
+"d": 0,
+"titles": {
+"fr": "La balançoire",
+"en": "The Swing"
+},
+"ids": {},
+"n": 24
+},
+"the-son-of-man": {
+"q": "Q1151384",
+"creator": "Q7836",
+"ty": [
+"painting"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {
+"en": "The Son of Man"
+},
+"ids": {},
+"n": 24
+},
+"white-house-at-night": {
+"q": "Q1171740",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1890
+],
+"d": 0,
+"titles": {
+"en": "White House at Night"
+},
+"ids": {},
+"n": 24
+},
+"the-lacemaker": {
+"q": "Q1216387",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1669
+],
+"d": 1,
+"titles": {
+"nl": "De kantwerkster",
+"en": "The Lacemaker"
+},
+"ids": {},
+"n": 24
+},
+"triptych-of-the-temptation-of-sain": {
+"q": "Q1217288",
+"creator": "Q130531",
+"ty": [
+"painting"
+],
+"years": [
+1501
+],
+"d": 0,
+"titles": {
+"nl": "De verzoeking van de Heilige Antonius"
+},
+"ids": {},
+"n": 24
+},
+"venus-cupid-folly-and-time": {
+"q": "Q1430990",
+"creator": "Q7803",
+"ty": [
+"painting"
+],
+"years": [
+1545
+],
+"d": 0,
+"titles": {
+"en": "Venus, Cupid, Folly and Time",
+"pl": "Alegoria Czasu i Miłości"
+},
+"ids": {},
+"n": 24
+},
+"danae-klimt": {
+"q": "Q1445107",
+"creator": "Q34661",
+"ty": [
+"painting"
+],
+"years": [
+1907
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 24
+},
+"the-large-bathers": {
+"q": "Q2270938",
+"creator": "Q35548",
+"ty": [
+"painting"
+],
+"years": [
+1906
+],
+"d": 0,
+"titles": {
+"fr": "Les Grandes Baigneuses",
+"pl": "Wielkie kąpiące się"
+},
+"ids": {},
+"n": 24
+},
+"the-seven-deadly-sins-and-the-four": {
+"q": "Q2304870",
+"creator": "Q130531",
+"ty": [
+"painting"
+],
+"years": [
+1507
+],
+"d": 7,
+"titles": {
+"nl": "Tafelblad met de zeven hoofdzonden"
+},
+"ids": {},
+"n": 24
+},
+"the-martyrdom-of-saint-matthew": {
+"q": "Q2338417",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1600
+],
+"d": 0,
+"titles": {
+"it": "Il martirio di San Matteo"
+},
+"ids": {},
+"n": 24
+},
+"portrait-of-a-lady": {
+"q": "Q2439462",
+"creator": "Q68631",
+"ty": [
+"painting"
+],
+"years": [
+1460
+],
+"d": 0,
+"titles": {
+"en": "Portrait of a Lady"
+},
+"ids": {},
+"n": 24
+},
+"boy-with-a-basket-of-fruit": {
+"q": "Q2610936",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1594
+],
+"d": 1,
+"titles": {
+"it": "Fanciullo con canestro di frutta"
+},
+"ids": {},
+"n": 24
+},
+"the-elevation-of-the-cross": {
+"q": "Q2653851",
+"creator": "Q5599",
+"ty": [
+"altarpiece",
+"painting",
+"triptych"
+],
+"years": [
+1610
+],
+"d": 0,
+"titles": {
+"en": "The Elevation of the Cross"
+},
+"ids": {},
+"n": 24
+},
+"dante-and-virgil": {
+"q": "Q2665048",
+"creator": "Q483992",
+"ty": [
+"painting"
+],
+"years": [
+1850
+],
+"d": 0,
+"titles": {
+"pl": "Dante i Wergiliusz w piekle",
+"fr": "Dante et Virgile"
+},
+"ids": {},
+"n": 24
+},
+"alba-madonna": {
+"q": "Q254923",
+"creator": "Q5597",
+"ty": [
+"painting",
+"tondo"
+],
+"years": [
+1510
+],
+"d": 0,
+"titles": {
+"en": "The Alba Madonna"
+},
+"ids": {},
+"n": 24
+},
+"the-fighting-temeraire": {
+"q": "Q257580",
+"creator": "Q159758",
+"ty": [
+"painting"
+],
+"years": [
+1839
+],
+"d": 0,
+"titles": {
+"en": "The Fighting Temeraire tugged to her last berth to be broken up, 1838"
+},
+"ids": {},
+"n": 24
+},
+"officer-and-laughing-girl": {
+"q": "Q467376",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1658
+],
+"d": 1,
+"titles": {
+"nl": "De Soldaat en het Lachende Meisje",
+"en": "Officer and Laughing Girl"
+},
+"ids": {},
+"n": 24
+},
+"washington-crossing-the-delaware": {
+"q": "Q509806",
+"creator": "Q452321",
+"ty": [
+"painting"
+],
+"years": [
+1851
+],
+"d": 0,
+"titles": {
+"en": "Washington Crossing the Delaware"
+},
+"ids": {},
+"n": 24
+},
+"the-musicians": {
+"q": "Q655705",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1595
+],
+"d": 0,
+"titles": {
+"en": "The Musicians"
+},
+"ids": {},
+"n": 24
+},
+"the-last-judgment": {
+"q": "Q701035",
+"creator": "Q106851",
+"ty": [
+"cycle of paintings",
+"painting",
+"triptych",
+"winged altarpiece"
+],
+"years": [
+1467,
+1469
+],
+"d": 2,
+"titles": {
+"nl": "Drieluik met het laatste oordeel (middenpaneel); De H. Petrus leidt de goede zielen (binnenzijde linkerluik); De hel (binnenzijde rechterluik)",
+"en": "The Last Judgment"
+},
+"ids": {},
+"n": 24
+},
+"flaming-june": {
+"q": "Q846213",
+"creator": "Q160252",
+"ty": [
+"painting"
+],
+"years": [
+1895
+],
+"d": 0,
+"titles": {
+"en": "Flaming June"
+},
+"ids": {},
+"n": 24
+},
+"madonna-with-the-long-neck": {
+"q": "Q867403",
+"creator": "Q9348",
+"ty": [
+"painting"
+],
+"years": [
+1537
+],
+"d": 3,
+"titles": {
+"it": "Madonna dal collo lungo"
+},
+"ids": {},
+"n": 24
+},
+"saint-jerome-in-the-wilderness": {
+"q": "Q972196",
+"creator": "Q762",
+"ty": [
+"painting"
+],
+"years": [
+1480
+],
+"d": 2,
+"titles": {
+"it": "San Girolamo"
+},
+"ids": {},
+"n": 24
+},
+"our-lady-of-vladimir": {
+"q": "Q546241",
+"creator": null,
+"ty": [
+"icon",
+"painting"
+],
+"years": [
+1200
+],
+"d": 69,
+"titles": {
+"ru": "Владимирская икона Божией Матери"
+},
+"ids": {},
+"n": 32
+},
+"a-burial-at-ornans": {
+"q": "Q540488",
+"creator": "Q34618",
+"ty": [
+"painting"
+],
+"years": [
+1900
+],
+"d": 50,
+"titles": {
+"en": "at Ornans",
+"de": "Ein Begräbnis in Ornans."
+},
+"ids": {},
+"n": 34
+},
+"transfiguration": {
+"q": "Q2344437",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1518
+],
+"d": 2,
+"titles": {
+"de": "Transfiguration und Heilung des besessenen Knaben",
+"it": "Trasfigurazione"
+},
+"ids": {},
+"n": 24
 }
 }

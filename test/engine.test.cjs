@@ -8,7 +8,7 @@ T('filtri arte/tempo sempre rispettati, mai opere già risposte',()=>{for(const 
   for(const id of [r.id,...r.alts]){A(E.fits(E.byId[id],art,time));A(!S.log.some(l=>l.id===id))}
   A(r.reasons.length>=1&&r.reasons.length<=3);A(new Set([r.id,...r.alts]).size===1+r.alts.length);
   if(feel&&!E.feels(E.byId[r.id],feel))A(r.notes.includes('feel'))}});
-T('filtro impossibile: fallisce e suggerisce',()=>{const r=E.recommend({art:'book',time:'t10'},st(),rnd);A.equal(r.fail,'filters');A.equal(r.loosen.length,2)});
+T('filtro impossibile: fallisce e suggerisce',()=>{const r=E.recommend({art:'film',time:'t10'},st(),rnd);A.equal(r.fail,'filters');A.equal(r.loosen.length,2)});
 T('tutto già risposto',()=>{const r=E.recommend({},st(CAT.map(e=>ev(e.id,'soso'))),rnd);A.equal(r.fail,'answered');A.equal(r.loosen.length,0)});
 T('togliere una risposta annulla tutto',()=>{const a=E.taste(liked),b=E.taste([...liked,ev('great-wave','disliked',['too-slow','theme'])].slice(0,4));A.deepEqual(a,b)});
 T('rifiuto: solo tratti profondi, poco; soso/notnow neutri',()=>{const t=E.taste([ev('la-jetee','disliked')]);for(const k in t.p){A(/^(method|theme|tone|sensation):/.test(k));A(t.p[k]<0&&t.p[k]>-.5)}

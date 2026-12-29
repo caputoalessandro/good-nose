@@ -2483,5 +2483,1740 @@
 "imdb": "tt0000417"
 },
 "n": 57
+},
+"casablanca": {
+"q": "Q132689",
+"creator": "Q51491",
+"ty": [
+"film"
+],
+"years": [
+1942,
+1943,
+1947
+],
+"d": 0,
+"titles": {
+"en": "Casablanca"
+},
+"ids": {
+"imdb": "tt0034583"
+},
+"n": 107
+},
+"the-silence-of-the-lambs": {
+"q": "Q133654",
+"creator": "Q48987",
+"ty": [
+"film"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"en": "The Silence of the Lambs"
+},
+"ids": {
+"imdb": "tt0102926"
+},
+"n": 103
+},
+"schindlers-list": {
+"q": "Q483941",
+"creator": "Q8877",
+"ty": [
+"film"
+],
+"years": [
+1993,
+1994
+],
+"d": 0,
+"titles": {
+"en": "Schindler's List"
+},
+"ids": {
+"imdb": "tt0108052"
+},
+"n": 102
+},
+"v-for-vendetta": {
+"q": "Q5890",
+"creator": "Q456008",
+"ty": [
+"film"
+],
+"years": [
+2005,
+2006
+],
+"d": 0,
+"titles": {
+"en": "V for Vendetta"
+},
+"ids": {
+"imdb": "tt0434409"
+},
+"n": 98
+},
+"interstellar": {
+"q": "Q13417189",
+"creator": "Q25191",
+"ty": [
+"film"
+],
+"years": [
+2014,
+2025
+],
+"d": 0,
+"titles": {
+"en": "Interstellar"
+},
+"ids": {
+"imdb": "tt0816692"
+},
+"n": 98
+},
+"gone-with-the-wind": {
+"q": "Q2875",
+"creator": "Q62503",
+"ty": [
+"film"
+],
+"years": [
+1939
+],
+"d": 0,
+"titles": {
+"en": "Gone with the Wind"
+},
+"ids": {
+"imdb": "tt0031381"
+},
+"n": 97
+},
+"the-good-the-bad-and-the-ugly": {
+"q": "Q41483",
+"creator": "Q164562",
+"ty": [
+"film"
+],
+"years": [
+1966,
+1967,
+1968
+],
+"d": 0,
+"titles": {
+"it": "Il buono, il brutto, il cattivo"
+},
+"ids": {
+"imdb": "tt0060196"
+},
+"n": 96
+},
+"star-wars-episode-i-the-phantom-me": {
+"q": "Q165713",
+"creator": "Q38222",
+"ty": [
+"film"
+],
+"years": [
+1999,
+2000,
+2001
+],
+"d": 0,
+"titles": {
+"en": "Star Wars Episode I: The Phantom Menace"
+},
+"ids": {
+"imdb": "tt0120915"
+},
+"n": 91
+},
+"avengers-endgame": {
+"q": "Q23781155",
+"creator": "Q20675767",
+"ty": [
+"film"
+],
+"years": [
+2019,
+2026
+],
+"d": 0,
+"titles": {
+"en": "Avengers: Endgame"
+},
+"ids": {
+"imdb": "tt4154796"
+},
+"n": 90
+},
+"saving-private-ryan": {
+"q": "Q165817",
+"creator": "Q8877",
+"ty": [
+"film"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"en": "Saving Private Ryan"
+},
+"ids": {
+"imdb": "tt0120815"
+},
+"n": 87
+},
+"star-wars-episode-iii-revenge-of-t": {
+"q": "Q42051",
+"creator": "Q38222",
+"ty": [
+"film"
+],
+"years": [
+2005,
+2025
+],
+"d": 0,
+"titles": {
+"en": "Star Wars Episode III",
+"hu": "Star Wars III. rész – A Sith-ek bosszúja",
+"it": "Star Wars Episodio III: La vendetta dei Sith",
+"ja": "スター・ウォーズ エピソード3／シスの復讐",
+"ko": "스타워즈 에피소드 3: 시스의 복수",
+"fr": "Star Wars Épisode III : La revanche des Sith",
+"es": "Star Wars Episodio III: La venganza de los Sith",
+"de": "Star Wars Episode III: Die Rache der Sith"
+},
+"ids": {
+"imdb": "tt0121766"
+},
+"n": 86
+},
+"brokeback-mountain": {
+"q": "Q160618",
+"creator": "Q160726",
+"ty": [
+"film"
+],
+"years": [
+2005,
+2006
+],
+"d": 0,
+"titles": {
+"en": "Brokeback Mountain"
+},
+"ids": {
+"imdb": "tt0388795"
+},
+"n": 85
+},
+"spider-man": {
+"q": "Q484442",
+"creator": "Q275402",
+"ty": [
+"film"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"en": "Spider-Man"
+},
+"ids": {
+"imdb": "tt0145487"
+},
+"n": 84
+},
+"the-great-dictator": {
+"q": "Q109116",
+"creator": "Q882",
+"ty": [
+"film"
+],
+"years": [
+1940,
+1945,
+1958,
+1960
+],
+"d": 0,
+"titles": {
+"en": "The Great Dictator"
+},
+"ids": {
+"imdb": "tt0032553"
+},
+"n": 81
+},
+"life-is-beautiful": {
+"q": "Q19355",
+"creator": "Q23301",
+"ty": [
+"film"
+],
+"years": [
+1997,
+1998,
+1999
+],
+"d": 0,
+"titles": {
+"it": "La vita è bella"
+},
+"ids": {
+"imdb": "tt0118799"
+},
+"n": 80
+},
+"raiders-of-the-lost-ark": {
+"q": "Q174284",
+"creator": "Q8877",
+"ty": [
+"film"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"en": "Raiders of the Lost Ark"
+},
+"ids": {
+"imdb": "tt0082971"
+},
+"n": 80
+},
+"the-pianist": {
+"q": "Q150804",
+"creator": "Q51552",
+"ty": [
+"film"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"en": "The Pianist"
+},
+"ids": {
+"imdb": "tt0253474"
+},
+"n": 78
+},
+"lawrence-of-arabia": {
+"q": "Q228186",
+"creator": "Q55260",
+"ty": [
+"film"
+],
+"years": [
+1962,
+1963
+],
+"d": 0,
+"titles": {
+"en": "Lawrence of Arabia"
+},
+"ids": {
+"imdb": "tt0056172"
+},
+"n": 78
+},
+"joker": {
+"q": "Q42759035",
+"creator": "Q362824",
+"ty": [
+"film"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Joker"
+},
+"ids": {
+"imdb": "tt7286456"
+},
+"n": 77
+},
+"dr-no": {
+"q": "Q102754",
+"creator": "Q314882",
+"ty": [
+"film"
+],
+"years": [
+1962,
+1963
+],
+"d": 0,
+"titles": {
+"en": "Dr. No"
+},
+"ids": {
+"imdb": "tt0055928"
+},
+"n": 76
+},
+"black-swan": {
+"q": "Q180214",
+"creator": "Q192762",
+"ty": [
+"film"
+],
+"years": [
+2010,
+2011
+],
+"d": 0,
+"titles": {
+"en": "Black Swan"
+},
+"ids": {
+"imdb": "tt0947798"
+},
+"n": 74
+},
+"django-unchained": {
+"q": "Q571032",
+"creator": "Q3772",
+"ty": [
+"film"
+],
+"years": [
+2012,
+2013
+],
+"d": 0,
+"titles": {
+"en": "Django Unchained"
+},
+"ids": {
+"imdb": "tt1853728"
+},
+"n": 74
+},
+"the-social-network": {
+"q": "Q185888",
+"creator": "Q184903",
+"ty": [
+"film"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"en": "The Social Network"
+},
+"ids": {
+"imdb": "tt1285016"
+},
+"n": 74
+},
+"leon-the-professional": {
+"q": "Q484675",
+"creator": "Q484779",
+"ty": [
+"film"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"en": "The Professional",
+"fr": "Léon"
+},
+"ids": {
+"imdb": "tt0110413"
+},
+"n": 73
+},
+"scarface": {
+"q": "Q47075",
+"creator": "Q189526",
+"ty": [
+"film",
+"film remake"
+],
+"years": [
+1983,
+1984
+],
+"d": 0,
+"titles": {
+"en": "Scarface"
+},
+"ids": {
+"imdb": "tt0086250"
+},
+"n": 72
+},
+"the-bridge-on-the-river-kwai": {
+"q": "Q188718",
+"creator": "Q55260",
+"ty": [
+"film"
+],
+"years": [
+1957,
+1958
+],
+"d": 0,
+"titles": {
+"en": "The Bridge on the River Kwai"
+},
+"ids": {
+"imdb": "tt0050212"
+},
+"n": 72
+},
+"jaws": {
+"q": "Q189505",
+"creator": "Q8877",
+"ty": [
+"film"
+],
+"years": [
+1975,
+1976
+],
+"d": 0,
+"titles": {
+"en": "Jaws"
+},
+"ids": {
+"imdb": "tt0073195"
+},
+"n": 72
+},
+"the-sound-of-music": {
+"q": "Q60072",
+"creator": "Q59821",
+"ty": [
+"film"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"en": "The Sound of Music"
+},
+"ids": {
+"imdb": "tt0059742"
+},
+"n": 71
+},
+"casino-royale": {
+"q": "Q151904",
+"creator": "Q282033",
+"ty": [
+"film"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "Casino Royale"
+},
+"ids": {
+"imdb": "tt0381061"
+},
+"n": 71
+},
+"barbie": {
+"q": "Q55436290",
+"creator": "Q271967",
+"ty": [
+"film"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en": "Barbie"
+},
+"ids": {
+"imdb": "tt1517268"
+},
+"n": 71
+},
+"shutter-island": {
+"q": "Q210364",
+"creator": "Q41148",
+"ty": [
+"film"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"en": "Shutter Island"
+},
+"ids": {
+"imdb": "tt1130884"
+},
+"n": 71
+},
+"its-a-wonderful-life": {
+"q": "Q204191",
+"creator": "Q51492",
+"ty": [
+"film"
+],
+"years": [
+1946,
+1947
+],
+"d": 0,
+"titles": {
+"en": "It's a Wonderful Life"
+},
+"ids": {
+"imdb": "tt0038650"
+},
+"n": 70
+},
+"e-t-the-extra-terrestrial": {
+"q": "Q11621",
+"creator": "Q8877",
+"ty": [
+"film"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {
+"en": "E.T. the Extra-Terrestrial"
+},
+"ids": {
+"imdb": "tt0083866"
+},
+"n": 69
+},
+"lost-in-translation": {
+"q": "Q107270",
+"creator": "Q193628",
+"ty": [
+"film"
+],
+"years": [
+2003,
+2004
+],
+"d": 0,
+"titles": {
+"en": "Lost in Translation"
+},
+"ids": {
+"imdb": "tt0335266"
+},
+"n": 69
+},
+"cast-away": {
+"q": "Q213411",
+"creator": "Q187364",
+"ty": [
+"film"
+],
+"years": [
+2000,
+2001
+],
+"d": 0,
+"titles": {
+"en": "Cast Away"
+},
+"ids": {
+"imdb": "tt0162222"
+},
+"n": 69
+},
+"the-usual-suspects": {
+"q": "Q132351",
+"creator": "Q220751",
+"ty": [
+"film"
+],
+"years": [
+1995,
+1996
+],
+"d": 0,
+"titles": {
+"en": "The Usual Suspects"
+},
+"ids": {
+"imdb": "tt0114814"
+},
+"n": 68
+},
+"the-sixth-sense": {
+"q": "Q183063",
+"creator": "Q51489",
+"ty": [
+"film"
+],
+"years": [
+1999,
+2000
+],
+"d": 0,
+"titles": {
+"en": "The Sixth Sense"
+},
+"ids": {
+"imdb": "tt0167404"
+},
+"n": 68
+},
+"all-about-eve": {
+"q": "Q200299",
+"creator": "Q51583",
+"ty": [
+"film"
+],
+"years": [
+1950,
+1951
+],
+"d": 0,
+"titles": {
+"en": "All About Eve"
+},
+"ids": {
+"imdb": "tt0042192"
+},
+"n": 68
+},
+"spartacus": {
+"q": "Q108297",
+"creator": "Q2001",
+"ty": [
+"film"
+],
+"years": [
+1960,
+1962
+],
+"d": 0,
+"titles": {
+"en": "Spartacus"
+},
+"ids": {
+"imdb": "tt0054331"
+},
+"n": 67
+},
+"apocalypto": {
+"q": "Q188035",
+"creator": "Q42229",
+"ty": [
+"film"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "Apocalypto"
+},
+"ids": {
+"imdb": "tt0472043"
+},
+"n": 67
+},
+"crouching-tiger-hidden-dragon": {
+"q": "Q273978",
+"creator": "Q160726",
+"ty": [
+"film"
+],
+"years": [
+2000,
+2001
+],
+"d": 0,
+"titles": {
+"zh": "臥虎藏龍",
+"en": "Crouching Tiger, Hidden Dragon"
+},
+"ids": {
+"imdb": "tt0190332"
+},
+"n": 66
+},
+"the-imitation-game": {
+"q": "Q14918344",
+"creator": "Q3425142",
+"ty": [
+"film"
+],
+"years": [
+2014,
+2015
+],
+"d": 0,
+"titles": {
+"en": "The Imitation Game"
+},
+"ids": {
+"imdb": "tt2084970"
+},
+"n": 66
+},
+"the-last-emperor": {
+"q": "Q212775",
+"creator": "Q53009",
+"ty": [
+"film"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"en": "The Last Emperor"
+},
+"ids": {
+"imdb": "tt0093389"
+},
+"n": 66
+},
+"a-fistful-of-dollars": {
+"q": "Q76479",
+"creator": "Q164562",
+"ty": [
+"film",
+"film remake"
+],
+"years": [
+1964,
+1965,
+1967
+],
+"d": 0,
+"titles": {
+"it": "Per un pugno di dollari"
+},
+"ids": {
+"imdb": "tt0058461"
+},
+"n": 65
+},
+"for-a-few-dollars-more": {
+"q": "Q153677",
+"creator": "Q164562",
+"ty": [
+"film"
+],
+"years": [
+1965,
+1966,
+1967
+],
+"d": 0,
+"titles": {
+"it": "Per qualche dollaro in più",
+"en": "For a Few Dollars More"
+},
+"ids": {
+"imdb": "tt0059578"
+},
+"n": 65
+},
+"3-idiots": {
+"q": "Q229633",
+"creator": "Q3418007",
+"ty": [
+"film"
+],
+"years": [
+2009,
+2013
+],
+"d": 0,
+"titles": {
+"hi": "थ्री ईडियट्स"
+},
+"ids": {
+"imdb": "tt1187043"
+},
+"n": 65
+},
+"the-fifth-element": {
+"q": "Q106506",
+"creator": "Q484779",
+"ty": [
+"film"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"en": "The Fifth Element",
+"fr": "Le Cinquième Élément"
+},
+"ids": {
+"imdb": "tt0119116",
+"musicbrainz": "6d1a8775-9814-393d-91ca-e6fc46945eb1"
+},
+"n": 64
+},
+"call-me-by-your-name": {
+"q": "Q25136757",
+"creator": "Q1335528",
+"ty": [
+"film"
+],
+"years": [
+2017,
+2018
+],
+"d": 0,
+"titles": {
+"en": "Call Me by Your Name"
+},
+"ids": {
+"imdb": "tt5726616"
+},
+"n": 64
+},
+"midnight-in-paris": {
+"q": "Q206124",
+"creator": "Q25089",
+"ty": [
+"film"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"en": "Midnight in Paris"
+},
+"ids": {
+"imdb": "tt1605783"
+},
+"n": 64
+},
+"american-history-x": {
+"q": "Q208572",
+"creator": "Q1070690",
+"ty": [
+"film"
+],
+"years": [
+1998,
+1999
+],
+"d": 0,
+"titles": {
+"en": "American History X"
+},
+"ids": {
+"imdb": "tt0120586"
+},
+"n": 64
+},
+"downfall": {
+"q": "Q152857",
+"creator": "Q60634",
+"ty": [
+"film"
+],
+"years": [
+2004,
+2005
+],
+"d": 0,
+"titles": {
+"de": "Der Untergang"
+},
+"ids": {
+"imdb": "tt0363163"
+},
+"n": 63
+},
+"the-lives-of-others": {
+"q": "Q153882",
+"creator": "Q57932",
+"ty": [
+"film"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"de": "Das Leben der Anderen"
+},
+"ids": {
+"imdb": "tt0405094"
+},
+"n": 63
+},
+"kramer-vs-kramer": {
+"q": "Q193577",
+"creator": "Q59085",
+"ty": [
+"film"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {
+"en": "Kramer vs. Kramer"
+},
+"ids": {
+"imdb": "tt0079417"
+},
+"n": 63
+},
+"rebecca": {
+"q": "Q204212",
+"creator": "Q7374",
+"ty": [
+"film"
+],
+"years": [
+1940
+],
+"d": 0,
+"titles": {
+"en": "Rebecca"
+},
+"ids": {
+"imdb": "tt0032976"
+},
+"n": 63
+},
+"eyes-wide-shut": {
+"q": "Q209481",
+"creator": "Q2001",
+"ty": [
+"film"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"en": "Eyes Wide Shut"
+},
+"ids": {
+"imdb": "tt0120663"
+},
+"n": 63
+},
+"on-the-waterfront": {
+"q": "Q211372",
+"creator": "Q72717",
+"ty": [
+"film"
+],
+"years": [
+1954
+],
+"d": 0,
+"titles": {
+"en": "On the Waterfront"
+},
+"ids": {
+"imdb": "tt0047296"
+},
+"n": 63
+},
+"the-intouchables": {
+"q": "Q595",
+"creator": "Q2778106",
+"ty": [
+"film"
+],
+"years": [
+2011,
+2012
+],
+"d": 0,
+"titles": {
+"fr": "Intouchables"
+},
+"ids": {
+"imdb": "tt1675434"
+},
+"n": 62
+},
+"the-magnificent-seven": {
+"q": "Q19069",
+"creator": "Q361670",
+"ty": [
+"film"
+],
+"years": [
+1960,
+1961
+],
+"d": 0,
+"titles": {
+"en": "The Magnificent Seven"
+},
+"ids": {
+"imdb": "tt0054047"
+},
+"n": 62
+},
+"first-blood": {
+"q": "Q244963",
+"creator": "Q725520",
+"ty": [
+"film"
+],
+"years": [
+1982,
+1983
+],
+"d": 0,
+"titles": {
+"en": "First Blood"
+},
+"ids": {
+"imdb": "tt0083944"
+},
+"n": 62
+},
+"all-quiet-on-the-western-front": {
+"q": "Q272599",
+"creator": "Q285928",
+"ty": [
+"film"
+],
+"years": [
+1930,
+1931
+],
+"d": 0,
+"titles": {
+"en": "All Quiet on the Western Front"
+},
+"ids": {
+"imdb": "tt0020629"
+},
+"n": 62
+},
+"groundhog-day": {
+"q": "Q488655",
+"creator": "Q286890",
+"ty": [
+"film"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {
+"en": "Groundhog Day"
+},
+"ids": {
+"imdb": "tt0107048"
+},
+"n": 62
+},
+"chinatown": {
+"q": "Q644987",
+"creator": "Q51552",
+"ty": [
+"film"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {
+"en": "Chinatown"
+},
+"ids": {
+"imdb": "tt0071315"
+},
+"n": 62
+},
+"mad-max-fury-road": {
+"q": "Q1757288",
+"creator": "Q446960",
+"ty": [
+"film"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "Mad Max: Fury Road"
+},
+"ids": {
+"imdb": "tt1392190"
+},
+"n": 62
+},
+"the-grand-budapest-hotel": {
+"q": "Q3521099",
+"creator": "Q223687",
+"ty": [
+"film"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"en": "The Grand Budapest Hotel"
+},
+"ids": {
+"imdb": "tt2278388"
+},
+"n": 62
+},
+"whiplash": {
+"q": "Q15648198",
+"creator": "Q18350026",
+"ty": [
+"film"
+],
+"years": [
+2014,
+2015
+],
+"d": 0,
+"titles": {
+"en": "Whiplash"
+},
+"ids": {
+"imdb": "tt2582802"
+},
+"n": 62
+},
+"halloween": {
+"q": "Q221103",
+"creator": "Q95008",
+"ty": [
+"film"
+],
+"years": [
+1978,
+1979
+],
+"d": 0,
+"titles": {
+"en": "Halloween"
+},
+"ids": {
+"imdb": "tt0077651"
+},
+"n": 61
+},
+"scream-craven": {
+"q": "Q27411",
+"creator": "Q223992",
+"ty": [
+"film"
+],
+"years": [
+1996,
+1997
+],
+"d": 0,
+"titles": {
+"en": "Scream"
+},
+"ids": {
+"imdb": "tt0117571"
+},
+"n": 61
+},
+"who-framed-roger-rabbit": {
+"q": "Q379873",
+"creator": "Q187364",
+"ty": [
+"film"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"en": "Who Framed Roger Rabbit"
+},
+"ids": {
+"imdb": "tt0096438"
+},
+"n": 61
+},
+"her": {
+"q": "Q788822",
+"creator": "Q259913",
+"ty": [
+"film"
+],
+"years": [
+2013,
+2014
+],
+"d": 0,
+"titles": {
+"en": "Her"
+},
+"ids": {
+"imdb": "tt1798709"
+},
+"n": 61
+},
+"1917": {
+"q": "Q62721520",
+"creator": "Q223233",
+"ty": [
+"film"
+],
+"years": [
+2019,
+2020
+],
+"d": 0,
+"titles": {
+"en": "1917"
+},
+"ids": {
+"imdb": "tt8579674"
+},
+"n": 61
+},
+"north-by-northwest": {
+"q": "Q223139",
+"creator": "Q7374",
+"ty": [
+"film"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"en": "North by Northwest"
+},
+"ids": {
+"imdb": "tt0053125"
+},
+"n": 60
+},
+"into-the-wild": {
+"q": "Q269912",
+"creator": "Q44221",
+"ty": [
+"film"
+],
+"years": [
+2007,
+2008
+],
+"d": 0,
+"titles": {
+"en": "Into the Wild"
+},
+"ids": {
+"imdb": "tt0758758"
+},
+"n": 60
+},
+"barry-lyndon": {
+"q": "Q471716",
+"creator": "Q2001",
+"ty": [
+"film"
+],
+"years": [
+1975,
+1976,
+1977
+],
+"d": 0,
+"titles": {
+"en": "Barry Lyndon"
+},
+"ids": {
+"imdb": "tt0072684"
+},
+"n": 60
+},
+"gone-girl": {
+"q": "Q14920425",
+"creator": "Q184903",
+"ty": [
+"film"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"en": "Gone Girl"
+},
+"ids": {
+"imdb": "tt2267998"
+},
+"n": 60
+},
+"everything-everywhere-all-at-once": {
+"q": "Q83808444",
+"creator": "Q28746830",
+"ty": [
+"film"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Everything Everywhere All at Once"
+},
+"ids": {
+"imdb": "tt6710474"
+},
+"n": 60
+},
+"midnight-cowboy": {
+"q": "Q61696",
+"creator": "Q55303",
+"ty": [
+"film"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"en": "Midnight Cowboy"
+},
+"ids": {
+"imdb": "tt0064665"
+},
+"n": 59
+},
+"the-devil-wears-prada": {
+"q": "Q223316",
+"creator": "Q934964",
+"ty": [
+"film"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "The Devil Wears Prada"
+},
+"ids": {
+"imdb": "tt0458352"
+},
+"n": 59
+},
+"hotel-rwanda": {
+"q": "Q223884",
+"creator": "Q1392079",
+"ty": [
+"film"
+],
+"years": [
+2004,
+2005
+],
+"d": 0,
+"titles": {
+"en": "Hotel Rwanda"
+},
+"ids": {
+"imdb": "tt0395169"
+},
+"n": 59
+},
+"district-9": {
+"q": "Q201819",
+"creator": "Q715838",
+"ty": [
+"film"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "District 9"
+},
+"ids": {
+"imdb": "tt1136608"
+},
+"n": 59
+},
+"blue-velvet": {
+"q": "Q660950",
+"creator": "Q2071",
+"ty": [
+"film"
+],
+"years": [
+1986,
+1987
+],
+"d": 0,
+"titles": {
+"en": "Blue Velvet"
+},
+"ids": {
+"imdb": "tt0090756",
+"musicbrainz": "4fcf1e81-22d5-3173-8d99-0f1fcfd21794"
+},
+"n": 59
+},
+"pride-prejudice-wright": {
+"q": "Q270385",
+"creator": "Q118817",
+"ty": [
+"film"
+],
+"years": [
+2005,
+2006
+],
+"d": 0,
+"titles": {
+"en": "Pride & Prejudice"
+},
+"ids": {
+"imdb": "tt0414387"
+},
+"n": 58
+},
+"the-apartment": {
+"q": "Q270510",
+"creator": "Q51547",
+"ty": [
+"film"
+],
+"years": [
+1960,
+1961
+],
+"d": 0,
+"titles": {
+"en": "The Apartment",
+"sv": "Ungkarlslyan"
+},
+"ids": {
+"imdb": "tt0053604"
+},
+"n": 58
+},
+"127-hours": {
+"q": "Q174371",
+"creator": "Q134867",
+"ty": [
+"film"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"en": "127 Hours"
+},
+"ids": {
+"imdb": "tt1542344"
+},
+"n": 58
+},
+"robocop": {
+"q": "Q372514",
+"creator": "Q129079",
+"ty": [
+"film"
+],
+"years": [
+1987,
+1988
+],
+"d": 0,
+"titles": {
+"en": "RoboCop"
+},
+"ids": {
+"imdb": "tt0093870"
+},
+"n": 58
+},
+"edward-scissorhands": {
+"q": "Q217182",
+"creator": "Q56008",
+"ty": [
+"film"
+],
+"years": [
+1990,
+1991
+],
+"d": 0,
+"titles": {
+"en": "Edward Scissorhands"
+},
+"ids": {
+"imdb": "tt0099487"
+},
+"n": 58
+},
+"the-graduate": {
+"q": "Q217627",
+"creator": "Q51537",
+"ty": [
+"film"
+],
+"years": [
+1967,
+1968
+],
+"d": 0,
+"titles": {
+"en": "The Graduate"
+},
+"ids": {
+"imdb": "tt0061722"
+},
+"n": 58
+},
+"inception": {
+"q": "Q25188",
+"creator": "Q25191",
+"ty": [
+"film"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"en": "Inception"
+},
+"ids": {
+"imdb": "tt1375666"
+},
+"n": 97
+},
+"roman-holiday": {
+"q": "Q201293",
+"creator": "Q51495",
+"ty": [
+"film"
+],
+"years": [
+1953
+],
+"d": 0,
+"titles": {
+"en": "Roman Holiday"
+},
+"ids": {
+"imdb": "tt0046250"
+},
+"n": 70
+},
+"it-happened-one-night": {
+"q": "Q208632",
+"creator": "Q51492",
+"ty": [
+"film"
+],
+"years": [
+1934
+],
+"d": 0,
+"titles": {
+"en": "It Happened One Night"
+},
+"ids": {
+"imdb": "tt0025316"
+},
+"n": 59
+},
+"requiem-for-a-dream": {
+"q": "Q487181",
+"creator": "Q192762",
+"ty": [
+"film"
+],
+"years": [
+2000,
+2002
+],
+"d": 0,
+"titles": {
+"en": "Requiem for a Dream"
+},
+"ids": {
+"imdb": "tt0180093",
+"musicbrainz": "b4220d84-4a14-35eb-acec-3bee50b18629"
+},
+"n": 62
+},
+"arrival-villeneuve": {
+"q": "Q20382729",
+"creator": "Q548823",
+"ty": [
+"film"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "Arrival"
+},
+"ids": {
+"imdb": "tt2543164"
+},
+"n": 66
+},
+"an-american-in-paris": {
+"q": "Q747570",
+"creator": "Q51535",
+"ty": [
+"film"
+],
+"years": [
+1951,
+1952
+],
+"d": 0,
+"titles": {
+"en": "An American in Paris"
+},
+"ids": {
+"imdb": "tt0043278"
+},
+"n": 60
 }
 }

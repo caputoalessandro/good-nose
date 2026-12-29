@@ -1267,5 +1267,1681 @@
 "titles": {},
 "ids": {},
 "n": 4
+},
+"naruto": {
+"q": "Q26971382",
+"creator": "Q1993",
+"ty": [
+"manga series"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"ja": "NARUTO"
+},
+"ids": {},
+"n": 122
+},
+"doraemon": {
+"q": "Q235311",
+"creator": "Q17572",
+"ty": [
+"manga series"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"ja": "ドラえもん"
+},
+"ids": {},
+"n": 115
+},
+"the-adventures-of-tintin": {
+"q": "Q744536",
+"creator": "Q52985",
+"ty": [
+"book series",
+"comic book series"
+],
+"years": [
+1929
+],
+"d": 0,
+"titles": {
+"fr": "Les Aventures de Tintin"
+},
+"ids": {},
+"n": 97
+},
+"asterix-uderzo": {
+"q": "Q42490",
+"creator": "Q206685",
+"ty": [
+"comic book series"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 92
+},
+"teenage-mutant-ninja-turtles": {
+"q": "Q1381762",
+"creator": "Q2296116",
+"ty": [
+"comic book series",
+"fictional organization",
+"superhero team"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 68
+},
+"demon-slayer": {
+"q": "Q24862683",
+"creator": "Q24865213",
+"ty": [
+"manga series"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "Demon Slayer: Kimetsu no Yaiba",
+"ja": "鬼滅の刃"
+},
+"ids": {},
+"n": 65
+},
+"inuyasha": {
+"q": "Q182056",
+"creator": "Q219948",
+"ty": [
+"manga series"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"ja": "犬夜叉"
+},
+"ids": {
+"openlibrary": "OL8212019W"
+},
+"n": 59
+},
+"case-closed": {
+"q": "Q3853685",
+"creator": "Q313945",
+"ty": [
+"manga series"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"ja": "名探偵コナン"
+},
+"ids": {},
+"n": 53
+},
+"jojos-bizarre-adventure": {
+"q": "Q696918",
+"creator": "Q719354",
+"ty": [
+"manga series"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"ja": "ジョジョの奇妙な冒険"
+},
+"ids": {},
+"n": 52
+},
+"hunter-hunter": {
+"q": "Q696071",
+"creator": "Q550311",
+"ty": [
+"manga series"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"ja": "HUNTER×HUNTER"
+},
+"ids": {},
+"n": 51
+},
+"crayon-shin-chan": {
+"q": "Q120300",
+"creator": "Q360638",
+"ty": [
+"manga series"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"ja": "クレヨンしんちゃん"
+},
+"ids": {},
+"n": 50
+},
+"elfen-lied": {
+"q": "Q214771",
+"creator": "Q467750",
+"ty": [
+"manga series"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"ja": "エルフェンリート"
+},
+"ids": {},
+"n": 49
+},
+"my-hero-academia": {
+"q": "Q18047903",
+"creator": "Q6455129",
+"ty": [
+"manga series"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"ja": "僕のヒーローアカデミア"
+},
+"ids": {},
+"n": 49
+},
+"fairy-tail": {
+"q": "Q18796",
+"creator": "Q471137",
+"ty": [
+"manga series"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "FAIRY TAIL"
+},
+"ids": {},
+"n": 48
+},
+"tokyo-ghoul": {
+"q": "Q11102941",
+"creator": "Q11586892",
+"ty": [
+"manga series"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"ja": "東京喰種 -トーキョーグール-",
+"en": "Tokyo Ghoul"
+},
+"ids": {},
+"n": 47
+},
+"shaman-king": {
+"q": "Q219610",
+"creator": "Q534001",
+"ty": [
+"manga series"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"ja": "シャーマンキング"
+},
+"ids": {},
+"n": 45
+},
+"jujutsu-kaisen": {
+"q": "Q55522899",
+"creator": "Q60231010",
+"ty": [
+"manga series"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"ja": "呪術廻戦"
+},
+"ids": {},
+"n": 45
+},
+"cardcaptor-sakura": {
+"q": "Q49182",
+"creator": "Q334471",
+"ty": [
+"manga series"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"ja": "カードキャプターさくら"
+},
+"ids": {
+"openlibrary": "OL5751097W"
+},
+"n": 44
+},
+"xkcd": {
+"q": "Q13915",
+"creator": "Q285048",
+"ty": [
+"comic strip series",
+"webcomic"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "xkcd"
+},
+"ids": {},
+"n": 43
+},
+"rurouni-kenshin": {
+"q": "Q216439",
+"creator": "Q316970",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "るろうに剣心 -明治剣客浪漫譚-"
+},
+"ids": {},
+"n": 43
+},
+"hellsing": {
+"q": "Q223155",
+"creator": "Q445903",
+"ty": [
+"manga series"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"ja": "HELLSING"
+},
+"ids": {},
+"n": 42
+},
+"saint-seiya": {
+"q": "Q275956",
+"creator": "Q725387",
+"ty": [
+"manga series"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"ja": "聖闘士星矢"
+},
+"ids": {},
+"n": 42
+},
+"soul-eater": {
+"q": "Q537389",
+"creator": "Q757810",
+"ty": [
+"manga series"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"ja": "ソウルイーター"
+},
+"ids": {},
+"n": 42
+},
+"azumanga-daioh": {
+"q": "Q80873",
+"creator": "Q355147",
+"ty": [
+"manga series"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"ja": "あずまんが大王"
+},
+"ids": {},
+"n": 41
+},
+"fruits-basket": {
+"q": "Q216204",
+"creator": "Q241885",
+"ty": [
+"manga series"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"ja": "フルーツバスケット"
+},
+"ids": {},
+"n": 41
+},
+"great-teacher-onizuka": {
+"q": "Q457981",
+"creator": "Q463346",
+"ty": [
+"manga series"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"ja": "GTO"
+},
+"ids": {},
+"n": 41
+},
+"spy-family": {
+"q": "Q65231576",
+"creator": "Q3981526",
+"ty": [
+"manga series"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"ja": "SPY×FAMILY"
+},
+"ids": {},
+"n": 41
+},
+"gintama": {
+"q": "Q764135",
+"creator": "Q1324593",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "銀魂"
+},
+"ids": {},
+"n": 41
+},
+"captain-tsubasa": {
+"q": "Q647486",
+"creator": "Q958269",
+"ty": [
+"manga series"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"ja": "キャプテン翼"
+},
+"ids": {},
+"n": 40
+},
+"chainsaw-man": {
+"q": "Q65240543",
+"creator": "Q24864023",
+"ty": [
+"manga series"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"ja": "チェンソーマン"
+},
+"ids": {},
+"n": 40
+},
+"haikyu": {
+"q": "Q326642",
+"creator": "Q11411575",
+"ty": [
+"manga series"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"ja-kana": "ハイキュー!!"
+},
+"ids": {},
+"n": 39
+},
+"yu-yu-hakusho": {
+"q": "Q18225473",
+"creator": "Q550311",
+"ty": [
+"manga series"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"ja": "幽☆遊☆白書"
+},
+"ids": {},
+"n": 38
+},
+"fist-of-the-north-star": {
+"q": "Q733498",
+"creator": "Q1016880",
+"ty": [
+"manga series"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"ja": "北斗の拳"
+},
+"ids": {},
+"n": 36
+},
+"your-lie-in-april": {
+"q": "Q11419997",
+"creator": "Q11502103",
+"ty": [
+"manga series"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"ja": "四月は君の嘘"
+},
+"ids": {},
+"n": 35
+},
+"vinland-saga": {
+"q": "Q930990",
+"creator": "Q1269354",
+"ty": [
+"manga series"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"ja-hira": "ヴィンランド・サガ"
+},
+"ids": {},
+"n": 34
+},
+"assassination-classroom": {
+"q": "Q3277067",
+"creator": "Q8062771",
+"ty": [
+"manga series"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"ja": "暗殺教室"
+},
+"ids": {},
+"n": 34
+},
+"chobits": {
+"q": "Q221369",
+"creator": "Q334471",
+"ty": [
+"manga series"
+],
+"years": [
+2000,
+2002
+],
+"d": 0,
+"titles": {
+"ja": "ちょびっツ"
+},
+"ids": {},
+"n": 33
+},
+"the-walking-dead": {
+"q": "Q340181",
+"creator": "Q311891",
+"ty": [
+"comic book series"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "The Walking Dead"
+},
+"ids": {},
+"n": 33
+},
+"black-butler": {
+"q": "Q696302",
+"creator": "Q194556",
+"ty": [
+"manga series"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"ja": "黒執事"
+},
+"ids": {},
+"n": 33
+},
+"the-promised-neverland": {
+"q": "Q28682687",
+"creator": "Q30930794",
+"ty": [
+"manga series"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "The Promised Neverland",
+"ja": "約束のネバーランド"
+},
+"ids": {},
+"n": 33
+},
+"kurokos-basketball": {
+"q": "Q482715",
+"creator": "Q8955318",
+"ty": [
+"manga series"
+],
+"years": [
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014
+],
+"d": 0,
+"titles": {
+"ja": "黒子のバスケ"
+},
+"ids": {},
+"n": 32
+},
+"hikaru-no-go": {
+"q": "Q582763",
+"creator": "Q263303",
+"ty": [
+"manga series"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"ja": "ヒカルの碁"
+},
+"ids": {},
+"n": 32
+},
+"bakuman": {
+"q": "Q804555",
+"creator": "Q558858",
+"ty": [
+"manga series"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"ja": "バクマン。"
+},
+"ids": {},
+"n": 32
+},
+"initial-d": {
+"q": "Q164883",
+"creator": "Q2280124",
+"ty": [
+"manga series"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {
+"ja": "頭文字D"
+},
+"ids": {},
+"n": 32
+},
+"d-gray-man": {
+"q": "Q170019",
+"creator": "Q464351",
+"ty": [
+"manga series"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"ja": "D.Gray-man"
+},
+"ids": {},
+"n": 32
+},
+"ouran-high-school-host-club": {
+"q": "Q327773",
+"creator": "Q238087",
+"ty": [
+"manga series"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"ja-hani": "桜蘭高校ホスト部"
+},
+"ids": {},
+"n": 32
+},
+"dilbert": {
+"q": "Q726431",
+"creator": "Q457923",
+"ty": [
+"comic strip",
+"comic strip series",
+"webcomic"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL273369W"
+},
+"n": 32
+},
+"candy-candy": {
+"q": "Q699643",
+"creator": "Q437849",
+"ty": [
+"manga series"
+],
+"years": [
+1975,
+1976
+],
+"d": 0,
+"titles": {
+"ja": "キャンディ♡キャンディ"
+},
+"ids": {},
+"n": 31
+},
+"k-on": {
+"q": "Q482482",
+"creator": "Q306397",
+"ty": [
+"manga series"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"ja": "けいおん!"
+},
+"ids": {},
+"n": 31
+},
+"the-yellow-kid": {
+"q": "Q892228",
+"creator": "Q737068",
+"ty": [
+"comic strip"
+],
+"years": [
+1895
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 30
+},
+"black-lagoon": {
+"q": "Q423652",
+"creator": "Q1390701",
+"ty": [
+"manga series"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"ja": "BLACK LAGOON"
+},
+"ids": {},
+"n": 30
+},
+"urusei-yatsura": {
+"q": "Q715723",
+"creator": "Q219948",
+"ty": [
+"manga series"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {
+"ja": "うる星やつら"
+},
+"ids": {},
+"n": 30
+},
+"battle-angel-alita": {
+"q": "Q810987",
+"creator": "Q983424",
+"ty": [
+"manga series"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"ja-hani": "銃夢"
+},
+"ids": {},
+"n": 30
+},
+"oshi-no-ko": {
+"q": "Q97310775",
+"creator": "Q23937543",
+"ty": [
+"manga series"
+],
+"years": [
+2020,
+2021,
+2022,
+2023,
+2024
+],
+"d": 0,
+"titles": {
+"ja": "【推しの子】"
+},
+"ids": {},
+"n": 30
+},
+"a-silent-voice": {
+"q": "Q11611205",
+"creator": "Q11432296",
+"ty": [
+"manga series"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {
+"ja": "聲の形"
+},
+"ids": {
+"openlibrary": "OL20004671W"
+},
+"n": 30
+},
+"tintin-in-the-land-of-the-soviets": {
+"q": "Q648304",
+"creator": "Q52985",
+"ty": [
+"graphic novel",
+"written work"
+],
+"years": [
+1929
+],
+"d": 1,
+"titles": {
+"fr": "Tintin au pays des Soviets"
+},
+"ids": {
+"openlibrary": "OL151074W"
+},
+"n": 29
+},
+"20th-century-boys": {
+"q": "Q91458",
+"creator": "Q348436",
+"ty": [
+"manga series"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"ja": "20世紀少年"
+},
+"ids": {},
+"n": 29
+},
+"sgt-frog": {
+"q": "Q582630",
+"creator": "Q1192471",
+"ty": [
+"manga series"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"ja": "ケロロ軍曹"
+},
+"ids": {},
+"n": 29
+},
+"hajime-no-ippo": {
+"q": "Q715193",
+"creator": "Q3101784",
+"ty": [
+"manga series"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {
+"ja": "はじめの一歩"
+},
+"ids": {
+"musicbrainz": "1db8fa91-16f7-311b-b134-3f90f8950458"
+},
+"n": 29
+},
+"dandadan": {
+"q": "Q108069627",
+"creator": "Q111113986",
+"ty": [
+"manga series"
+],
+"years": [
+2021,
+2022,
+2023,
+2024,
+2025,
+2026
+],
+"d": 0,
+"titles": {
+"ja": "ダンダダン"
+},
+"ids": {},
+"n": 29
+},
+"the-apothecary-diaries": {
+"q": "Q48751907",
+"creator": null,
+"ty": [
+"light novel series"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"ja": "薬屋のひとりごと"
+},
+"ids": {},
+"n": 29
+},
+"corto-maltese": {
+"q": "Q12116",
+"creator": "Q12113",
+"ty": [
+"comic book series"
+],
+"years": [
+1967,
+1969
+],
+"d": 0,
+"titles": {
+"it": "Corto Maltese"
+},
+"ids": {},
+"n": 28
+},
+"xxxholic": {
+"q": "Q308035",
+"creator": "Q334471",
+"ty": [
+"manga series"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"ja": "XXXHOLiC"
+},
+"ids": {},
+"n": 28
+},
+"city-hunter": {
+"q": "Q714064",
+"creator": "Q467415",
+"ty": [
+"manga series"
+],
+"years": [
+1985
+],
+"d": 0,
+"titles": {
+"ja": "シティーハンター"
+},
+"ids": {},
+"n": 28
+},
+"parasyte": {
+"q": "Q945730",
+"creator": "Q1191638",
+"ty": [
+"manga series"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {
+"ja": "寄生獣"
+},
+"ids": {},
+"n": 28
+},
+"spirou-fantasio": {
+"q": "Q1130014",
+"creator": "Q281411",
+"ty": [
+"comic book series"
+],
+"years": [
+1938
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 28
+},
+"beastars": {
+"q": "Q30924292",
+"creator": "Q51574625",
+"ty": [
+"manga series"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"ja": "BEASTARS"
+},
+"ids": {},
+"n": 28
+},
+"blue-lock": {
+"q": "Q62414782",
+"creator": "Q60230994",
+"ty": [
+"manga series"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"ja": "ブルーロック"
+},
+"ids": {},
+"n": 28
+},
+"batman-the-killing-joke": {
+"q": "Q240358",
+"creator": "Q205739",
+"ty": [
+"graphic novel"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL2897789W"
+},
+"n": 27
+},
+"dr-stone": {
+"q": "Q38275959",
+"creator": "Q624839",
+"ty": [
+"manga series"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"ja": "Dr.STONE"
+},
+"ids": {},
+"n": 27
+},
+"nodame-cantabile": {
+"q": "Q1046959",
+"creator": "Q441373",
+"ty": [
+"manga series"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"ja": "のだめカンタービレ"
+},
+"ids": {
+"openlibrary": "OL17871892W"
+},
+"n": 27
+},
+"gantz": {
+"q": "Q1057617",
+"creator": "Q2608898",
+"ty": [
+"manga series"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"ja": "GANTZ"
+},
+"ids": {},
+"n": 27
+},
+"homestuck": {
+"q": "Q2618713",
+"creator": "Q14907982",
+"ty": [
+"webcomic"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "Homestuck"
+},
+"ids": {
+"imdb": "tt5868326"
+},
+"n": 27
+},
+"the-prince-of-tennis": {
+"q": "Q706167",
+"creator": "Q3181532",
+"ty": [
+"manga series"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"ja": "テニスの王子様"
+},
+"ids": {},
+"n": 26
+},
+"made-in-abyss": {
+"q": "Q18335422",
+"creator": "Q29561711",
+"ty": [
+"manga series"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"ja": "メイドインアビス"
+},
+"ids": {},
+"n": 26
+},
+"cells-at-work": {
+"q": "Q22123892",
+"creator": "Q57902816",
+"ty": [
+"manga series"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"ja": "はたらく細胞"
+},
+"ids": {},
+"n": 26
+},
+"the-phantom": {
+"q": "Q947755",
+"creator": "Q554900",
+"ty": [
+"comic strip"
+],
+"years": [
+1936
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 25
+},
+"chibi-maruko-chan": {
+"q": "Q701050",
+"creator": "Q1155646",
+"ty": [
+"manga series"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"ja": "ちびまる子ちゃん"
+},
+"ids": {
+"openlibrary": "OL13705436W"
+},
+"n": 25
+},
+"mushishi": {
+"q": "Q1055370",
+"creator": "Q272333",
+"ty": [
+"manga series"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"ja": "蟲師"
+},
+"ids": {},
+"n": 25
+},
+"kingdom": {
+"q": "Q1058984",
+"creator": "Q9116547",
+"ty": [
+"manga series"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"ja-kana": "キングダム"
+},
+"ids": {},
+"n": 25
+},
+"alice-in-borderland": {
+"q": "Q11377464",
+"creator": "Q11677580",
+"ty": [
+"manga series"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"ja": "今際の国のアリス"
+},
+"ids": {},
+"n": 25
+},
+"delicious-in-dungeon": {
+"q": "Q20016948",
+"creator": "Q11370008",
+"ty": [
+"manga series"
+],
+"years": [
+2014,
+2015,
+2016,
+2017,
+2018,
+2019,
+2020,
+2021,
+2022,
+2023
+],
+"d": 0,
+"titles": {
+"ja": "ダンジョン飯"
+},
+"ids": {},
+"n": 25
+},
+"hagar-the-horrible": {
+"q": "Q221099",
+"creator": "Q1225267",
+"ty": [
+"comic strip",
+"comic strip series",
+"media franchise"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 24
+},
+"aria": {
+"q": "Q91802",
+"creator": "Q242774",
+"ty": [
+"manga series"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"ja": "ARIA"
+},
+"ids": {},
+"n": 24
+},
+"galaxy-express-999": {
+"q": "Q92576",
+"creator": "Q431443",
+"ty": [
+"manga series"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"ja": "銀河鉄道999"
+},
+"ids": {},
+"n": 24
+},
+"nichijou": {
+"q": "Q483120",
+"creator": "Q11258601",
+"ty": [
+"manga series"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"ja": "日常"
+},
+"ids": {},
+"n": 24
+},
+"natsumes-book-of-friends": {
+"q": "Q641767",
+"creator": "Q1064194",
+"ty": [
+"manga series"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"ja": "夏目友人帳"
+},
+"ids": {},
+"n": 24
+},
+"boys-over-flowers": {
+"q": "Q714078",
+"creator": "Q292772",
+"ty": [
+"manga series"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"ja": "花より男子"
+},
+"ids": {},
+"n": 24
+},
+"kimi-ni-todoke": {
+"q": "Q715800",
+"creator": "Q3813166",
+"ty": [
+"manga series"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"ja": "君に届け"
+},
+"ids": {
+"openlibrary": "OL13748787W"
+},
+"n": 24
+},
+"witch-hat-atelier": {
+"q": "Q56346242",
+"creator": "Q22124923",
+"ty": [
+"manga series"
+],
+"years": [
+2016,
+2017,
+2018,
+2019,
+2020,
+2021,
+2022,
+2023,
+2024,
+2025,
+2026
+],
+"d": 0,
+"titles": {
+"ja": "とんがり帽子のアトリエ"
+},
+"ids": {},
+"n": 24
+},
+"bocchi-the-rock": {
+"q": "Q65235667",
+"creator": "Q62601529",
+"ty": [
+"manga series",
+"yonkoma"
+],
+"years": [
+2017,
+2019,
+2020,
+2021,
+2022,
+2023,
+2024,
+2025
+],
+"d": 0,
+"titles": {
+"ja": "ぼっち・ざ・ろっく！"
+},
+"ids": {},
+"n": 24
+},
+"the-summer-hikaru-died": {
+"q": "Q114494831",
+"creator": "Q125195040",
+"ty": [
+"manga series",
+"webcomic"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"ja": "光が死んだ夏"
+},
+"ids": {},
+"n": 24
+},
+"iznogoud": {
+"q": "Q845259",
+"creator": "Q192214",
+"ty": [
+"comic book series",
+"humorous comics"
+],
+"years": [
+1961
+],
+"d": 1,
+"titles": {
+"fr": "Iznogoud"
+},
+"ids": {
+"openlibrary": "OL25042269W"
+},
+"n": 24
+},
+"blade-of-the-immortal": {
+"q": "Q881041",
+"creator": "Q957814",
+"ty": [
+"manga series"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {
+"ja": "無限の住人"
+},
+"ids": {},
+"n": 24
+},
+"baki-the-grappler": {
+"q": "Q1197213",
+"creator": "Q3045424",
+"ty": [
+"manga series"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"ja": "グラップラー刃牙"
+},
+"ids": {},
+"n": 24
+},
+"scott-pilgrim": {
+"q": "Q1199291",
+"creator": "Q712562",
+"ty": [
+"comic book series"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL17481869W"
+},
+"n": 24
+},
+"food-wars": {
+"q": "Q8376373",
+"creator": "Q11382791",
+"ty": [
+"manga series"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"en": "Food Wars",
+"ja": "食戟のソーマ"
+},
+"ids": {},
+"n": 24
+},
+"erased": {
+"q": "Q17230217",
+"creator": "Q9079675",
+"ty": [
+"manga series"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"ja": "僕だけがいない街"
+},
+"ids": {},
+"n": 24
+},
+"komi-cant-communicate": {
+"q": "Q28068926",
+"creator": "Q28688074",
+"ty": [
+"manga series"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"ja": "古見さんは、コミュ症です。"
+},
+"ids": {},
+"n": 24
+},
+"tex": {
+"q": "Q14556957",
+"creator": "Q12085",
+"ty": [
+"comic book series"
+],
+"years": [
+1967
+],
+"d": 19,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"garfield": {
+"q": "Q72533",
+"creator": "Q318953",
+"ty": [
+"comic strip series"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {
+"en": "Garfield"
+},
+"ids": {},
+"n": 104
 }
 }

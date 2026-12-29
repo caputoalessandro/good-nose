@@ -985,5 +985,2272 @@
 "titles": {},
 "ids": {},
 "n": 0
+},
+"statue-of-unity": {
+"q": "Q7604504",
+"creator": "Q7288610",
+"ty": [
+"colossal statue",
+"statue"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 72
+},
+"trevi-fountain": {
+"q": "Q185382",
+"creator": "Q1986231",
+"ty": [
+"fountain",
+"sculpture"
+],
+"years": [
+1732
+],
+"d": 30,
+"titles": {},
+"ids": {},
+"n": 68
+},
+"wikipedia-monument": {
+"q": "Q18201640",
+"creator": "Q18201680",
+"ty": [
+"monument",
+"sculpture"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"hy": "Վիքիպեդիա",
+"de": "Wikipedia",
+"pl": "Wikipedia",
+"ru": "Википедия",
+"en": "Wikipedia"
+},
+"ids": {},
+"n": 58
+},
+"colossi-of-memnon": {
+"q": "Q750209",
+"creator": null,
+"ty": [
+"archaeological artefact",
+"archaeological site",
+"colossal statue",
+"statue"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 44
+},
+"capitoline-wolf": {
+"q": "Q408623",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-500
+],
+"d": 50,
+"titles": {
+"it": "Lupa Capitolina"
+},
+"ids": {},
+"n": 43
+},
+"jelling-stones": {
+"q": "Q723999",
+"creator": null,
+"ty": [
+"group of works"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 39
+},
+"venus-of-dolni-vestonice": {
+"q": "Q552113",
+"creator": null,
+"ty": [
+"Venus figurine",
+"archaeological find",
+"sculpture"
+],
+"years": [
+-29000,
+-25000
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 38
+},
+"apollo-belvedere": {
+"q": "Q619135",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+-350,
+120
+],
+"d": 0,
+"titles": {
+"en": "Apollo Belvedere (Apollo of the Belvedere; Pythian Apollo)"
+},
+"ids": {},
+"n": 37
+},
+"trundholm-sun-chariot": {
+"q": "Q1137682",
+"creator": null,
+"ty": [
+"archaeological artefact",
+"archaeological find",
+"sculpture"
+],
+"years": [
+-1399
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 36
+},
+"merlion": {
+"q": "Q208760",
+"creator": "Q97817659",
+"ty": [
+"sculpture"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 35
+},
+"dying-gaul": {
+"q": "Q848790",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+-230,
+-220
+],
+"d": 0,
+"titles": {
+"en": "Dying Gaul (The Dying Galatian)"
+},
+"ids": {},
+"n": 35
+},
+"bocca-della-verita": {
+"q": "Q729490",
+"creator": null,
+"ty": [
+"manhole cover",
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 34
+},
+"tian-tan-buddha": {
+"q": "Q528079",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+1990
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 33
+},
+"madonna-of-bruges": {
+"q": "Q567833",
+"creator": "Q5592",
+"ty": [
+"sculpture",
+"statue"
+],
+"years": [
+1503
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 33
+},
+"fallen-astronaut": {
+"q": "Q1161218",
+"creator": "Q553403",
+"ty": [
+"monument",
+"sculpture"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 33
+},
+"shigir-idol": {
+"q": "Q4523656",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-9500
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 33
+},
+"alexander-sarcophagus": {
+"q": "Q636751",
+"creator": null,
+"ty": [
+"archaeological artefact",
+"cultural property",
+"sarcophagus",
+"sculpture"
+],
+"years": [
+-380
+],
+"d": 60,
+"titles": {},
+"ids": {},
+"n": 31
+},
+"chimera-of-arezzo": {
+"q": "Q478807",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 31
+},
+"venus-of-hohle-fels": {
+"q": "Q312522",
+"creator": null,
+"ty": [
+"Venus figurine",
+"sculpture"
+],
+"years": [
+-35000
+],
+"d": 3000,
+"titles": {},
+"ids": {},
+"n": 30
+},
+"venus-of-brassempouy": {
+"q": "Q849063",
+"creator": null,
+"ty": [
+"Venus figurine",
+"sculpture"
+],
+"years": [
+-25000
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 30
+},
+"unisphere": {
+"q": "Q717956",
+"creator": "Q456131",
+"ty": [
+"fountain",
+"globe",
+"sculpture"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 29
+},
+"kryptos": {
+"q": "Q1345100",
+"creator": "Q767713",
+"ty": [
+"ciphertext",
+"fountain",
+"sculpture"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"und": "Kryptos"
+},
+"ids": {},
+"n": 29
+},
+"triton-fountain": {
+"q": "Q267971",
+"creator": "Q160538",
+"ty": [
+"fountain",
+"real property",
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 29
+},
+"havis-amanda": {
+"q": "Q523268",
+"creator": "Q3177095",
+"ty": [
+"fountain",
+"sculpture"
+],
+"years": [
+1906,
+1908
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 28
+},
+"hermannsdenkmal": {
+"q": "Q664245",
+"creator": "Q87997",
+"ty": [
+"colossal statue",
+"monument",
+"sculpture",
+"tower"
+],
+"years": [
+1875
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 28
+},
+"bronze-soldier-of-tallinn": {
+"q": "Q928267",
+"creator": "Q1343307",
+"ty": [
+"sculpture"
+],
+"years": [
+1947
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 28
+},
+"doryphoros": {
+"q": "Q1136305",
+"creator": "Q193422",
+"ty": [
+"artistic canon of body proportions",
+"statue"
+],
+"years": [
+-450
+],
+"d": 10,
+"titles": {
+"en": "Doryphoros (Spear-Bearer)"
+},
+"ids": {},
+"n": 28
+},
+"charioteer-of-delphi": {
+"q": "Q1230882",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+-477
+],
+"d": 2,
+"titles": {
+"en": "Charioteer of Delphi"
+},
+"ids": {},
+"n": 28
+},
+"marine-corps-war-memorial": {
+"q": "Q1403946",
+"creator": "Q559312",
+"ty": [
+"sculpture",
+"war memorial"
+],
+"years": [
+1954
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 26
+},
+"hermes-and-the-infant-dionysus": {
+"q": "Q1518432",
+"creator": "Q105290",
+"ty": [
+"statue"
+],
+"years": [
+-349,
+-329
+],
+"d": 9,
+"titles": {
+"en": "Hermes and the Infant Dionysus",
+"pl": "Hermes z małym Dionizosem"
+},
+"ids": {},
+"n": 26
+},
+"the-sphere": {
+"q": "Q2164298",
+"creator": "Q524205",
+"ty": [
+"sculpture"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 26
+},
+"portrait-of-the-four-tetrarchs": {
+"q": "Q2570221",
+"creator": null,
+"ty": [
+"group of sculptures",
+"sculpture"
+],
+"years": [
+290
+],
+"d": 10,
+"titles": {},
+"ids": {},
+"n": 26
+},
+"liberty-statue": {
+"q": "Q933182",
+"creator": "Q227306",
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 26
+},
+"lion-monument": {
+"q": "Q688214",
+"creator": "Q47812",
+"ty": [
+"memorial",
+"sculpture"
+],
+"years": [
+1821
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 25
+},
+"venus-de-medici": {
+"q": "Q774967",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+-50
+],
+"d": 50,
+"titles": {},
+"ids": {},
+"n": 25
+},
+"lion-capital-of-ashoka": {
+"q": "Q3595955",
+"creator": null,
+"ty": [
+"capital",
+"sculpture"
+],
+"years": [
+-249
+],
+"d": 1,
+"titles": {
+"en": "Lion Capital of Ashoka"
+},
+"ids": {},
+"n": 25
+},
+"farnese-hercules": {
+"q": "Q374591",
+"creator": "Q707097",
+"ty": [
+"statue"
+],
+"years": [
+300
+],
+"d": 90,
+"titles": {},
+"ids": {},
+"n": 24
+},
+"the-seated-scribe": {
+"q": "Q378034",
+"creator": null,
+"ty": [
+"archaeological artefact",
+"masterpiece",
+"statue"
+],
+"years": [
+-2600
+],
+"d": 100,
+"titles": {},
+"ids": {},
+"n": 24
+},
+"shoes-on-the-danube-bank": {
+"q": "Q473811",
+"creator": "Q768016",
+"ty": [
+"memorial",
+"sculpture"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 24
+},
+"venus-callipyge": {
+"q": "Q618521",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-100
+],
+"d": 50,
+"titles": {},
+"ids": {},
+"n": 24
+},
+"david": {
+"q": "Q766487",
+"creator": "Q160538",
+"ty": [
+"sculpture"
+],
+"years": [
+1624
+],
+"d": 0,
+"titles": {
+"it": "Davide"
+},
+"ids": {},
+"n": 24
+},
+"pasquino": {
+"q": "Q958448",
+"creator": null,
+"ty": [
+"sculpture",
+"statue"
+],
+"years": [
+150
+],
+"d": 350,
+"titles": {},
+"ids": {},
+"n": 24
+},
+"sea-organ": {
+"q": "Q2268940",
+"creator": "Q3513589",
+"ty": [
+"sculpture",
+"tide organ"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 24
+},
+"dying-slave": {
+"q": "Q83862",
+"creator": "Q5592",
+"ty": [
+"statue"
+],
+"years": [
+1600
+],
+"d": 87,
+"titles": {
+"en": "Dying Slave",
+"it": "Schiavo morente"
+},
+"ids": {},
+"n": 23
+},
+"lady-of-elche": {
+"q": "Q681067",
+"creator": null,
+"ty": [
+"archaeological artefact",
+"sculpture"
+],
+"years": [
+-500
+],
+"d": 100,
+"titles": {},
+"ids": {},
+"n": 23
+},
+"bacchus-michelangelo": {
+"q": "Q1144620",
+"creator": "Q5592",
+"ty": [
+"sculpture"
+],
+"years": [
+1497
+],
+"d": 0,
+"titles": {
+"it": "Bacco"
+},
+"ids": {},
+"n": 23
+},
+"artemision-bronze": {
+"q": "Q1573003",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-459
+],
+"d": 1,
+"titles": {
+"en": "Artemision Bronze (Zeus/Poseidon of Artemision)"
+},
+"ids": {},
+"n": 23
+},
+"childrens-peace-monument": {
+"q": "Q114718",
+"creator": "Q11619547",
+"ty": [
+"monument",
+"statue"
+],
+"years": [
+1958,
+1965
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 22
+},
+"cellini-salt-cellar": {
+"q": "Q697208",
+"creator": "Q190116",
+"ty": [
+"salt cellar",
+"sculpture"
+],
+"years": [
+1540
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 22
+},
+"venus-of-galgenberg": {
+"q": "Q700728",
+"creator": null,
+"ty": [
+"Venus figurine",
+"archaeological find",
+"sculpture"
+],
+"years": [
+-30000
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 22
+},
+"farnese-bull": {
+"q": "Q581804",
+"creator": "Q619430",
+"ty": [
+"sculpture"
+],
+"years": [
+-150
+],
+"d": 30,
+"titles": {},
+"ids": {},
+"n": 22
+},
+"altarpiece-of-veit-stoss": {
+"q": "Q963460",
+"creator": "Q163800",
+"ty": [
+"pentaptych",
+"reredos",
+"sculpture"
+],
+"years": [
+1477
+],
+"d": 12,
+"titles": {
+"pl": "Ołtarz Wita Stwosza",
+"en": "St. Mary’s Altarpiece (Altarpiece of Veit Stoss)"
+},
+"ids": {},
+"n": 22
+},
+"franks-casket": {
+"q": "Q1400866",
+"creator": null,
+"ty": [
+"archaeological find",
+"reliquary",
+"sculpture"
+],
+"years": [
+701
+],
+"d": 19,
+"titles": {},
+"ids": {},
+"n": 22
+},
+"the-kiss-rodin": {
+"q": "Q2418237",
+"creator": "Q30755",
+"ty": [
+"sculpture"
+],
+"years": [
+1880
+],
+"d": 2,
+"titles": {
+"es-mx": "El beso",
+"en": "The Kiss",
+"fr": "Le Baiser"
+},
+"ids": {},
+"n": 22
+},
+"sibelius-monument": {
+"q": "Q2584017",
+"creator": "Q460402",
+"ty": [
+"memorial",
+"monument",
+"sculpture"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 22
+},
+"diana-of-versailles": {
+"q": "Q2584518",
+"creator": null,
+"ty": [
+"marble sculpture",
+"sculpture",
+"statue"
+],
+"years": [
+200
+],
+"d": 50,
+"titles": {
+"pl": "Diana z Wersalu",
+"fr": "Diane de Versailles"
+},
+"ids": {},
+"n": 22
+},
+"borghese-gladiator": {
+"q": "Q185392",
+"creator": "Q1187037",
+"ty": [
+"statue"
+],
+"years": [
+-100
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 21
+},
+"venus-of-laussel": {
+"q": "Q203765",
+"creator": null,
+"ty": [
+"Venus figurine",
+"sculpture"
+],
+"years": [
+-23000
+],
+"d": 2000,
+"titles": {
+"en": "Venus of Laussel"
+},
+"ids": {},
+"n": 21
+},
+"cristo-de-la-concordia": {
+"q": "Q259633",
+"creator": null,
+"ty": [
+"colossal statue",
+"colossal statue of Jesus",
+"monument",
+"pilgrimage site",
+"statue"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 21
+},
+"dona-i-ocell": {
+"q": "Q593202",
+"creator": "Q152384",
+"ty": [
+"sculpture"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 21
+},
+"barberini-faun": {
+"q": "Q681431",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+-219
+],
+"d": 1,
+"titles": {
+"en": "The Barberini Faun (Drunken Satyr)"
+},
+"ids": {},
+"n": 21
+},
+"diadumenos": {
+"q": "Q1208140",
+"creator": "Q193422",
+"ty": [
+"statue"
+],
+"years": [
+-430
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 21
+},
+"lady-of-auxerre": {
+"q": "Q2020438",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+-700
+],
+"d": 60,
+"titles": {},
+"ids": {},
+"n": 21
+},
+"st-peters-baldachin": {
+"q": "Q2439030",
+"creator": "Q160538",
+"ty": [
+"baldachin",
+"sculpture"
+],
+"years": [
+1700
+],
+"d": 66,
+"titles": {},
+"ids": {},
+"n": 21
+},
+"farnese-atlas": {
+"q": "Q2555479",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+100
+],
+"d": 50,
+"titles": {},
+"ids": {},
+"n": 21
+},
+"ain-ghazal-statues": {
+"q": "Q24887379",
+"creator": null,
+"ty": [
+"artistic type",
+"statue"
+],
+"years": [
+-6499
+],
+"d": 501,
+"titles": {},
+"ids": {},
+"n": 21
+},
+"arcelormittal-orbit": {
+"q": "Q631871",
+"creator": "Q327293",
+"ty": [
+"observation tower",
+"sculpture"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 20
+},
+"ain-sakhri-lovers": {
+"q": "Q1214531",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-9000
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 20
+},
+"capitoline-venus": {
+"q": "Q1728619",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+-200
+],
+"d": 350,
+"titles": {},
+"ids": {},
+"n": 20
+},
+"apollo-of-veii": {
+"q": "Q2294371",
+"creator": "Q530048",
+"ty": [
+"statue"
+],
+"years": [
+-550
+],
+"d": 40,
+"titles": {},
+"ids": {},
+"n": 20
+},
+"sarcophagus-of-the-spouses": {
+"q": "Q2294393",
+"creator": null,
+"ty": [
+"funerary urn",
+"sarcophagus",
+"sculpture"
+],
+"years": [
+-529,
+-520
+],
+"d": 0,
+"titles": {
+"en": "Sarcophagus of the Spouses"
+},
+"ids": {},
+"n": 20
+},
+"the-deposition": {
+"q": "Q2342843",
+"creator": "Q5592",
+"ty": [
+"sculpture"
+],
+"years": [
+1600
+],
+"d": 45,
+"titles": {},
+"ids": {},
+"n": 20
+},
+"monument-to-the-laboratory-mouse": {
+"q": "Q16684555",
+"creator": null,
+"ty": [
+"monument",
+"sculpture"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 20
+},
+"lion-of-al-lat": {
+"q": "Q20640455",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+100
+],
+"d": 50,
+"titles": {},
+"ids": {},
+"n": 20
+},
+"pillar-of-shame": {
+"q": "Q2307544",
+"creator": "Q469665",
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 20
+},
+"belvedere-torso": {
+"q": "Q2551806",
+"creator": "Q619397",
+"ty": [
+"statue"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 20
+},
+"monument-to-the-revolution-of-the": {
+"q": "Q75822",
+"creator": "Q516236",
+"ty": [
+"Yugoslav World War II monuments and memorials",
+"sculpture"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"memorial-to-the-sinti-and-roma-vic": {
+"q": "Q151785",
+"creator": "Q694726",
+"ty": [
+"fountain",
+"memorial",
+"sculpture"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"zinneke-pis": {
+"q": "Q205064",
+"creator": "Q24690743",
+"ty": [
+"sculpture"
+],
+"years": [
+1999
+],
+"d": 1,
+"titles": {
+"nl-be": "Het Zinneke"
+},
+"ids": {},
+"n": 19
+},
+"gemma-augustea": {
+"q": "Q653194",
+"creator": null,
+"ty": [
+"cameo",
+"sculpture"
+],
+"years": [
+10
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"moschophoros": {
+"q": "Q1722117",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+-600
+],
+"d": 40,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"giants-of-monte-prama": {
+"q": "Q1817134",
+"creator": null,
+"ty": [
+"archaeological site",
+"sculpture"
+],
+"years": [
+-1000
+],
+"d": 200,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"vessel": {
+"q": "Q27988215",
+"creator": "Q3051023",
+"ty": [
+"built structure",
+"sculpture"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"madonna-of-the-stairs": {
+"q": "Q2078173",
+"creator": "Q5592",
+"ty": [
+"sculpture"
+],
+"years": [
+1490
+],
+"d": 1,
+"titles": {
+"it": "Madonna della scala"
+},
+"ids": {},
+"n": 19
+},
+"battle-of-the-centaurs": {
+"q": "Q2313006",
+"creator": "Q5592",
+"ty": [
+"sculpture",
+"work of art"
+],
+"years": [
+1492
+],
+"d": 0,
+"titles": {
+"it": "Battaglia dei centauri"
+},
+"ids": {},
+"n": 19
+},
+"dendera-zodiac": {
+"q": "Q3100139",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-49
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"sleeping-hermaphroditus": {
+"q": "Q4945054",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+150
+],
+"d": 300,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"gommateshwara-statue": {
+"q": "Q22330289",
+"creator": null,
+"ty": [
+"colossal statue",
+"sculpture"
+],
+"years": [
+983
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"karl-marx-monument": {
+"q": "Q315569",
+"creator": "Q571742",
+"ty": [
+"sculpture"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 18
+},
+"memorial-to-homosexuals-persecuted": {
+"q": "Q568945",
+"creator": "Q1333026",
+"ty": [
+"Holocaust memorial",
+"LGBT memorial",
+"cautionary memorial",
+"sculpture"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 18
+},
+"ludovisi-throne": {
+"q": "Q592016",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-500
+],
+"d": 40,
+"titles": {
+"en": "Ludovisi Throne"
+},
+"ids": {},
+"n": 18
+},
+"boy-with-thorn": {
+"q": "Q1187500",
+"creator": null,
+"ty": [
+"bronze sculpture",
+"sculpture",
+"statue",
+"work of art"
+],
+"years": [
+-100
+],
+"d": 50,
+"titles": {
+"it": "Spinario"
+},
+"ids": {},
+"n": 18
+},
+"kritios-boy": {
+"q": "Q1789503",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-480
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 18
+},
+"fearless-girl": {
+"q": "Q28916452",
+"creator": "Q28918995",
+"ty": [
+"statue"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 18
+},
+"jockey-of-artemision": {
+"q": "Q2066005",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-149
+],
+"d": 9,
+"titles": {},
+"ids": {},
+"n": 18
+},
+"entropa": {
+"q": "Q2087662",
+"creator": "Q378305",
+"ty": [
+"sculpture"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 18
+},
+"abduction-of-a-sabine-woman": {
+"q": "Q3545179",
+"creator": "Q220136",
+"ty": [
+"group of sculptures",
+"sculpture"
+],
+"years": [
+1600
+],
+"d": 17,
+"titles": {
+"en": "The Rape of the Sabine Women (Rape of a Sabine)"
+},
+"ids": {},
+"n": 18
+},
+"the-kelpies": {
+"q": "Q16988858",
+"creator": "Q4761299",
+"ty": [
+"colossal statue",
+"sculpture"
+],
+"years": [
+2014
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 18
+},
+"warsaw-uprising-monument": {
+"q": "Q450966",
+"creator": "Q9375052",
+"ty": [
+"monument",
+"sculpture"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"mano-del-desierto": {
+"q": "Q613826",
+"creator": "Q20441165",
+"ty": [
+"sculpture"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"es": "Mano del Desierto"
+},
+"ids": {},
+"n": 17
+},
+"apollo-sauroctonos": {
+"q": "Q619265",
+"creator": "Q105290",
+"ty": [
+"prime version",
+"statue",
+"statue type"
+],
+"years": [
+-350
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"golden-madonna-of-essen": {
+"q": "Q670031",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+980
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"bamberg-horseman": {
+"q": "Q680156",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+1225
+],
+"d": 5,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"equestrian-statue-of-gattamelata": {
+"q": "Q771017",
+"creator": "Q37562",
+"ty": [
+"sculpture"
+],
+"years": [
+1500
+],
+"d": 47,
+"titles": {
+"en": "The Equestrian Statue of Gattamelata"
+},
+"ids": {},
+"n": 17
+},
+"sarcophagus-of-junius-bassus": {
+"q": "Q1291490",
+"creator": null,
+"ty": [
+"sarcophagus",
+"sculpture"
+],
+"years": [
+350
+],
+"d": 9,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"boxer-at-rest": {
+"q": "Q1398760",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+-100
+],
+"d": 100,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"zbruch-idol": {
+"q": "Q1577428",
+"creator": null,
+"ty": [
+"cult image",
+"sculpture"
+],
+"years": [
+1100
+],
+"d": 200,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"tribute-in-light": {
+"q": "Q2001578",
+"creator": null,
+"ty": [
+"installation artwork"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"esquiline-venus": {
+"q": "Q2002838",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+50
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"urfa-man": {
+"q": "Q63358394",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+-8999
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"piraeus-lion": {
+"q": "Q2568227",
+"creator": null,
+"ty": [
+"runic inscription",
+"statue"
+],
+"years": [
+-359
+],
+"d": 9,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"flame-of-liberty": {
+"q": "Q3036228",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+1986
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"mask-of-warka": {
+"q": "Q5797725",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-3299
+],
+"d": 199,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"sphinx-of-naxos": {
+"q": "Q781243",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-559
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"elephant-and-obelisk": {
+"q": "Q826635",
+"creator": "Q160538",
+"ty": [
+"obelisk",
+"sculpture"
+],
+"years": [
+-600,
+1667
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"statue-of-franz-kafka": {
+"q": "Q943385",
+"creator": "Q11152943",
+"ty": [
+"statue"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"cs": "Pomník Franze Kafky"
+},
+"ids": {},
+"n": 16
+},
+"rampin-rider": {
+"q": "Q974300",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-549
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"the-comb-of-the-wind": {
+"q": "Q1187408",
+"creator": "Q156736",
+"ty": [
+"sculpture",
+"square"
+],
+"years": [
+1976
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"capitoline-brutus": {
+"q": "Q1403024",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-274
+],
+"d": 26,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"guennol-lioness": {
+"q": "Q1553211",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-2900
+],
+"d": 100,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"homunculus-loxodontus": {
+"q": "Q28698141",
+"creator": "Q29626536",
+"ty": [
+"internet meme",
+"sculpture"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"david-verrocchio": {
+"q": "Q2415504",
+"creator": "Q183458",
+"ty": [
+"statue"
+],
+"years": [
+1460
+],
+"d": 15,
+"titles": {
+"it": "David"
+},
+"ids": {},
+"n": 16
+},
+"crouching-boy": {
+"q": "Q2440879",
+"creator": "Q5592",
+"ty": [
+"statue"
+],
+"years": [
+1530
+],
+"d": 2,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"brutus": {
+"q": "Q2627551",
+"creator": "Q5592",
+"ty": [
+"sculpture"
+],
+"years": [
+1538
+],
+"d": 2,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"broken-chair": {
+"q": "Q2659575",
+"creator": "Q24662774",
+"ty": [
+"giant furniture",
+"sculpture"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"marathon-boy": {
+"q": "Q2667065",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+-330
+],
+"d": 0,
+"titles": {
+"en": "The Marathon Boy (Ephebe of Marathon)"
+},
+"ids": {},
+"n": 16
+},
+"ram-in-a-thicket": {
+"q": "Q2915613",
+"creator": null,
+"ty": [
+"archaeological artefact",
+"sculpture",
+"work"
+],
+"years": [
+-2600
+],
+"d": 100,
+"titles": {
+"en": "Ram in a Thicket"
+},
+"ids": {},
+"n": 16
+},
+"torres-de-satelite": {
+"q": "Q3353239",
+"creator": "Q243295",
+"ty": [
+"sculpture"
+],
+"years": [
+1958
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"jan-hus-memorial": {
+"q": "Q3499497",
+"creator": "Q1800023",
+"ty": [
+"statue"
+],
+"years": [
+1915
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"venus-of-monruz": {
+"q": "Q687286",
+"creator": null,
+"ty": [
+"Venus figurine",
+"sculpture"
+],
+"years": [
+-13000
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"gayer-anderson-cat": {
+"q": "Q129260",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-1000
+],
+"d": 400,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"frederic-chopin-monument": {
+"q": "Q587106",
+"creator": "Q7958902",
+"ty": [
+"monument",
+"sculpture"
+],
+"years": [
+1926
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"kroisos-kouros": {
+"q": "Q775405",
+"creator": null,
+"ty": [
+"kouros",
+"sculpture"
+],
+"years": [
+-600
+],
+"d": 70,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"nike-of-paionios": {
+"q": "Q959395",
+"creator": "Q545845",
+"ty": [
+"statue"
+],
+"years": [
+-420
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"carhenge": {
+"q": "Q1036073",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"en": "Carhenge"
+},
+"ids": {},
+"n": 15
+},
+"venus-victrix": {
+"q": "Q1093113",
+"creator": "Q5547",
+"ty": [
+"sculpture"
+],
+"years": [
+1800
+],
+"d": 8,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"head-of-franz-kafka": {
+"q": "Q29169058",
+"creator": "Q378305",
+"ty": [
+"sculpture"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"seated-woman-of-catalhoyuk": {
+"q": "Q2233466",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-6000
+],
+"d": 0,
+"titles": {
+"en": "Seated Woman of Çatal Hüyük"
+},
+"ids": {},
+"n": 15
+},
+"ludovisi-gaul": {
+"q": "Q2294491",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+200
+],
+"d": 420,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"ludovisi-ares": {
+"q": "Q2512577",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+200
+],
+"d": 320,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"prague-metronome": {
+"q": "Q2667987",
+"creator": "Q24257177",
+"ty": [
+"kinetic sculpture",
+"sculpture"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"rebellious-slave": {
+"q": "Q3203231",
+"creator": "Q5592",
+"ty": [
+"statue"
+],
+"years": [
+1514
+],
+"d": 1,
+"titles": {
+"it": "Schiavo ribelle",
+"en": "Rebellious Slave"
+},
+"ids": {},
+"n": 15
+},
+"oviri": {
+"q": "Q3358957",
+"creator": "Q37693",
+"ty": [
+"sculpture"
+],
+"years": [
+1894
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"abraham-lincoln": {
+"q": "Q4669005",
+"creator": "Q720910",
+"ty": [
+"colossal statue",
+"memorial",
+"statue",
+"tourist destination"
+],
+"years": [
+1920
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"for-the-love-of-god": {
+"q": "Q6400207",
+"creator": "Q294326",
+"ty": [
+"sculpture"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"the-three-smiths": {
+"q": "Q7797830",
+"creator": "Q3742071",
+"ty": [
+"sculpture",
+"statue"
+],
+"years": [
+1932
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"equestrian-statue-of-the-duke-of-w": {
+"q": "Q7981506",
+"creator": "Q2375473",
+"ty": [
+"sculpture"
+],
+"years": [
+1844
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"meat-shaped-stone": {
+"q": "Q15944320",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"augustus-of-prima-porta": {
+"q": "Q667124",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+-19
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 30
+},
+"apoxyomenos": {
+"q": "Q431029",
+"creator": "Q192222",
+"ty": [
+"sculpture"
+],
+"years": [
+-330
+],
+"d": 10,
+"titles": {},
+"ids": {},
+"n": 23
 }
 }
