@@ -11109,5 +11109,794 @@
 "musicbrainz": "35b30301-472c-4bc5-8d7a-4a707e33337d"
 },
 "n": 34
+},
+"erotica": {
+"q": "Q478324",
+"creator": "Q1744",
+"ty": [
+"album"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"en": "Erotica"
+},
+"ids": {
+"musicbrainz": "7a6a2e9f-c699-3da5-a2d7-144d6ccba3e6"
+},
+"n": 33
+},
+"stripped": {
+"q": "Q331202",
+"creator": "Q41594",
+"ty": [
+"album"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"en": "Stripped"
+},
+"ids": {
+"musicbrainz": "46feff2b-8218-3432-8a01-a6082b4c93d4"
+},
+"n": 33
+},
+"american-life": {
+"q": "Q391206",
+"creator": "Q1744",
+"ty": [
+"album"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "American Life"
+},
+"ids": {
+"musicbrainz": "e5e9cecd-bf09-3b13-9edd-4f085a5a27ac"
+},
+"n": 33
+},
+"liebe-ist-fur-alle-da": {
+"q": "Q155342",
+"creator": "Q25177",
+"ty": [
+"album"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"de": "Liebe ist für alle da"
+},
+"ids": {
+"musicbrainz": "da9fcca3-7dfc-45ee-b94e-54d898fe5bf3"
+},
+"n": 33
+},
+"warning": {
+"q": "Q213694",
+"creator": "Q47871",
+"ty": [
+"album"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"en": "Warning"
+},
+"ids": {
+"musicbrainz": "c1604b20-37b8-3fc7-8726-73f41090b8e2"
+},
+"n": 33
+},
+"kerplunk": {
+"q": "Q188194",
+"creator": "Q47871",
+"ty": [
+"album"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"en": "Kerplunk"
+},
+"ids": {
+"musicbrainz": "a0603694-2422-3a40-b946-d0bcea5e8254"
+},
+"n": 31
+},
+"nimrod": {
+"q": "Q217018",
+"creator": "Q47871",
+"ty": [
+"album"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"en": "Nimrod."
+},
+"ids": {
+"musicbrainz": "4f1d08f2-d4bd-3ef2-ba72-eb348ae4c332"
+},
+"n": 32
+},
+"ring-ring": {
+"q": "Q656525",
+"creator": "Q18233",
+"ty": [
+"album"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"sv": "Ring Ring"
+},
+"ids": {
+"musicbrainz": "506764b9-89d4-357a-8c66-a9d0bf526fd1"
+},
+"n": 33
+},
+"shades-of-deep-purple": {
+"q": "Q212479",
+"creator": "Q101505",
+"ty": [
+"album"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"en": "Shades of Deep Purple"
+},
+"ids": {
+"musicbrainz": "bdb083d6-be5e-32b3-97df-3d899a8ff858"
+},
+"n": 33
+},
+"mylo-xyloto": {
+"q": "Q679632",
+"creator": "Q45188",
+"ty": [
+"album"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"en": "Mylo Xyloto"
+},
+"ids": {
+"musicbrainz": "61b7b6cd-86a6-4728-9478-b58c93bca8fd"
+},
+"n": 33
+},
+"mezmerize": {
+"q": "Q462427",
+"creator": "Q45165",
+"ty": [
+"album"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "Mezmerize"
+},
+"ids": {
+"musicbrainz": "8d18c070-adea-353f-a089-cbd2543342dd"
+},
+"n": 32
+},
+"hypnotize": {
+"q": "Q318954",
+"creator": "Q45165",
+"ty": [
+"album"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "Hypnotize"
+},
+"ids": {
+"musicbrainz": "72035143-d6ec-308b-8ee5-070b8703902a"
+},
+"n": 32
+},
+"bedtime-stories": {
+"q": "Q478311",
+"creator": "Q1744",
+"ty": [
+"album"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"en": "Bedtime Stories"
+},
+"ids": {
+"musicbrainz": "b3c83c83-4280-363f-8ecc-9cb453a8ea18"
+},
+"n": 32
+},
+"construction-time-again": {
+"q": "Q263257",
+"creator": "Q482964",
+"ty": [
+"album"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "Construction Time Again"
+},
+"ids": {
+"musicbrainz": "f8d0b912-ac57-3365-a2bb-89de094bb3db"
+},
+"n": 32
+},
+"some-great-reward": {
+"q": "Q734543",
+"creator": "Q482964",
+"ty": [
+"album"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"en": "Some Great Reward"
+},
+"ids": {
+"musicbrainz": "b3100982-db15-3a4b-a3ed-363c91cb40de"
+},
+"n": 30
+},
+"playing-the-angel": {
+"q": "Q155747",
+"creator": "Q482964",
+"ty": [
+"album"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "Playing the Angel"
+},
+"ids": {
+"musicbrainz": "27727210-39da-369c-b717-53dac0597946"
+},
+"n": 32
+},
+"ultra": {
+"q": "Q724698",
+"creator": "Q482964",
+"ty": [
+"album"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"en": "Ultra"
+},
+"ids": {
+"musicbrainz": "a40c7843-979b-38a6-926a-efa31476c51c"
+},
+"n": 32
+},
+"speak-spell": {
+"q": "Q725143",
+"creator": "Q482964",
+"ty": [
+"album"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"en": "Speak & Spell"
+},
+"ids": {
+"musicbrainz": "7a0e0366-91f4-3444-b45a-83b158004165"
+},
+"n": 30
+},
+"chinese-democracy": {
+"q": "Q631442",
+"creator": "Q11895",
+"ty": [
+"album"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "Chinese Democracy"
+},
+"ids": {
+"musicbrainz": "cdfb0664-26b5-3475-88f5-dd6ccd4d74ce"
+},
+"n": 32
+},
+"somewhere-in-time": {
+"q": "Q721950",
+"creator": "Q42482",
+"ty": [
+"album"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "a5fe4d2d-3aab-3e86-91ad-22a3fe16c4f2"
+},
+"n": 32
+},
+"brave-new-world-maiden": {
+"q": "Q668039",
+"creator": "Q42482",
+"ty": [
+"album"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "80296824-f1f3-3d1d-a073-c4469bfa6952"
+},
+"n": 33
+},
+"dance-of-death": {
+"q": "Q721945",
+"creator": "Q42482",
+"ty": [
+"album"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "Dance of Death"
+},
+"ids": {
+"musicbrainz": "3bbfa3e4-dfbc-31f2-93d8-86f109d5158c"
+},
+"n": 32
+},
+"the-open-door": {
+"q": "Q629989",
+"creator": "Q1777698",
+"ty": [
+"album"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "The Open Door"
+},
+"ids": {
+"musicbrainz": "e7e5eaa6-baf3-3539-b163-759431597f3a"
+},
+"n": 32
+},
+"an-american-prayer": {
+"q": "Q252751",
+"creator": "Q45354",
+"ty": [
+"album"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {
+"en": "An American Prayer"
+},
+"ids": {
+"musicbrainz": "624782ae-cc06-3f55-87e4-3c3aeb4e5d59"
+},
+"n": 32
+},
+"imaginaerum": {
+"q": "Q633074",
+"creator": "Q43510",
+"ty": [
+"album"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"la": "Imaginaerium"
+},
+"ids": {
+"musicbrainz": "0eaa9306-e6df-47be-94ce-04bfe3df782c"
+},
+"n": 32
+},
+"s-m": {
+"q": "Q502167",
+"creator": "Q933993",
+"ty": [
+"album"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"en": "S&M"
+},
+"ids": {
+"imdb": "tt0271061",
+"musicbrainz": "49371adc-871d-38f6-bb60-fd9e5af6795f"
+},
+"n": 31
+},
+"nightmare": {
+"q": "Q168377",
+"creator": "Q165193",
+"ty": [
+"album"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"en": "Nightmare"
+},
+"ids": {
+"musicbrainz": "fe4373ed-5e89-46b3-b4c0-31433ce217df"
+},
+"n": 31
+},
+"incesticide": {
+"q": "Q652087",
+"creator": "Q11649",
+"ty": [
+"album"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"en": "Incesticide"
+},
+"ids": {
+"musicbrainz": "01cf1391-141b-3c87-8650-45ade6e59070"
+},
+"n": 31
+},
+"pop": {
+"q": "Q731908",
+"creator": "Q396",
+"ty": [
+"album"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"en": "Pop"
+},
+"ids": {
+"musicbrainz": "5eca5ea6-841b-3835-b368-94fb71d8f932"
+},
+"n": 31
+},
+"david-bowie": {
+"q": "Q1753009",
+"creator": "Q5383",
+"ty": [
+"album"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"en": "David Bowie"
+},
+"ids": {
+"musicbrainz": "5db40351-97ed-36a8-88e2-a21a2603cae1"
+},
+"n": 31
+},
+"use-your-illusion-ii": {
+"q": "Q1963807",
+"creator": "Q11895",
+"ty": [
+"album"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"en": "Use Your Illusion II"
+},
+"ids": {
+"musicbrainz": "617c9f00-9488-3a70-a994-9de312541617"
+},
+"n": 31
+},
+"the-king-of-limbs": {
+"q": "Q472918",
+"creator": "Q44190",
+"ty": [
+"album"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"en": "The King of Limbs"
+},
+"ids": {
+"musicbrainz": "899b6d09-807e-4c18-a6d4-3642e00d6a3d"
+},
+"n": 30
+},
+"apostrophe": {
+"q": "Q620516",
+"creator": "Q127330",
+"ty": [
+"album"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "2f3aa511-3270-3bb0-9661-0a7ed7e04be0"
+},
+"n": 20
+},
+"over-nite-sensation": {
+"q": "Q647396",
+"creator": "Q530362",
+"ty": [
+"album"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"en": "Over‐Nite Sensation"
+},
+"ids": {
+"musicbrainz": "d4b98ec7-a4af-37e2-ac83-2f7122d23b36"
+},
+"n": 20
+},
+"one-size-fits-all": {
+"q": "Q786832",
+"creator": "Q127330",
+"ty": [
+"album"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "19b7d4eb-0fe2-318f-a1f5-242a2e731b4b"
+},
+"n": 20
+},
+"the-grand-wazoo": {
+"q": "Q1581362",
+"creator": "Q127330",
+"ty": [
+"album"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "0a1c4fcc-fad2-3a4f-ac0f-a732aa30f932"
+},
+"n": 18
+},
+"666": {
+"q": "Q2031398",
+"creator": "Q618537",
+"ty": [
+"album"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"mul": "666"
+},
+"ids": {
+"musicbrainz": "9eb48d7e-2425-32d9-8d0b-54903d4a66be"
+},
+"n": 12
+},
+"sorcerer": {
+"q": "Q1754254",
+"creator": "Q93341",
+"ty": [
+"album"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "3c17dc33-ff39-3ac0-a190-847f42e4d03c"
+},
+"n": 11
+},
+"e-s-p": {
+"q": "Q1273440",
+"creator": "Q93341",
+"ty": [
+"album"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"en": "E.S.P."
+},
+"ids": {
+"musicbrainz": "ebc5d7cd-63eb-3030-8fda-2f5cf27b1ba5"
+},
+"n": 10
+},
+"a-tribute-to-jack-johnson": {
+"q": "Q300600",
+"creator": "Q93341",
+"ty": [
+"album"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "0ecf90fb-59ad-3194-b96b-57ad00e8bf1e"
+},
+"n": 10
+},
+"mwandishi": {
+"q": "Q3331103",
+"creator": "Q105875",
+"ty": [
+"album"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "6827887f-d53d-3c73-b63f-155379cc005c"
+},
+"n": 9
+},
+"bags-groove": {
+"q": "Q800143",
+"creator": "Q93341",
+"ty": [
+"album"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {
+"en": "Bags' Groove"
+},
+"ids": {
+"musicbrainz": "25a721dc-0940-359e-8b0d-4be9d5616348"
+},
+"n": 9
+},
+"now-he-sings-now-he-sobs": {
+"q": "Q1886833",
+"creator": "Q192465",
+"ty": [
+"album"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "3f37ff43-48f3-3032-ad5f-d7ed57841cf7"
+},
+"n": 9
+},
+"romantic-warrior": {
+"q": "Q4346219",
+"creator": "Q1065887",
+"ty": [
+"album"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "9b0e162a-311e-31dc-89ee-56839ee65340"
+},
+"n": 10
+},
+"elegant-gypsy": {
+"q": "Q942498",
+"creator": "Q165634",
+"ty": [
+"album"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "99004d46-0033-3a7e-af3e-4de2a5ed57dd"
+},
+"n": 10
 }
 }

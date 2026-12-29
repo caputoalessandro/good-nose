@@ -13708,5 +13708,702 @@
 "imdb": "tt0028691"
 },
 "n": 35
+},
+"family-plot": {
+"q": "Q47296",
+"creator": "Q7374",
+"ty": [
+"film"
+],
+"years": [
+1976,
+1977,
+1978,
+1979
+],
+"d": 0,
+"titles": {
+"en": "Family Plot"
+},
+"ids": {
+"imdb": "tt0074512"
+},
+"n": 37
+},
+"frantic": {
+"q": "Q126652",
+"creator": "Q51552",
+"ty": [
+"film"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"en": "Frantic"
+},
+"ids": {
+"imdb": "tt0095174"
+},
+"n": 37
+},
+"speed-racer-wachowski": {
+"q": "Q312078",
+"creator": "Q9544977",
+"ty": [
+"film"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "Speed Racer"
+},
+"ids": {
+"imdb": "tt0811080"
+},
+"n": 37
+},
+"and-justice-for-all": {
+"q": "Q426517",
+"creator": "Q309214",
+"ty": [
+"film"
+],
+"years": [
+1979,
+1980
+],
+"d": 0,
+"titles": {
+"en": "...And Justice for All"
+},
+"ids": {
+"imdb": "tt0078718"
+},
+"n": 37
+},
+"the-young-victoria": {
+"q": "Q755171",
+"creator": "Q500611",
+"ty": [
+"film"
+],
+"years": [
+2009,
+2010
+],
+"d": 0,
+"titles": {
+"en": "The Young Victoria"
+},
+"ids": {
+"imdb": "tt0962736"
+},
+"n": 37
+},
+"mogambo": {
+"q": "Q1122534",
+"creator": "Q51114",
+"ty": [
+"film"
+],
+"years": [
+1953
+],
+"d": 0,
+"titles": {
+"en": "Mogambo"
+},
+"ids": {
+"imdb": "tt0046085"
+},
+"n": 37
+},
+"four-rooms": {
+"q": "Q1137372",
+"creator": "Q47284",
+"ty": [
+"film"
+],
+"years": [
+1995,
+1996
+],
+"d": 0,
+"titles": {
+"en": "Four Rooms"
+},
+"ids": {
+"imdb": "tt0113101",
+"musicbrainz": "9599970e-0f6a-373a-93b7-63c5a008c1dd"
+},
+"n": 37
+},
+"chasing-amy": {
+"q": "Q40115",
+"creator": "Q489831",
+"ty": [
+"film"
+],
+"years": [
+1997,
+1998
+],
+"d": 0,
+"titles": {
+"en": "Chasing Amy"
+},
+"ids": {
+"imdb": "tt0118842"
+},
+"n": 36
+},
+"solaris": {
+"q": "Q673195",
+"creator": "Q103917",
+"ty": [
+"film"
+],
+"years": [
+2002,
+2003
+],
+"d": 0,
+"titles": {
+"en": "Solaris"
+},
+"ids": {
+"imdb": "tt0307479"
+},
+"n": 36
+},
+"defiance": {
+"q": "Q842094",
+"creator": "Q314142",
+"ty": [
+"film"
+],
+"years": [
+2008,
+2009
+],
+"d": 0,
+"titles": {
+"en": "Defiance"
+},
+"ids": {
+"imdb": "tt1034303"
+},
+"n": 36
+},
+"jarhead": {
+"q": "Q848785",
+"creator": "Q223233",
+"ty": [
+"film"
+],
+"years": [
+2005,
+2006
+],
+"d": 0,
+"titles": {
+"en": "Jarhead"
+},
+"ids": {
+"imdb": "tt0418763",
+"musicbrainz": "a9071917-fb51-3aa3-b9bd-ac75890ed777"
+},
+"n": 36
+},
+"seabiscuit": {
+"q": "Q179018",
+"creator": "Q598675",
+"ty": [
+"film"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "Seabiscuit"
+},
+"ids": {
+"imdb": "tt0329575"
+},
+"n": 36
+},
+"the-imaginarium-of-doctor-parnassus": {
+"q": "Q578344",
+"creator": "Q25078",
+"ty": [
+"film"
+],
+"years": [
+2009,
+2010
+],
+"d": 0,
+"titles": {
+"en": "The Imaginarium of Doctor Parnassus"
+},
+"ids": {
+"imdb": "tt1054606"
+},
+"n": 36
+},
+"the-hurricane": {
+"q": "Q832732",
+"creator": "Q309214",
+"ty": [
+"film"
+],
+"years": [
+1999,
+2000
+],
+"d": 0,
+"titles": {
+"en": "The Hurricane"
+},
+"ids": {
+"imdb": "tt0174856"
+},
+"n": 36
+},
+"bitter-moon": {
+"q": "Q878964",
+"creator": "Q51552",
+"ty": [
+"film"
+],
+"years": [
+1992,
+1993
+],
+"d": 0,
+"titles": {
+"en": "Bitter Moon",
+"fr": "Lunes de fiel"
+},
+"ids": {
+"imdb": "tt0104779"
+},
+"n": 36
+},
+"johnny-mnemonic": {
+"q": "Q1129069",
+"creator": "Q1250139",
+"ty": [
+"film"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {
+"en": "Johnny Mnemonic"
+},
+"ids": {
+"imdb": "tt0113481"
+},
+"n": 36
+},
+"baahubali-2-the-conclusion": {
+"q": "Q21001674",
+"creator": "Q3521531",
+"ty": [
+"film"
+],
+"years": [
+2017,
+2018
+],
+"d": 0,
+"titles": {
+"ta": "பாகுபலி 2",
+"te": "బాహుబలి 2: ది కన్ క్లూజన్"
+},
+"ids": {
+"imdb": "tt4849438"
+},
+"n": 36
+},
+"the-duchess": {
+"q": "Q466514",
+"creator": "Q7427291",
+"ty": [
+"film"
+],
+"years": [
+2008,
+2009
+],
+"d": 0,
+"titles": {
+"en": "The Duchess"
+},
+"ids": {
+"imdb": "tt0864761"
+},
+"n": 35
+},
+"the-paradine-case": {
+"q": "Q506638",
+"creator": "Q7374",
+"ty": [
+"film"
+],
+"years": [
+1947,
+1948
+],
+"d": 0,
+"titles": {
+"en": "The Paradine Case"
+},
+"ids": {
+"imdb": "tt0039694"
+},
+"n": 35
+},
+"legend": {
+"q": "Q509913",
+"creator": "Q56005",
+"ty": [
+"film"
+],
+"years": [
+1985,
+1986
+],
+"d": 0,
+"titles": {
+"en": "Legend"
+},
+"ids": {
+"imdb": "tt0089469"
+},
+"n": 35
+},
+"across-the-universe": {
+"q": "Q342876",
+"creator": "Q240490",
+"ty": [
+"film"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"en": "Across the Universe"
+},
+"ids": {
+"imdb": "tt0445922"
+},
+"n": 35
+},
+"broken-embraces": {
+"q": "Q192022",
+"creator": "Q55171",
+"ty": [
+"film"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"es": "Los abrazos rotos"
+},
+"ids": {
+"imdb": "tt0913425"
+},
+"n": 35
+},
+"the-rainmaker": {
+"q": "Q785351",
+"creator": "Q56094",
+"ty": [
+"film"
+],
+"years": [
+1997,
+1998
+],
+"d": 0,
+"titles": {
+"en": "The Rainmaker"
+},
+"ids": {
+"imdb": "tt0119978",
+"musicbrainz": "2a3b63a7-19b9-3d2c-abea-6e05b43544b9"
+},
+"n": 35
+},
+"little-children": {
+"q": "Q841203",
+"creator": "Q670296",
+"ty": [
+"film"
+],
+"years": [
+2006,
+2007
+],
+"d": 0,
+"titles": {
+"en": "Little Children"
+},
+"ids": {
+"imdb": "tt0404203"
+},
+"n": 35
+},
+"the-night-of-the-generals": {
+"q": "Q700726",
+"creator": "Q213581",
+"ty": [
+"film"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"en": "The Night of the Generals"
+},
+"ids": {
+"imdb": "tt0062038"
+},
+"n": 35
+},
+"brotherhood-of-the-wolf": {
+"q": "Q1123891",
+"creator": "Q950697",
+"ty": [
+"film"
+],
+"years": [
+2001,
+2002
+],
+"d": 0,
+"titles": {
+"fr": "Le Pacte des loups"
+},
+"ids": {
+"imdb": "tt0237534",
+"musicbrainz": "b816254b-8c63-3f06-a040-94045af8f768"
+},
+"n": 35
+},
+"about-a-boy": {
+"q": "Q1129227",
+"creator": "Q238638",
+"ty": [
+"film"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"en": "About a Boy"
+},
+"ids": {
+"imdb": "tt0276751"
+},
+"n": 35
+},
+"the-great-race": {
+"q": "Q304366",
+"creator": "Q56093",
+"ty": [
+"film"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"en": "The Great Race"
+},
+"ids": {
+"imdb": "tt0059243",
+"musicbrainz": "3456c31b-10b8-4360-94f2-aec1ee71f384"
+},
+"n": 35
+},
+"star-trek-the-motion-picture": {
+"q": "Q107940",
+"creator": "Q59821",
+"ty": [
+"film"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {
+"en": "Star Trek: The Motion Picture"
+},
+"ids": {
+"imdb": "tt0079945"
+},
+"n": 52
+},
+"the-great-ziegfeld": {
+"q": "Q470218",
+"creator": "Q269731",
+"ty": [
+"film"
+],
+"years": [
+1936
+],
+"d": 0,
+"titles": {
+"en": "The Great Ziegfeld"
+},
+"ids": {
+"imdb": "tt0027698"
+},
+"n": 50
+},
+"the-broadway-melody": {
+"q": "Q463620",
+"creator": "Q669045",
+"ty": [
+"film"
+],
+"years": [
+1929,
+1930
+],
+"d": 0,
+"titles": {
+"en": "The Broadway Melody"
+},
+"ids": {
+"imdb": "tt0019729"
+},
+"n": 54
+},
+"bombshell": {
+"q": "Q58814589",
+"creator": "Q524278",
+"ty": [
+"film"
+],
+"years": [
+2019,
+2020
+],
+"d": 0,
+"titles": {
+"en": "Bombshell"
+},
+"ids": {
+"imdb": "tt6394270",
+"musicbrainz": "3bdea05c-3c82-429e-b6df-7fc47d6b700d"
+},
+"n": 36
+},
+"smile": {
+"q": "Q112623225",
+"creator": "Q114415604",
+"ty": [
+"film"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Smile"
+},
+"ids": {
+"imdb": "tt15474916"
+},
+"n": 35
+},
+"australia": {
+"q": "Q275180",
+"creator": "Q250545",
+"ty": [
+"film"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "Australia"
+},
+"ids": {
+"imdb": "tt0455824"
+},
+"n": 48
+},
+"seven-years-in-tibet": {
+"q": "Q844883",
+"creator": "Q154490",
+"ty": [
+"film"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"en": "Seven Years in Tibet"
+},
+"ids": {
+"imdb": "tt0120102"
+},
+"n": 50
+},
+"going-my-way": {
+"q": "Q468877",
+"creator": "Q332530",
+"ty": [
+"film"
+],
+"years": [
+1944
+],
+"d": 0,
+"titles": {
+"en": "Going My Way"
+},
+"ids": {
+"imdb": "tt0036872",
+"musicbrainz": "40f4aff5-c592-3f5d-9a91-ef0f11c5a9a7"
+},
+"n": 51
+},
+"the-greatest-show-on-earth": {
+"q": "Q641061",
+"creator": "Q72267",
+"ty": [
+"film"
+],
+"years": [
+1952
+],
+"d": 0,
+"titles": {
+"en": "The Greatest Show on Earth"
+},
+"ids": {
+"imdb": "tt0044672"
+},
+"n": 50
 }
 }

@@ -15412,5 +15412,668 @@
 },
 "ids": {},
 "n": 24
+},
+"julie-or-the-new-heloise": {
+"q": "Q129289",
+"creator": "Q6527",
+"ty": [
+"literary work"
+],
+"years": [
+1757,
+1761
+],
+"d": 0,
+"titles": {
+"fr": "Julie ou la Nouvelle Héloïse",
+"pl": "Nowa Heloiza"
+},
+"ids": {
+"openlibrary": "OL8996772W"
+},
+"n": 27
+},
+"wilhelm-meisters-apprenticeship": {
+"q": "Q1194031",
+"creator": "Q5879",
+"ty": [
+"literary work"
+],
+"years": [
+1790
+],
+"d": 5,
+"titles": {
+"de": "Wilhelm Meisters Lehrjahre"
+},
+"ids": {
+"openlibrary": "OL28917316W"
+},
+"n": 27
+},
+"de-vulgari-eloquentia": {
+"q": "Q18081",
+"creator": "Q1067",
+"ty": [
+"literary work"
+],
+"years": [
+1303
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 27
+},
+"fasti": {
+"q": "Q1236235",
+"creator": "Q7198",
+"ty": [
+"literary work"
+],
+"years": [
+8
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL28242190W"
+},
+"n": 27
+},
+"cyropaedia": {
+"q": "Q1145374",
+"creator": "Q129772",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Κύρου παιδεία"
+},
+"ids": {},
+"n": 27
+},
+"antiquities-of-the-jews": {
+"q": "Q1232616",
+"creator": "Q134461",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Ἰουδαϊκὴ ἀρχαιολογία"
+},
+"ids": {
+"openlibrary": "OL137580W"
+},
+"n": 36
+},
+"the-jewish-war": {
+"q": "Q44276",
+"creator": "Q134461",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Φλαυίου Ἰωσήπου ἱστορία Ἰουδαϊκοῦ πολέμου πρὸς Ῥωμαίους βιβλία"
+},
+"ids": {
+"openlibrary": "OL15376224W"
+},
+"n": 31
+},
+"life-of-charlemagne": {
+"q": "Q538574",
+"creator": "Q154526",
+"ty": [
+"literary work"
+],
+"years": [
+850
+],
+"d": 20,
+"titles": {
+"en": "Life of Charlemagne",
+"la": "Vita Karoli Magni"
+},
+"ids": {},
+"n": 31
+},
+"gesta-romanorum": {
+"q": "Q1519433",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 27
+},
+"gita-govinda": {
+"q": "Q389414",
+"creator": "Q335015",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL345902W"
+},
+"n": 36
+},
+"hitopadesha": {
+"q": "Q606278",
+"creator": "Q33686183",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"sa": "हितोपदेशः"
+},
+"ids": {},
+"n": 33
+},
+"raghuvamsha": {
+"q": "Q2046254",
+"creator": "Q7011",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 26
+},
+"yusuf-and-zulaikha": {
+"q": "Q3350827",
+"creator": "Q312458",
+"ty": [
+"literary work",
+"myth"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 28
+},
+"investiture-of-the-gods": {
+"q": "Q1336310",
+"creator": "Q3052283",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"lzh": "封神演義"
+},
+"ids": {},
+"n": 27
+},
+"huainanzi": {
+"q": "Q590337",
+"creator": "Q704525",
+"ty": [
+"literary work",
+"treatise"
+],
+"years": [
+-200
+],
+"d": 61,
+"titles": {
+"lzh": "淮南子"
+},
+"ids": {},
+"n": 29
+},
+"the-nine-chapters-on-the-mathematical-ar": {
+"q": "Q657057",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [
+-200
+],
+"d": 300,
+"titles": {
+"zh": "九章算術"
+},
+"ids": {},
+"n": 34
+},
+"compendium-of-materia-medica": {
+"q": "Q816658",
+"creator": "Q698925",
+"ty": [
+"literary work",
+"posthumous work",
+"reference work"
+],
+"years": [
+1578,
+1596
+],
+"d": 0,
+"titles": {
+"lzh": "本草綱目"
+},
+"ids": {},
+"n": 30
+},
+"thousand-character-classic": {
+"q": "Q1265243",
+"creator": "Q10920980",
+"ty": [
+"Chiliad",
+"isogram",
+"literary work"
+],
+"years": [
+600
+],
+"d": 80,
+"titles": {
+"lzh": "千字文"
+},
+"ids": {},
+"n": 34
+},
+"jikji": {
+"q": "Q494611",
+"creator": "Q125853851",
+"ty": [
+"individual copy of a book",
+"literary work"
+],
+"years": [
+1377
+],
+"d": 0,
+"titles": {
+"ko": "백운화상초록불조직지심체요절",
+"lzh": "白雲和尚抄錄佛祖直指心體要節"
+},
+"ids": {},
+"n": 34
+},
+"compendium-of-the-turkic-dialects": {
+"q": "Q737625",
+"creator": "Q563564",
+"ty": [
+"creative work",
+"dictionary",
+"literary work"
+],
+"years": [
+1072,
+1266
+],
+"d": 2,
+"titles": {
+"ar": "ديوان لغات الترك"
+},
+"ids": {},
+"n": 28
+},
+"cantigas-de-santa-maria": {
+"q": "Q1033824",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [
+1300
+],
+"d": 20,
+"titles": {},
+"ids": {},
+"n": 29
+},
+"des-knaben-wunderhorn": {
+"q": "Q140453",
+"creator": "Q57235",
+"ty": [
+"literary work"
+],
+"years": [
+1805
+],
+"d": 0,
+"titles": {
+"de": "Des Knaben Wunderhorn",
+"pl": "Cudowny róg chłopca"
+},
+"ids": {},
+"n": 29
+},
+"novum-organum": {
+"q": "Q585046",
+"creator": "Q37388",
+"ty": [
+"literary work"
+],
+"years": [
+1620
+],
+"d": 0,
+"titles": {
+"la": "Novum organum scientiarum"
+},
+"ids": {
+"openlibrary": "OL69399W"
+},
+"n": 32
+},
+"tractatus-theologico-politicus": {
+"q": "Q970102",
+"creator": "Q35802",
+"ty": [
+"literary work"
+],
+"years": [
+1670
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL14905820W"
+},
+"n": 26
+},
+"an-essay-concerning-human-understanding": {
+"q": "Q482438",
+"creator": "Q9353",
+"ty": [
+"literary work"
+],
+"years": [
+1690
+],
+"d": 0,
+"titles": {
+"en": "An Essay Concerning Human Understanding"
+},
+"ids": {
+"openlibrary": "OL15288868W"
+},
+"n": 28
+},
+"answering-the-question-what-is-enlighten": {
+"q": "Q812981",
+"creator": "Q9312",
+"ty": [
+"literary work"
+],
+"years": [
+1784
+],
+"d": 0,
+"titles": {
+"de": "Beantwortung der Frage: Was ist Aufklärung?"
+},
+"ids": {
+"openlibrary": "OL99821W"
+},
+"n": 26
+},
+"theses-on-feuerbach": {
+"q": "Q623153",
+"creator": "Q9061",
+"ty": [
+"literary work"
+],
+"years": [
+1845
+],
+"d": 0,
+"titles": {
+"de": "Thesen über Feuerbach"
+},
+"ids": {},
+"n": 32
+},
+"mr-puntila-and-his-man-matti": {
+"q": "Q1613926",
+"creator": "Q38757",
+"ty": [
+"literary work"
+],
+"years": [
+1940,
+1950
+],
+"d": 2,
+"titles": {
+"de": "Herr Puntila und sein Knecht Matti"
+},
+"ids": {
+"openlibrary": "OL3802434W"
+},
+"n": 27
+},
+"business-is-business": {
+"q": "Q195261",
+"creator": "Q23441",
+"ty": [
+"literary work"
+],
+"years": [
+1903
+],
+"d": 0,
+"titles": {
+"fr": "Les affaires sont les affaires"
+},
+"ids": {},
+"n": 28
+},
+"the-conquest-of-bread": {
+"q": "Q3141640",
+"creator": "Q5752",
+"ty": [
+"literary work"
+],
+"years": [
+1892
+],
+"d": 0,
+"titles": {
+"fr": "La Conquête du Pain"
+},
+"ids": {
+"openlibrary": "OL1105382W"
+},
+"n": 27
+},
+"the-road-to-serfdom": {
+"q": "Q1638194",
+"creator": "Q1325",
+"ty": [
+"literary work"
+],
+"years": [
+1944
+],
+"d": 0,
+"titles": {
+"en": "The Road to Serfdom"
+},
+"ids": {
+"openlibrary": "OL1165001W"
+},
+"n": 38
+},
+"why-i-am-not-a-christian": {
+"q": "Q164543",
+"creator": "Q33760",
+"ty": [
+"literary work"
+],
+"years": [
+1957
+],
+"d": 30,
+"titles": {
+"en": "Why I Am Not a Christian"
+},
+"ids": {
+"openlibrary": "OL1088563W"
+},
+"n": 25
+},
+"the-120-days-of-sodom": {
+"q": "Q1210734",
+"creator": "Q123867",
+"ty": [
+"literary work",
+"unfinished novel"
+],
+"years": [
+1785,
+1904
+],
+"d": 0,
+"titles": {
+"fr": "Les Cent Vingt Journés de Sodome"
+},
+"ids": {
+"openlibrary": "OL23059226M"
+},
+"n": 32
+},
+"the-village-of-stepanchikovo": {
+"q": "Q27775",
+"creator": "Q991",
+"ty": [
+"literary work"
+],
+"years": [
+1859
+],
+"d": 0,
+"titles": {
+"ru": "Село Степанчиково и его обитатели"
+},
+"ids": {
+"openlibrary": "OL11465755W"
+},
+"n": 28
+},
+"the-eternal-husband": {
+"q": "Q2401648",
+"creator": "Q991",
+"ty": [
+"literary work"
+],
+"years": [
+1870
+],
+"d": 0,
+"titles": {
+"ru": "Вечный муж"
+},
+"ids": {
+"openlibrary": "OL166961W"
+},
+"n": 27
+},
+"the-adolescent": {
+"q": "Q2011716",
+"creator": "Q991",
+"ty": [
+"literary work"
+],
+"years": [
+1874,
+1875
+],
+"d": 0,
+"titles": {
+"ru": "Подросток"
+},
+"ids": {
+"openlibrary": "OL10419085W"
+},
+"n": 36
+},
+"venus-and-adonis": {
+"q": "Q1066765",
+"creator": "Q692",
+"ty": [
+"literary work"
+],
+"years": [
+1592,
+1593
+],
+"d": 0,
+"titles": {
+"en": "Venvs and Adonis"
+},
+"ids": {},
+"n": 31
+},
+"the-rape-of-lucrece": {
+"q": "Q1398793",
+"creator": "Q692",
+"ty": [
+"literary work"
+],
+"years": [
+1594
+],
+"d": 0,
+"titles": {
+"en": "The Rape of Lucrece"
+},
+"ids": {},
+"n": 29
+},
+"first-folio": {
+"q": "Q833645",
+"creator": "Q692",
+"ty": [
+"literary work",
+"version, edition or translation"
+],
+"years": [
+1623
+],
+"d": 0,
+"titles": {
+"en-gb": "Mr. William Shakespeares Comedies, Histories, & Tragedies"
+},
+"ids": {},
+"n": 35
+},
+"nuremberg-chronicle": {
+"q": "Q907934",
+"creator": "Q58768",
+"ty": [
+"literary work",
+"reference work"
+],
+"years": [
+1493
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 35
 }
 }

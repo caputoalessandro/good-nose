@@ -10521,5 +10521,365 @@
 },
 "ids": {},
 "n": 16
+},
+"small-cowper-madonna": {
+"q": "Q2607050",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1505
+],
+"d": 0,
+"titles": {
+"en": "The Small Cowper Madonna"
+},
+"ids": {},
+"n": 18
+},
+"ansidei-madonna": {
+"q": "Q2713620",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1505
+],
+"d": 0,
+"titles": {
+"en": "The Ansidei Madonna"
+},
+"ids": {},
+"n": 17
+},
+"a-lady-writing-a-letter": {
+"q": "Q914984",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1665
+],
+"d": 0,
+"titles": {
+"en": "A Lady Writing"
+},
+"ids": {},
+"n": 15
+},
+"castelfranco-madonna": {
+"q": "Q1720631",
+"creator": "Q8459",
+"ty": [
+"altarpiece",
+"painting"
+],
+"years": [
+1503
+],
+"d": 1,
+"titles": {
+"nl": "Maria met kind, de H. Franciscus en een andere heilige",
+"en": "Mary with the Christ-child, Saint Francis and another saint"
+},
+"ids": {},
+"n": 15
+},
+"the-flagellation-of-christ": {
+"q": "Q2264942",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1607
+],
+"d": 0,
+"titles": {
+"it": "Flagellazione di Cristo"
+},
+"ids": {},
+"n": 15
+},
+"the-boy-in-the-red-vest": {
+"q": "Q2270805",
+"creator": "Q35548",
+"ty": [
+"painting"
+],
+"years": [
+1889
+],
+"d": 0,
+"titles": {
+"de": "Le Garçon au gilet rouge",
+"fr": "Le garçon au gilet rouge"
+},
+"ids": {},
+"n": 15
+},
+"infanta-margarita-teresa-in-a-blue-dress": {
+"q": "Q2264914",
+"creator": "Q297",
+"ty": [
+"painting"
+],
+"years": [
+1659
+],
+"d": 0,
+"titles": {
+"en": "Infanta Margarita Teresa in a Blue Dress"
+},
+"ids": {},
+"n": 15
+},
+"portrait-of-dona-isabel-de-porcel": {
+"q": "Q1585399",
+"creator": "Q5432",
+"ty": [
+"painting"
+],
+"years": [
+1805
+],
+"d": 0,
+"titles": {
+"es": "Doña Isabel de Porcel"
+},
+"ids": {},
+"n": 15
+},
+"la-schiavona": {
+"q": "Q1633898",
+"creator": "Q47551",
+"ty": [
+"painting"
+],
+"years": [
+1510
+],
+"d": 1,
+"titles": {
+"it": "La Schiavona"
+},
+"ids": {},
+"n": 15
+},
+"madonna-della-vittoria": {
+"q": "Q965822",
+"creator": "Q5681",
+"ty": [
+"painting"
+],
+"years": [
+1495
+],
+"d": 1,
+"titles": {
+"it": "Madonna della Vittoria"
+},
+"ids": {},
+"n": 15
+},
+"darmstadt-madonna": {
+"q": "Q455319",
+"creator": "Q48319",
+"ty": [
+"painting"
+],
+"years": [
+1526
+],
+"d": 0,
+"titles": {
+"en": "Darmstadt Madonna"
+},
+"ids": {},
+"n": 15
+},
+"miraflores-altarpiece": {
+"q": "Q323032",
+"creator": "Q68631",
+"ty": [
+"altarpiece",
+"painting",
+"triptych"
+],
+"years": [
+1443
+],
+"d": 1,
+"titles": {
+"de": "Der Miraflores-Altar",
+"nl": "Retable de la Vie de la Vierge, dit de Miraflores"
+},
+"ids": {},
+"n": 15
+},
+"young-man-holding-a-skull": {
+"q": "Q3777363",
+"creator": "Q167654",
+"ty": [
+"painting"
+],
+"years": [
+1627
+],
+"d": 1,
+"titles": {
+"en": "Young Man holding a Skull (Vanitas)"
+},
+"ids": {},
+"n": 15
+},
+"mardi-gras": {
+"q": "Q3138984",
+"creator": "Q35548",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"fr": "Mardi gras"
+},
+"ids": {},
+"n": 15
+},
+"allegory-of-inclination": {
+"q": "Q3612415",
+"creator": "Q212657",
+"ty": [
+"painting"
+],
+"years": [
+1615
+],
+"d": 1,
+"titles": {
+"it": "Allegoria dell'Inclinazione"
+},
+"ids": {},
+"n": 15
+},
+"self-portrait-at-the-age-of-34": {
+"q": "Q3630751",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1640
+],
+"d": 0,
+"titles": {
+"en": "Self Portrait at the Age of 34"
+},
+"ids": {},
+"n": 15
+},
+"portrait-of-a-lady-in-blue": {
+"q": "Q3700536",
+"creator": "Q192720",
+"ty": [
+"painting"
+],
+"years": [
+1780
+],
+"d": 0,
+"titles": {
+"en": "Woman in Blue"
+},
+"ids": {},
+"n": 15
+},
+"green-wheat-field-with-cypress": {
+"q": "Q9391004",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1889
+],
+"d": 0,
+"titles": {
+"en": "Green Wheat Field with Cypress / Green Wheat"
+},
+"ids": {},
+"n": 15
+},
+"saint-eulalia": {
+"q": "Q7401211",
+"creator": "Q212754",
+"ty": [
+"painting"
+],
+"years": [
+1885
+],
+"d": 0,
+"titles": {
+"en": "Saint Eulalia"
+},
+"ids": {},
+"n": 15
+},
+"the-cock-fight": {
+"q": "Q17491812",
+"creator": "Q212499",
+"ty": [
+"painting"
+],
+"years": [
+1846
+],
+"d": 0,
+"titles": {
+"it": "giovani che fanno lottare i galli (un combattimento di galli)",
+"en": "Young Greeks Attending a Cock Fight",
+"fr": "Jeunes Grecs faisant battre des coqs"
+},
+"ids": {},
+"n": 15
+},
+"the-sirens-and-ulysses": {
+"q": "Q20087512",
+"creator": "Q766362",
+"ty": [
+"painting"
+],
+"years": [
+1837
+],
+"d": 0,
+"titles": {
+"en": "The Sirens and Ulysses"
+},
+"ids": {},
+"n": 15
+},
+"the-suicide-of-saul": {
+"q": "Q3976754",
+"creator": "Q43270",
+"ty": [
+"painting"
+],
+"years": [
+1562
+],
+"d": 0,
+"titles": {
+"de": "Selbstmord Sauls"
+},
+"ids": {},
+"n": 15
 }
 }

@@ -19,7 +19,7 @@ node build.mjs
 Test (il terzo richiede Playwright): `node test/engine.test.cjs`, `node test/contrast.cjs`, `node test/e2e.cjs`.
 
 ## Il catalogo
-3927 schede. 263 vengono dal catalogo iniziale; le altre 3664 da `src/nuove/<arte>.txt`, una riga per opera.
+4071 schede. 263 vengono dal catalogo iniziale; le altre 3808 da `src/nuove/<arte>.txt`, una riga per opera.
 
 1. `python3 tools/verifica-fonti.py film` cerca ogni opera su Wikidata: titolo e autore devono coincidere, e segnala le date lontane o assenti. Le corrispondenze indicate a mano stanno in `src/nuove/indicati.json`.
 2. `python3 tools/candidati.py film` propone alternative per quelle senza riscontro.
@@ -27,4 +27,4 @@ Test (il terzo richiede Playwright): `node test/engine.test.cjs`, `node test/con
 
 I testi della sezione “Background / Il contesto” stanno in `src/contesto/<arte>.txt` (`id|inglese|italiano`); per le opere senza un testo proprio la scheda usa quello generale di epoca e movimento, in `comuni.txt`. `python3 tools/contesto.py <arte>` elenca le opere che non hanno ancora un testo proprio.
 
-Titoli, autori e anni sono fatti; frasi, etichette, scale e legami "Our reading" sono letture. I legami delle 3664 schede nuove sono calcolati dai tratti in comune (frasi in `tools/legami.json`).
+Titoli, autori e anni sono fatti; frasi, etichette, scale e legami "Our reading" sono letture. I legami delle 3808 schede nuove sono calcolati dai tratti in comune (frasi in `tools/legami.json`).
