@@ -5310,5 +5310,605 @@
 },
 "ids": {},
 "n": 23
+},
+"titeuf": {
+"q": "Q174874",
+"creator": "Q123066",
+"ty": [
+"comic book series"
+],
+"years": [
+2001
+],
+"d": 8,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"martin-mystere": {
+"q": "Q684109",
+"creator": "Q2577273",
+"ty": [
+"Italian comics series",
+"comic book series"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"nathan-never": {
+"q": "Q613032",
+"creator": "Q3638425",
+"ty": [
+"comic book series",
+"tabletop role-playing game supplement"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"lupo-alberto": {
+"q": "Q600128",
+"creator": "Q3851105",
+"ty": [
+"comic book series"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"druuna": {
+"q": "Q92557",
+"creator": "Q1348216",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"the-adventures-of-alix": {
+"q": "Q1477843",
+"creator": "Q741712",
+"ty": [
+"comic book series"
+],
+"years": [
+1948
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"yoko-tsuno": {
+"q": "Q1501455",
+"creator": "Q1361479",
+"ty": [
+"comic book series"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"johan-and-peewit": {
+"q": "Q535457",
+"creator": "Q309945",
+"ty": [
+"comic book series"
+],
+"years": [
+1946,
+1976
+],
+"d": 6,
+"titles": {
+"fr": "Johan et Pirlouit"
+},
+"ids": {},
+"n": 15
+},
+"quick-flupke": {
+"q": "Q1195574",
+"creator": "Q52985",
+"ty": [
+"comic book series"
+],
+"years": [
+1930
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"the-adventures-of-jo-zette-and-jocko": {
+"q": "Q2517182",
+"creator": "Q52985",
+"ty": [
+"comic book series"
+],
+"years": [
+1936
+],
+"d": 0,
+"titles": {
+"fr": "Jo, Zette et Jocko"
+},
+"ids": {},
+"n": 14
+},
+"yakari": {
+"q": "Q1516219",
+"creator": "Q124721",
+"ty": [
+"comic book series"
+],
+"years": [
+1983
+],
+"d": 14,
+"titles": {
+"fr": "Yakari"
+},
+"ids": {},
+"n": 16
+},
+"buddy-longway": {
+"q": "Q1001276",
+"creator": "Q689405",
+"ty": [
+"comic book series"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"oumpah-pah": {
+"q": "Q1541801",
+"creator": "Q192214",
+"ty": [
+"comic book series"
+],
+"years": [
+1958
+],
+"d": 0,
+"titles": {
+"fr": "Oumpah-Pah"
+},
+"ids": {},
+"n": 14
+},
+"boule-et-bill": {
+"q": "Q59991",
+"creator": "Q1685793",
+"ty": [
+"comic book series"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"fr": "Boule et Bill"
+},
+"ids": {},
+"n": 14
+},
+"jerusalem-chronicles-from-the-holy-city": {
+"q": "Q760138",
+"creator": "Q525837",
+"ty": [
+"comic book album",
+"graphic novel",
+"literary work"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"fr": "Chroniques de Jérusalem"
+},
+"ids": {
+"openlibrary": "OL16807979W"
+},
+"n": 13
+},
+"batman-arkham-asylum": {
+"q": "Q791347",
+"creator": "Q943047",
+"ty": [
+"graphic novel"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL646611W"
+},
+"n": 14
+},
+"batman-the-long-halloween": {
+"q": "Q512835",
+"creator": "Q1372513",
+"ty": [
+"limited series"
+],
+"years": [
+1996,
+1997
+],
+"d": 0,
+"titles": {
+"en": "Batman: The Long Halloween"
+},
+"ids": {},
+"n": 17
+},
+"superman-red-son": {
+"q": "Q2504779",
+"creator": "Q2543",
+"ty": [
+"limited series"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "Superman: Red Son"
+},
+"ids": {
+"openlibrary": "OL5749648W"
+},
+"n": 15
+},
+"crisis-on-infinite-earths": {
+"q": "Q522623",
+"creator": "Q1375856",
+"ty": [
+"comic book storyline",
+"limited series"
+],
+"years": [
+1984,
+1985
+],
+"d": 0,
+"titles": {
+"en": "Crisis on Infinite Earths"
+},
+"ids": {},
+"n": 16
+},
+"the-infinity-gauntlet": {
+"q": "Q2762009",
+"creator": "Q1376982",
+"ty": [
+"comic book storyline",
+"limited series"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"en": "Infinity Gauntlet"
+},
+"ids": {},
+"n": 15
+},
+"hellblazer": {
+"q": "Q1035139",
+"creator": "Q541374",
+"ty": [
+"comic book series"
+],
+"years": [
+1987
+],
+"d": 1,
+"titles": {
+"en": "Hellblazer"
+},
+"ids": {},
+"n": 15
+},
+"100-bullets": {
+"q": "Q165149",
+"creator": "Q849595",
+"ty": [
+"comic book series"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"fables": {
+"q": "Q784649",
+"creator": "Q862653",
+"ty": [
+"comic book series"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"the-boys": {
+"q": "Q2352966",
+"creator": "Q541374",
+"ty": [
+"comic book series"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "The Boys"
+},
+"ids": {},
+"n": 14
+},
+"invincible": {
+"q": "Q1638157",
+"creator": "Q311891",
+"ty": [
+"comic book series"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"kick-ass": {
+"q": "Q2515",
+"creator": "Q2543",
+"ty": [
+"comic book series"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "Kick-Ass"
+},
+"ids": {},
+"n": 13
+},
+"elfquest": {
+"q": "Q162326",
+"creator": "Q11902337",
+"ty": [
+"comic book series"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"doonesbury": {
+"q": "Q429433",
+"creator": "Q1340213",
+"ty": [
+"comic strip"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL8366756W"
+},
+"n": 13
+},
+"the-boondocks": {
+"q": "Q562294",
+"creator": "Q2261498",
+"ty": [
+"comic strip"
+],
+"years": [
+1996,
+1999
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"dream-of-the-rarebit-fiend": {
+"q": "Q973014",
+"creator": "Q207960",
+"ty": [
+"comic strip"
+],
+"years": [
+1904
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"little-orphan-annie": {
+"q": "Q1865791",
+"creator": "Q432288",
+"ty": [
+"comic strip"
+],
+"years": [
+1924
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"monicas-gang": {
+"q": "Q938975",
+"creator": "Q657432",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"the-beano": {
+"q": "Q965587",
+"creator": null,
+"ty": [
+"comics anthology"
+],
+"years": [
+1938
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"2000-ad": {
+"q": "Q211174",
+"creator": "Q2043544",
+"ty": [
+"comic book series",
+"comics anthology"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"en": "2000AD"
+},
+"ids": {},
+"n": 16
+},
+"heavy-metal-2": {
+"q": "Q654659",
+"creator": null,
+"ty": [
+"comics anthology"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"en": "Heavy Metal"
+},
+"ids": {},
+"n": 15
+},
+"pepper-carrot": {
+"q": "Q24289654",
+"creator": "Q20036576",
+"ty": [
+"webcomic",
+"website"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"en": "Pepper&Carrot"
+},
+"ids": {},
+"n": 16
+},
+"andy-capp": {
+"q": "Q2631406",
+"creator": "Q725141",
+"ty": [
+"comic strip"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"amar-chitra-katha": {
+"q": "Q3595277",
+"creator": "Q3518958",
+"ty": [
+"book publisher",
+"comic book series",
+"comics publishing company",
+"publishing house"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"jucika": {
+"q": "Q80001444",
+"creator": "Q24680694",
+"ty": [
+"comic strip",
+"fictional character"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {
+"hu": "Jucika"
+},
+"ids": {},
+"n": 14
 }
 }

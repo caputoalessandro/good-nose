@@ -11626,5 +11626,238 @@
 },
 "ids": {},
 "n": 15
+},
+"vitruvian-man": {
+"q": "Q215486",
+"creator": "Q762",
+"ty": [
+"drawing"
+],
+"years": [
+1490
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 71
+},
+"praying-hands": {
+"q": "Q699552",
+"creator": "Q5580",
+"ty": [
+"drawing",
+"study",
+"work of art"
+],
+"years": [
+1500,
+1508
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 18
+},
+"great-piece-of-turf": {
+"q": "Q254794",
+"creator": "Q5580",
+"ty": [
+"drawing",
+"watercolor painting"
+],
+"years": [
+1503
+],
+"d": 0,
+"titles": {
+"de": "Das große Rasenstück"
+},
+"ids": {},
+"n": 13
+},
+"self-portrait-at-the-age-of-thirteen": {
+"q": "Q1272037",
+"creator": "Q5580",
+"ty": [
+"drawing"
+],
+"years": [
+1484
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"landscape-of-the-arno-valley": {
+"q": "Q3373694",
+"creator": "Q762",
+"ty": [
+"drawing"
+],
+"years": [
+1473
+],
+"d": 0,
+"titles": {
+"it": "Paesaggio con fiume"
+},
+"ids": {},
+"n": 8
+},
+"portrait-of-isabella-deste": {
+"q": "Q591128",
+"creator": "Q762",
+"ty": [
+"croquis",
+"drawing",
+"sketch",
+"study"
+],
+"years": [
+1500
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"portrait-of-a-man-in-red-chalk": {
+"q": "Q993743",
+"creator": "Q762",
+"ty": [
+"drawing"
+],
+"years": [
+1512
+],
+"d": 0,
+"titles": {
+"en": "Self-portrait (Leonardo da Vinci)"
+},
+"ids": {},
+"n": 22
+},
+"big-fish-eat-little-fish": {
+"q": "Q698510",
+"creator": "Q43270",
+"ty": [
+"drawing"
+],
+"years": [
+1556
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"sorrow": {
+"q": "Q13107262",
+"creator": "Q5582",
+"ty": [
+"drawing"
+],
+"years": [
+1882
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 18
+},
+"the-virgin-and-child-with-saint-anne-and": {
+"q": "Q2471531",
+"creator": "Q762",
+"ty": [
+"cartoon",
+"drawing"
+],
+"years": [
+1500
+],
+"d": 0,
+"titles": {
+"en": "The Virgin and Child with Saint Anne and the Infant Saint John the Baptist"
+},
+"ids": {},
+"n": 16
+},
+"l-h-o-o-q": {
+"q": "Q2720294",
+"creator": "Q5912",
+"ty": [
+"drawing",
+"visual artwork"
+],
+"years": [
+1919
+],
+"d": 0,
+"titles": {
+"mul": "L.H.O.O.Q."
+},
+"ids": {},
+"n": 15
+},
+"the-punishment-of-tityus": {
+"q": "Q17025697",
+"creator": "Q5592",
+"ty": [
+"drawing"
+],
+"years": [
+1532
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"ligeia-siren": {
+"q": "Q29346625",
+"creator": "Q186748",
+"ty": [
+"drawing",
+"painting"
+],
+"years": [
+1873
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"the-painter-and-the-buyer": {
+"q": "Q1887184",
+"creator": "Q43270",
+"ty": [
+"drawing"
+],
+"years": [
+1566
+],
+"d": 0,
+"titles": {
+"en": "The Painter and the Buyer"
+},
+"ids": {},
+"n": 5
+},
+"don-quixote-picasso": {
+"q": "Q5293360",
+"creator": "Q5593",
+"ty": [
+"drawing",
+"sketch"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
 }
 }

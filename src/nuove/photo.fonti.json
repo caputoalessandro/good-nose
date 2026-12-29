@@ -1578,5 +1578,92 @@
 },
 "ids": {},
 "n": 1
+},
+"warsaw-ghetto-boy": {
+"q": "Q57208178",
+"creator": null,
+"ty": [
+"photograph"
+],
+"years": [
+1943
+],
+"d": 0,
+"titles": {
+"de": "Mit Gewalt aus Bunkern hervorgeholt"
+},
+"ids": {},
+"n": 22
+},
+"alice-liddell-as-the-beggar-maid": {
+"q": "Q29881716",
+"creator": "Q38082",
+"ty": [
+"photograph"
+],
+"years": [
+1858
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"the-hooded-man": {
+"q": "Q80218349",
+"creator": "Q4117001",
+"ty": [
+"photograph"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"tragedy-by-the-sea": {
+"q": "Q124259485",
+"creator": "Q6243575",
+"ty": [
+"photograph"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"the-boy-standing-by-the-crematory": {
+"q": "Q85882217",
+"creator": "Q6211598",
+"ty": [
+"photograph"
+],
+"years": [
+1945
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"tennis-girl": {
+"q": "Q2574202",
+"creator": "Q6775383",
+"ty": [
+"photograph",
+"poster"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"en": "Tennis Girl"
+},
+"ids": {},
+"n": 18
 }
 }
