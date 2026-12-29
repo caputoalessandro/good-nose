@@ -71,7 +71,7 @@ const brand = () => `<div class="top" style="padding:6px 0"><span class="brand b
 const topBar = r => `<div class="top"><button data-do="back"><span aria-hidden="true">← </span>${S0.back}</button>${r || ''}</div>`;
 const h1 = (s, st = '') => `<h1 tabindex="-1" style="${st}">${esc(s)}</h1>`;
 // il corpo del titolo dipende da parola più lunga e lunghezza totale
-function size(s, wide) { const w = Math.max(...s.split(/[\s-]+/).map(x => x.length)), n = s.length, cap = n < 11 ? 112 : n < 20 ? 88 : n < 34 ? 68 : 54; return `font-size:min(${cap}px,${(wide ? 95 : 178) / Math.max(w, 4)}vw)`; }
+function size(s, wide) { const w = Math.max(...s.split(/[\s-]+/).map(x => x.length + .35 * (x.match(/[mwō]/gi) || []).length * (x.length > 7))), n = s.length, cap = n < 11 ? 112 : n < 20 ? 88 : n < 34 ? 68 : 54; return `font-size:min(${cap}px,${(wide ? 95 : 178) / Math.max(w, 4)}vw)`; }
 const kindSel = () => S.opt.art || '';
 const chipR = (id, r) => { const on = status(id)?.r.includes(r.id); return `<button class="chip" aria-pressed="${!!on}" data-do="reason" data-v="${r.id}" data-id="${id}" data-f="r${r.id}">${esc(L(r))}</button>`; };
 const POS = LAB.reasons.filter(r => ['tone', 'theme', 'movement'].some(k => k in r.moves)), NEG = LAB.reasons.filter(r => !POS.includes(r));
