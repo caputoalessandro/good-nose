@@ -4142,5 +4142,475 @@
 },
 "ids": {},
 "n": 18
+},
+"heavy-metal": {
+"q": "Q1503317",
+"creator": null,
+"ty": [
+"comic book series",
+"magazine"
+],
+"years": [
+1975
+],
+"d": 2,
+"titles": {},
+"ids": {},
+"n": 20
+},
+"pilote": {
+"q": "Q1929868",
+"creator": null,
+"ty": [
+"comic book",
+"periodical"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"fr": "Pilote"
+},
+"ids": {},
+"n": 20
+},
+"spy-vs-spy": {
+"q": "Q1500596",
+"creator": "Q604439",
+"ty": [
+"comic strip"
+],
+"years": [
+1961
+],
+"d": 0,
+"titles": {
+"en": "Spy vs. Spy"
+},
+"ids": {},
+"n": 17
+},
+"the-umbrella-academy": {
+"q": "Q45072",
+"creator": "Q2066940",
+"ty": [
+"comic book series"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"en": "The Umbrella Academy"
+},
+"ids": {},
+"n": 17
+},
+"y-the-last-man": {
+"q": "Q46689",
+"creator": "Q849628",
+"ty": [
+"comic book series"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"modesty-blaise": {
+"q": "Q957752",
+"creator": "Q1341654",
+"ty": [
+"comic book series"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"alan-ford": {
+"q": "Q1266082",
+"creator": "Q542920",
+"ty": [
+"Italian comics series",
+"comic book series"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"xiii": {
+"q": "Q1479491",
+"creator": "Q1397882",
+"ty": [
+"comic book series"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"michel-vaillant": {
+"q": "Q1503314",
+"creator": "Q958926",
+"ty": [
+"book series",
+"comic book series"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {
+"fr": "Michel Vaillant"
+},
+"ids": {},
+"n": 17
+},
+"largo-winch": {
+"q": "Q727911",
+"creator": "Q428160",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {
+"fr": "Largo Winch"
+},
+"ids": {},
+"n": 17
+},
+"tomie": {
+"q": "Q1139780",
+"creator": "Q744237",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "富江"
+},
+"ids": {},
+"n": 17
+},
+"cobra": {
+"q": "Q1300619",
+"creator": "Q2630137",
+"ty": [
+"manga series"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {
+"ja": "コブラ"
+},
+"ids": {},
+"n": 17
+},
+"cats-eye": {
+"q": "Q715804",
+"creator": "Q467415",
+"ty": [
+"manga series"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"ja": "キャッツ・アイ"
+},
+"ids": {},
+"n": 17
+},
+"cutie-honey": {
+"q": "Q1077402",
+"creator": "Q551359",
+"ty": [
+"conflation",
+"manga series",
+"media franchise"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"ja": "キューティーハニー"
+},
+"ids": {},
+"n": 17
+},
+"aim-for-the-ace": {
+"q": "Q340121",
+"creator": "Q2305070",
+"ty": [
+"manga series"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"ja": "エースをねらえ!"
+},
+"ids": {},
+"n": 17
+},
+"glass-mask": {
+"q": "Q482986",
+"creator": "Q272319",
+"ty": [
+"manga series"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"ja": "ガラスの仮面"
+},
+"ids": {},
+"n": 17
+},
+"appleseed": {
+"q": "Q91499",
+"creator": "Q442602",
+"ty": [
+"manga series"
+],
+"years": [
+1985
+],
+"d": 0,
+"titles": {
+"ja": "アップルシード"
+},
+"ids": {},
+"n": 17
+},
+"saikano": {
+"q": "Q95035",
+"creator": "Q1147974",
+"ty": [
+"manga series"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"ja": "最終兵器彼女"
+},
+"ids": {},
+"n": 17
+},
+"bloom-into-you": {
+"q": "Q22932761",
+"creator": "Q60627554",
+"ty": [
+"manga series"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"ja": "やがて君になる"
+},
+"ids": {},
+"n": 17
+},
+"keep-your-hands-off-eizouken": {
+"q": "Q65068326",
+"creator": "Q28067823",
+"ty": [
+"manga series"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"ja": "映像研には手を出すな!"
+},
+"ids": {},
+"n": 17
+},
+"ajin": {
+"q": "Q15732099",
+"creator": "Q17158799",
+"ty": [
+"manga series"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"ja": "亜人"
+},
+"ids": {},
+"n": 22
+},
+"x": {
+"q": "Q730229",
+"creator": "Q334471",
+"ty": [
+"manga series"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"ja": "X"
+},
+"ids": {},
+"n": 23
+},
+"the-way-of-the-househusband": {
+"q": "Q82818688",
+"creator": "Q84464830",
+"ty": [
+"manga series"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"ja": "極主夫道"
+},
+"ids": {},
+"n": 18
+},
+"the-dangers-in-my-heart": {
+"q": "Q85876636",
+"creator": "Q9299851",
+"ty": [
+"manga series"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"ja": "僕の心のヤバイやつ"
+},
+"ids": {},
+"n": 19
+},
+"toilet-bound-hanako-kun": {
+"q": "Q28684168",
+"creator": "Q131864795",
+"ty": [
+"manga series"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"ja": "地縛少年花子くん"
+},
+"ids": {},
+"n": 23
+},
+"fire-force": {
+"q": "Q24636973",
+"creator": "Q757810",
+"ty": [
+"manga series"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"ja": "炎炎ノ消防隊"
+},
+"ids": {},
+"n": 22
+},
+"gunslinger-girl": {
+"q": "Q907885",
+"creator": "Q533131",
+"ty": [
+"manga series"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"ja": "GUNSLINGER GIRL"
+},
+"ids": {},
+"n": 22
+},
+"ultimate-spider-man": {
+"q": "Q1199721",
+"creator": "Q720012",
+"ty": [
+"comic book series"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"en": "Ultimate Spider-Man"
+},
+"ids": {},
+"n": 20
+},
+"the-kindaichi-case-files": {
+"q": "Q1197291",
+"creator": "Q618961",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "金田一少年の事件簿"
+},
+"ids": {},
+"n": 17
+},
+"rin-ne": {
+"q": "Q370132",
+"creator": "Q219948",
+"ty": [
+"manga series"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"ja": "境界のRINNE"
+},
+"ids": {},
+"n": 21
 }
 }
