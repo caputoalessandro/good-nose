@@ -7,6 +7,8 @@ A web app that recommends art across books, comics, films, music, painting, phot
 - A ogni aggiornamento alzare `VERSION` in `sw.js`.
 - Font: Sofia Sans e Sofia Sans Extra Condensed, licenza SIL Open Font License.
 
+- L'interfaccia parte in inglese; l'italiano si sceglie dalla prima pagina o dal taccuino (chiave `goodnose.lang`).
+
 ## Modificare l'app
 `index.html` è generato: si modificano i file in `src/`, poi:
 
@@ -15,3 +17,12 @@ node build.mjs
 ```
 
 Test (il terzo richiede Playwright): `node test/engine.test.cjs`, `node test/contrast.cjs`, `node test/e2e.cjs`.
+
+## Il catalogo
+934 schede. 263 vengono dal catalogo iniziale; le altre 671 da `src/nuove/<arte>.txt`, una riga per opera.
+
+1. `python3 tools/verifica-fonti.py film` cerca ogni opera su Wikidata: titolo e autore devono coincidere, e segnala le date lontane o assenti. Le corrispondenze indicate a mano stanno in `src/nuove/indicati.json`.
+2. `python3 tools/candidati.py film` propone alternative per quelle senza riscontro.
+3. `node tools/aggiungi.mjs` controlla le etichette, crea i legami e aggiorna `src/catalogue.json`. Ciò che non ha riscontro resta fuori.
+
+Titoli, autori e anni sono fatti; frasi, etichette, scale e legami "Our reading" sono letture. I legami delle 671 schede nuove sono calcolati dai tratti in comune (frasi in `tools/legami.json`).

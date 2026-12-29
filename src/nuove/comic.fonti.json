@@ -1,0 +1,1271 @@
+{
+"little-nemo": {
+"q": "Q113531",
+"creator": "Q207960",
+"ty": [
+"comic book album",
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL696095W"
+},
+"n": 23
+},
+"krazy-kat": {
+"q": "Q726731",
+"creator": "Q453440",
+"ty": [
+"comic strip"
+],
+"years": [
+1910
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 21
+},
+"popeye": {
+"q": "Q199796",
+"creator": "Q452745",
+"ty": [
+"advertising character",
+"animated character",
+"comics character",
+"fictional human",
+"film character"
+],
+"years": [
+1919,
+1929
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 68
+},
+"batman-year": {
+"q": "Q383811",
+"creator": "Q207676",
+"ty": [
+"comic book storyline"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"fr": "Batman : Année Un",
+"uk": "Бетмен: Рік перший",
+"en": "Batman: Year One"
+},
+"ids": {
+"openlibrary": "OL15016298W"
+},
+"n": 19
+},
+"dark-knight": {
+"q": "Q810863",
+"creator": "Q207676",
+"ty": [
+"limited series"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"en": "The Dark Knight Returns"
+},
+"ids": {
+"openlibrary": "OL3577222W"
+},
+"n": 31
+},
+"sin-city": {
+"q": "Q723727",
+"creator": "Q207676",
+"ty": [
+"comic book series"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 30
+},
+"from-hell": {
+"q": "Q513101",
+"creator": "Q205739",
+"ty": [
+"limited series"
+],
+"years": [
+1989,
+1991
+],
+"d": 0,
+"titles": {
+"en": "From Hell"
+},
+"ids": {
+"openlibrary": "OL2897795W"
+},
+"n": 17
+},
+"black-hole": {
+"q": "Q2331527",
+"creator": "Q1063855",
+"ty": [
+"limited series"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {
+"en": "Black Hole"
+},
+"ids": {
+"openlibrary": "OL573448W"
+},
+"n": 7
+},
+"bone-smith": {
+"q": "Q162235",
+"creator": "Q1335436",
+"ty": [
+"limited series"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"en": "Bone"
+},
+"ids": {},
+"n": 18
+},
+"love-rockets": {
+"q": "Q3098763",
+"creator": "Q949202",
+"ty": [
+"comic book series"
+],
+"years": [
+1981,
+1982
+],
+"d": 0,
+"titles": {
+"en": "Love and Rockets"
+},
+"ids": {},
+"n": 8
+},
+"american-splendor": {
+"q": "Q2167179",
+"creator": "Q440073",
+"ty": [
+"comic book series"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"fritz-cat": {
+"q": "Q1413936",
+"creator": "Q435278",
+"ty": [
+"anthropomorphic cat"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 18
+},
+"building-stories": {
+"q": "Q4986509",
+"creator": "Q1077842",
+"ty": [
+"comic book album"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"en": "Building Stories"
+},
+"ids": {
+"openlibrary": "OL16548334W"
+},
+"n": 2
+},
+"asterios": {
+"q": "Q2868403",
+"creator": "Q1175576",
+"ty": [
+"comic",
+"comic book album",
+"graphic novel"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "Asterios Polyp"
+},
+"ids": {
+"openlibrary": "OL8134931W"
+},
+"n": 6
+},
+"blankets": {
+"q": "Q881642",
+"creator": "Q429590",
+"ty": [
+"graphic novel"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL8197348W"
+},
+"n": 11
+},
+"stitches": {
+"q": "Q16951421",
+"creator": "Q5239868",
+"ty": [
+"graphic novel"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "Stitches"
+},
+"ids": {
+"openlibrary": "OL2979890W"
+},
+"n": 1
+},
+"palestine-sacco": {
+"q": "Q389083",
+"creator": "Q335397",
+"ty": [
+"literary work"
+],
+"years": [
+2001
+],
+"d": 8,
+"titles": {
+"en": "Palestine"
+},
+"ids": {
+"openlibrary": "OL5876901W"
+},
+"n": 16
+},
+"saga-comic": {
+"q": "Q3790673",
+"creator": "Q849628",
+"ty": [
+"comic book series"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"sabrina": {
+"q": "Q56651647",
+"creator": "Q56612697",
+"ty": [
+"graphic novel"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "Sabrina"
+},
+"ids": {},
+"n": 4
+},
+"tamara-summer": {
+"q": "Q21511960",
+"creator": "Q14949473",
+"ty": [
+"comic book album",
+"graphic novel"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL17094879W"
+},
+"n": 6
+},
+"seth-goodlife": {
+"q": "Q1303271",
+"creator": "Q442386",
+"ty": [
+"comic book album",
+"graphic novel"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"corto-ballad": {
+"q": "Q3206375",
+"creator": "Q12113",
+"ty": [
+"comic book album"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL27679384W"
+},
+"n": 9
+},
+"ranxerox": {
+"q": "Q2130573",
+"creator": "Q2602111",
+"ty": [
+"comics character"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"dylan-dog": {
+"q": "Q12098",
+"creator": "Q2456963",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {
+"it": "Dylan Dog"
+},
+"ids": {},
+"n": 19
+},
+"unastoria": {
+"q": "Q65793118",
+"creator": "Q1376125",
+"ty": [
+"comic book album",
+"graphic novel"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"kobane": {
+"q": "Q21206902",
+"creator": "Q4024265",
+"ty": [
+"comic"
+],
+"years": [
+2015,
+2016,
+2019,
+2020
+],
+"d": 0,
+"titles": {
+"it": "Kobane Calling"
+},
+"ids": {
+"openlibrary": "OL27992887M"
+},
+"n": 7
+},
+"lucky-luke": {
+"q": "Q137475",
+"creator": "Q312835",
+"ty": [
+"comic book series"
+],
+"years": [
+1946
+],
+"d": 0,
+"titles": {
+"fr": "Lucky Luke"
+},
+"ids": {},
+"n": 57
+},
+"asterix": {
+"q": "Q618719",
+"creator": "Q192214",
+"ty": [
+"comic book album"
+],
+"years": [
+1959,
+1961
+],
+"d": 0,
+"titles": {
+"fr": "Astèrix el gal"
+},
+"ids": {
+"openlibrary": "OL267622W"
+},
+"n": 36
+},
+"smurfs": {
+"q": "Q11221",
+"creator": "Q309945",
+"ty": [
+"media franchise"
+],
+"years": [
+1958
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 76
+},
+"gaston": {
+"q": "Q737153",
+"creator": "Q281411",
+"ty": [
+"comic book series"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 26
+},
+"barbarella": {
+"q": "Q91926",
+"creator": "Q185829",
+"ty": [
+"comic book series"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"blueberry": {
+"q": "Q137308",
+"creator": "Q715206",
+"ty": [
+"comic book series"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 27
+},
+"its-war-trenches": {
+"q": "Q5966867",
+"creator": "Q506449",
+"ty": [
+"comic book album"
+],
+"years": [
+1982
+],
+"d": 11,
+"titles": {
+"fr": "C’était la guerre des tranchées"
+},
+"ids": {},
+"n": 5
+},
+"photographer": {
+"q": "Q2686422",
+"creator": "Q461153",
+"ty": [
+"comic book series",
+"limited series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"aya": {
+"q": "Q2734031",
+"creator": "Q3028789",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"rabbis-cat": {
+"q": "Q388747",
+"creator": "Q239897",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"arab-future": {
+"q": "Q17631675",
+"creator": "Q3430005",
+"ty": [
+"comic book series"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"fr": "L'Arabe du futur"
+},
+"ids": {},
+"n": 9
+},
+"blue-warm": {
+"q": "Q3228373",
+"creator": "Q13371954",
+"ty": [
+"comic book album",
+"graphic novel"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"fr": "Le bleu est une couleur chaude"
+},
+"ids": {
+"openlibrary": "OL25441205M"
+},
+"n": 9
+},
+"pyongyang": {
+"q": "Q1537190",
+"creator": "Q525837",
+"ty": [
+"comic book album"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL16026699W"
+},
+"n": 10
+},
+"polina": {
+"q": "Q16670561",
+"creator": "Q525269",
+"ty": [
+"comic book album"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL22127944W"
+},
+"n": 2
+},
+"moomin-comic": {
+"q": "Q200344",
+"creator": "Q102071",
+"ty": [
+"group of fictional characters"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 58
+},
+"liv-strom": {
+"q": "Q86676432",
+"creator": "Q4980986",
+"ty": [
+"literary work"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"sv": "Kunskapens frukt"
+},
+"ids": {
+"openlibrary": "OL22355901W"
+},
+"n": 2
+},
+"paracuellos": {
+"q": "Q3363218",
+"creator": "Q722146",
+"ty": [
+"comic"
+],
+"years": [
+1975
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"wrinkles": {
+"q": "Q3431724",
+"creator": "Q2438463",
+"ty": [
+"comic book album"
+],
+"years": [
+2007,
+2008
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL20006065W"
+},
+"n": 4
+},
+"mort-cinder": {
+"q": "Q95045",
+"creator": "Q561196",
+"ty": [
+"comic book series"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"macanudo": {
+"q": "Q6722525",
+"creator": "Q3326320",
+"ty": [
+"comic strip"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL35292484W"
+},
+"n": 4
+},
+"astro-boy": {
+"q": "Q673036",
+"creator": "Q193300",
+"ty": [
+"manga series"
+],
+"years": [
+1952
+],
+"d": 0,
+"titles": {
+"ja": "鉄腕アトム"
+},
+"ids": {},
+"n": 36
+},
+"phoenix-tezuka": {
+"q": "Q1321785",
+"creator": "Q193300",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "火の鳥"
+},
+"ids": {},
+"n": 16
+},
+"buddha-tezuka": {
+"q": "Q945140",
+"creator": "Q193300",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "ブッダ"
+},
+"ids": {},
+"n": 21
+},
+"adolf-tezuka": {
+"q": "Q360684",
+"creator": "Q193300",
+"ty": [
+"manga series"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"ja": "アドルフに告ぐ"
+},
+"ids": {},
+"n": 18
+},
+"akira-manga": {
+"q": "Q91486",
+"creator": "Q378710",
+"ty": [
+"manga series"
+],
+"years": [
+1988
+],
+"d": 6,
+"titles": {
+"en": "Akira"
+},
+"ids": {},
+"n": 31
+},
+"nausicaa-manga": {
+"q": "Q95047",
+"creator": "Q55400",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "風の谷のナウシカ"
+},
+"ids": {
+"openlibrary": "OL17684653W"
+},
+"n": 16
+},
+"dragon-ball": {
+"q": "Q2020",
+"creator": "Q208582",
+"ty": [
+"media franchise"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"ja": "ドラゴンボール"
+},
+"ids": {},
+"n": 114
+},
+"one-piece": {
+"q": "Q28667972",
+"creator": "Q2010",
+"ty": [
+"manga series"
+],
+"years": [
+1997,
+1998,
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014,
+2015,
+2016,
+2017,
+2018,
+2019,
+2020,
+2021,
+2022,
+2023,
+2024,
+2025
+],
+"d": 0,
+"titles": {
+"ja": "ONE PIECE"
+},
+"ids": {},
+"n": 102
+},
+"death-note": {
+"q": "Q1834",
+"creator": "Q558858",
+"ty": [
+"manga series"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"ja": "デスノート"
+},
+"ids": {},
+"n": 93
+},
+"fullmetal": {
+"q": "Q189562",
+"creator": "Q230962",
+"ty": [
+"manga series"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"ja": "鋼の錬金術師"
+},
+"ids": {},
+"n": 57
+},
+"attack-titan": {
+"q": "Q586025",
+"creator": "Q3782468",
+"ty": [
+"manga series"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"ja": "進撃の巨人"
+},
+"ids": {},
+"n": 88
+},
+"slam-dunk": {
+"q": "Q714760",
+"creator": "Q459911",
+"ty": [
+"manga series"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"ja": "SLAM DUNK"
+},
+"ids": {},
+"n": 38
+},
+"vagabond": {
+"q": "Q1244799",
+"creator": "Q459911",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "バガボンド"
+},
+"ids": {},
+"n": 29
+},
+"uzumaki": {
+"q": "Q1342891",
+"creator": "Q744237",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "うずまき"
+},
+"ids": {},
+"n": 26
+},
+"kitaro": {
+"q": "Q1368693",
+"creator": "Q669049",
+"ty": [
+"manga series"
+],
+"years": [
+1960
+],
+"d": 0,
+"titles": {
+"ja": "ゲゲゲの鬼太郎"
+},
+"ids": {},
+"n": 16
+},
+"onward-deaths": {
+"q": "Q11607638",
+"creator": "Q669049",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "総員玉砕せよ‼"
+},
+"ids": {},
+"n": 4
+},
+"walking-man": {
+"q": "Q945235",
+"creator": "Q723853",
+"ty": [
+"manga",
+"one-shot manga"
+],
+"years": [
+1992
+],
+"d": 2,
+"titles": {},
+"ids": {
+"openlibrary": "OL7215699W"
+},
+"n": 7
+},
+"distant-neigh": {
+"q": "Q289415",
+"creator": "Q723853",
+"ty": [
+"manga series"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"ja": "遥かな町へ"
+},
+"ids": {},
+"n": 10
+},
+"nana": {
+"q": "Q423658",
+"creator": "Q234425",
+"ty": [
+"manga series"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"ja": "NANA"
+},
+"ids": {
+"openlibrary": "OL5854062W"
+},
+"n": 40
+},
+"ranma": {
+"q": "Q272015",
+"creator": "Q219948",
+"ty": [
+"manga series"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"ja": "らんま1/2"
+},
+"ids": {},
+"n": 46
+},
+"maison-ikkoku": {
+"q": "Q862351",
+"creator": "Q219948",
+"ty": [
+"manga series"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"ja": "めぞん一刻"
+},
+"ids": {},
+"n": 29
+},
+"goodnight-punpun": {
+"q": "Q2910245",
+"creator": "Q600217",
+"ty": [
+"manga series"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"ja": "おやすみプンプン"
+},
+"ids": {},
+"n": 17
+},
+"yotsuba": {
+"q": "Q390279",
+"creator": "Q355147",
+"ty": [
+"manga series"
+],
+"years": [
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2009,
+2010,
+2011,
+2013,
+2015,
+2018,
+2021
+],
+"d": 0,
+"titles": {
+"ja-hira": "よつばと!"
+},
+"ids": {},
+"n": 27
+},
+"brother-husband": {
+"q": "Q22128978",
+"creator": "Q2483662",
+"ty": [
+"manga series"
+],
+"years": [
+2018
+],
+"d": 4,
+"titles": {
+"ja": "弟の夫"
+},
+"ids": {},
+"n": 10
+},
+"frieren": {
+"q": "Q98642652",
+"creator": "Q38277627",
+"ty": [
+"manga series"
+],
+"years": [
+2020,
+2021,
+2022,
+2023,
+2024,
+2025
+],
+"d": 0,
+"titles": {
+"ja": "葬送のフリーレン"
+},
+"ids": {},
+"n": 31
+},
+"dorohedoro": {
+"q": "Q92554",
+"creator": "Q7265649",
+"ty": [
+"manga series"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"ja": "ドロヘドロ"
+},
+"ids": {},
+"n": 21
+},
+"planetes": {
+"q": "Q95063",
+"creator": "Q1269354",
+"ty": [
+"manga series"
+],
+"years": [
+2001
+],
+"d": 2,
+"titles": {
+"ja": "プラネテス"
+},
+"ids": {},
+"n": 26
+},
+"march-lewis": {
+"q": "Q108876621",
+"creator": "Q45380",
+"ty": [
+"graphic novel"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {
+"en": "March Book One"
+},
+"ids": {},
+"n": 0
+},
+"fires-mattotti": {
+"q": "Q3071038",
+"creator": "Q971886",
+"ty": [
+"comic book album"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"diabolik": {
+"q": "Q1208013",
+"creator": "Q21993289",
+"ty": [
+"animated character",
+"comics character",
+"fictional human",
+"film character"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"lone-sloane": {
+"q": "Q1442896",
+"creator": "Q1650882",
+"ty": [
+"comics character"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"alack-sinner": {
+"q": "Q2829462",
+"creator": "Q24010772",
+"ty": [
+"comic book series"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+}
+}

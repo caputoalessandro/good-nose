@@ -1,0 +1,322 @@
+{
+"theme:memory": [
+"Qui la memoria non è un archivio: cambia ciò che tocca.",
+"Memory is not an archive here: it changes whatever it touches."
+],
+"theme:time": [
+"In entrambe il tempo è materia, non solo sfondo.",
+"In both, time is a material and not just a backdrop."
+],
+"theme:death": [
+"Guardano la morte senza voltarsi, ognuna a modo suo.",
+"Each looks at death in its own way, without turning aside."
+],
+"theme:love": [
+"Due modi di raccontare che cosa fa l’amore a chi lo prova.",
+"Two accounts of what love does to the people in it."
+],
+"theme:city": [
+"La città non fa da scena: è uno dei personaggi.",
+"The city is not the setting: it is one of the characters."
+],
+"theme:night": [
+"Appartengono alla notte, quando le cose cambiano contorno.",
+"They belong to the night, when things change outline."
+],
+"theme:journey": [
+"Partire conta più che arrivare.",
+"Setting out matters more than arriving."
+],
+"theme:exile": [
+"Il posto da cui si viene resta sempre un po’ più in là.",
+"The place you come from always stays a little further off."
+],
+"theme:family": [
+"La famiglia come rifugio e come groviglio.",
+"Family as a shelter, and as a tangle."
+],
+"theme:motherhood": [
+"Al centro c’è una madre, presente o mancata.",
+"At the centre there is a mother, present or missed."
+],
+"theme:childhood": [
+"Il mondo all’altezza di un bambino.",
+"The world at a child’s height."
+],
+"theme:body": [
+"È il corpo a parlare per primo.",
+"The body speaks first."
+],
+"theme:desire": [
+"Il desiderio muove tutto, anche quando nessuno lo nomina.",
+"Desire moves everything, even when nobody names it."
+],
+"theme:identity": [
+"La stessa domanda sotto: chi sono, quando mi guardano?",
+"The same question underneath: who am I when I am being looked at?"
+],
+"theme:women": [
+"Donne che non stanno nel posto preparato per loro.",
+"Women who do not stay in the place prepared for them."
+],
+"theme:power": [
+"Mostrano come si vede il potere, da sopra o da sotto.",
+"They show what power looks like, from above or from below."
+],
+"theme:war-violence": [
+"La violenza lascia un segno, e qui si guarda il segno.",
+"Violence leaves a mark, and here you look at the mark."
+],
+"theme:colonialism": [
+"Un incontro che non fu mai alla pari.",
+"An encounter that was never between equals."
+],
+"theme:work": [
+"Il lavoro, per una volta, sta in primo piano.",
+"Work, for once, is in the foreground."
+],
+"theme:poverty": [
+"Chi ha poco è guardato da vicino, senza folclore.",
+"People with little are seen up close, without folklore."
+],
+"theme:nature": [
+"La natura non consola: c’è, e basta guardarla.",
+"Nature offers no speeches: it is there, and looking is enough."
+],
+"theme:desert": [
+"Uno spazio vuoto che mette alla prova chi ci entra.",
+"An empty space that tests whoever enters it."
+],
+"theme:sea": [
+"Il mare porta via e riporta indietro.",
+"The sea carries things off and brings them back."
+],
+"theme:cosmos": [
+"Lo sguardo si allarga finché noi diventiamo piccoli.",
+"The view widens until we become small."
+],
+"theme:faith": [
+"Si parla di fede, anche a chi non ne ha.",
+"They speak of faith, even to those who have none."
+],
+"theme:dream": [
+"La logica è quella del sogno, e regge.",
+"The logic is a dream’s, and it holds."
+],
+"theme:machine": [
+"Una macchina, e quello che ci dice di noi.",
+"A machine, and what it tells us about ourselves."
+],
+"theme:image": [
+"Un’opera sul guardare, e sulle immagini che ci guardano.",
+"Works about looking, and about images that look back."
+],
+"theme:ghosts": [
+"Chi non c’è più continua ad abitare qui.",
+"Those who are gone still live here."
+],
+"theme:isolation": [
+"Qualcuno è solo, e l’opera gli resta accanto.",
+"Someone is alone, and the work keeps them company."
+],
+"theme:friendship": [
+"Quello che tiene in piedi tutto è un legame tra pari.",
+"What holds everything up is a bond between equals."
+],
+"theme:myth": [
+"Una storia antichissima, trattata come se fosse di oggi.",
+"A very old story, handled as if it were today’s."
+],
+"theme:ruins": [
+"Quel che resta dice più di quello che c’era.",
+"What is left says more than what was there."
+],
+"theme:youth": [
+"L’età in cui tutto succede per la prima volta.",
+"The age when everything happens for the first time."
+],
+"theme:slavery-memory": [
+"Una ferita della storia che non si è chiusa.",
+"A wound in history that has not closed."
+],
+"method:time-material": [
+"Il tempo che ci passi dentro fa parte dell’opera.",
+"The time you spend inside is part of the work."
+],
+"method:light": [
+"È la luce a decidere che cosa conta.",
+"Light decides what matters."
+],
+"method:ellipsis": [
+"Il pezzo più importante è quello lasciato fuori.",
+"The most important piece is the one left out."
+],
+"method:still-moving": [
+"Fermano un gesto, e il gesto continua.",
+"They stop a gesture, and the gesture goes on."
+],
+"method:repetition": [
+"Ripetono, e ogni volta non è più la stessa cosa.",
+"They repeat, and each time it is no longer the same thing."
+],
+"method:decay": [
+"Il consumarsi è parte del disegno.",
+"Wearing away is part of the design."
+],
+"method:drone": [
+"Un suono o un ritmo tenuto a lungo, finché diventa un luogo.",
+"Something is held for so long that it becomes a place."
+],
+"method:improvisation": [
+"Nate mentre si facevano, e si sente.",
+"Made up as they went along, and you can tell."
+],
+"method:jump-cut": [
+"Salti bruschi: il montaggio fa metà del lavoro.",
+"Sudden jumps: the cutting does half the work."
+],
+"method:voices": [
+"Tante voci, e nessuna ha l’ultima parola.",
+"Many voices, and none of them has the last word."
+],
+"method:wordless": [
+"Dicono tutto senza bisogno di parole.",
+"They say it all without needing words."
+],
+"method:series": [
+"Il senso arriva dalla serie, non dal pezzo singolo.",
+"The meaning comes from the series, not from the single piece."
+],
+"method:scale": [
+"La misura è un argomento: troppo grande per stare in uno sguardo.",
+"Size is an argument: too much to take in at one look."
+],
+"method:viewer-inside": [
+"Non stai a guardare da fuori: ti mettono dentro.",
+"You are not left watching from outside: you are put in it."
+],
+"method:framing": [
+"Conta dove cade il bordo dell’immagine.",
+"What matters is where the edge of the picture falls."
+],
+"method:emptiness": [
+"Lasciano vuoto lo spazio, e il vuoto lavora.",
+"They leave space empty, and the emptiness does its work."
+],
+"method:grain": [
+"La superficie ruvida è già racconto.",
+"The rough surface is already the story."
+],
+"method:reproduction": [
+"Una copia che mette in dubbio l’originale.",
+"A copy that casts doubt on the original."
+],
+"method:self": [
+"Chi le ha fatte è anche dentro.",
+"The person who made them is inside them too."
+],
+"method:real-invented": [
+"Vero e inventato stanno nella stessa stanza.",
+"The true and the invented share a room."
+],
+"method:everyday-myth": [
+"Le cose di tutti i giorni prendono il passo di una leggenda.",
+"Everyday things take on the stride of a legend."
+],
+"method:own-alphabet": [
+"Si sono inventate un alfabeto, e poi te lo insegnano.",
+"They invent an alphabet, and then teach it to you."
+],
+"method:ritual": [
+"Hanno il passo di un rito.",
+"They move like a ritual."
+],
+"method:collage": [
+"Pezzi di provenienza diversa che insieme dicono altro.",
+"Pieces from different places that say something else together."
+],
+"method:rules": [
+"Una regola rigida, e dentro la regola la libertà.",
+"A strict rule, and freedom inside the rule."
+],
+"tone:melancholic": [
+"La stessa malinconia, che non chiede di essere guarita.",
+"The same melancholy, and it does not ask to be cured."
+],
+"tone:playful": [
+"Giocano sul serio.",
+"They play in earnest."
+],
+"tone:ironic": [
+"Un sorriso storto davanti a cose serie.",
+"A crooked smile in front of serious things."
+],
+"tone:menacing": [
+"Qualcosa non va, e si sente prima di capirlo.",
+"Something is wrong, and you feel it before you know it."
+],
+"tone:tender": [
+"La stessa delicatezza verso chi raccontano.",
+"The same gentleness towards the people in them."
+],
+"tone:feverish": [
+"Hanno la febbre, e te la passano.",
+"They have a fever, and you catch it."
+],
+"tone:solemn": [
+"Una gravità che fa abbassare la voce.",
+"A gravity that makes you lower your voice."
+],
+"tone:contemplative": [
+"Chiedono solo di restare un po’ di più.",
+"All they ask is that you stay a little longer."
+],
+"tone:rebellious": [
+"Dicono di no, e con gusto.",
+"They say no, and enjoy it."
+],
+"tone:raw": [
+"Niente trucco: le cose come vengono.",
+"No make-up: things as they come."
+],
+"tone:joyful": [
+"Una gioia che si muove.",
+"A joy that moves."
+],
+"tone:visionary": [
+"Vedono qualcosa che ancora non c’era.",
+"They see something that was not there yet."
+],
+"tone:sensual": [
+"Si capiscono prima con la pelle.",
+"You understand them through the skin first."
+],
+"tone:cold": [
+"Uno sguardo freddo, che scotta dopo.",
+"A cold gaze that burns later."
+],
+"tone:enigmatic": [
+"Tengono per sé la risposta.",
+"They keep the answer to themselves."
+],
+"tone:austere": [
+"Hanno tolto tutto quello che si poteva togliere.",
+"Everything that could be removed has been."
+],
+"tone:intimate": [
+"Parlano piano, da vicino.",
+"They speak quietly, from close by."
+],
+"tone:grotesque": [
+"Il brutto e il comico si danno la mano.",
+"The ugly and the funny shake hands."
+],
+"tone:mystical": [
+"Puntano a qualcosa che non si vede.",
+"They point at something that cannot be seen."
+],
+"tone:romantic": [
+"Il sentimento detto a voce piena.",
+"Feeling, said at full voice."
+]
+}

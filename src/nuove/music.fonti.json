@@ -1,0 +1,2018 @@
+{
+"hildegard": {
+"q": "Q4353821",
+"creator": "Q70991",
+"ty": [
+"literary work",
+"musical work/composition"
+],
+"years": [
+1151
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"orfeo": {
+"q": "Q724008",
+"creator": "Q53068",
+"ty": [
+"dramatico-musical work"
+],
+"years": [
+1607
+],
+"d": 0,
+"titles": {
+"it": "L'Orfeo"
+},
+"ids": {},
+"n": 35
+},
+"four-seasons": {
+"q": "Q12016",
+"creator": "Q1340",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1725
+],
+"d": 0,
+"titles": {
+"it": "Cimento dell'armonia e dell'inventione. N. 1.-4."
+},
+"ids": {},
+"n": 57
+},
+"goldberg": {
+"q": "Q213728",
+"creator": "Q1339",
+"ty": [
+"musical work/composition"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 40
+},
+"matthew-passion": {
+"q": "Q379111",
+"creator": "Q1339",
+"ty": [
+"passion"
+],
+"years": [
+1830
+],
+"d": 103,
+"titles": {
+"de": "Matthäus-Passion"
+},
+"ids": {},
+"n": 37
+},
+"don-giovanni": {
+"q": "Q192039",
+"creator": "Q254",
+"ty": [
+"dramatico-musical work"
+],
+"years": [
+1787
+],
+"d": 0,
+"titles": {
+"it": "Il dissoluto punito, ossia: il Don Giovanni"
+},
+"ids": {},
+"n": 62
+},
+"mozart-requiem": {
+"q": "Q207875",
+"creator": "Q254",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1791,
+1792
+],
+"d": 0,
+"titles": {
+"la": "Requiem"
+},
+"ids": {},
+"n": 51
+},
+"beethoven-ninth": {
+"q": "Q11989",
+"creator": "Q255",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1824,
+1826
+],
+"d": 0,
+"titles": {
+"de": "9. Sinfonie",
+"it": "Sinfonia n.9"
+},
+"ids": {},
+"n": 67
+},
+"symph-fantastique": {
+"q": "Q462313",
+"creator": "Q1151",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1830,
+1845
+],
+"d": 0,
+"titles": {
+"fr": "Symphonie fantastique"
+},
+"ids": {},
+"n": 40
+},
+"chopin-nocturnes": {
+"q": "Q769763",
+"creator": "Q1268",
+"ty": [
+"group of musical works"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 25
+},
+"traviata": {
+"q": "Q186162",
+"creator": "Q7317",
+"ty": [
+"Italian opera",
+"dramatico-musical work"
+],
+"years": [
+1852,
+1900
+],
+"d": 1,
+"titles": {
+"it": "La traviata"
+},
+"ids": {},
+"n": 64
+},
+"tristan": {
+"q": "Q1324254",
+"creator": "Q1511",
+"ty": [
+"dramatico-musical work"
+],
+"years": [
+1850,
+1857
+],
+"d": 8,
+"titles": {
+"de": "Tristan und Isolde"
+},
+"ids": {},
+"n": 52
+},
+"gymnopedies": {
+"q": "Q1190965",
+"creator": "Q187192",
+"ty": [
+"musical work/composition"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"la-mer": {
+"q": "Q1057812",
+"creator": "Q4700",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1905
+],
+"d": 0,
+"titles": {
+"fr": "La Mer"
+},
+"ids": {},
+"n": 24
+},
+"bolero": {
+"q": "Q327331",
+"creator": "Q1178",
+"ty": [
+"ballet",
+"creative work",
+"musical work/composition"
+],
+"years": [
+1928,
+1929
+],
+"d": 0,
+"titles": {
+"fr": "Boléro",
+"es": "Bolero"
+},
+"ids": {},
+"n": 46
+},
+"mahler-ninth": {
+"q": "Q275858",
+"creator": "Q7304",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1910,
+1913
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 25
+},
+"pierrot-lunaire": {
+"q": "Q965040",
+"creator": "Q154770",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1912
+],
+"d": 0,
+"titles": {
+"de": "Dreimal sieben Gedichte aus Albert Girauds Pierrot lunaire"
+},
+"ids": {},
+"n": 16
+},
+"bluebeard": {
+"q": "Q249749",
+"creator": "Q83326",
+"ty": [
+"dramatico-musical work"
+],
+"years": [
+1911
+],
+"d": 0,
+"titles": {
+"hu": "A kékszakállú herceg vára"
+},
+"ids": {},
+"n": 27
+},
+"shosta-seven": {
+"q": "Q261140",
+"creator": "Q80135",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1941,
+1942
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 32
+},
+"glass-einstein": {
+"q": "Q2291287",
+"creator": "Q189729",
+"ty": [
+"dramatico-musical work"
+],
+"years": [
+2000
+],
+"d": 24,
+"titles": {
+"en": "Einstein on the Beach"
+},
+"ids": {
+"musicbrainz": "8c24ebf7-477c-4ccf-be1b-d6e426af209d"
+},
+"n": 17
+},
+"in-c": {
+"q": "Q1500990",
+"creator": "Q365243",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"gorecki": {
+"q": "Q223520",
+"creator": "Q294568",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1977
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"tabula-rasa": {
+"q": "Q3513555",
+"creator": "Q189534",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"la": "Tabula Rasa"
+},
+"ids": {
+"musicbrainz": "21525fce-629f-393a-a34c-2f41ef78508d"
+},
+"n": 9
+},
+"threnody": {
+"q": "Q2571069",
+"creator": "Q153469",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1960
+],
+"d": 1,
+"titles": {
+"pl": "Tren – Ofiarom Hiroszimy"
+},
+"ids": {},
+"n": 16
+},
+"four-33": {
+"q": "Q12030",
+"creator": "Q180727",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1952
+],
+"d": 0,
+"titles": {
+"en": "4′33″"
+},
+"ids": {},
+"n": 37
+},
+"sketches-spain": {
+"q": "Q926812",
+"creator": "Q93341",
+"ty": [
+"album"
+],
+"years": [
+1960
+],
+"d": 0,
+"titles": {
+"en": "Sketches of Spain"
+},
+"ids": {
+"musicbrainz": "966fede2-31b2-3b6a-ab50-4a650d3bb97d"
+},
+"n": 17
+},
+"bitches-brew": {
+"q": "Q804096",
+"creator": "Q93341",
+"ty": [
+"album"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"en": "Bitches Brew"
+},
+"ids": {
+"musicbrainz": "a9e30282-5b37-3f92-b897-b9659a1a312b"
+},
+"n": 24
+},
+"giant-steps": {
+"q": "Q1516218",
+"creator": "Q7346",
+"ty": [
+"album"
+],
+"years": [
+1960
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "2cdca11d-3e45-3152-93e5-4d2a4ddb1bc6"
+},
+"n": 18
+},
+"mingus-ah": {
+"q": "Q1787154",
+"creator": "Q107432",
+"ty": [
+"album"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"en": "Mingus Ah Um"
+},
+"ids": {
+"musicbrainz": "48ec720b-2fc2-35dd-8130-5b186c4abcbc"
+},
+"n": 11
+},
+"shape-jazz": {
+"q": "Q930325",
+"creator": "Q208797",
+"ty": [
+"album"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "5879cfca-e1d0-3ef4-8014-3b284832ed18"
+},
+"n": 10
+},
+"brilliant-corners": {
+"q": "Q849707",
+"creator": "Q109612",
+"ty": [
+"album"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {
+"en": "Brilliant Corners"
+},
+"ids": {
+"musicbrainz": "764d0d9e-68b1-39fe-b1d1-eda104926777"
+},
+"n": 9
+},
+"karma": {
+"q": "Q1571202",
+"creator": "Q470617",
+"ty": [
+"album"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"en": "Karma"
+},
+"ids": {
+"musicbrainz": "22f978cb-26e6-3757-a13a-347970574eec"
+},
+"n": 5
+},
+"space-place": {
+"q": "Q17020640",
+"creator": "Q354508",
+"ty": [
+"album"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "d12aff28-a9e3-3be8-a36a-71e2f11bf575"
+},
+"n": 4
+},
+"koln": {
+"q": "Q532850",
+"creator": "Q207034",
+"ty": [
+"album"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"en": "The Köln Concert"
+},
+"ids": {
+"musicbrainz": "516d4629-7bf3-3ac3-907a-ed9a022db840"
+},
+"n": 18
+},
+"head-hunters": {
+"q": "Q1034640",
+"creator": "Q105875",
+"ty": [
+"album"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "322f18bb-5491-38e9-9044-c0a468651eec"
+},
+"n": 14
+},
+"lady-satin": {
+"q": "Q285175",
+"creator": "Q104358",
+"ty": [
+"album"
+],
+"years": [
+1958
+],
+"d": 0,
+"titles": {
+"en": "Lady in Satin"
+},
+"ids": {
+"musicbrainz": "cf7bc239-a3ba-3d87-80e5-261f750cb560"
+},
+"n": 8
+},
+"ella-louis": {
+"q": "Q905624",
+"creator": "Q1768",
+"ty": [
+"album"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {
+"en": "Ella and Louis"
+},
+"ids": {
+"musicbrainz": "6a8ec885-544e-3b31-859a-a73289a01421"
+},
+"n": 8
+},
+"getz-gilberto": {
+"q": "Q1010134",
+"creator": "Q30587",
+"ty": [
+"album"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {
+"en": "Getz / Gilberto"
+},
+"ids": {
+"musicbrainz": "b248d212-aace-3c3e-a23d-e13aaac1f87a"
+},
+"n": 18
+},
+"mothership": {
+"q": "Q766984",
+"creator": "Q1892425",
+"ty": [
+"album"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"en": "Mothership Connection"
+},
+"ids": {
+"musicbrainz": "cb69bfc6-a15c-34cd-b1af-76b6481bf09a"
+},
+"n": 9
+},
+"bringing-back": {
+"q": "Q268106",
+"creator": "Q392",
+"ty": [
+"album"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"en": "Bringing It All Back Home"
+},
+"ids": {
+"musicbrainz": "6cadda7c-fbd0-3b19-9546-56915e3305d8"
+},
+"n": 23
+},
+"blood-tracks": {
+"q": "Q300854",
+"creator": "Q392",
+"ty": [
+"album"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"en": "Blood on the Tracks"
+},
+"ids": {
+"musicbrainz": "9c1b8072-eb1d-33d2-af8c-984d46e40902"
+},
+"n": 23
+},
+"songs-cohen": {
+"q": "Q923550",
+"creator": "Q1276",
+"ty": [
+"album"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"en": "Songs of Leonard Cohen"
+},
+"ids": {
+"musicbrainz": "34291a49-8df9-304e-bd39-16b11d829d5f"
+},
+"n": 26
+},
+"pink-moon": {
+"q": "Q574910",
+"creator": "Q211588",
+"ty": [
+"album"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"en": "Pink Moon"
+},
+"ids": {
+"musicbrainz": "740ec10a-e887-38a6-a04d-fe2069c9e2a7"
+},
+"n": 23
+},
+"astral-weeks": {
+"q": "Q750452",
+"creator": "Q272203",
+"ty": [
+"album"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"en": "Astral Weeks"
+},
+"ids": {
+"musicbrainz": "7d568f14-d86e-3584-97d0-c1824599de04"
+},
+"n": 19
+},
+"sgt-pepper": {
+"q": "Q169226",
+"creator": "Q1299",
+"ty": [
+"album"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"en": "Sgt. Pepper's Lonely Hearts Club Band"
+},
+"ids": {
+"musicbrainz": "9f7a4c28-8fa2-3113-929c-c47a9f7982c3"
+},
+"n": 81
+},
+"revolver": {
+"q": "Q185121",
+"creator": "Q1299",
+"ty": [
+"album"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"en": "Revolver"
+},
+"ids": {
+"musicbrainz": "72d15666-99a7-321e-b1f3-a3f8c09dff9f"
+},
+"n": 58
+},
+"pet-sounds": {
+"q": "Q212863",
+"creator": "Q183048",
+"ty": [
+"album"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"en": "Pet Sounds"
+},
+"ids": {
+"musicbrainz": "fdd96703-7b21-365e-bdea-38029fbeb84e"
+},
+"n": 46
+},
+"electric-ladyland": {
+"q": "Q524415",
+"creator": "Q1407424",
+"ty": [
+"album"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"en": "Electric Ladyland"
+},
+"ids": {
+"musicbrainz": "47ba2d59-5544-34a4-b108-dc08c0956298"
+},
+"n": 29
+},
+"trout-mask": {
+"q": "Q194790",
+"creator": "Q312264",
+"ty": [
+"album"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "e6a580bd-5d29-3acd-a959-0bfab002ee6f"
+},
+"n": 18
+},
+"fun-house": {
+"q": "Q1004341",
+"creator": "Q208767",
+"ty": [
+"album"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"en": "Fun House"
+},
+"ids": {
+"musicbrainz": "edd57263-df77-3f1a-8803-8beb5d5b1a64"
+},
+"n": 19
+},
+"dark-side": {
+"q": "Q150901",
+"creator": "Q2306",
+"ty": [
+"album"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"en": "The Dark Side of the Moon"
+},
+"ids": {
+"musicbrainz": "f5093c06-23e3-404f-aeaa-40f72885ee3a"
+},
+"n": 65
+},
+"ziggy": {
+"q": "Q682846",
+"creator": "Q5383",
+"ty": [
+"album"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"en": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars"
+},
+"ids": {
+"musicbrainz": "6c9ae3dd-32ad-472c-96be-69d0a3536261"
+},
+"n": 37
+},
+"low-bowie": {
+"q": "Q837214",
+"creator": "Q5383",
+"ty": [
+"album"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"en": "Low"
+},
+"ids": {
+"musicbrainz": "f6a51281-56c4-3538-b915-65a9d4eb29b5"
+},
+"n": 28
+},
+"blackstar": {
+"q": "Q21450442",
+"creator": "Q5383",
+"ty": [
+"album"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "Blackstar"
+},
+"ids": {
+"musicbrainz": "1fd18f5b-9a92-41fd-a590-da6b5cc60d85"
+},
+"n": 27
+},
+"london-calling": {
+"q": "Q19003",
+"creator": "Q125603",
+"ty": [
+"album"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {
+"en": "London Calling"
+},
+"ids": {
+"musicbrainz": "8d73e45e-7ca1-3cb4-ae28-6da76196c17c"
+},
+"n": 38
+},
+"remain-light": {
+"q": "Q843416",
+"creator": "Q205001",
+"ty": [
+"album"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"en": "Remain in Light"
+},
+"ids": {
+"musicbrainz": "f6b1b900-6108-32f0-abbd-2855af9151eb"
+},
+"n": 22
+},
+"marquee-moon": {
+"q": "Q432372",
+"creator": "Q1160206",
+"ty": [
+"album"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"en": "Marquee Moon"
+},
+"ids": {
+"musicbrainz": "2b9f99d8-becf-3fc3-86a6-2bdd4cef93fe"
+},
+"n": 21
+},
+"metal-box": {
+"q": "Q937050",
+"creator": "Q845265",
+"ty": [
+"album"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "57209d3f-f3ef-34db-82a7-ad633497b784"
+},
+"n": 11
+},
+"closer": {
+"q": "Q756930",
+"creator": "Q172763",
+"ty": [
+"album"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "852f9715-24b3-37d5-b8a5-456f5e19b41e"
+},
+"n": 29
+},
+"queen-dead": {
+"q": "Q853308",
+"creator": "Q180598",
+"ty": [
+"album"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "d8dde278-482c-3cc8-a530-fea70476f3a5"
+},
+"n": 28
+},
+"daydream-nation": {
+"q": "Q902833",
+"creator": "Q188626",
+"ty": [
+"album"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"en": "Daydream Nation"
+},
+"ids": {
+"musicbrainz": "24769a99-8189-3d8c-947e-dbc8574dad5c"
+},
+"n": 22
+},
+"spirit-eden": {
+"q": "Q1696613",
+"creator": "Q595705",
+"ty": [
+"album"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"en": "Spirit of Eden"
+},
+"ids": {
+"musicbrainz": "fd29e2cd-9bd7-32c6-adf9-ce80ab1cadfc"
+},
+"n": 17
+},
+"nevermind": {
+"q": "Q17444",
+"creator": "Q11649",
+"ty": [
+"album"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"en": "Nevermind"
+},
+"ids": {
+"musicbrainz": "1b022e01-4da6-387b-8658-8678046e4cef"
+},
+"n": 55
+},
+"rid-of-me": {
+"q": "Q1074272",
+"creator": "Q219772",
+"ty": [
+"album"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "c1bb54cc-751d-300c-ba29-d7502d571c2d"
+},
+"n": 15
+},
+"ok-computer": {
+"q": "Q202996",
+"creator": "Q44190",
+"ty": [
+"album"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"en": "OK Computer"
+},
+"ids": {
+"musicbrainz": "b1392450-e666-3926-a536-22c65f834433"
+},
+"n": 45
+},
+"f-sharp": {
+"q": "Q1483981",
+"creator": "Q181341",
+"ty": [
+"album"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"zxx": "F♯ A♯ ∞"
+},
+"ids": {
+"musicbrainz": "01d06c6e-a4e6-3d8b-8a45-42a598fe87d7"
+},
+"n": 18
+},
+"agaetis": {
+"q": "Q249952",
+"creator": "Q483828",
+"ty": [
+"album"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"is": "Ágætis byrjun"
+},
+"ids": {
+"musicbrainz": "62b427b8-1c52-34e7-b250-da2aa3e44860"
+},
+"n": 24
+},
+"funeral-arcade": {
+"q": "Q526196",
+"creator": "Q58608",
+"ty": [
+"album"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"en": "Funeral"
+},
+"ids": {
+"musicbrainz": "05affa96-5959-32da-8d75-1c9eb985ca59"
+},
+"n": 26
+},
+"illinois": {
+"q": "Q1658831",
+"creator": "Q319502",
+"ty": [
+"album"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "Illinois"
+},
+"ids": {
+"musicbrainz": "1fb75447-c513-38c4-ad8f-1bfc441aa74c"
+},
+"n": 16
+},
+"ys": {
+"q": "Q632915",
+"creator": "Q233061",
+"ty": [
+"album"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "34315f68-08a5-3637-8da7-deaad8f45514"
+},
+"n": 12
+},
+"blue-lines": {
+"q": "Q847910",
+"creator": "Q357418",
+"ty": [
+"album"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"en": "Blue Lines"
+},
+"ids": {
+"musicbrainz": "8b6f133a-2fdf-3cc2-b84d-1c889adc0939"
+},
+"n": 22
+},
+"endtroducing": {
+"q": "Q614739",
+"creator": "Q217716",
+"ty": [
+"album"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"en": "Endtroducing....."
+},
+"ids": {
+"musicbrainz": "4b2186f5-ff00-3227-ae11-783ba93e1089"
+},
+"n": 15
+},
+"discovery": {
+"q": "Q1901313",
+"creator": "Q185828",
+"ty": [
+"album"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"en": "Discovery"
+},
+"ids": {
+"musicbrainz": "48117b90-a16e-34ca-a514-19c702df1158"
+},
+"n": 24
+},
+"computer-world": {
+"q": "Q1122754",
+"creator": "Q44892",
+"ty": [
+"album"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"de": "Computerwelt"
+},
+"ids": {
+"musicbrainz": "2e58b620-cf80-3b07-a5bc-edabd69ba285"
+},
+"n": 20
+},
+"oxygene": {
+"q": "Q15661",
+"creator": "Q104326",
+"ty": [
+"album"
+],
+"years": [
+1976,
+1977
+],
+"d": 0,
+"titles": {
+"fr": "Oxygéne"
+},
+"ids": {
+"musicbrainz": "3055cd07-9b9d-34ed-b227-942ba6977174"
+},
+"n": 27
+},
+"untrue": {
+"q": "Q2445090",
+"creator": "Q552245",
+"ty": [
+"album"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"en": "Untrue"
+},
+"ids": {
+"musicbrainz": "fddedc4f-7a2e-3d7d-9ec5-1705c416f3f4"
+},
+"n": 9
+},
+"music-right": {
+"q": "Q224539",
+"creator": "Q722778",
+"ty": [
+"album"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"en": "Music Has the Right to Children"
+},
+"ids": {
+"musicbrainz": "17d74d52-c92b-3b8d-9f87-218ab2d1c4a0"
+},
+"n": 13
+},
+"donuts": {
+"q": "Q4346634",
+"creator": "Q352218",
+"ty": [
+"album"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "6b78c33a-64c4-3472-99e9-be45a392acb4"
+},
+"n": 10
+},
+"nation-millions": {
+"q": "Q926127",
+"creator": "Q209182",
+"ty": [
+"album"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"en": "It Takes a Nation of Millions to Hold Us Back"
+},
+"ids": {
+"musicbrainz": "01921d99-9d15-3fce-8734-46e58327cfb7"
+},
+"n": 17
+},
+"illmatic": {
+"q": "Q847541",
+"creator": "Q194220",
+"ty": [
+"album"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"en": "Illmatic"
+},
+"ids": {
+"musicbrainz": "28298e2c-4d70-3eed-a0f5-a3280c662b3d"
+},
+"n": 26
+},
+"enter-wu": {
+"q": "Q679150",
+"creator": "Q52463",
+"ty": [
+"album"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {
+"en": "Enter the Wu-Tang"
+},
+"ids": {
+"musicbrainz": "610fb60f-900a-3c42-ac7d-f6b6aa8035f9"
+},
+"n": 21
+},
+"madvillainy": {
+"q": "Q2333298",
+"creator": "Q370373",
+"ty": [
+"album"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"en": "Madvillainy"
+},
+"ids": {
+"musicbrainz": "ab570ccb-b06b-3746-8147-4903163ba895"
+},
+"n": 15
+},
+"aquemini": {
+"q": "Q623242",
+"creator": "Q472595",
+"ty": [
+"album"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"en": "Aquemini"
+},
+"ids": {
+"musicbrainz": "eb655897-6cc5-3fc1-b9ed-5008eb80c682"
+},
+"n": 13
+},
+"voodoo": {
+"q": "Q2748045",
+"creator": "Q933598",
+"ty": [
+"album"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"en": "Voodoo"
+},
+"ids": {
+"musicbrainz": "9605c075-c64c-366b-ad7f-ec98523fc162"
+},
+"n": 10
+},
+"blonde": {
+"q": "Q26450992",
+"creator": "Q357645",
+"ty": [
+"album"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "Blonde"
+},
+"ids": {
+"musicbrainz": "0da340a0-6ad7-4fc2-a272-6f94393a7831"
+},
+"n": 20
+},
+"songs-key": {
+"q": "Q845040",
+"creator": "Q714",
+"ty": [
+"album"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"en": "Songs in the Key of Life"
+},
+"ids": {
+"musicbrainz": "ea88b09b-fd34-33cf-a3e5-25a3a2fb4c6f"
+},
+"n": 27
+},
+"i-never-loved": {
+"q": "Q595440",
+"creator": "Q125121",
+"ty": [
+"album"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"en": "I Never Loved a Man the Way I Love You"
+},
+"ids": {
+"musicbrainz": "7d8f07a7-4c64-3afb-8daf-8f1d4df89a78"
+},
+"n": 13
+},
+"otis-blue": {
+"q": "Q1226956",
+"creator": "Q217839",
+"ty": [
+"album"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"en": "Otis Blue/Otis Redding Sings Soul"
+},
+"ids": {
+"musicbrainz": "2c8fd4f3-1523-3604-97dd-18ba222e2f3b"
+},
+"n": 10
+},
+"theres-riot": {
+"q": "Q258003",
+"creator": "Q1133807",
+"ty": [
+"album"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"en": "There's a Riot Goin' On"
+},
+"ids": {
+"musicbrainz": "d8b8448a-2634-3e92-ac86-cf55e018f825"
+},
+"n": 12
+},
+"purple-rain": {
+"q": "Q2000445",
+"creator": "Q7542",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1983
+],
+"d": 1,
+"titles": {
+"en": "Purple Rain"
+},
+"ids": {},
+"n": 25
+},
+"thriller": {
+"q": "Q44320",
+"creator": "Q2831",
+"ty": [
+"album"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {
+"en": "Thriller"
+},
+"ids": {
+"musicbrainz": "f32fab67-77dd-3937-addc-9062e28e4c37"
+},
+"n": 67
+},
+"catch-fire": {
+"q": "Q369980",
+"creator": "Q383016",
+"ty": [
+"album"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"en": "Catch a Fire"
+},
+"ids": {
+"musicbrainz": "63a3ac2f-5d63-3132-98d3-b00385d9a3a2"
+},
+"n": 16
+},
+"expensive-shit": {
+"q": "Q5421015",
+"creator": "Q313868",
+"ty": [
+"album"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"en": "Expensive Shit"
+},
+"ids": {
+"musicbrainz": "b16d9280-f25e-3648-8a8e-1141efd55669"
+},
+"n": 4
+},
+"soro": {
+"q": "Q3285675",
+"creator": "Q313318",
+"ty": [
+"album"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "49458543-b113-3baa-b230-c38bed73d561"
+},
+"n": 3
+},
+"graceland": {
+"q": "Q1027822",
+"creator": "Q4028",
+"ty": [
+"album"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"en": "Graceland"
+},
+"ids": {
+"musicbrainz": "19847822-1430-3380-9cf1-bc45545b34ac"
+},
+"n": 20
+},
+"aman-iman": {
+"q": "Q2841002",
+"creator": "Q262317",
+"ty": [
+"album"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "46bddb86-91ba-39ed-a053-bafef73e1dee"
+},
+"n": 4
+},
+"diwan": {
+"q": "Q3032452",
+"creator": "Q502990",
+"ty": [
+"album"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "8d055564-307d-39e6-909b-15906b652848"
+},
+"n": 4
+},
+"construcao": {
+"q": "Q1128363",
+"creator": "Q333632",
+"ty": [
+"album"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"pt": "Construção"
+},
+"ids": {
+"musicbrainz": "5da13507-7e60-3dec-b2e7-0e75dba03997"
+},
+"n": 7
+},
+"transa": {
+"q": "Q7833705",
+"creator": "Q309983",
+"ty": [
+"album"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"pt": "Transa"
+},
+"ids": {
+"musicbrainz": "fbd4a178-0c4a-3979-b626-8f2f3e3e335d"
+},
+"n": 6
+},
+"africa-brasil": {
+"q": "Q1412463",
+"creator": "Q119015",
+"ty": [
+"album"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"pt": "África Brasil"
+},
+"ids": {
+"musicbrainz": "a5e2f270-c00e-3309-84d1-2c4285565ee3"
+},
+"n": 5
+},
+"tango-zero": {
+"q": "Q7683076",
+"creator": "Q172505",
+"ty": [
+"album"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"es": "Nuevo tango: Hora Zero"
+},
+"ids": {
+"musicbrainz": "d5fb541b-beae-3151-a0f0-c0a6d97573d8"
+},
+"n": 4
+},
+"clics": {
+"q": "Q5682130",
+"creator": "Q467940",
+"ty": [
+"album"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"es": "Clics modernos"
+},
+"ids": {
+"musicbrainz": "33eaf398-1164-32e3-9055-3bcbff8f3b12"
+},
+"n": 4
+},
+"canto-libre": {
+"q": "Q4382267",
+"creator": "Q125133",
+"ty": [
+"album"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"es": "El derecho de vivir en paz"
+},
+"ids": {
+"musicbrainz": "d0e604c3-5aea-4e73-b10c-f3782cbd33c2"
+},
+"n": 5
+},
+"three-ragas": {
+"q": "Q7797710",
+"creator": "Q103774",
+"ty": [
+"album"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "38d3e3d0-05e0-31aa-b8d1-6b2fdb5cb4b2"
+},
+"n": 2
+},
+"bjork-homogenic": {
+"q": "Q617046",
+"creator": "Q42455",
+"ty": [
+"album"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"en": "Homogenic"
+},
+"ids": {
+"musicbrainz": "810272e0-aef1-3d85-b2d3-e512e87fc38c"
+},
+"n": 23
+},
+"silent-shout": {
+"q": "Q3622642",
+"creator": "Q741471",
+"ty": [
+"album"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "02c05025-e031-30a0-afee-d92cea9d79dd"
+},
+"n": 7
+},
+"fantasma": {
+"q": "Q3311406",
+"creator": "Q778539",
+"ty": [
+"album"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "7ab5258c-d0d7-39f0-b1bb-383a4053c754"
+},
+"n": 3
+},
+"merry-lawrence": {
+"q": "Q106522859",
+"creator": "Q345494",
+"ty": [
+"album"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "Merry Christmas Mr. Lawrence"
+},
+"ids": {
+"musicbrainz": "3870eb3e-3447-384e-8d8a-aeddab4ef00b"
+},
+"n": 3
+},
+"async": {
+"q": "Q48765523",
+"creator": "Q345494",
+"ty": [
+"album"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "Async"
+},
+"ids": {
+"musicbrainz": "bd6cfcaf-605f-44ff-8d1f-52833306e30c"
+},
+"n": 3
+},
+"sakura": {
+"q": "Q3469407",
+"creator": "Q3099802",
+"ty": [
+"album"
+],
+"years": [
+1999,
+2000
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "c0529c67-0319-33cf-a67a-1b4998343c51"
+},
+"n": 2
+},
+"la-voce": {
+"q": "Q1054834",
+"creator": "Q25147",
+"ty": [
+"album"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"it": "La voce del padrone"
+},
+"ids": {
+"musicbrainz": "8a50a533-81c0-38d8-a0a9-8f78fd009ff3"
+},
+"n": 5
+},
+"anima-latina": {
+"q": "Q3507867",
+"creator": "Q469154",
+"ty": [
+"album"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {
+"it": "Anima latina"
+},
+"ids": {
+"musicbrainz": "987fe70b-943f-36fe-a057-f8d9b838d920"
+},
+"n": 4
+},
+"storia-impiegato": {
+"q": "Q3499808",
+"creator": "Q25106",
+"ty": [
+"album"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"it": "Storia di un impiegato"
+},
+"ids": {
+"musicbrainz": "cfb8d48c-912b-34d2-beef-7a3b38a8bff5"
+},
+"n": 3
+},
+"melody-nelson": {
+"q": "Q1036873",
+"creator": "Q1698",
+"ty": [
+"album"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"fr": "Histoire de Melody Nelson"
+},
+"ids": {
+"musicbrainz": "431ae137-315a-3faa-8005-c959fc0d57e9"
+},
+"n": 16
+},
+"time-out": {
+"q": "Q498089",
+"creator": "Q108597",
+"ty": [
+"album"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"en": "Time Out"
+},
+"ids": {
+"musicbrainz": "035a7881-3e2c-39d2-b110-fe26a4de94e5"
+},
+"n": 13
+},
+"siembra": {
+"q": "Q755155",
+"creator": "Q66703489",
+"ty": [
+"album"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {
+"es": "Siembra"
+},
+"ids": {
+"musicbrainz": "0efd12a2-2d31-3fa8-a76c-5f8af6613fca"
+},
+"n": 7
+},
+"lemonade": {
+"q": "Q23905116",
+"creator": "Q36153",
+"ty": [
+"album"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "Lemonade"
+},
+"ids": {
+"musicbrainz": "c1f22e07-7bdf-4a4f-8b50-7747c1091ef6"
+},
+"n": 36
+}
+}

@@ -1,0 +1,643 @@
+{
+"equivalents": {
+"q": "Q5384733",
+"creator": "Q313055",
+"ty": [
+"series of images"
+],
+"years": [
+1925
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"people-20": {
+"q": "Q96461291",
+"creator": "Q61530",
+"ty": [
+"photograph collection"
+],
+"years": [
+1980
+],
+"d": 51,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"praise-famous": {
+"q": "Q2108471",
+"creator": "Q352963",
+"ty": [
+"written work"
+],
+"years": [
+1941
+],
+"d": 0,
+"titles": {
+"en": "Let Us Now Praise Famous Men"
+},
+"ids": {
+"openlibrary": "OL116335W"
+},
+"n": 4
+},
+"twentysix": {
+"q": "Q7857846",
+"creator": "Q430967",
+"ty": [
+"artist's book"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"en": "Twentysix Gasoline Stations"
+},
+"ids": {},
+"n": 3
+},
+"immediate-family": {
+"q": "Q17092319",
+"creator": "Q256434",
+"ty": [
+"literary work"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"en": "Immediate Family"
+},
+"ids": {
+"openlibrary": "OL21570824W"
+},
+"n": 1
+},
+"hand-xray": {
+"q": "Q123318211",
+"creator": "Q35149",
+"ty": [
+"radiograph"
+],
+"years": [
+1895,
+1896
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"decisive-moment": {
+"q": "Q64221050",
+"creator": "Q156567",
+"ty": [
+"art book"
+],
+"years": [
+1952
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"pencil-nature": {
+"q": "Q472085",
+"creator": "Q299565",
+"ty": [
+"written work"
+],
+"years": [
+1844
+],
+"d": 0,
+"titles": {
+"en": "The Pencil of Nature"
+},
+"ids": {},
+"n": 12
+},
+"boulevard-temple": {
+"q": "Q848570",
+"creator": "Q131405",
+"ty": [
+"daguerreotype image",
+"photograph"
+],
+"years": [
+1838
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"open-door": {
+"q": "Q104213310",
+"creator": "Q299565",
+"ty": [
+"photograph"
+],
+"years": [
+1844
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"valley-shadow": {
+"q": "Q12404907",
+"creator": "Q345666",
+"ty": [
+"photograph"
+],
+"years": [
+1855
+],
+"d": 0,
+"titles": {
+"en": "Valley of the Shadow of Death"
+},
+"ids": {},
+"n": 10
+},
+"harvest-death": {
+"q": "Q61729111",
+"creator": "Q1371063",
+"ty": [
+"photograph"
+],
+"years": [
+1863
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"pond-moonlight": {
+"q": "Q1960268",
+"creator": "Q313899",
+"ty": [
+"photograph"
+],
+"years": [
+1904
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"flatiron": {
+"q": "Q97009628",
+"creator": "Q313899",
+"ty": [
+"photograph"
+],
+"years": [
+1904
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"wall-street-strand": {
+"q": "Q7962610",
+"creator": "Q453839",
+"ty": [
+"photograph"
+],
+"years": [
+1915
+],
+"d": 0,
+"titles": {
+"en": "Wall Street"
+},
+"ids": {},
+"n": 4
+},
+"blind-woman": {
+"q": "Q80218408",
+"creator": "Q453839",
+"ty": [
+"photograph"
+],
+"years": [
+1916
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"lunch-skyscraper": {
+"q": "Q1850543",
+"creator": null,
+"ty": [
+"photograph"
+],
+"years": [
+2001
+],
+"d": 69,
+"titles": {
+"en": "Lunchtime atop a Skyscraper"
+},
+"ids": {},
+"n": 37
+},
+"tears-ray": {
+"q": "Q24063772",
+"creator": "Q46139",
+"ty": [
+"photograph"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"noire-blanche": {
+"q": "Q3342747",
+"creator": "Q46139",
+"ty": [
+"photograph"
+],
+"years": [
+1926,
+1927
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"satiric-dancer": {
+"q": "Q23542361",
+"creator": "Q241754",
+"ty": [
+"photograph"
+],
+"years": [
+1928
+],
+"d": 2,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"chez-mondrian": {
+"q": "Q79932240",
+"creator": "Q241754",
+"ty": [
+"photograph",
+"plaque"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "Chez Mondrian"
+},
+"ids": {},
+"n": 0
+},
+"vj-day": {
+"q": "Q626926",
+"creator": "Q62081",
+"ty": [
+"photograph"
+],
+"years": [
+1945
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 25
+},
+"flag-reichstag": {
+"q": "Q702665",
+"creator": "Q361163",
+"ty": [
+"photograph"
+],
+"years": [
+1945
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 34
+},
+"american-girl-italy": {
+"q": "Q2842945",
+"creator": "Q469449",
+"ty": [
+"photograph"
+],
+"years": [
+1951
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"family-man": {
+"q": "Q769103",
+"creator": "Q313899",
+"ty": [
+"art exhibition",
+"travelling exhibition"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {
+"en": "The Family of Man"
+},
+"ids": {},
+"n": 22
+},
+"american-gothic-parks": {
+"q": "Q17522178",
+"creator": "Q365682",
+"ty": [
+"photograph"
+],
+"years": [
+1942
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"burning-monk": {
+"q": "Q80218432",
+"creator": "Q952789",
+"ty": [
+"photograph"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"saigon-execution": {
+"q": "Q27969799",
+"creator": "Q496027",
+"ty": [
+"photograph"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 20
+},
+"terror-war": {
+"q": "Q20184042",
+"creator": "Q362337",
+"ty": [
+"photograph"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"en": "The Terror of War"
+},
+"ids": {},
+"n": 9
+},
+"tank-man": {
+"q": "Q61775619",
+"creator": "Q2122902",
+"ty": [
+"photograph"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {
+"en": "Tank Man"
+},
+"ids": {},
+"n": 0
+},
+"afghan-girl": {
+"q": "Q19819228",
+"creator": "Q359815",
+"ty": [
+"photograph"
+],
+"years": [
+1984,
+1985
+],
+"d": 0,
+"titles": {
+"en": "Afghan Girl"
+},
+"ids": {},
+"n": 24
+},
+"vulture-girl": {
+"q": "Q5960325",
+"creator": "Q262660",
+"ty": [
+"photograph"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"falling-man": {
+"q": "Q1259460",
+"creator": "Q1531836",
+"ty": [
+"photograph"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"en": "The Falling Man"
+},
+"ids": {},
+"n": 32
+},
+"identical-twins": {
+"q": "Q2896045",
+"creator": "Q234608",
+"ty": [
+"photograph"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"hand-grenade": {
+"q": "Q5097937",
+"creator": "Q234608",
+"ty": [
+"photograph",
+"work of art"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"en": "Child with Toy Hand Grenade in Central Park"
+},
+"ids": {},
+"n": 3
+},
+"country-doctor": {
+"q": "Q80218388",
+"creator": "Q551491",
+"ty": [
+"photograph"
+],
+"years": [
+1948
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"kitchen-table": {
+"q": "Q79995125",
+"creator": "Q5046268",
+"ty": [
+"photograph",
+"plaque"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"en": "The Kitchen Table Series"
+},
+"ids": {},
+"n": 0
+},
+"sudden-gust": {
+"q": "Q104854332",
+"creator": "Q550428",
+"ty": [
+"photograph"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"99-cent": {
+"q": "Q3600257",
+"creator": "Q497712",
+"ty": [
+"photograph"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"aldrin-moon": {
+"q": "Q80218435",
+"creator": "Q1615",
+"ty": [
+"color photograph"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"en": "Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module"
+},
+"ids": {},
+"n": 1
+},
+"winter-fifth": {
+"q": "Q50351176",
+"creator": "Q313055",
+"ty": [
+"photograph",
+"written work"
+],
+"years": [
+1892,
+1893,
+1905
+],
+"d": 0,
+"titles": {
+"en": "Winter - Fifth Avenue"
+},
+"ids": {},
+"n": 5
+},
+"hyeres": {
+"q": "Q104856669",
+"creator": "Q156567",
+"ty": [],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"british-algae": {
+"q": "Q96181766",
+"creator": "Q264269",
+"ty": [
+"photograph"
+],
+"years": [
+1843
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+}
+}

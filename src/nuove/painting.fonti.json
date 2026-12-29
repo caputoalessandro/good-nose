@@ -1,0 +1,1831 @@
+{
+"expulsion": {
+"q": "Q2736379",
+"creator": "Q5811",
+"ty": [
+"fresco"
+],
+"years": [
+1424
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"san-romano": {
+"q": "Q18564202",
+"creator": "Q192488",
+"ty": [
+"painting"
+],
+"years": [
+1436
+],
+"d": 2,
+"titles": {
+"it": "Battaglia di San Romano"
+},
+"ids": {},
+"n": 2
+},
+"flagellation": {
+"q": "Q1212920",
+"creator": "Q5822",
+"ty": [
+"painting"
+],
+"years": [
+1459
+],
+"d": 1,
+"titles": {
+"de": "Geißelung Christi"
+},
+"ids": {},
+"n": 23
+},
+"birth-venus": {
+"q": "Q151047",
+"creator": "Q5669",
+"ty": [
+"painting"
+],
+"years": [
+1485
+],
+"d": 0,
+"titles": {
+"pl": "Narodziny Wenus",
+"en": "The Birth of Venus",
+"it": "Nascita di Venere"
+},
+"ids": {},
+"n": 57
+},
+"dead-christ": {
+"q": "Q546297",
+"creator": "Q5681",
+"ty": [
+"painting"
+],
+"years": [
+1483
+],
+"d": 3,
+"titles": {
+"it": "Cristo morto nel sepolcro e tre dolenti"
+},
+"ids": {},
+"n": 32
+},
+"mona-lisa": {
+"q": "Q12418",
+"creator": "Q762",
+"ty": [
+"painting"
+],
+"years": [
+1503
+],
+"d": 0,
+"titles": {
+"it": "La Gioconda"
+},
+"ids": {},
+"n": 147
+},
+"last-supper": {
+"q": "Q128910",
+"creator": "Q762",
+"ty": [
+"fresco painting",
+"wall painting",
+"work of art"
+],
+"years": [
+1490
+],
+"d": 8,
+"titles": {},
+"ids": {},
+"n": 89
+},
+"school-athens": {
+"q": "Q186953",
+"creator": "Q5597",
+"ty": [
+"fresco"
+],
+"years": [
+1512
+],
+"d": 1,
+"titles": {
+"it": "Scuola di Atene"
+},
+"ids": {},
+"n": 62
+},
+"tempest": {
+"q": "Q930137",
+"creator": "Q8459",
+"ty": [
+"painting"
+],
+"years": [
+1506
+],
+"d": 2,
+"titles": {
+"it": "La Tempesta"
+},
+"ids": {},
+"n": 35
+},
+"venus-urbino": {
+"q": "Q727875",
+"creator": "Q47551",
+"ty": [
+"painting"
+],
+"years": [
+1538
+],
+"d": 0,
+"titles": {
+"en": "Venus of Urbino",
+"it": "Venere di Urbino"
+},
+"ids": {},
+"n": 40
+},
+"sistine-creation": {
+"q": "Q500242",
+"creator": "Q5592",
+"ty": [
+"fresco"
+],
+"years": [
+1511
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 61
+},
+"pontormo": {
+"q": "Q3705703",
+"creator": "Q207929",
+"ty": [
+"painting"
+],
+"years": [
+1525
+],
+"d": 3,
+"titles": {
+"de": "Altargemälde der Capponi-Kapelle in Santa Felicita in Florenz, Szene: Kreuzabnahme Christi",
+"en": "The Deposition of Christ"
+},
+"ids": {},
+"n": 7
+},
+"ambassadors": {
+"q": "Q1212937",
+"creator": "Q48319",
+"ty": [
+"painting"
+],
+"years": [
+1533
+],
+"d": 0,
+"titles": {
+"fr": "Les Ambassadeurs",
+"en": "The Ambassadors",
+"es": "Los Embajadores",
+"de": "Die Gesandten"
+},
+"ids": {},
+"n": 34
+},
+"durer-self": {
+"q": "Q2546309",
+"creator": "Q5580",
+"ty": [
+"painting"
+],
+"years": [
+1500
+],
+"d": 0,
+"titles": {
+"de": "Selbstbildnis im Pelzrock"
+},
+"ids": {},
+"n": 29
+},
+"isenheim": {
+"q": "Q591762",
+"creator": "Q154338",
+"ty": [
+"cycle of paintings",
+"polyptych",
+"sculpture series",
+"winged altarpiece"
+],
+"years": [
+1510
+],
+"d": 6,
+"titles": {
+"en": "The Isenheim Altarpiece"
+},
+"ids": {},
+"n": 24
+},
+"ghent-altar": {
+"q": "Q734834",
+"creator": "Q102272",
+"ty": [
+"painting",
+"polyptych",
+"winged altarpiece"
+],
+"years": [
+1432
+],
+"d": 0,
+"titles": {
+"nl": "Lam Gods",
+"en": "Ghent Altarpiece"
+},
+"ids": {},
+"n": 39
+},
+"descent-weyden": {
+"q": "Q568847",
+"creator": "Q68631",
+"ty": [
+"painting"
+],
+"years": [
+1435
+],
+"d": 0,
+"titles": {
+"es": "El Descendimiento",
+"en": "Descent from the Cross (Deposition of Christ)"
+},
+"ids": {},
+"n": 27
+},
+"tower-babel": {
+"q": "Q699091",
+"creator": "Q43270",
+"ty": [
+"group of paintings"
+],
+"years": [
+1563
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 37
+},
+"burial-orgaz": {
+"q": "Q94802",
+"creator": "Q301",
+"ty": [
+"painting"
+],
+"years": [
+1586
+],
+"d": 0,
+"titles": {
+"es": "El entierro del Conde de Orgaz"
+},
+"ids": {},
+"n": 29
+},
+"medusa-carav": {
+"q": "Q2293905",
+"creator": "Q42207",
+"ty": [
+"painting",
+"tondo"
+],
+"years": [
+1598
+],
+"d": 1,
+"titles": {
+"en": "Medusa"
+},
+"ids": {},
+"n": 29
+},
+"seven-works": {
+"q": "Q2626595",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1600,
+1607
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 20
+},
+"gentileschi-self": {
+"q": "Q3630745",
+"creator": "Q212657",
+"ty": [
+"painting"
+],
+"years": [
+1638
+],
+"d": 0,
+"titles": {
+"en": "Self-Portrait as the Allegory of Painting (La Pittura)"
+},
+"ids": {},
+"n": 16
+},
+"girl-pearl": {
+"q": "Q185372",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1665
+],
+"d": 0,
+"titles": {
+"nl": "Meisje met de parel"
+},
+"ids": {},
+"n": 72
+},
+"view-delft": {
+"q": "Q523974",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1661
+],
+"d": 0,
+"titles": {
+"en": "View of Delft",
+"nl": "Gezicht op Delft"
+},
+"ids": {},
+"n": 40
+},
+"jewish-bride": {
+"q": "Q766782",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1667
+],
+"d": 0,
+"titles": {
+"en": "Isaac and Rebecca, Known as ‘The Jewish Bride’",
+"nl": "Isaak en Rebekka, bekend als ‘Het Joodse bruidje’"
+},
+"ids": {},
+"n": 33
+},
+"anatomy-tulp": {
+"q": "Q661378",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1632
+],
+"d": 0,
+"titles": {
+"en": "The Anatomy Lesson of Dr Nicolaes Tulp",
+"nl": "De anatomische les van Dr Nicolaes Tulp"
+},
+"ids": {},
+"n": 45
+},
+"leyster-self": {
+"q": "Q18888002",
+"creator": "Q232423",
+"ty": [
+"painting"
+],
+"years": [
+1630
+],
+"d": 0,
+"titles": {
+"en": "Self-Portrait"
+},
+"ids": {},
+"n": 7
+},
+"surrender-breda": {
+"q": "Q1133420",
+"creator": "Q297",
+"ty": [
+"painting"
+],
+"years": [
+1634,
+1635
+],
+"d": 0,
+"titles": {
+"en": "The Surrender of Breda",
+"es": "La rendición de Breda"
+},
+"ids": {},
+"n": 38
+},
+"innocent-x": {
+"q": "Q1240092",
+"creator": "Q297",
+"ty": [
+"painting"
+],
+"years": [
+1649
+],
+"d": 1,
+"titles": {
+"it": "Ritratto di Innocenzo X"
+},
+"ids": {},
+"n": 23
+},
+"agnus-dei": {
+"q": "Q4693305",
+"creator": "Q209615",
+"ty": [
+"painting"
+],
+"years": [
+1635
+],
+"d": 5,
+"titles": {
+"la": "Agnus Dei"
+},
+"ids": {},
+"n": 14
+},
+"the-swing": {
+"q": "Q2629559",
+"creator": "Q127171",
+"ty": [
+"painting"
+],
+"years": [
+1767
+],
+"d": 0,
+"titles": {
+"fr": "Les hasards heureux de l'escarpolette"
+},
+"ids": {},
+"n": 34
+},
+"nightmare-fuseli": {
+"q": "Q2317837",
+"creator": "Q122382",
+"ty": [
+"painting"
+],
+"years": [
+1781
+],
+"d": 0,
+"titles": {
+"en": "The Nightmare"
+},
+"ids": {},
+"n": 23
+},
+"death-marat": {
+"q": "Q636537",
+"creator": "Q83155",
+"ty": [
+"painting"
+],
+"years": [
+1793
+],
+"d": 0,
+"titles": {
+"fr": "La Mort de Marat"
+},
+"ids": {},
+"n": 40
+},
+"third-may": {
+"q": "Q1091086",
+"creator": "Q5432",
+"ty": [
+"painting"
+],
+"years": [
+1814
+],
+"d": 0,
+"titles": {
+"en": "The Third of May, 1808",
+"es": "El 3 de mayo en Madrid"
+},
+"ids": {},
+"n": 45
+},
+"saturn-goya": {
+"q": "Q1150997",
+"creator": "Q5432",
+"ty": [
+"painting"
+],
+"years": [
+1820
+],
+"d": 3,
+"titles": {
+"es": "Saturno devorando a un hijo",
+"en": "Saturn Devouring His Son (from The Black Paintings)"
+},
+"ids": {},
+"n": 37
+},
+"raft-medusa": {
+"q": "Q212616",
+"creator": "Q184212",
+"ty": [
+"painting"
+],
+"years": [
+1819
+],
+"d": 0,
+"titles": {
+"en": "The Raft of the Medusa",
+"fr": "Le Radeau de la Méduse"
+},
+"ids": {},
+"n": 47
+},
+"liberty": {
+"q": "Q29530",
+"creator": "Q33477",
+"ty": [
+"painting"
+],
+"years": [
+1830
+],
+"d": 0,
+"titles": {
+"fr": "Le 28 juillet 1830. La Liberté guidant le peuple"
+},
+"ids": {},
+"n": 67
+},
+"hay-wain": {
+"q": "Q2366825",
+"creator": "Q159297",
+"ty": [
+"painting"
+],
+"years": [
+1821
+],
+"d": 0,
+"titles": {
+"en-gb": "The Hay Wain",
+"en": "The Hay Wain"
+},
+"ids": {},
+"n": 30
+},
+"rain-steam": {
+"q": "Q2339059",
+"creator": "Q159758",
+"ty": [
+"painting"
+],
+"years": [
+1844
+],
+"d": 0,
+"titles": {
+"en": "Rain, Steam and Speed – The Great Western Railway"
+},
+"ids": {},
+"n": 26
+},
+"slave-ship": {
+"q": "Q219344",
+"creator": "Q159758",
+"ty": [
+"painting"
+],
+"years": [
+1840
+],
+"d": 0,
+"titles": {
+"en": "The Slave Ship"
+},
+"ids": {},
+"n": 16
+},
+"sea-ice": {
+"q": "Q194137",
+"creator": "Q104884",
+"ty": [
+"painting"
+],
+"years": [
+1823
+],
+"d": 1,
+"titles": {
+"en": "The Sea of Ice (The Wreck of Hope)"
+},
+"ids": {},
+"n": 27
+},
+"painters-studio": {
+"q": "Q1167178",
+"creator": "Q34618",
+"ty": [
+"painting"
+],
+"years": [
+1850
+],
+"d": 5,
+"titles": {
+"fr": "L'Atelier du peintre",
+"en": "The Painter's Studio"
+},
+"ids": {},
+"n": 30
+},
+"gleaners-millet": {
+"q": "Q1368055",
+"creator": "Q148458",
+"ty": [
+"painting"
+],
+"years": [
+1857
+],
+"d": 0,
+"titles": {
+"en": "The Gleaners",
+"fr": "Des glaneuses"
+},
+"ids": {},
+"n": 26
+},
+"ophelia": {
+"q": "Q1065493",
+"creator": "Q159606",
+"ty": [
+"painting"
+],
+"years": [
+1851
+],
+"d": 1,
+"titles": {
+"en": "Ophelia"
+},
+"ids": {},
+"n": 33
+},
+"olympia": {
+"q": "Q737062",
+"creator": "Q40599",
+"ty": [
+"painting"
+],
+"years": [
+1863
+],
+"d": 0,
+"titles": {
+"en": "Olympia"
+},
+"ids": {},
+"n": 43
+},
+"folies-bergere": {
+"q": "Q1245354",
+"creator": "Q40599",
+"ty": [
+"painting"
+],
+"years": [
+1882
+],
+"d": 0,
+"titles": {
+"fr": "Un bar aux Folies Bergère"
+},
+"ids": {},
+"n": 39
+},
+"impression-sunrise": {
+"q": "Q328523",
+"creator": "Q296",
+"ty": [
+"painting"
+],
+"years": [
+1872
+],
+"d": 0,
+"titles": {
+"en": "Impression, Sunrise",
+"fr": "Impression, soleil levant"
+},
+"ids": {},
+"n": 52
+},
+"water-lilies": {
+"q": "Q10336177",
+"creator": "Q296",
+"ty": [
+"painting"
+],
+"years": [
+1904
+],
+"d": 2,
+"titles": {
+"fr": "Nymphéas"
+},
+"ids": {},
+"n": 2
+},
+"galette": {
+"q": "Q683274",
+"creator": "Q39931",
+"ty": [
+"painting"
+],
+"years": [
+1876
+],
+"d": 0,
+"titles": {
+"fr": "Bal du moulin de la Galette"
+},
+"ids": {},
+"n": 44
+},
+"absinthe": {
+"q": "Q1239950",
+"creator": "Q46373",
+"ty": [
+"painting"
+],
+"years": [
+1875,
+1876
+],
+"d": 0,
+"titles": {
+"en": "In a Café"
+},
+"ids": {},
+"n": 30
+},
+"cradle-morisot": {
+"q": "Q5966403",
+"creator": "Q105320",
+"ty": [
+"painting"
+],
+"years": [
+1872
+],
+"d": 0,
+"titles": {
+"fr": "Mme Pontillon et sa fille Blanche",
+"en": "The Cradle"
+},
+"ids": {},
+"n": 11
+},
+"childs-bath": {
+"q": "Q3172226",
+"creator": "Q173223",
+"ty": [
+"painting"
+],
+"years": [
+1893
+],
+"d": 0,
+"titles": {
+"en": "The Child’s Bath"
+},
+"ids": {},
+"n": 18
+},
+"paris-rainy": {
+"q": "Q1452762",
+"creator": "Q295144",
+"ty": [
+"painting"
+],
+"years": [
+1877
+],
+"d": 0,
+"titles": {
+"pl": "Ulica paryska w deszczowy dzień",
+"fr": "Rue de Paris, temps de pluie - Jour de pluie à Paris, au croisement des rue de Turin et rue de Moscou"
+},
+"ids": {},
+"n": 22
+},
+"grande-jatte": {
+"q": "Q1044742",
+"creator": "Q34013",
+"ty": [
+"painting"
+],
+"years": [
+1884
+],
+"d": 2,
+"titles": {
+"en": "A Sunday on La Grande Jatte -- 1884",
+"fr": "Un dimanche après-midi à l'île de la Grande Jatte"
+},
+"ids": {},
+"n": 36
+},
+"sainte-victoire": {
+"q": "Q3494409",
+"creator": "Q35548",
+"ty": [
+"painting series"
+],
+"years": [
+1902
+],
+"d": 2,
+"titles": {
+"en": "Mont Sainte-Victoire from Les Lauves (series)"
+},
+"ids": {},
+"n": 23
+},
+"card-players": {
+"q": "Q17277950",
+"creator": "Q35548",
+"ty": [
+"painting series"
+],
+"years": [
+1893
+],
+"d": 2,
+"titles": {},
+"ids": {},
+"n": 35
+},
+"potato-eaters": {
+"q": "Q154469",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1885
+],
+"d": 0,
+"titles": {
+"en": "The Potato Eaters",
+"nl": "De Aardappeleters"
+},
+"ids": {},
+"n": 54
+},
+"wheatfield-crows": {
+"q": "Q634122",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1890
+],
+"d": 0,
+"titles": {
+"nl": "Tarwe gebied met kraaien"
+},
+"ids": {},
+"n": 43
+},
+"where-come": {
+"q": "Q890678",
+"creator": "Q37693",
+"ty": [
+"painting"
+],
+"years": [
+1897
+],
+"d": 0,
+"titles": {
+"en": "Where Do We Come From? What Are We? Where Are We Going?",
+"fr": "D’où venons nous? Que sommes nous? Où allons nous?"
+},
+"ids": {},
+"n": 33
+},
+"sleeping-gypsy": {
+"q": "Q1219263",
+"creator": "Q156386",
+"ty": [
+"painting"
+],
+"years": [
+1897
+],
+"d": 0,
+"titles": {
+"fr": "La Bohémienne endormie"
+},
+"ids": {},
+"n": 27
+},
+"ensor-entry": {
+"q": "Q3203172",
+"creator": "Q158840",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"en": "Christ's Entry into Brussels in 1889",
+"fr": "L'Entrée du Christ à Bruxelles"
+},
+"ids": {},
+"n": 11
+},
+"cyclops-redon": {
+"q": "Q3793426",
+"creator": "Q154349",
+"ty": [
+"painting"
+],
+"years": [
+1914
+],
+"d": 0,
+"titles": {
+"en": "The Cyclops"
+},
+"ids": {},
+"n": 8
+},
+"fourth-estate": {
+"q": "Q1199809",
+"creator": "Q1528580",
+"ty": [
+"painting"
+],
+"years": [
+1901
+],
+"d": 0,
+"titles": {
+"it": "Il Quarto Stato",
+"tr": "Il Quarto Stato"
+},
+"ids": {},
+"n": 14
+},
+"demon-seated": {
+"q": "Q4157667",
+"creator": "Q215100",
+"ty": [
+"painting"
+],
+"years": [
+1890
+],
+"d": 0,
+"titles": {
+"ru": "Демон (сидящий)"
+},
+"ids": {},
+"n": 18
+},
+"barge-haulers": {
+"q": "Q175628",
+"creator": "Q172911",
+"ty": [
+"painting"
+],
+"years": [
+1870
+],
+"d": 3,
+"titles": {
+"ru": "Бурлаки на Волге",
+"pl": "Burłacy na Wołdze",
+"en": "Barge Haulers on the Volga"
+},
+"ids": {},
+"n": 36
+},
+"trinity-rublev": {
+"q": "Q570188",
+"creator": "Q838",
+"ty": [
+"icon"
+],
+"years": [
+1412,
+1420
+],
+"d": 1,
+"titles": {
+"pl": "Trójca Święta",
+"en": "Holy Trinity",
+"ru": "Троица"
+},
+"ids": {},
+"n": 25
+},
+"demoiselles": {
+"q": "Q910199",
+"creator": "Q5593",
+"ty": [
+"painting"
+],
+"years": [
+1907
+],
+"d": 0,
+"titles": {
+"fr": "Les Demoiselles d'Avignon",
+"pl": "Panny z Awinionu",
+"en": "Les Demoiselles d’Avignon"
+},
+"ids": {},
+"n": 37
+},
+"dance-matisse": {
+"q": "Q164517",
+"creator": "Q5589",
+"ty": [
+"painting series"
+],
+"years": [
+1910
+],
+"d": 0,
+"titles": {
+"fr": "La Danse"
+},
+"ids": {},
+"n": 21
+},
+"red-studio": {
+"q": "Q6455615",
+"creator": "Q5589",
+"ty": [
+"painting"
+],
+"years": [
+1911
+],
+"d": 0,
+"titles": {
+"pl": "Czerwona pracownia",
+"en": "The Red Studio (L’Atelier Rouge)"
+},
+"ids": {},
+"n": 9
+},
+"fate-animals": {
+"q": "Q2432407",
+"creator": "Q44054",
+"ty": [
+"painting"
+],
+"years": [
+1913
+],
+"d": 0,
+"titles": {
+"de": "Tierschicksale"
+},
+"ids": {},
+"n": 8
+},
+"composition-vii": {
+"q": "Q2990634",
+"creator": "Q61064",
+"ty": [
+"painting"
+],
+"years": [
+1913
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"street-kirchner": {
+"q": "Q19883652",
+"creator": "Q229272",
+"ty": [
+"painting"
+],
+"years": [
+1913
+],
+"d": 0,
+"titles": {
+"de": "Rosa Straße mit Auto"
+},
+"ids": {},
+"n": 5
+},
+"death-maiden-schiele": {
+"q": "Q2438357",
+"creator": "Q44032",
+"ty": [
+"painting"
+],
+"years": [
+1915
+],
+"d": 0,
+"titles": {
+"de": "Tod und Mädchen"
+},
+"ids": {},
+"n": 8
+},
+"twittering": {
+"q": "Q3210239",
+"creator": "Q44007",
+"ty": [
+"painting"
+],
+"years": [
+1922
+],
+"d": 0,
+"titles": {
+"en": "The Twittering Machine"
+},
+"ids": {},
+"n": 6
+},
+"song-love": {
+"q": "Q1154410",
+"creator": "Q156622",
+"ty": [
+"painting"
+],
+"years": [
+1914
+],
+"d": 0,
+"titles": {
+"en": "The Song of Love",
+"fr": "Le chant d'amour"
+},
+"ids": {},
+"n": 8
+},
+"persistence": {
+"q": "Q25729",
+"creator": "Q5577",
+"ty": [
+"painting"
+],
+"years": [
+1931
+],
+"d": 0,
+"titles": {
+"en": "The Persistence of Memory"
+},
+"ids": {},
+"n": 48
+},
+"harlequin-carnival": {
+"q": "Q782079",
+"creator": "Q152384",
+"ty": [
+"painting"
+],
+"years": [
+1924
+],
+"d": 1,
+"titles": {
+"en": "The Harlequin’s Carnival"
+},
+"ids": {},
+"n": 11
+},
+"elephant-celebes": {
+"q": "Q1052784",
+"creator": "Q154842",
+"ty": [
+"painting"
+],
+"years": [
+1921
+],
+"d": 0,
+"titles": {
+"en": "The Elephant Celebes"
+},
+"ids": {},
+"n": 9
+},
+"birthday-tanning": {
+"q": "Q20816857",
+"creator": "Q234324",
+"ty": [
+"painting"
+],
+"years": [
+1942
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"carrington-self": {
+"q": "Q19917972",
+"creator": "Q233207",
+"ty": [
+"painting"
+],
+"years": [
+1937
+],
+"d": 1,
+"titles": {
+"en": "Self-Portrait"
+},
+"ids": {},
+"n": 3
+},
+"american-gothic": {
+"q": "Q464782",
+"creator": "Q217434",
+"ty": [
+"painting"
+],
+"years": [
+1930
+],
+"d": 0,
+"titles": {
+"en": "American Gothic"
+},
+"ids": {},
+"n": 45
+},
+"early-sunday": {
+"q": "Q3547037",
+"creator": "Q203401",
+"ty": [
+"painting"
+],
+"years": [
+1930
+],
+"d": 0,
+"titles": {
+"en": "Early Sunday Morning"
+},
+"ids": {},
+"n": 12
+},
+"okeeffe-black": {
+"q": "Q2905377",
+"creator": "Q46408",
+"ty": [
+"painting"
+],
+"years": [
+1926
+],
+"d": 0,
+"titles": {
+"en": "Black Iris"
+},
+"ids": {},
+"n": 3
+},
+"migration-lawrence": {
+"q": "Q17332458",
+"creator": "Q355566",
+"ty": [
+"cycle of paintings"
+],
+"years": [
+1941
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"number-31": {
+"q": "Q85790687",
+"creator": "Q37571",
+"ty": [
+"painting"
+],
+"years": [
+1950
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"woman-kooning": {
+"q": "Q3569753",
+"creator": "Q132305",
+"ty": [
+"painting"
+],
+"years": [
+1950
+],
+"d": 2,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"flag-johns": {
+"q": "Q5456612",
+"creator": "Q155057",
+"ty": [
+"painting"
+],
+"years": [
+1954
+],
+"d": 1,
+"titles": {
+"en": "Flag"
+},
+"ids": {},
+"n": 4
+},
+"campbell": {
+"q": "Q2697937",
+"creator": "Q5603",
+"ty": [
+"painting"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"en": "Campbell's Soup Cans"
+},
+"ids": {},
+"n": 26
+},
+"whaam": {
+"q": "Q3567592",
+"creator": "Q151679",
+"ty": [
+"painting"
+],
+"years": [
+1963,
+1997
+],
+"d": 0,
+"titles": {
+"en": "Whaam!"
+},
+"ids": {},
+"n": 8
+},
+"bigger-splash": {
+"q": "Q673984",
+"creator": "Q159907",
+"ty": [
+"painting"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"en": "A Bigger Splash"
+},
+"ids": {},
+"n": 12
+},
+"problem-live": {
+"q": "Q6592831",
+"creator": "Q271884",
+"ty": [
+"illustration",
+"painting"
+],
+"years": [
+1965
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"bacon-crucifixion": {
+"q": "Q987711",
+"creator": "Q154340",
+"ty": [
+"painting",
+"triptych"
+],
+"years": [
+1944
+],
+"d": 0,
+"titles": {
+"en": "Three Studies for Figures at the Base of a Crucifixion"
+},
+"ids": {},
+"n": 8
+},
+"freud-benefits": {
+"q": "Q817095",
+"creator": "Q154594",
+"ty": [
+"painting"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {
+"en": "Benefits Supervisor Sleeping"
+},
+"ids": {},
+"n": 7
+},
+"fontana-attese": {
+"q": "Q19882553",
+"creator": "Q312392",
+"ty": [
+"painting"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"basquiat-skull": {
+"q": "Q104859034",
+"creator": "Q155407",
+"ty": [
+"painting"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {
+"en": "Untitled"
+},
+"ids": {},
+"n": 3
+},
+"man-crossroads": {
+"q": "Q6746081",
+"creator": "Q171128",
+"ty": [
+"destroyed artwork",
+"mural"
+],
+"years": [
+1934
+],
+"d": 1,
+"titles": {
+"en": "Man at the Crossroads"
+},
+"ids": {},
+"n": 6
+},
+"thorn-necklace": {
+"q": "Q5880026",
+"creator": "Q5588",
+"ty": [
+"painting"
+],
+"years": [
+1940
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"operarios": {
+"q": "Q10341184",
+"creator": "Q466627",
+"ty": [
+"painting"
+],
+"years": [
+1933
+],
+"d": 0,
+"titles": {
+"pt": "Operários"
+},
+"ids": {},
+"n": 3
+},
+"night-revels": {
+"q": "Q7194972",
+"creator": "Q740673",
+"ty": [
+"painting"
+],
+"years": [
+960
+],
+"d": 0,
+"titles": {
+"lzh": "韓熙載夜宴圖"
+},
+"ids": {},
+"n": 7
+},
+"thousand-li": {
+"q": "Q112971367",
+"creator": "Q626360",
+"ty": [
+"painting"
+],
+"years": [
+1113
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"pine-trees": {
+"q": "Q11531476",
+"creator": "Q719668",
+"ty": [
+"byōbu",
+"cycle of paintings",
+"painting"
+],
+"years": [
+1580,
+1600
+],
+"d": 5,
+"titles": {
+"ja": "松林図屏風",
+"en": "Pine Trees (Pine Forest)"
+},
+"ids": {},
+"n": 12
+},
+"fine-wind": {
+"q": "Q3565037",
+"creator": "Q5586",
+"ty": [
+"woodcut print"
+],
+"years": [
+1830,
+1831
+],
+"d": 0,
+"titles": {
+"en": "Red Fuji",
+"it": "Vento leggero, mattino sereno",
+"ja": "凱風快晴",
+"ro": "Vânt sudic, cer senin"
+},
+"ids": {},
+"n": 24
+},
+"bharat-mata": {
+"q": "Q4901133",
+"creator": "Q691796",
+"ty": [
+"painting"
+],
+"years": [
+1905
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"three-girls": {
+"q": "Q7797494",
+"creator": "Q150312",
+"ty": [
+"painting"
+],
+"years": [
+1935
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"massacre-korea": {
+"q": "Q495447",
+"creator": "Q5593",
+"ty": [
+"painting"
+],
+"years": [
+1951
+],
+"d": 0,
+"titles": {
+"en": "Massacre in Korea",
+"fr": "Massacre en Corée"
+},
+"ids": {},
+"n": 14
+},
+"ned-kelly-nolan": {
+"q": "Q50724898",
+"creator": "Q381031",
+"ty": [
+"painting"
+],
+"years": [
+1946
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"collins-st": {
+"q": "Q5147403",
+"creator": "Q117680",
+"ty": [
+"painting"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"hammershoi": {
+"q": "Q20745460",
+"creator": "Q380706",
+"ty": [
+"painting"
+],
+"years": [
+1903
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"wounded-angel": {
+"q": "Q471289",
+"creator": "Q263080",
+"ty": [
+"painting"
+],
+"years": [
+1903
+],
+"d": 0,
+"titles": {
+"en": "The Wounded Angel",
+"fi": "Haavoittunut enkeli"
+},
+"ids": {},
+"n": 30
+},
+"schjerfbeck": {
+"q": "Q5478273",
+"creator": "Q236985",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"fi": "Toipilas",
+"sv": "Konvalescenten",
+"en": "The Convalescent"
+},
+"ids": {},
+"n": 4
+},
+"no61-rothko": {
+"q": "Q4540018",
+"creator": "Q160149",
+"ty": [
+"painting"
+],
+"years": [
+1953
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"travelers-mountains": {
+"q": "Q15907822",
+"creator": "Q1278559",
+"ty": [
+"painting"
+],
+"years": [
+1000
+],
+"d": 0,
+"titles": {
+"en": "Travellers among Mountains and Streams (Travelers by Streams and Mountains)"
+},
+"ids": {},
+"n": 3
+},
+"sudden-shower": {
+"q": "Q5826309",
+"creator": "Q200798",
+"ty": [
+"woodcut print"
+],
+"years": [
+1857
+],
+"d": 0,
+"titles": {
+"ja": "大はしあたけの夕立"
+},
+"ids": {},
+"n": 11
+}
+}

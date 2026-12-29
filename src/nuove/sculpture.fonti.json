@@ -1,0 +1,989 @@
+{
+"discobolus": {
+"q": "Q133732",
+"creator": "Q192211",
+"ty": [
+"statue"
+],
+"years": [
+-450
+],
+"d": 0,
+"titles": {
+"en": "Discobolus (The Discus Thrower)"
+},
+"ids": {},
+"n": 39
+},
+"moses-mich": {
+"q": "Q1989744",
+"creator": "Q5592",
+"ty": [
+"sculpture"
+],
+"years": [
+1510
+],
+"d": 5,
+"titles": {
+"it": "Mosè",
+"en": "Moses"
+},
+"ids": {},
+"n": 35
+},
+"david-mich": {
+"q": "Q179900",
+"creator": "Q5592",
+"ty": [
+"cultural property",
+"marble sculpture",
+"statue"
+],
+"years": [
+1500,
+1504
+],
+"d": 0,
+"titles": {
+"en": "David",
+"pl": "Dawid",
+"de": "David"
+},
+"ids": {},
+"n": 82
+},
+"rondanini": {
+"q": "Q1878666",
+"creator": "Q5592",
+"ty": [
+"sculpture"
+],
+"years": [
+1564
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 22
+},
+"david-donatello": {
+"q": "Q735085",
+"creator": "Q37562",
+"ty": [
+"bronze sculpture",
+"statue"
+],
+"years": [
+1440
+],
+"d": 0,
+"titles": {
+"pl": "Dawid",
+"en": "David",
+"it": "David"
+},
+"ids": {},
+"n": 31
+},
+"magdalene-donatello": {
+"q": "Q3275776",
+"creator": "Q37562",
+"ty": [
+"statue"
+],
+"years": [
+1500
+],
+"d": 45,
+"titles": {
+"en": "Penitent Magdalene (Mary Magdalene)"
+},
+"ids": {},
+"n": 13
+},
+"perseus-cellini": {
+"q": "Q599034",
+"creator": "Q190116",
+"ty": [
+"statue"
+],
+"years": [
+1600
+],
+"d": 46,
+"titles": {
+"it": "Perseo con la testa di Medusa"
+},
+"ids": {},
+"n": 19
+},
+"apollo-daphne": {
+"q": "Q945850",
+"creator": "Q160538",
+"ty": [
+"sculpture"
+],
+"years": [
+1620
+],
+"d": 5,
+"titles": {},
+"ids": {},
+"n": 28
+},
+"proserpina": {
+"q": "Q2352789",
+"creator": "Q160538",
+"ty": [
+"sculpture"
+],
+"years": [
+1624
+],
+"d": 2,
+"titles": {},
+"ids": {},
+"n": 26
+},
+"psyche-canova": {
+"q": "Q517408",
+"creator": "Q5547",
+"ty": [
+"statue"
+],
+"years": [
+1800
+],
+"d": 7,
+"titles": {
+"it": "Amore e Psiche"
+},
+"ids": {},
+"n": 22
+},
+"thinker": {
+"q": "Q18003128",
+"creator": "Q30755",
+"ty": [
+"group of casts"
+],
+"years": [
+1882
+],
+"d": 2,
+"titles": {
+"fr": "Le Poète"
+},
+"ids": {},
+"n": 53
+},
+"burghers": {
+"q": "Q978987",
+"creator": "Q30755",
+"ty": [
+"group of casts"
+],
+"years": [
+1888
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 31
+},
+"gates-hell": {
+"q": "Q2003287",
+"creator": "Q30755",
+"ty": [
+"group of casts"
+],
+"years": [
+1880
+],
+"d": 37,
+"titles": {
+"en": "The Gates of Hell"
+},
+"ids": {},
+"n": 26
+},
+"mature-age": {
+"q": "Q3205060",
+"creator": "Q120582",
+"ty": [
+"group of casts"
+],
+"years": [
+1898
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"little-dancer": {
+"q": "Q2734209",
+"creator": "Q46373",
+"ty": [
+"figurine",
+"sculpture series"
+],
+"years": [
+1881
+],
+"d": 0,
+"titles": {
+"pl": "Mała czternastoletnia tancerka"
+},
+"ids": {},
+"n": 21
+},
+"statue-liberty": {
+"q": "Q9202",
+"creator": "Q223274",
+"ty": [
+"colossal statue",
+"observation tower",
+"part of UNESCO World Heritage Site",
+"statue"
+],
+"years": [
+1886
+],
+"d": 0,
+"titles": {
+"en": "Liberty Enlightening The World"
+},
+"ids": {},
+"n": 159
+},
+"kiss-brancusi": {
+"q": "Q3220192",
+"creator": "Q153048",
+"ty": [
+"monumental sculpture"
+],
+"years": [
+1907,
+1909
+],
+"d": 1,
+"titles": {
+"en": "The Kiss"
+},
+"ids": {},
+"n": 6
+},
+"bicycle-wheel": {
+"q": "Q164918",
+"creator": "Q5912",
+"ty": [
+"sculpture series"
+],
+"years": [
+1913
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"large-glass": {
+"q": "Q2915336",
+"creator": "Q5912",
+"ty": [
+"painting",
+"sculpture"
+],
+"years": [
+1915
+],
+"d": 8,
+"titles": {
+"en": "The Bride Stripped Bare by Her Bachelors, Even (The Large Glass)",
+"pl": "Panna młoda rozebrana przez swych kawalerów, jednak"
+},
+"ids": {},
+"n": 11
+},
+"gift-man-ray": {
+"q": "Q7736407",
+"creator": "Q46139",
+"ty": [
+"sculpture"
+],
+"years": [
+1958
+],
+"d": 37,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"monument-third": {
+"q": "Q794007",
+"creator": "Q310320",
+"ty": [
+"monument",
+"unbuilt building or structure"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 24
+},
+"walking-man-giac": {
+"q": "Q706964",
+"creator": "Q157194",
+"ty": [
+"sculpture"
+],
+"years": [
+1956
+],
+"d": 4,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"lobster-tel": {
+"q": "Q2990594",
+"creator": "Q5577",
+"ty": [
+"sculpture"
+],
+"years": [
+1936
+],
+"d": 0,
+"titles": {
+"en": "Lobster Telephone"
+},
+"ids": {},
+"n": 13
+},
+"bulls-head": {
+"q": "Q4996526",
+"creator": "Q5593",
+"ty": [
+"sculpture"
+],
+"years": [
+1942
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"reclining-moore": {
+"q": "Q19759528",
+"creator": "Q151097",
+"ty": [
+"sculpture"
+],
+"years": [
+1957
+],
+"d": 13,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"pelagos": {
+"q": "Q60575489",
+"creator": "Q234109",
+"ty": [
+"sculpture"
+],
+"years": [
+1946
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"lobster-trap": {
+"q": "Q6663853",
+"creator": "Q151580",
+"ty": [
+"sculpture"
+],
+"years": [
+1939
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"sky-cathedral": {
+"q": "Q111677197",
+"creator": "Q7531",
+"ty": [
+"relief sculpture"
+],
+"years": [
+1982
+],
+"d": 24,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"monogram": {
+"q": "Q6901603",
+"creator": "Q164358",
+"ty": [
+"monogram"
+],
+"years": [
+1955
+],
+"d": 4,
+"titles": {
+"en": "Monogram"
+},
+"ids": {},
+"n": 2
+},
+"artists-shit": {
+"q": "Q1757822",
+"creator": "Q472756",
+"ty": [
+"work of art"
+],
+"years": [
+1961
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 25
+},
+"love-indiana": {
+"q": "Q6459619",
+"creator": "Q169281",
+"ty": [
+"sculpture"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"lightning-field": {
+"q": "Q3330442",
+"creator": "Q126506",
+"ty": [
+"land art",
+"work of art"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"city-heizer": {
+"q": "Q5123007",
+"creator": "Q558432",
+"ty": [
+"sculpture"
+],
+"years": [
+1972
+],
+"d": 50,
+"titles": {
+"en": "City"
+},
+"ids": {},
+"n": 7
+},
+"tilted-arc": {
+"q": "Q7803022",
+"creator": "Q321245",
+"ty": [
+"destroyed building or structure",
+"installation artwork"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"en": "Tilted Arc"
+},
+"ids": {},
+"n": 3
+},
+"holocaust-memorial": {
+"q": "Q160700",
+"creator": "Q317164",
+"ty": [
+"Holocaust memorial"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 42
+},
+"the-physical": {
+"q": "Q38973",
+"creator": "Q294326",
+"ty": [
+"installation artwork"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"en": "The Physical Impossibility of Death in the Mind of Someone Living"
+},
+"ids": {},
+"n": 19
+},
+"my-bed": {
+"q": "Q6944995",
+"creator": "Q241185",
+"ty": [
+"found object",
+"sculpture"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"angel-north": {
+"q": "Q1325290",
+"creator": "Q360371",
+"ty": [
+"sculpture"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"en": "The Angel of the North"
+},
+"ids": {},
+"n": 31
+},
+"balloon-dog": {
+"q": "Q2066869",
+"creator": "Q297525",
+"ty": [
+"sculpture series"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"en": "Balloon Dog (from Celebration series)"
+},
+"ids": {},
+"n": 5
+},
+"la-nona-ora": {
+"q": "Q3211100",
+"creator": "Q655398",
+"ty": [
+"installation artwork",
+"sculpture"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"comedian": {
+"q": "Q77715187",
+"creator": "Q655398",
+"ty": [
+"installation artwork",
+"sculpture",
+"work of art"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Comedian"
+},
+"ids": {},
+"n": 18
+},
+"venus-rags": {
+"q": "Q30896141",
+"creator": "Q573178",
+"ty": [
+"installation artwork",
+"sculpture series"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"it": "Venere degli stracci"
+},
+"ids": {},
+"n": 2
+},
+"seven-thousand": {
+"q": "Q261274",
+"creator": "Q153965",
+"ty": [
+"sculpture"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {
+"en": "7000 Oaks"
+},
+"ids": {},
+"n": 9
+},
+"puppy": {
+"q": "Q6093292",
+"creator": "Q297525",
+"ty": [
+"sculpture",
+"work of art"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"en": "Puppy"
+},
+"ids": {},
+"n": 11
+},
+"christ-redeemer": {
+"q": "Q79961",
+"creator": "Q710530",
+"ty": [
+"colossal statue",
+"colossal statue of Jesus",
+"monument",
+"pilgrimage site",
+"statue"
+],
+"years": [
+1920
+],
+"d": 11,
+"titles": {},
+"ids": {},
+"n": 94
+},
+"motherland-calls": {
+"q": "Q1601986",
+"creator": "Q557355",
+"ty": [
+"colossal statue",
+"historic site",
+"monument",
+"statue"
+],
+"years": [
+1959
+],
+"d": 8,
+"titles": {},
+"ids": {},
+"n": 54
+},
+"little-mermaid": {
+"q": "Q214619",
+"creator": "Q525819",
+"ty": [
+"sculpture"
+],
+"years": [
+1913
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 84
+},
+"charging-bull": {
+"q": "Q860129",
+"creator": "Q778283",
+"ty": [
+"sculpture"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 26
+},
+"lion-man": {
+"q": "Q702658",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-38000,
+-35000
+],
+"d": 0,
+"titles": {
+"en": "Lion Man of Hohlenstein-Stadel"
+},
+"ids": {},
+"n": 36
+},
+"venus-milo": {
+"q": "Q151952",
+"creator": null,
+"ty": [
+"archaeological artefact",
+"statue"
+],
+"years": [
+-140
+],
+"d": 10,
+"titles": {
+"fr": "Vénus de Milo",
+"pl": "Wenus z Milo"
+},
+"ids": {},
+"n": 73
+},
+"laocoon": {
+"q": "Q465762",
+"creator": null,
+"ty": [
+"group of sculptures",
+"sculpture"
+],
+"years": [
+-1
+],
+"d": 39,
+"titles": {
+"en": "Laocoön and His Sons (Laocoön)"
+},
+"ids": {},
+"n": 47
+},
+"riace": {
+"q": "Q205259",
+"creator": null,
+"ty": [
+"archaeological find",
+"sculpture"
+],
+"years": [
+-459
+],
+"d": 9,
+"titles": {
+"en": "Riace Bronzes (Riace Warriors)"
+},
+"ids": {},
+"n": 36
+},
+"invisible-object": {
+"q": "Q63854298",
+"creator": "Q157194",
+"ty": [
+"sculpture",
+"work of art"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "The Invisible Object (Hands Holding the Void)"
+},
+"ids": {},
+"n": 0
+},
+"vietnam-memorial": {
+"q": "Q713628",
+"creator": "Q235063",
+"ty": [
+"National Memorial of the United States",
+"Passport to Your National Parks cancellation location",
+"war memorial"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 36
+},
+"hon": {
+"q": "Q10525890",
+"creator": "Q168704",
+"ty": [
+"sculpture"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"nio-unkei": {
+"q": "Q17635755",
+"creator": "Q2006048",
+"ty": [
+"Buddhist statue in Tōdai-ji",
+"colossal statue"
+],
+"years": [
+1203
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"miroku": {
+"q": "Q5562626",
+"creator": null,
+"ty": [
+"bangasayusang",
+"national treasure"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"nataraja": {
+"q": "Q23641297",
+"creator": null,
+"ty": [
+"Hindu deity"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 36
+},
+"buddha-leshan": {
+"q": "Q205131",
+"creator": null,
+"ty": [
+"archaeological site",
+"cultural heritage of China",
+"daibutsu"
+],
+"years": [
+803
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 66
+},
+"ife-head": {
+"q": "Q15409979",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"queen-idia": {
+"q": "Q18385381",
+"creator": null,
+"ty": [
+"emblem",
+"pendant",
+"sculpture series",
+"traditional African mask"
+],
+"years": [
+1550
+],
+"d": 50,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"olmec": {
+"q": "Q3062269",
+"creator": null,
+"ty": [],
+"years": [],
+"d": null,
+"titles": {
+"en": "Olmec Colossal Heads (17 known examples)"
+},
+"ids": {},
+"n": 17
+},
+"sunstone": {
+"q": "Q786806",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+1510
+],
+"d": 8,
+"titles": {},
+"ids": {},
+"n": 37
+},
+"han-urn": {
+"q": "Q50385648",
+"creator": "Q160115",
+"ty": [
+"painting"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 0
+}
+}
