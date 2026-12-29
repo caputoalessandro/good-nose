@@ -19601,5 +19601,1126 @@
 "imdb": "tt1099212"
 },
 "n": 74
+},
+"singin-in-the-rain": {
+"q": "Q309153",
+"creator": "Q73089",
+"ty": [
+"film"
+],
+"years": [
+1952,
+1953
+],
+"d": 0,
+"titles": {
+"en": "Singin' in the Rain"
+},
+"ids": {
+"imdb": "tt0045152",
+"musicbrainz": "446f78af-1f46-39d7-aa5c-ea119e5ef776"
+},
+"n": 57
+},
+"the-gold-rush": {
+"q": "Q214723",
+"creator": "Q882",
+"ty": [
+"film"
+],
+"years": [
+1925
+],
+"d": 0,
+"titles": {
+"en": "The Gold Rush"
+},
+"ids": {
+"imdb": "tt0015864"
+},
+"n": 57
+},
+"the-elephant-man": {
+"q": "Q272860",
+"creator": "Q2071",
+"ty": [
+"film"
+],
+"years": [
+1980,
+1981
+],
+"d": 0,
+"titles": {
+"en": "The Elephant Man"
+},
+"ids": {
+"imdb": "tt0080678"
+},
+"n": 57
+},
+"monty-python-and-the-holy-grail": {
+"q": "Q25043",
+"creator": "Q166159",
+"ty": [
+"film"
+],
+"years": [
+1975,
+1976
+],
+"d": 0,
+"titles": {
+"en": "Monty Python and the Holy Grail"
+},
+"ids": {
+"imdb": "tt0071853"
+},
+"n": 58
+},
+"brazil": {
+"q": "Q25057",
+"creator": "Q25078",
+"ty": [
+"film"
+],
+"years": [
+1985,
+1986
+],
+"d": 0,
+"titles": {
+"en": "Brazil"
+},
+"ids": {
+"imdb": "tt0088846",
+"musicbrainz": "4b2ae2e6-52b0-312e-b336-477dfbb19b41"
+},
+"n": 53
+},
+"children-of-men": {
+"q": "Q221090",
+"creator": "Q28028",
+"ty": [
+"film"
+],
+"years": [
+2006,
+2007
+],
+"d": 0,
+"titles": {
+"en": "Children of Men"
+},
+"ids": {
+"imdb": "tt0206634"
+},
+"n": 57
+},
+"thelma-louise": {
+"q": "Q658041",
+"creator": "Q56005",
+"ty": [
+"film"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"en": "Thelma & Louise"
+},
+"ids": {
+"imdb": "tt0103074"
+},
+"n": 53
+},
+"kill-bill-volume-1": {
+"q": "Q165325",
+"creator": "Q3772",
+"ty": [
+"film"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {},
+"ids": {
+"imdb": "tt0266697"
+},
+"n": 57
+},
+"kill-bill-volume-2": {
+"q": "Q928019",
+"creator": "Q3772",
+"ty": [
+"film"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"en": "Kill Bill Volume 2"
+},
+"ids": {
+"imdb": "tt0378194"
+},
+"n": 54
+},
+"jfk": {
+"q": "Q741823",
+"creator": "Q179497",
+"ty": [
+"film"
+],
+"years": [
+1991,
+1992
+],
+"d": 0,
+"titles": {
+"en": "JFK"
+},
+"ids": {
+"imdb": "tt0102138"
+},
+"n": 51
+},
+"nomadland": {
+"q": "Q61740820",
+"creator": "Q21078321",
+"ty": [
+"film"
+],
+"years": [
+2020,
+2021
+],
+"d": 0,
+"titles": {
+"en": "Nomadland"
+},
+"ids": {
+"imdb": "tt9770150"
+},
+"n": 53
+},
+"anora": {
+"q": "Q123185887",
+"creator": "Q7441419",
+"ty": [
+"film"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en": "Anora"
+},
+"ids": {
+"imdb": "tt28607951"
+},
+"n": 53
+},
+"the-blues-brothers": {
+"q": "Q109767",
+"creator": "Q51564",
+"ty": [
+"film"
+],
+"years": [
+1980,
+1981
+],
+"d": 0,
+"titles": {
+"it": "The Blues Brothers",
+"en": "The Blues Brothers"
+},
+"ids": {
+"imdb": "tt0080455"
+},
+"n": 52
+},
+"the-sting": {
+"q": "Q62665",
+"creator": "Q51570",
+"ty": [
+"film"
+],
+"years": [
+1973,
+1974
+],
+"d": 0,
+"titles": {
+"fr": "L'Arnaque",
+"en": "The Sting"
+},
+"ids": {
+"imdb": "tt0070735",
+"musicbrainz": "646fb939-853a-47cf-89ff-529b146b9fa7"
+},
+"n": 55
+},
+"casino": {
+"q": "Q220910",
+"creator": "Q41148",
+"ty": [
+"film"
+],
+"years": [
+1995,
+1996
+],
+"d": 0,
+"titles": {
+"en": "Casino"
+},
+"ids": {
+"imdb": "tt0112641"
+},
+"n": 56
+},
+"l-a-confidential": {
+"q": "Q339876",
+"creator": "Q263486",
+"ty": [
+"film"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"en": "L.A. Confidential"
+},
+"ids": {
+"imdb": "tt0119488"
+},
+"n": 55
+},
+"the-thin-red-line": {
+"q": "Q221491",
+"creator": "Q215478",
+"ty": [
+"film"
+],
+"years": [
+1998,
+1999
+],
+"d": 0,
+"titles": {
+"en": "The Thin Red Line"
+},
+"ids": {
+"imdb": "tt0120863"
+},
+"n": 57
+},
+"contact": {
+"q": "Q270215",
+"creator": "Q187364",
+"ty": [
+"film"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"en": "Contact"
+},
+"ids": {
+"imdb": "tt0118884"
+},
+"n": 58
+},
+"minority-report": {
+"q": "Q244604",
+"creator": "Q8877",
+"ty": [
+"film"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"en": "Minority Report"
+},
+"ids": {
+"imdb": "tt0181689"
+},
+"n": 57
+},
+"empire-of-the-sun": {
+"q": "Q271281",
+"creator": "Q8877",
+"ty": [
+"film"
+],
+"years": [
+1987,
+1988
+],
+"d": 0,
+"titles": {
+"en": "Empire of the Sun"
+},
+"ids": {
+"imdb": "tt0092965"
+},
+"n": 54
+},
+"letters-from-iwo-jima": {
+"q": "Q275187",
+"creator": "Q43203",
+"ty": [
+"film"
+],
+"years": [
+2006,
+2007
+],
+"d": 0,
+"titles": {
+"en": "Letters from Iwo Jima"
+},
+"ids": {
+"imdb": "tt0498380"
+},
+"n": 53
+},
+"little-miss-sunshine": {
+"q": "Q192073",
+"creator": "Q13644938",
+"ty": [
+"film"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "Little Miss Sunshine"
+},
+"ids": {
+"imdb": "tt0449059"
+},
+"n": 53
+},
+"hannah-and-her-sisters": {
+"q": "Q845057",
+"creator": "Q25089",
+"ty": [
+"film"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"en": "Hannah and Her Sisters"
+},
+"ids": {
+"imdb": "tt0091167"
+},
+"n": 53
+},
+"o-brother-where-art-thou": {
+"q": "Q501874",
+"creator": "Q13595311",
+"ty": [
+"film"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"en": "O Brother, Where Art Thou?"
+},
+"ids": {
+"imdb": "tt0190590"
+},
+"n": 52
+},
+"before-sunrise": {
+"q": "Q659609",
+"creator": "Q40035",
+"ty": [
+"film"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {
+"en": "Before Sunrise"
+},
+"ids": {
+"imdb": "tt0112471"
+},
+"n": 52
+},
+"the-ten-commandments": {
+"q": "Q746733",
+"creator": "Q72267",
+"ty": [
+"film"
+],
+"years": [
+1956,
+1958,
+1960
+],
+"d": 0,
+"titles": {
+"en": "The Ten Commandments"
+},
+"ids": {
+"imdb": "tt0049833"
+},
+"n": 52
+},
+"good-morning-vietnam": {
+"q": "Q741878",
+"creator": "Q269692",
+"ty": [
+"film"
+],
+"years": [
+1987,
+1988
+],
+"d": 0,
+"titles": {
+"en": "Good Morning, Vietnam"
+},
+"ids": {
+"imdb": "tt0093105",
+"musicbrainz": "161cfc56-0ba4-36a1-9dbe-011a558e8031"
+},
+"n": 52
+},
+"28-days-later": {
+"q": "Q221075",
+"creator": "Q134867",
+"ty": [
+"film"
+],
+"years": [
+2002,
+2003
+],
+"d": 0,
+"titles": {
+"en": "28 Days Later"
+},
+"ids": {
+"imdb": "tt0289043"
+},
+"n": 51
+},
+"the-substance": {
+"q": "Q113380226",
+"creator": "Q60837652",
+"ty": [
+"film"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en": "The Substance"
+},
+"ids": {
+"imdb": "tt17526714"
+},
+"n": 50
+},
+"mississippi-burning": {
+"q": "Q918367",
+"creator": "Q271284",
+"ty": [
+"film"
+],
+"years": [
+1988,
+1989
+],
+"d": 0,
+"titles": {
+"en": "Mississippi Burning"
+},
+"ids": {
+"imdb": "tt0095647"
+},
+"n": 50
+},
+"natural-born-killers": {
+"q": "Q748986",
+"creator": "Q179497",
+"ty": [
+"film"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"en": "Natural Born Killers"
+},
+"ids": {
+"imdb": "tt0110632"
+},
+"n": 50
+},
+"killers-of-the-flower-moon": {
+"q": "Q66316924",
+"creator": "Q41148",
+"ty": [
+"film"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en": "Killers of the Flower Moon",
+"osa": "𐓨𐓣͘𐓪͘𐓬𐓘 𐓡𐓧𐓘𐓮𐓤𐓘 𐓻𐓣͘𐓤𐓘 𐓲'𐓟𐓵𐓟"
+},
+"ids": {
+"imdb": "tt5537002"
+},
+"n": 51
+},
+"the-irishman": {
+"q": "Q29057443",
+"creator": "Q41148",
+"ty": [
+"film"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "The Irishman"
+},
+"ids": {
+"imdb": "tt1302006"
+},
+"n": 54
+},
+"total-recall": {
+"q": "Q222018",
+"creator": "Q129079",
+"ty": [
+"film"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"en": "Total Recall"
+},
+"ids": {
+"imdb": "tt0100802"
+},
+"n": 55
+},
+"snatch": {
+"q": "Q335160",
+"creator": "Q192990",
+"ty": [
+"film"
+],
+"years": [
+2000,
+2001
+],
+"d": 0,
+"titles": {
+"en": "Snatch"
+},
+"ids": {
+"imdb": "tt0208092"
+},
+"n": 58
+},
+"patton": {
+"q": "Q217220",
+"creator": "Q51503",
+"ty": [
+"film"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"en": "Patton"
+},
+"ids": {
+"imdb": "tt0066206"
+},
+"n": 58
+},
+"the-zone-of-interest": {
+"q": "Q115993222",
+"creator": "Q1703182",
+"ty": [
+"film"
+],
+"years": [
+2023,
+2024
+],
+"d": 0,
+"titles": {
+"en": "The Zone of Interest"
+},
+"ids": {
+"imdb": "tt7160372"
+},
+"n": 44
+},
+"anatomy-of-a-fall": {
+"q": "Q117037697",
+"creator": "Q15069938",
+"ty": [
+"film"
+],
+"years": [
+2023,
+2024
+],
+"d": 0,
+"titles": {
+"fr": "Anatomie d'une chute"
+},
+"ids": {
+"imdb": "tt17009710"
+},
+"n": 45
+},
+"the-evil-dead": {
+"q": "Q327604",
+"creator": "Q275402",
+"ty": [
+"film"
+],
+"years": [
+1981,
+1984
+],
+"d": 0,
+"titles": {
+"en": "The Evil Dead"
+},
+"ids": {
+"imdb": "tt0083907"
+},
+"n": 50
+},
+"the-texas-chain-saw-massacre": {
+"q": "Q886597",
+"creator": "Q450728",
+"ty": [
+"film"
+],
+"years": [
+1974,
+1975,
+1976,
+1977,
+1978,
+1982,
+1984
+],
+"d": 0,
+"titles": {
+"en": "The Texas Chain Saw Massacre"
+},
+"ids": {
+"imdb": "tt0072271"
+},
+"n": 46
+},
+"battle-royale": {
+"q": "Q864592",
+"creator": "Q470779",
+"ty": [
+"film"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"ja": "バトル・ロワイアル"
+},
+"ids": {
+"imdb": "tt0266308"
+},
+"n": 47
+},
+"the-blair-witch-project": {
+"q": "Q644554",
+"creator": "Q1291210",
+"ty": [
+"film"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"en": "The Blair Witch Project"
+},
+"ids": {
+"imdb": "tt0185937"
+},
+"n": 47
+},
+"young-frankenstein": {
+"q": "Q651923",
+"creator": "Q104266",
+"ty": [
+"film"
+],
+"years": [
+1974,
+1975
+],
+"d": 0,
+"titles": {
+"en": "Young Frankenstein"
+},
+"ids": {
+"imdb": "tt0072431"
+},
+"n": 47
+},
+"cool-hand-luke": {
+"q": "Q684150",
+"creator": "Q966078",
+"ty": [
+"film"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"en": "Cool Hand Luke"
+},
+"ids": {
+"imdb": "tt0061512"
+},
+"n": 47
+},
+"witness": {
+"q": "Q488041",
+"creator": "Q55424",
+"ty": [
+"film"
+],
+"years": [
+1985
+],
+"d": 0,
+"titles": {
+"en": "Witness"
+},
+"ids": {
+"imdb": "tt0090329"
+},
+"n": 47
+},
+"the-age-of-innocence": {
+"q": "Q1125442",
+"creator": "Q41148",
+"ty": [
+"film"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {
+"en": "The Age of Innocence"
+},
+"ids": {
+"imdb": "tt0106226"
+},
+"n": 49
+},
+"the-last-temptation-of-christ": {
+"q": "Q646031",
+"creator": "Q41148",
+"ty": [
+"film"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"en": "The Last Temptation of Christ"
+},
+"ids": {
+"imdb": "tt0095497"
+},
+"n": 48
+},
+"mean-streets": {
+"q": "Q841335",
+"creator": "Q41148",
+"ty": [
+"film"
+],
+"years": [
+1973,
+1976
+],
+"d": 0,
+"titles": {
+"en": "Mean Streets"
+},
+"ids": {
+"imdb": "tt0070379"
+},
+"n": 48
+},
+"the-others": {
+"q": "Q332515",
+"creator": "Q274070",
+"ty": [
+"film"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"en": "The Others"
+},
+"ids": {
+"imdb": "tt0230600",
+"musicbrainz": "0be07b1f-0c5b-37e4-bd5d-f2db044a5d74"
+},
+"n": 48
+},
+"grease": {
+"q": "Q267721",
+"creator": "Q1340565",
+"ty": [
+"film"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {
+"en": "Grease"
+},
+"ids": {
+"imdb": "tt0077631"
+},
+"n": 47
+},
+"dirty-dancing": {
+"q": "Q253978",
+"creator": "Q490198",
+"ty": [
+"film"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"en": "Dirty Dancing"
+},
+"ids": {
+"imdb": "tt0092890"
+},
+"n": 49
+},
+"cleopatra": {
+"q": "Q4430",
+"creator": "Q51583",
+"ty": [
+"film"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"en": "Cleopatra"
+},
+"ids": {
+"imdb": "tt0056937",
+"musicbrainz": "aaed7529-45fa-3f0f-90dd-22b01fb53042"
+},
+"n": 47
+},
+"shane": {
+"q": "Q1045165",
+"creator": "Q51490",
+"ty": [
+"film"
+],
+"years": [
+1953
+],
+"d": 0,
+"titles": {
+"en": "Shane"
+},
+"ids": {
+"imdb": "tt0046303"
+},
+"n": 46
+},
+"duck-soup": {
+"q": "Q1125566",
+"creator": "Q332530",
+"ty": [
+"film"
+],
+"years": [
+1933
+],
+"d": 0,
+"titles": {
+"en": "Duck Soup"
+},
+"ids": {
+"imdb": "tt0023969"
+},
+"n": 45
+},
+"the-philadelphia-story": {
+"q": "Q498822",
+"creator": "Q56014",
+"ty": [
+"film"
+],
+"years": [
+1940,
+1941
+],
+"d": 0,
+"titles": {
+"en": "The Philadelphia Story"
+},
+"ids": {
+"imdb": "tt0032904"
+},
+"n": 45
+},
+"bringing-up-baby": {
+"q": "Q179743",
+"creator": "Q51581",
+"ty": [
+"film"
+],
+"years": [
+1938,
+1966
+],
+"d": 0,
+"titles": {
+"en": "Bringing Up Baby"
+},
+"ids": {
+"imdb": "tt0029947"
+},
+"n": 46
+},
+"witness-for-the-prosecution": {
+"q": "Q196977",
+"creator": "Q51547",
+"ty": [
+"film"
+],
+"years": [
+1957,
+1958
+],
+"d": 0,
+"titles": {
+"en": "Witness for the Prosecution"
+},
+"ids": {
+"imdb": "tt0051201"
+},
+"n": 46
+},
+"the-treasure-of-the-sierra-madre": {
+"q": "Q251559",
+"creator": "Q51575",
+"ty": [
+"film"
+],
+"years": [
+1948
+],
+"d": 0,
+"titles": {
+"en": "The Treasure of the Sierra Madre"
+},
+"ids": {
+"imdb": "tt0040897"
+},
+"n": 46
+},
+"spellbound": {
+"q": "Q497311",
+"creator": "Q7374",
+"ty": [
+"film"
+],
+"years": [
+1945,
+1946
+],
+"d": 0,
+"titles": {
+"en": "Spellbound"
+},
+"ids": {
+"imdb": "tt0038109"
+},
+"n": 46
+},
+"gaslight": {
+"q": "Q841781",
+"creator": "Q56014",
+"ty": [
+"film"
+],
+"years": [
+1944
+],
+"d": 0,
+"titles": {
+"en": "Gaslight"
+},
+"ids": {
+"imdb": "tt0036855"
+},
+"n": 46
 }
 }

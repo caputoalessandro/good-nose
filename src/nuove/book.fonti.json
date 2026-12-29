@@ -18691,5 +18691,987 @@
 "openlibrary": "OL45361W"
 },
 "n": 49
+},
+"philosophi-naturalis-principia-mathemati": {
+"q": "Q205921",
+"creator": "Q935",
+"ty": [
+"academic work",
+"treatise",
+"written work"
+],
+"years": [
+1680,
+1687
+],
+"d": 0,
+"titles": {
+"la": "Philosophiæ Naturalis Principia Mathematica."
+},
+"ids": {
+"openlibrary": "OL20715916W"
+},
+"n": 80
+},
+"encyclopedie": {
+"q": "Q447",
+"creator": "Q153232",
+"ty": [
+"written work"
+],
+"years": [
+1751,
+1772
+],
+"d": 0,
+"titles": {
+"fr": "Encyclopédie"
+},
+"ids": {},
+"n": 66
+},
+"systema-naturae": {
+"q": "Q29270",
+"creator": "Q1043",
+"ty": [
+"written work"
+],
+"years": [
+1735
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL1380461W"
+},
+"n": 50
+},
+"grays-anatomy": {
+"q": "Q200306",
+"creator": "Q40319",
+"ty": [
+"written work"
+],
+"years": [
+1858
+],
+"d": 0,
+"titles": {
+"en": "Anatomy"
+},
+"ids": {},
+"n": 56
+},
+"codex-gigas": {
+"q": "Q212180",
+"creator": null,
+"ty": [
+"codex",
+"illuminated manuscript",
+"written work"
+],
+"years": [
+1300
+],
+"d": 71,
+"titles": {
+"la": "Codex Gigas"
+},
+"ids": {},
+"n": 51
+},
+"heart-sutra": {
+"q": "Q622868",
+"creator": null,
+"ty": [
+"Mahayana sutra",
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"lzh": "摩訶般若波羅蜜多心經",
+"sa": "प्रज्ञापारमिताहृदय सूत्र",
+"ko": "반야바라밀다심경",
+"zh-hans": "般若波罗蜜多心经",
+"bo": "བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ།",
+"ja": "般若波羅蜜多心経"
+},
+"ids": {},
+"n": 57
+},
+"diamond-sutra": {
+"q": "Q494235",
+"creator": null,
+"ty": [
+"sutra",
+"written work"
+],
+"years": [
+868
+],
+"d": 0,
+"titles": {
+"sa": "वज्रच्छेदिकाप्रज्ञापारमितासूत्र"
+},
+"ids": {},
+"n": 54
+},
+"lotus-sutra": {
+"q": "Q861212",
+"creator": null,
+"ty": [
+"Mahayana sutra",
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "妙法蓮華経",
+"ko": "묘법연화경",
+"lzh": "妙法蓮華經",
+"zh-hans": "妙法莲华经",
+"bo": "དམ་ཆོས་པད་མ་དཀར་པོའི་མདོ",
+"ko-kp": "묘법련화경",
+"sa": "सद्धर्मपुण्डरीक सूत्र",
+"vi": "Diệu pháp Liên hoa kinh"
+},
+"ids": {},
+"n": 41
+},
+"guru-granth-sahib": {
+"q": "Q203249",
+"creator": "Q369920",
+"ty": [
+"Sikh scriptures",
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"pa": "ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ"
+},
+"ids": {},
+"n": 75
+},
+"metaphysics": {
+"q": "Q661655",
+"creator": "Q868",
+"ty": [
+"written work"
+],
+"years": [
+-400
+],
+"d": 60,
+"titles": {
+"grc": "Τὰ μετὰ τὰ φυσικά"
+},
+"ids": {
+"openlibrary": "OL24773448W"
+},
+"n": 51
+},
+"canon-of-medicine": {
+"q": "Q466060",
+"creator": "Q8011",
+"ty": [
+"written work"
+],
+"years": [
+1025
+],
+"d": 0,
+"titles": {
+"ar": "الْقَانُون فِي الطِّبّ"
+},
+"ids": {
+"openlibrary": "OL395592W"
+},
+"n": 47
+},
+"kalevipoeg": {
+"q": "Q217100",
+"creator": "Q333900",
+"ty": [
+"national epic",
+"written work"
+],
+"years": [
+1857
+],
+"d": 0,
+"titles": {
+"et": "Kalevipoeg"
+},
+"ids": {
+"openlibrary": "OL2053424W"
+},
+"n": 48
+},
+"gesta-danorum": {
+"q": "Q939074",
+"creator": "Q106837",
+"ty": [
+"written work"
+],
+"years": [
+1300,
+1514
+],
+"d": 92,
+"titles": {
+"la": "Gesta Danorum"
+},
+"ids": {},
+"n": 43
+},
+"timaeus": {
+"q": "Q371884",
+"creator": "Q859",
+"ty": [
+"Platonic dialogue",
+"written work"
+],
+"years": [
+-359
+],
+"d": 1,
+"titles": {
+"grc": "Τίμαιος"
+},
+"ids": {
+"openlibrary": "OL51823W"
+},
+"n": 45
+},
+"gorgias": {
+"q": "Q264241",
+"creator": "Q859",
+"ty": [
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Γοργίας"
+},
+"ids": {
+"openlibrary": "OL51785W"
+},
+"n": 43
+},
+"meno": {
+"q": "Q746253",
+"creator": "Q859",
+"ty": [
+"Platonic dialogue",
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Μένων"
+},
+"ids": {
+"openlibrary": "OL51940W"
+},
+"n": 42
+},
+"the-federalist": {
+"q": "Q858036",
+"creator": "Q310847",
+"ty": [
+"periodical",
+"written work"
+],
+"years": [
+1788
+],
+"d": 0,
+"titles": {
+"en": "Federalist Papers"
+},
+"ids": {
+"openlibrary": "OL16688567W"
+},
+"n": 41
+},
+"the-general-theory-of-employment-interes": {
+"q": "Q1047156",
+"creator": "Q9317",
+"ty": [
+"non-fiction literary work",
+"written work"
+],
+"years": [
+1936
+],
+"d": 0,
+"titles": {
+"en": "The General Theory of Employment, Interest and Money"
+},
+"ids": {
+"openlibrary": "OL6039990M"
+},
+"n": 37
+},
+"the-limits-to-growth": {
+"q": "Q277111",
+"creator": "Q271226",
+"ty": [
+"technical report",
+"written work"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"en": "The Limits to Growth"
+},
+"ids": {
+"openlibrary": "OL16444854W"
+},
+"n": 38
+},
+"capital-in-the-twenty-first-century": {
+"q": "Q15991228",
+"creator": "Q984448",
+"ty": [
+"award-winning scholarly publication",
+"written work"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {
+"fr": "Le Capital au XXIe siècle"
+},
+"ids": {
+"openlibrary": "OL16814568W"
+},
+"n": 34
+},
+"the-blind-watchmaker": {
+"q": "Q477792",
+"creator": "Q44461",
+"ty": [
+"written work"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"en": "The Blind Watchmaker"
+},
+"ids": {
+"openlibrary": "OL1966501W"
+},
+"n": 28
+},
+"the-descent-of-man": {
+"q": "Q1165434",
+"creator": "Q1035",
+"ty": [
+"written work"
+],
+"years": [
+1871
+],
+"d": 0,
+"titles": {
+"en": "The Descent of Man, and Selection in Relation to Sex"
+},
+"ids": {
+"openlibrary": "OL515361W"
+},
+"n": 30
+},
+"the-open-society-and-its-enemies": {
+"q": "Q1066598",
+"creator": "Q81244",
+"ty": [
+"monograph",
+"written work"
+],
+"years": [
+1945
+],
+"d": 0,
+"titles": {
+"en": "The Open Society and Its Enemies"
+},
+"ids": {
+"openlibrary": "OL1984583W"
+},
+"n": 30
+},
+"a-history-of-western-philosophy": {
+"q": "Q133740",
+"creator": "Q33760",
+"ty": [
+"written work"
+],
+"years": [
+1945
+],
+"d": 0,
+"titles": {
+"en": "A History of Western Philosophy"
+},
+"ids": {
+"openlibrary": "OL24201115W"
+},
+"n": 27
+},
+"discourse-on-inequality": {
+"q": "Q135598",
+"creator": "Q6527",
+"ty": [
+"oration",
+"written work"
+],
+"years": [
+1754,
+1755
+],
+"d": 0,
+"titles": {
+"fr": "Discours sur l'origine et les fondements de l'inégalité parmi les hommes"
+},
+"ids": {
+"openlibrary": "OL80601W"
+},
+"n": 28
+},
+"two-treatises-of-government": {
+"q": "Q231949",
+"creator": "Q9353",
+"ty": [
+"written work"
+],
+"years": [
+1689,
+1690
+],
+"d": 0,
+"titles": {
+"en": "Two Treatises of Government"
+},
+"ids": {
+"openlibrary": "OL14999564W"
+},
+"n": 34
+},
+"a-treatise-of-human-nature": {
+"q": "Q2451675",
+"creator": "Q37160",
+"ty": [
+"written work"
+],
+"years": [
+1739
+],
+"d": 0,
+"titles": {
+"en": "A Treatise of Human Nature"
+},
+"ids": {
+"openlibrary": "OL93569W"
+},
+"n": 26
+},
+"on-the-soul": {
+"q": "Q1180576",
+"creator": "Q868",
+"ty": [
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Περὶ Ψυχῆς"
+},
+"ids": {
+"openlibrary": "OL8974563W"
+},
+"n": 26
+},
+"de-officiis": {
+"q": "Q1180721",
+"creator": "Q1541",
+"ty": [
+"written work"
+],
+"years": [
+-45
+],
+"d": 1,
+"titles": {
+"la": "De Officiis"
+},
+"ids": {
+"openlibrary": "OL40311506W"
+},
+"n": 28
+},
+"hellenica": {
+"q": "Q674638",
+"creator": "Q129772",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Ἑλληνικά"
+},
+"ids": {
+"openlibrary": "OL687222W"
+},
+"n": 32
+},
+"the-histories": {
+"q": "Q250816",
+"creator": "Q131169",
+"ty": [
+"written work"
+],
+"years": [
+-150
+],
+"d": 10,
+"titles": {
+"grc": "Ἱστορίαι"
+},
+"ids": {
+"openlibrary": "OL5014801W"
+},
+"n": 26
+},
+"de-re-coquinaria": {
+"q": "Q974141",
+"creator": null,
+"ty": [
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL25063625W"
+},
+"n": 32
+},
+"almagest": {
+"q": "Q155952",
+"creator": "Q34943",
+"ty": [
+"literary work"
+],
+"years": [
+148
+],
+"d": 2,
+"titles": {
+"grc": "Μαθηματικἠ Σύνταξις"
+},
+"ids": {},
+"n": 63
+},
+"geography": {
+"q": "Q690653",
+"creator": "Q45936",
+"ty": [
+"written work"
+],
+"years": [
+20
+],
+"d": 2,
+"titles": {
+"grc": "Γεωγραφικά"
+},
+"ids": {},
+"n": 33
+},
+"batrachomyomachia": {
+"q": "Q1328064",
+"creator": null,
+"ty": [
+"written work"
+],
+"years": [
+-600
+],
+"d": 500,
+"titles": {
+"grc": "Bατραχομυομαχία"
+},
+"ids": {},
+"n": 40
+},
+"alexander-romance": {
+"q": "Q974482",
+"creator": null,
+"ty": [
+"literary genre",
+"written work"
+],
+"years": [
+300
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 37
+},
+"sumerian-king-list": {
+"q": "Q270860",
+"creator": null,
+"ty": [
+"regnal list",
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 45
+},
+"enuma-elis": {
+"q": "Q206063",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 57
+},
+"pyramid-texts": {
+"q": "Q645882",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [
+-2400,
+1894
+],
+"d": 50,
+"titles": {},
+"ids": {},
+"n": 44
+},
+"yoga-sutras": {
+"q": "Q1068646",
+"creator": "Q231680",
+"ty": [
+"Hindu text",
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"sa": "योगसूत्र"
+},
+"ids": {
+"openlibrary": "OL16988817W"
+},
+"n": 50
+},
+"natya-shastra": {
+"q": "Q550599",
+"creator": "Q196831",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"sa": "नाट्यशास्त्र"
+},
+"ids": {},
+"n": 41
+},
+"arthashastra": {
+"q": "Q323133",
+"creator": "Q9045",
+"ty": [
+"literary work"
+],
+"years": [
+-300
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL319529W"
+},
+"n": 53
+},
+"thirty-six-stratagems": {
+"q": "Q83590",
+"creator": null,
+"ty": [
+"Enumeration of 36",
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 33
+},
+"three-character-classic": {
+"q": "Q603260",
+"creator": "Q5365469",
+"ty": [
+"literary work"
+],
+"years": [
+1300,
+1873
+],
+"d": 20,
+"titles": {
+"lzh": "三字經",
+"fr": "San-Tseu-King"
+},
+"ids": {
+"openlibrary": "OL15415187W"
+},
+"n": 31
+},
+"mencius": {
+"q": "Q1195444",
+"creator": "Q188903",
+"ty": [
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"lzh": "孟子"
+},
+"ids": {},
+"n": 31
+},
+"zizhi-tongjian": {
+"q": "Q207062",
+"creator": "Q33566",
+"ty": [
+"annals",
+"general history",
+"literary work"
+],
+"years": [
+1084
+],
+"d": 0,
+"titles": {
+"lzh": "資治通鑑"
+},
+"ids": {
+"openlibrary": "OL20890623W"
+},
+"n": 32
+},
+"hunminjeongeum": {
+"q": "Q18990",
+"creator": "Q37682",
+"ty": [
+"written work"
+],
+"years": [
+1443,
+1446
+],
+"d": 0,
+"titles": {
+"ko": "훈민정음",
+"lzh": "訓民正音"
+},
+"ids": {},
+"n": 32
+},
+"hippocratic-corpus": {
+"q": "Q1135155",
+"creator": "Q5264",
+"ty": [
+"group of literary works",
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"la": "Corpus Hippocraticum"
+},
+"ids": {},
+"n": 26
+},
+"primary-chronicle": {
+"q": "Q192551",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [
+1110,
+1200
+],
+"d": 3,
+"titles": {
+"mis": "Повѣсть врємѧнныхъ лѣтъ"
+},
+"ids": {},
+"n": 63
+},
+"the-tale-of-igors-campaign": {
+"q": "Q47504",
+"creator": null,
+"ty": [
+"epic poem",
+"literary work"
+],
+"years": [
+1187
+],
+"d": 0,
+"titles": {
+"mis": "Слово о пълкѹ игоревѣ. игорѧ сына свѧтъславлѧ. внѹка ольгова"
+},
+"ids": {},
+"n": 63
+},
+"anglo-saxon-chronicle": {
+"q": "Q212746",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [
+800,
+892
+],
+"d": 2,
+"titles": {},
+"ids": {},
+"n": 60
+},
+"the-history-of-the-kings-of-britain": {
+"q": "Q238693",
+"creator": "Q188344",
+"ty": [
+"literary work"
+],
+"years": [
+1136
+],
+"d": 0,
+"titles": {
+"la": "Historia regum Britanniae"
+},
+"ids": {
+"openlibrary": "OL7982126W"
+},
+"n": 45
+},
+"ecclesiastical-history-of-the-english-pe": {
+"q": "Q661541",
+"creator": "Q154938",
+"ty": [
+"literary work"
+],
+"years": [
+731
+],
+"d": 0,
+"titles": {
+"la": "Historia ecclesiastica gentis Anglorum"
+},
+"ids": {
+"openlibrary": "OL1322922W"
+},
+"n": 45
+},
+"heimskringla": {
+"q": "Q215806",
+"creator": "Q102323",
+"ty": [
+"literary work"
+],
+"years": [
+1225
+],
+"d": 5,
+"titles": {},
+"ids": {
+"openlibrary": "OL17397976W"
+},
+"n": 44
+},
+"islendingabok": {
+"q": "Q183362",
+"creator": "Q355194",
+"ty": [
+"genealogy",
+"literary work"
+],
+"years": [
+1130
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 32
+},
+"liber-abaci": {
+"q": "Q2044496",
+"creator": "Q8763",
+"ty": [
+"literary work"
+],
+"years": [
+1202
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 27
+},
+"res-gestae-divi-augusti": {
+"q": "Q734095",
+"creator": "Q1405",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 35
+},
+"gylfaginning": {
+"q": "Q1134288",
+"creator": "Q102323",
+"ty": [
+"literary work"
+],
+"years": [
+1220
+],
+"d": 0,
+"titles": {
+"mis": "Gylfaginning"
+},
+"ids": {},
+"n": 30
 }
 }
