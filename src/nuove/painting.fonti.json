@@ -9663,5 +9663,423 @@
 "titles": {},
 "ids": {},
 "n": 11
+},
+"self-portrait-raphael": {
+"q": "Q555821",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1505
+],
+"d": 1,
+"titles": {
+"en": "Self-portrait",
+"it": "Autoritratto"
+},
+"ids": {},
+"n": 23
+},
+"christ-carrying-the-cross": {
+"q": "Q680128",
+"creator": "Q130531",
+"ty": [
+"painting"
+],
+"years": [
+1515
+],
+"d": 5,
+"titles": {
+"en": "Christ Carrying the Cross"
+},
+"ids": {},
+"n": 23
+},
+"the-last-supper": {
+"q": "Q2472983",
+"creator": "Q9319",
+"ty": [
+"painting"
+],
+"years": [
+1563
+],
+"d": 31,
+"titles": {
+"it": "L'Ultima Cena"
+},
+"ids": {},
+"n": 22
+},
+"madonna-of-foligno": {
+"q": "Q2610709",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1511
+],
+"d": 0,
+"titles": {
+"de": "Madonna von Foligno"
+},
+"ids": {},
+"n": 19
+},
+"nativity": {
+"q": "Q1527541",
+"creator": "Q8457",
+"ty": [
+"painting"
+],
+"years": [
+1529
+],
+"d": 1,
+"titles": {
+"it": "La Notte",
+"en": "The Holy Night",
+"nl": "Heilige Nacht",
+"de": "Die Heilige Nacht"
+},
+"ids": {},
+"n": 18
+},
+"alice-modigliani": {
+"q": "Q4062416",
+"creator": "Q120993",
+"ty": [
+"painting"
+],
+"years": [
+1916,
+1918,
+2024
+],
+"d": 0,
+"titles": {
+"en": "Alice",
+"da": "Alice"
+},
+"ids": {},
+"n": 18
+},
+"spring-jeanne-demarsy": {
+"q": "Q18620351",
+"creator": "Q40599",
+"ty": [
+"painting"
+],
+"years": [
+1881
+],
+"d": 0,
+"titles": {
+"fr": "Le Printemps (Jeanne Demarsy)"
+},
+"ids": {},
+"n": 18
+},
+"mars-being-disarmed-by-venus": {
+"q": "Q835286",
+"creator": "Q83155",
+"ty": [
+"painting"
+],
+"years": [
+1824
+],
+"d": 0,
+"titles": {
+"fr": "Mars désarmé par Vénus",
+"en": "Mars Being Disarmed by Venus"
+},
+"ids": {},
+"n": 17
+},
+"dresden-triptych": {
+"q": "Q323079",
+"creator": "Q102272",
+"ty": [
+"painting",
+"triptych"
+],
+"years": [
+1437
+],
+"d": 0,
+"titles": {
+"de": "Flügelaltar",
+"nl": "H. Michael met stichter (linkerluik), tronende Maria met kind (middenpaneel), de H. Catharina (rechterluik)",
+"en": "Triptych of Mary and Child, St. Michael, and the Catherine"
+},
+"ids": {},
+"n": 17
+},
+"the-stoning-of-saint-stephen": {
+"q": "Q2646680",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1624
+],
+"d": 1,
+"titles": {
+"en": "The stoning of Saint Stephanus",
+"fr": "La Lapidation de Saint Etienne"
+},
+"ids": {},
+"n": 17
+},
+"the-annunciation": {
+"q": "Q2734881",
+"creator": "Q102272",
+"ty": [
+"painting"
+],
+"years": [
+1435
+],
+"d": 0,
+"titles": {
+"en": "The Annunciation"
+},
+"ids": {},
+"n": 17
+},
+"la-bella": {
+"q": "Q3784247",
+"creator": "Q47551",
+"ty": [
+"painting"
+],
+"years": [
+1537
+],
+"d": 1,
+"titles": {
+"it": "La Bella"
+},
+"ids": {},
+"n": 17
+},
+"the-prodigal-son-in-the-brothel": {
+"q": "Q1111394",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1635
+],
+"d": 0,
+"titles": {
+"nl": "Zelfportret als de verloren zoon",
+"de": "Rembrandt und Saskia im Gleichnis vom verlorenen Sohn",
+"en": "Self portrait as the prodigal son"
+},
+"ids": {},
+"n": 17
+},
+"leal-souvenir": {
+"q": "Q1150782",
+"creator": "Q102272",
+"ty": [
+"painting"
+],
+"years": [
+1432
+],
+"d": 0,
+"titles": {
+"en": "Portrait of a Man ('Léal Souvenir')"
+},
+"ids": {},
+"n": 17
+},
+"the-abduction-of-europa": {
+"q": "Q1243299",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1632
+],
+"d": 0,
+"titles": {
+"nl": "De roof van Europa",
+"en": "The abduction of Europa"
+},
+"ids": {},
+"n": 17
+},
+"the-guitar-player": {
+"q": "Q4358442",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1672
+],
+"d": 0,
+"titles": {
+"en": "The Guitar Player",
+"nl": "Jonge gitaarspelende vrouw"
+},
+"ids": {},
+"n": 17
+},
+"david-and-goliath": {
+"q": "Q2270955",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1600
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"la-donna-gravida": {
+"q": "Q2276546",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1505
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"judith-giorgione": {
+"q": "Q2537695",
+"creator": "Q8459",
+"ty": [
+"painting"
+],
+"years": [
+1504
+],
+"d": 0,
+"titles": {
+"en": "Judith"
+},
+"ids": {},
+"n": 17
+},
+"la-scapigliata": {
+"q": "Q797902",
+"creator": "Q762",
+"ty": [
+"painting",
+"sketch"
+],
+"years": [
+1500
+],
+"d": 8,
+"titles": {
+"en": "Head of a Woman",
+"it": "La scapigliata"
+},
+"ids": {},
+"n": 16
+},
+"woman-with-a-lute": {
+"q": "Q839359",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1662
+],
+"d": 1,
+"titles": {
+"en": "Young Woman with a Lute"
+},
+"ids": {},
+"n": 16
+},
+"saint-columba-altarpiece": {
+"q": "Q874058",
+"creator": "Q68631",
+"ty": [
+"painting",
+"triptych"
+],
+"years": [
+1453
+],
+"d": 2,
+"titles": {
+"de": "Columba-Altar: Anbetung der Könige",
+"nl": "Triptyque de l'Adoration des MagesRetable de Sainte Colombe"
+},
+"ids": {},
+"n": 16
+},
+"the-three-musicians": {
+"q": "Q389198",
+"creator": "Q297",
+"ty": [
+"painting"
+],
+"years": [
+1618
+],
+"d": 0,
+"titles": {
+"en": "Three Musicians",
+"de": "Die drei Musikanten"
+},
+"ids": {},
+"n": 16
+},
+"the-young-shepherdess": {
+"q": "Q512971",
+"creator": "Q483992",
+"ty": [
+"painting"
+],
+"years": [
+1889
+],
+"d": 4,
+"titles": {
+"en": "The Shepherdess"
+},
+"ids": {},
+"n": 18
+},
+"dawn-bouguereau": {
+"q": "Q5962062",
+"creator": "Q483992",
+"ty": [
+"painting"
+],
+"years": [
+1881
+],
+"d": 0,
+"titles": {
+"en": "Times of Day",
+"fr": "L'Aurore"
+},
+"ids": {},
+"n": 21
 }
 }

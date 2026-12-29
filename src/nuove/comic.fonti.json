@@ -4612,5 +4612,454 @@
 },
 "ids": {},
 "n": 21
+},
+"spirou": {
+"q": "Q1431686",
+"creator": null,
+"ty": [
+"comic book"
+],
+"years": [
+1938
+],
+"d": 0,
+"titles": {
+"fr": "Spirou"
+},
+"ids": {},
+"n": 23
+},
+"tokyo-babylon": {
+"q": "Q1142102",
+"creator": "Q334471",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "東京BABYLON"
+},
+"ids": {},
+"n": 20
+},
+"angel-sanctuary": {
+"q": "Q531892",
+"creator": "Q253412",
+"ty": [
+"manga series"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"ja": "天使禁猟区"
+},
+"ids": {},
+"n": 21
+},
+"ao-haru-ride": {
+"q": "Q1033328",
+"creator": "Q6061723",
+"ty": [
+"manga series"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"ja": "アオハライド"
+},
+"ids": {},
+"n": 17
+},
+"the-elusive-samurai": {
+"q": "Q105100468",
+"creator": "Q8062771",
+"ty": [
+"manga series"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"ja": "逃げ上手の若君"
+},
+"ids": {},
+"n": 19
+},
+"blue-box": {
+"q": "Q106447820",
+"creator": "Q100454750",
+"ty": [
+"manga series"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"ja": "アオのハコ"
+},
+"ids": {},
+"n": 21
+},
+"a-sign-of-affection": {
+"q": "Q107197531",
+"creator": "Q24886669",
+"ty": [
+"manga series"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"ja": "ゆびさきと恋々"
+},
+"ids": {},
+"n": 17
+},
+"the-disastrous-life-of-saiki-k": {
+"q": "Q11180148",
+"creator": "Q11677543",
+"ty": [
+"manga series"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"ja": "斉木楠雄のΨ難"
+},
+"ids": {},
+"n": 23
+},
+"gachiakuta": {
+"q": "Q112874546",
+"creator": "Q113026940",
+"ty": [
+"manga series"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"ja": "ガチアクタ"
+},
+"ids": {},
+"n": 20
+},
+"kagurabachi": {
+"q": "Q122713274",
+"creator": "Q126006258",
+"ty": [
+"manga series"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"ja": "カグラバチ"
+},
+"ids": {},
+"n": 19
+},
+"havent-you-heard-im-sakamoto": {
+"q": "Q15077272",
+"creator": "Q24083977",
+"ty": [
+"manga series"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"ja": "坂本ですが？"
+},
+"ids": {},
+"n": 17
+},
+"monthly-girls-nozaki-kun": {
+"q": "Q11515981",
+"creator": "Q6102344",
+"ty": [
+"manga series",
+"yonkoma"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"ja": "月刊少女野崎くん"
+},
+"ids": {},
+"n": 20
+},
+"kids-on-the-slope": {
+"q": "Q1670019",
+"creator": "Q11462870",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "坂道のアポロン"
+},
+"ids": {},
+"n": 18
+},
+"grand-blue-dreaming": {
+"q": "Q20044054",
+"creator": "Q5364444",
+"ty": [
+"manga series"
+],
+"years": [
+2014,
+2018
+],
+"d": 0,
+"titles": {
+"ja": "ぐらんぶる"
+},
+"ids": {},
+"n": 18
+},
+"drifters": {
+"q": "Q2702432",
+"creator": "Q445903",
+"ty": [
+"manga series"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"ja": "ドリフターズ"
+},
+"ids": {},
+"n": 21
+},
+"moriarty-the-patriot": {
+"q": "Q28682812",
+"creator": "Q11598960",
+"ty": [
+"manga series"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"ja": "憂国のモリアーティ"
+},
+"ids": {},
+"n": 19
+},
+"afro-samurai": {
+"q": "Q388128",
+"creator": "Q6125527",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "アフロサムライ"
+},
+"ids": {},
+"n": 21
+},
+"speed-racer": {
+"q": "Q432319",
+"creator": "Q516177",
+"ty": [
+"manga series"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"ja": "マッハGoGoGo"
+},
+"ids": {},
+"n": 21
+},
+"given": {
+"q": "Q62065509",
+"creator": "Q97013100",
+"ty": [
+"manga series"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {
+"ja": "ギヴン"
+},
+"ids": {},
+"n": 18
+},
+"skip-and-loafer": {
+"q": "Q65239988",
+"creator": "Q60229900",
+"ty": [
+"manga series"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"ja": "スキップとローファー"
+},
+"ids": {},
+"n": 18
+},
+"skip-beat": {
+"q": "Q696202",
+"creator": "Q292664",
+"ty": [
+"manga series"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"ja": "スキップ・ビート!"
+},
+"ids": {},
+"n": 23
+},
+"kochikame-tokyo-beat-cops": {
+"q": "Q777791",
+"creator": "Q1321466",
+"ty": [
+"manga series"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"ja": "こちら葛飾区亀有公園前派出所"
+},
+"ids": {},
+"n": 22
+},
+"cooking-papa": {
+"q": "Q713884",
+"creator": "Q9187051",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "クッキングパパ"
+},
+"ids": {},
+"n": 17
+},
+"kowloon-generic-romance": {
+"q": "Q86736171",
+"creator": "Q22126225",
+"ty": [
+"manga series"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"ja": "九龍ジェネリックロマンス"
+},
+"ids": {},
+"n": 20
+},
+"call-of-the-night": {
+"q": "Q97180286",
+"creator": "Q18456008",
+"ty": [
+"manga series"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"ja": "よふかしのうた"
+},
+"ids": {},
+"n": 21
+},
+"the-fragrant-flower-blooms-with-dignity": {
+"q": "Q117005561",
+"creator": "Q118152105",
+"ty": [
+"manga series"
+],
+"years": [
+2021,
+2022,
+2023,
+2024,
+2025,
+2026
+],
+"d": 0,
+"titles": {
+"ja": "薫る花は凛と咲く"
+},
+"ids": {},
+"n": 23
+},
+"mashle": {
+"q": "Q96106641",
+"creator": "Q89520962",
+"ty": [
+"manga series"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"ja": "マッシュル -MASHLE-"
+},
+"ids": {},
+"n": 19
+},
+"sugar-sugar-rune": {
+"q": "Q865603",
+"creator": "Q38842",
+"ty": [
+"manga series"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"ja": "シュガシュガルーン"
+},
+"ids": {
+"openlibrary": "OL5759714W"
+},
+"n": 22
 }
 }

@@ -15,6 +15,7 @@ for (const art of ARTS) {
   const F = J(`src/nuove/${art}.fonti.json`); news[art] = [];
   for (const l of fs.readFileSync(`src/nuove/${art}.txt`, 'utf8').split('\n').filter(Boolean)) {
     const [id, en, it, by, yy, scene, genre, movement, tone, sensation, goal, theme, sc, method, context, hen, hit, time] = l.split('|'), s = F[id], year = +yy;
+    if (!id) { err.push('nome vuoto: ' + en); continue; }
     if (!s) { console.log('senza riscontro, resta fuori:', id); continue; }
     const S = x => x ? x.split(',') : [], e = { id, type: 'work', art };
     const k = S(scene).flatMap(x => LG[x] || []).find(x => s.titles[x]);
