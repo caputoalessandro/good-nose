@@ -11257,5 +11257,374 @@
 },
 "ids": {},
 "n": 15
+},
+"mona-lisa-prado": {
+"q": "Q2126369",
+"creator": null,
+"ty": [
+"artwork copy",
+"painting"
+],
+"years": [
+1511
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"portrait-of-a-young-fiancee": {
+"q": "Q2072801",
+"creator": "Q762",
+"ty": [
+"drawing",
+"painting"
+],
+"years": [
+1495
+],
+"d": 0,
+"titles": {
+"it": "La Bella Principessa"
+},
+"ids": {},
+"n": 20
+},
+"romeo-and-juliet-the-tomb-scene": {
+"q": "Q1251572",
+"creator": "Q214062",
+"ty": [
+"painting"
+],
+"years": [
+1790
+],
+"d": 0,
+"titles": {
+"en": "Romeo and Juliet"
+},
+"ids": {},
+"n": 19
+},
+"in-the-summer": {
+"q": "Q1659469",
+"creator": "Q39931",
+"ty": [
+"painting"
+],
+"years": [
+1868
+],
+"d": 0,
+"titles": {
+"fr": "La Bohémienne"
+},
+"ids": {},
+"n": 19
+},
+"portrait-of-elisabetta-gonzaga": {
+"q": "Q2627028",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1504
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 18
+},
+"a-young-woman-seated-at-a-virginal": {
+"q": "Q2267440",
+"creator": "Q41264",
+"ty": [
+"painting"
+],
+"years": [
+1670
+],
+"d": 0,
+"titles": {
+"en": "A Young Woman seated at a Virginal"
+},
+"ids": {},
+"n": 18
+},
+"ecce-homo-bosch": {
+"q": "Q430069",
+"creator": "Q130531",
+"ty": [
+"painting"
+],
+"years": [
+1490
+],
+"d": 0,
+"titles": {
+"de": "Ecce Homo",
+"en": "Ecce Homo"
+},
+"ids": {},
+"n": 17
+},
+"adoration-of-the-magi-bosch": {
+"q": "Q2276130",
+"creator": "Q130531",
+"ty": [
+"painting",
+"triptych"
+],
+"years": [
+1494
+],
+"d": 0,
+"titles": {
+"en": "Triptych of the Adoration of the Magi",
+"nl": "De H. Petrus met stichter (links), de aanbidding van de Wijzen (midden), de H. Agnes met stichtster (rechts) (Het Brochorst-Bosschuyse-drieluik)"
+},
+"ids": {},
+"n": 17
+},
+"hunting-down-a-stag": {
+"q": "Q3203447",
+"creator": "Q34618",
+"ty": [
+"painting"
+],
+"years": [
+1867
+],
+"d": 0,
+"titles": {
+"fr": "L'Hallali du cerf"
+},
+"ids": {},
+"n": 16
+},
+"portrait-of-a-young-man": {
+"q": "Q2422889",
+"creator": "Q5597",
+"ty": [
+"lost painting",
+"painting"
+],
+"years": [
+1513
+],
+"d": 0,
+"titles": {
+"pl": "Portret młodzieńca",
+"it": "Ritratto di giovane uomo"
+},
+"ids": {},
+"n": 16
+},
+"judith-at-the-banquet-of-holofernes": {
+"q": "Q2479220",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1634
+],
+"d": 0,
+"titles": {
+"nl": "Sophonisba ontvangt de gifbeker",
+"en": "Sophonisba receives the cup of poison"
+},
+"ids": {},
+"n": 16
+},
+"portrait-of-a-cardinal": {
+"q": "Q2535563",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1510
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"venus-with-a-mirror": {
+"q": "Q7920648",
+"creator": "Q47551",
+"ty": [
+"painting"
+],
+"years": [
+1555
+],
+"d": 0,
+"titles": {
+"en": "Venus with a Mirror"
+},
+"ids": {},
+"n": 16
+},
+"jacob-de-gheyn-iii": {
+"q": "Q17343012",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1632
+],
+"d": 0,
+"titles": {
+"nl": "Portret van Jacques de Gheyn III (1596-1641)",
+"en": "Portrait of Jacques de Gheyn III (1596-1641)"
+},
+"ids": {},
+"n": 16
+},
+"crucifixion-and-last-judgement": {
+"q": "Q574004",
+"creator": "Q102272",
+"ty": [
+"diptych",
+"painting"
+],
+"years": [
+1437
+],
+"d": 0,
+"titles": {
+"en": "The Crucifixion; The Last Judgment"
+},
+"ids": {},
+"n": 15
+},
+"portrait-of-maffeo-barberini": {
+"q": "Q2734111",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1598
+],
+"d": 0,
+"titles": {
+"it": "Ritratto di Maffeo Barberini"
+},
+"ids": {},
+"n": 15
+},
+"woman-reading": {
+"q": "Q3773123",
+"creator": "Q5589",
+"ty": [
+"painting"
+],
+"years": [
+1895
+],
+"d": 0,
+"titles": {
+"fr": "La Liseuse"
+},
+"ids": {},
+"n": 15
+},
+"antiochus-and-stratonice": {
+"q": "Q3590926",
+"creator": "Q83155",
+"ty": [
+"painting"
+],
+"years": [
+1774
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"the-fall-of-man": {
+"q": "Q3605057",
+"creator": "Q5599",
+"ty": [
+"artwork copy",
+"painting"
+],
+"years": [
+1628
+],
+"d": 0,
+"titles": {
+"es": "Adán y Eva"
+},
+"ids": {},
+"n": 15
+},
+"the-elder-sister": {
+"q": "Q1220030",
+"creator": "Q483992",
+"ty": [
+"painting"
+],
+"years": [
+1869
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"harvest-at-la-crau": {
+"q": "Q4892867",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"nl": "De oogst"
+},
+"ids": {},
+"n": 15
+},
+"landscape-with-snow": {
+"q": "Q6426375",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"de": "Schneebedeckte Felder vor Arles"
+},
+"ids": {},
+"n": 15
+},
+"in-the-arbour": {
+"q": "Q23688702",
+"creator": "Q958927",
+"ty": [
+"painting"
+],
+"years": [
+1882
+],
+"d": 0,
+"titles": {
+"pl": "W altanie"
+},
+"ids": {},
+"n": 15
 }
 }

@@ -14405,5 +14405,697 @@
 "imdb": "tt0044672"
 },
 "n": 50
+},
+"jerry-maguire": {
+"q": "Q329131",
+"creator": "Q318287",
+"ty": [
+"film"
+],
+"years": [
+1996,
+1997
+],
+"d": 0,
+"titles": {
+"en": "Jerry Maguire"
+},
+"ids": {
+"imdb": "tt0116695"
+},
+"n": 54
+},
+"valkyrie": {
+"q": "Q159054",
+"creator": "Q220751",
+"ty": [
+"film"
+],
+"years": [
+2008,
+2009
+],
+"d": 0,
+"titles": {
+"en": "Valkyrie"
+},
+"ids": {
+"imdb": "tt0985699"
+},
+"n": 54
+},
+"rise-of-the-planet-of-the-apes": {
+"q": "Q243983",
+"creator": "Q8296",
+"ty": [
+"film"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"en": "Rise of the Planet of the Apes"
+},
+"ids": {
+"imdb": "tt1318514"
+},
+"n": 57
+},
+"stardust-vaughn": {
+"q": "Q244398",
+"creator": "Q2593",
+"ty": [
+"film"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"en": "Stardust"
+},
+"ids": {
+"imdb": "tt0486655",
+"musicbrainz": "7fb2fc07-0fca-33ab-ac71-4775ed2d9754"
+},
+"n": 52
+},
+"cimarron": {
+"q": "Q251997",
+"creator": "Q1064903",
+"ty": [
+"film"
+],
+"years": [
+1931
+],
+"d": 0,
+"titles": {
+"en": "Cimarron"
+},
+"ids": {
+"imdb": "tt0021746"
+},
+"n": 52
+},
+"cavalcade": {
+"q": "Q753107",
+"creator": "Q28941",
+"ty": [
+"film"
+],
+"years": [
+1933
+],
+"d": 0,
+"titles": {
+"en": "Cavalcade"
+},
+"ids": {
+"imdb": "tt0023876"
+},
+"n": 49
+},
+"cruella": {
+"q": "Q24284363",
+"creator": "Q3696452",
+"ty": [
+"film"
+],
+"years": [
+2015,
+2021
+],
+"d": 0,
+"titles": {
+"en": "Cruella",
+"tr": "Cruella"
+},
+"ids": {
+"imdb": "tt3228774"
+},
+"n": 51
+},
+"topaz": {
+"q": "Q224004",
+"creator": "Q7374",
+"ty": [
+"film"
+],
+"years": [
+1969,
+1970
+],
+"d": 0,
+"titles": {
+"en": "Topaz"
+},
+"ids": {
+"imdb": "tt0065112"
+},
+"n": 49
+},
+"mona-lisa-smile": {
+"q": "Q642546",
+"creator": "Q312088",
+"ty": [
+"film"
+],
+"years": [
+2003,
+2004
+],
+"d": 0,
+"titles": {
+"en": "Mona Lisa Smile"
+},
+"ids": {
+"imdb": "tt0304415"
+},
+"n": 50
+},
+"the-bucket-list": {
+"q": "Q463768",
+"creator": "Q287607",
+"ty": [
+"film"
+],
+"years": [
+2007,
+2008
+],
+"d": 0,
+"titles": {
+"en": "The Bucket List"
+},
+"ids": {
+"imdb": "tt0825232"
+},
+"n": 49
+},
+"blade-ii": {
+"q": "Q159638",
+"creator": "Q219124",
+"ty": [
+"film"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"en": "Blade II"
+},
+"ids": {
+"imdb": "tt0187738"
+},
+"n": 52
+},
+"hulk": {
+"q": "Q696042",
+"creator": "Q160726",
+"ty": [
+"film"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "Hulk"
+},
+"ids": {
+"imdb": "tt0286716"
+},
+"n": 51
+},
+"hannibal": {
+"q": "Q722682",
+"creator": "Q56005",
+"ty": [
+"film"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"en": "Hannibal"
+},
+"ids": {
+"imdb": "tt0212985"
+},
+"n": 51
+},
+"the-black-dahlia": {
+"q": "Q313874",
+"creator": "Q189526",
+"ty": [
+"film"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "The Black Dahlia"
+},
+"ids": {
+"imdb": "tt0387877"
+},
+"n": 36
+},
+"t2-trainspotting": {
+"q": "Q23758755",
+"creator": "Q134867",
+"ty": [
+"film"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "T2 Trainspotting"
+},
+"ids": {
+"imdb": "tt2763304"
+},
+"n": 37
+},
+"mighty-aphrodite": {
+"q": "Q1354109",
+"creator": "Q25089",
+"ty": [
+"film"
+],
+"years": [
+1995,
+1996
+],
+"d": 0,
+"titles": {
+"en": "Mighty Aphrodite"
+},
+"ids": {
+"imdb": "tt0113819"
+},
+"n": 37
+},
+"magic-mike": {
+"q": "Q1197932",
+"creator": "Q103917",
+"ty": [
+"film"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"en": "Magic Mike"
+},
+"ids": {
+"imdb": "tt1915581"
+},
+"n": 36
+},
+"the-grey": {
+"q": "Q1147689",
+"creator": "Q936866",
+"ty": [
+"film"
+],
+"years": [
+2011,
+2012
+],
+"d": 0,
+"titles": {
+"en": "The Grey"
+},
+"ids": {
+"imdb": "tt1601913"
+},
+"n": 36
+},
+"blonde-dominik": {
+"q": "Q66823622",
+"creator": "Q504503",
+"ty": [
+"film"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Blonde"
+},
+"ids": {
+"imdb": "tt1655389"
+},
+"n": 36
+},
+"albert-nobbs": {
+"q": "Q426631",
+"creator": "Q714651",
+"ty": [
+"film"
+],
+"years": [
+2011,
+2013
+],
+"d": 0,
+"titles": {
+"en": "Albert Nobbs"
+},
+"ids": {
+"imdb": "tt1602098"
+},
+"n": 36
+},
+"men-of-honor": {
+"q": "Q926671",
+"creator": "Q429544",
+"ty": [
+"film"
+],
+"years": [
+2000,
+2001
+],
+"d": 0,
+"titles": {
+"en": "Men of Honor"
+},
+"ids": {
+"imdb": "tt0203019"
+},
+"n": 36
+},
+"victory-through-air-power": {
+"q": "Q2471434",
+"creator": "Q715807",
+"ty": [
+"film"
+],
+"years": [
+1943
+],
+"d": 0,
+"titles": {
+"en": "Victory Through Air Power"
+},
+"ids": {
+"imdb": "tt0036497"
+},
+"n": 36
+},
+"star-trek-first-contact": {
+"q": "Q221236",
+"creator": "Q346595",
+"ty": [
+"film"
+],
+"years": [
+1996,
+1997
+],
+"d": 0,
+"titles": {
+"en": "Star Trek: First Contact"
+},
+"ids": {
+"imdb": "tt0117731"
+},
+"n": 54
+},
+"cafe-society": {
+"q": "Q20950014",
+"creator": "Q25089",
+"ty": [
+"film"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "Café Society"
+},
+"ids": {
+"imdb": "tt4513674"
+},
+"n": 36
+},
+"all-the-money-in-the-world": {
+"q": "Q30321629",
+"creator": "Q56005",
+"ty": [
+"film"
+],
+"years": [
+2017,
+2018
+],
+"d": 0,
+"titles": {
+"en": "All the Money in the World"
+},
+"ids": {
+"imdb": "tt5294550",
+"musicbrainz": "0d345533-c664-418d-8bf2-55c915daad5a"
+},
+"n": 36
+},
+"gladiator-ii": {
+"q": "Q115789958",
+"creator": "Q56005",
+"ty": [
+"film"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en": "Gladiator 2"
+},
+"ids": {
+"imdb": "tt9218128"
+},
+"n": 53
+},
+"king-richard": {
+"q": "Q84203429",
+"creator": "Q27044648",
+"ty": [
+"film"
+],
+"years": [
+2021,
+2022
+],
+"d": 0,
+"titles": {
+"en": "King Richard"
+},
+"ids": {
+"imdb": "tt9620288"
+},
+"n": 35
+},
+"a-man-called-otto": {
+"q": "Q111608782",
+"creator": "Q28497",
+"ty": [
+"film"
+],
+"years": [
+2022,
+2023
+],
+"d": 0,
+"titles": {
+"en": "A Man Called Otto"
+},
+"ids": {
+"imdb": "tt7405458"
+},
+"n": 35
+},
+"marty-supreme": {
+"q": "Q130118681",
+"creator": "Q56604143",
+"ty": [
+"film"
+],
+"years": [
+2025,
+2026
+],
+"d": 0,
+"titles": {
+"en": "Marty Supreme"
+},
+"ids": {
+"imdb": "tt32916440"
+},
+"n": 35
+},
+"the-last-house-on-the-left": {
+"q": "Q1141504",
+"creator": "Q223992",
+"ty": [
+"film"
+],
+"years": [
+1972,
+1973,
+1975,
+1978,
+1980
+],
+"d": 0,
+"titles": {
+"en": "The Last House on the Left"
+},
+"ids": {
+"imdb": "tt0068833"
+},
+"n": 35
+},
+"mackennas-gold": {
+"q": "Q909910",
+"creator": "Q456979",
+"ty": [
+"film"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"en": "Mackenna's Gold"
+},
+"ids": {
+"imdb": "tt0064615"
+},
+"n": 35
+},
+"mr-holmes": {
+"q": "Q17344458",
+"creator": "Q361336",
+"ty": [
+"film"
+],
+"years": [
+2015,
+2016
+],
+"d": 0,
+"titles": {
+"en": "Mr. Holmes"
+},
+"ids": {
+"imdb": "tt3168230"
+},
+"n": 35
+},
+"paris-je-taime": {
+"q": "Q310617",
+"creator": "Q28028",
+"ty": [
+"film"
+],
+"years": [
+2006,
+2007
+],
+"d": 0,
+"titles": {
+"fr": "Paris, je t’aime"
+},
+"ids": {
+"imdb": "tt0401711"
+},
+"n": 35
+},
+"the-holiday": {
+"q": "Q478748",
+"creator": "Q235555",
+"ty": [
+"film"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "The Holiday"
+},
+"ids": {
+"imdb": "tt0457939"
+},
+"n": 48
+},
+"the-blind-side": {
+"q": "Q206497",
+"creator": "Q1361200",
+"ty": [
+"film"
+],
+"years": [
+2009,
+2010
+],
+"d": 0,
+"titles": {
+"en": "The Blind Side"
+},
+"ids": {
+"imdb": "tt0878804"
+},
+"n": 51
+},
+"padmaavat": {
+"q": "Q27959891",
+"creator": "Q633252",
+"ty": [
+"film"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"hi": "पद्मावत"
+},
+"ids": {
+"imdb": "tt5935704"
+},
+"n": 35
+},
+"mary-poppins-returns": {
+"q": "Q24272881",
+"creator": "Q353501",
+"ty": [
+"film"
+],
+"years": [
+2018,
+2019
+],
+"d": 0,
+"titles": {
+"en": "Mary Poppins Returns"
+},
+"ids": {
+"imdb": "tt5028340"
+},
+"n": 49
 }
 }
