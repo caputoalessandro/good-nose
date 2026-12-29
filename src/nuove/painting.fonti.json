@@ -12679,5 +12679,553 @@
 },
 "ids": {},
 "n": 14
+},
+"portrait-of-an-artist-pool-with-two-figu": {
+"q": "Q58791744",
+"creator": "Q159907",
+"ty": [
+"painting"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"en": "Portrait of an Artist"
+},
+"ids": {},
+"n": 14
+},
+"self-portrait-with-bandaged-ear": {
+"q": "Q19363211",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1889
+],
+"d": 0,
+"titles": {
+"en": "Self-Portrait with Bandaged Ear"
+},
+"ids": {},
+"n": 14
+},
+"the-kiss-munch": {
+"q": "Q18891111",
+"creator": "Q41406",
+"ty": [
+"painting"
+],
+"years": [
+1897
+],
+"d": 0,
+"titles": {
+"en": "The Kiss",
+"no": "Kyss"
+},
+"ids": {},
+"n": 14
+},
+"le-chahut": {
+"q": "Q3835761",
+"creator": "Q34013",
+"ty": [
+"painting"
+],
+"years": [
+1889
+],
+"d": 1,
+"titles": {
+"en": "The Can-Can",
+"fr": "Le Chahut"
+},
+"ids": {},
+"n": 14
+},
+"the-ballet-class": {
+"q": "Q3821820",
+"creator": "Q46373",
+"ty": [
+"painting"
+],
+"years": [
+1871
+],
+"d": 3,
+"titles": {
+"es": "La clase de danza",
+"fr": "La classe de danse",
+"en": "The Ballet Class"
+},
+"ids": {},
+"n": 14
+},
+"the-sin": {
+"q": "Q15874516",
+"creator": "Q45006",
+"ty": [
+"painting"
+],
+"years": [
+1893
+],
+"d": 0,
+"titles": {
+"de": "Die Sünde"
+},
+"ids": {},
+"n": 14
+},
+"lady-godiva": {
+"q": "Q17300273",
+"creator": "Q453972",
+"ty": [
+"painting"
+],
+"years": [
+1897
+],
+"d": 0,
+"titles": {
+"en": "Godiva"
+},
+"ids": {},
+"n": 14
+},
+"mariana": {
+"q": "Q4281369",
+"creator": "Q159606",
+"ty": [
+"painting"
+],
+"years": [
+1851
+],
+"d": 0,
+"titles": {
+"en": "Mariana"
+},
+"ids": {},
+"n": 14
+},
+"bocca-baciata": {
+"q": "Q4936154",
+"creator": "Q186748",
+"ty": [
+"painting"
+],
+"years": [
+1859
+],
+"d": 0,
+"titles": {
+"en": "Bocca Baciata (Lips That Have Been Kissed)"
+},
+"ids": {},
+"n": 14
+},
+"bogatyrs": {
+"q": "Q4089077",
+"creator": "Q204138",
+"ty": [
+"painting"
+],
+"years": [
+1890
+],
+"d": 8,
+"titles": {
+"ru": "Богатыри"
+},
+"ids": {},
+"n": 14
+},
+"sadko": {
+"q": "Q4404599",
+"creator": "Q172911",
+"ty": [
+"painting"
+],
+"years": [
+1876
+],
+"d": 0,
+"titles": {
+"ru": "Садко в Подводном царстве",
+"en": "Sadko"
+},
+"ids": {},
+"n": 14
+},
+"portrait-of-adele-bloch-bauer-ii": {
+"q": "Q4681871",
+"creator": "Q34661",
+"ty": [
+"painting"
+],
+"years": [
+1912
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"nude-sitting-on-a-divan": {
+"q": "Q3879285",
+"creator": "Q120993",
+"ty": [
+"painting"
+],
+"years": [
+1917
+],
+"d": 0,
+"titles": {
+"fr": "Nu féminin",
+"de": "Weiblicher Akt"
+},
+"ids": {},
+"n": 14
+},
+"slaughtered-ox": {
+"q": "Q3646498",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1655
+],
+"d": 0,
+"titles": {
+"nl": "De geslachte os"
+},
+"ids": {},
+"n": 14
+},
+"the-denial-of-saint-peter": {
+"q": "Q3874247",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1660
+],
+"d": 0,
+"titles": {
+"nl": "De verloochening van Petrus",
+"en": "The Denial of St Peter"
+},
+"ids": {},
+"n": 14
+},
+"diana-and-callisto": {
+"q": "Q4161055",
+"creator": "Q47551",
+"ty": [
+"painting"
+],
+"years": [
+1557
+],
+"d": 2,
+"titles": {
+"en": "Diana and Callisto"
+},
+"ids": {},
+"n": 14
+},
+"noli-me-tangere": {
+"q": "Q3877895",
+"creator": "Q47551",
+"ty": [
+"painting"
+],
+"years": [
+1514
+],
+"d": 0,
+"titles": {
+"en": "Noli me Tangere"
+},
+"ids": {},
+"n": 14
+},
+"portrait-of-clarissa-strozzi": {
+"q": "Q5128805",
+"creator": "Q47551",
+"ty": [
+"painting"
+],
+"years": [
+1542
+],
+"d": 0,
+"titles": {
+"de": "Clarissa Strozzi (1540-1581) im Alter von zwei Jahren"
+},
+"ids": {},
+"n": 14
+},
+"portrait-of-sir-thomas-more": {
+"q": "Q5296650",
+"creator": "Q48319",
+"ty": [
+"painting"
+],
+"years": [
+1527
+],
+"d": 0,
+"titles": {
+"en": "Portrait of Sir Thomas More"
+},
+"ids": {},
+"n": 14
+},
+"portrait-of-a-carthusian": {
+"q": "Q7232319",
+"creator": "Q312616",
+"ty": [
+"painting"
+],
+"years": [
+1446
+],
+"d": 0,
+"titles": {
+"fr": "Portrait d'un Chartreux"
+},
+"ids": {},
+"n": 14
+},
+"adoration-of-the-shepherds": {
+"q": "Q3605563",
+"creator": "Q8459",
+"ty": [
+"painting"
+],
+"years": [
+1507
+],
+"d": 2,
+"titles": {
+"it": "Adorazione dei pastori Allendale"
+},
+"ids": {},
+"n": 14
+},
+"the-creation-of-the-sun-moon-and-plants": {
+"q": "Q3696827",
+"creator": "Q5592",
+"ty": [
+"painting"
+],
+"years": [
+1511
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"danae-gentileschi": {
+"q": "Q3701418",
+"creator": "Q212657",
+"ty": [
+"painting"
+],
+"years": [
+1612
+],
+"d": 0,
+"titles": {
+"it": "Danaë"
+},
+"ids": {},
+"n": 14
+},
+"charles-i-in-three-positions": {
+"q": "Q3998985",
+"creator": "Q150679",
+"ty": [
+"painting"
+],
+"years": [
+1635
+],
+"d": 0,
+"titles": {
+"en": "Charles I (1600-1649)"
+},
+"ids": {},
+"n": 14
+},
+"the-fountain-of-youth": {
+"q": "Q20828882",
+"creator": "Q191748",
+"ty": [
+"painting"
+],
+"years": [
+1546
+],
+"d": 0,
+"titles": {
+"de": "Der Jungbrunnen"
+},
+"ids": {},
+"n": 14
+},
+"view-of-naples": {
+"q": "Q4009224",
+"creator": "Q43270",
+"ty": [
+"painting"
+],
+"years": [
+1554
+],
+"d": 2,
+"titles": {
+"en": "View of the Bay of Naples",
+"nl": "Gezicht op de baai van Napels"
+},
+"ids": {},
+"n": 14
+},
+"saint-mark-preaching-in-alexandria": {
+"q": "Q3910087",
+"creator": "Q17169",
+"ty": [
+"painting"
+],
+"years": [
+1505
+],
+"d": 2,
+"titles": {
+"it": "Predica di San Marco in una piazza di Alessandria d'Egitto"
+},
+"ids": {},
+"n": 14
+},
+"the-tribuna-of-the-uffizi": {
+"q": "Q7840471",
+"creator": "Q702272",
+"ty": [
+"painting"
+],
+"years": [
+1774
+],
+"d": 3,
+"titles": {
+"en": "The Tribuna of the Uffizi"
+},
+"ids": {},
+"n": 14
+},
+"the-favourites-of-the-emperor-honorius": {
+"q": "Q7733565",
+"creator": "Q212754",
+"ty": [
+"painting"
+],
+"years": [
+1883
+],
+"d": 0,
+"titles": {
+"en": "The favourites of the Emperor Honorius"
+},
+"ids": {},
+"n": 14
+},
+"the-lady-with-the-veil": {
+"q": "Q10466368",
+"creator": "Q315102",
+"ty": [
+"painting"
+],
+"years": [
+1768
+],
+"d": 0,
+"titles": {
+"sv": "Damen med slöjan. Konstnärens maka Suzanne Roslin"
+},
+"ids": {},
+"n": 14
+},
+"la-parisienne": {
+"q": "Q15644879",
+"creator": "Q39931",
+"ty": [
+"painting"
+],
+"years": [
+1874
+],
+"d": 0,
+"titles": {
+"en": "La Parisienne"
+},
+"ids": {},
+"n": 14
+},
+"portrait-of-jeanne-samary": {
+"q": "Q3807740",
+"creator": "Q39931",
+"ty": [
+"painting"
+],
+"years": [
+1877
+],
+"d": 0,
+"titles": {
+"fr": "Portrait de l'actrice Jeanne Samary"
+},
+"ids": {},
+"n": 14
+},
+"self-portrait-with-a-black-dog": {
+"q": "Q48651005",
+"creator": "Q34618",
+"ty": [
+"painting"
+],
+"years": [
+1842
+],
+"d": 0,
+"titles": {
+"fr": "Autoportrait dit Courbet au chien noir"
+},
+"ids": {},
+"n": 14
+},
+"the-bathers": {
+"q": "Q18384815",
+"creator": "Q34618",
+"ty": [
+"painting"
+],
+"years": [
+1853
+],
+"d": 0,
+"titles": {
+"fr": "Les Baigneuses"
+},
+"ids": {},
+"n": 14
 }
 }

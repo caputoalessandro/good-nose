@@ -5666,5 +5666,487 @@
 "titles": {},
 "ids": {},
 "n": 10
+},
+"taddei-tondo": {
+"q": "Q2500548",
+"creator": "Q5592",
+"ty": [
+"sculpture",
+"tondo"
+],
+"years": [
+1600
+],
+"d": 95,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"pitti-tondo": {
+"q": "Q785767",
+"creator": "Q5592",
+"ty": [
+"sculpture",
+"tondo"
+],
+"years": [
+1600
+],
+"d": 95,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"medici-madonna": {
+"q": "Q1985071",
+"creator": "Q5592",
+"ty": [
+"statue"
+],
+"years": [
+1600
+],
+"d": 79,
+"titles": {
+"it": "Madonna Medici"
+},
+"ids": {},
+"n": 14
+},
+"crucifix-of-santo-spirito": {
+"q": "Q1572984",
+"creator": "Q5592",
+"ty": [
+"statue"
+],
+"years": [
+1493
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"angel-with-candlestick": {
+"q": "Q2354236",
+"creator": "Q5592",
+"ty": [
+"sculpture"
+],
+"years": [
+1494
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"judith-and-holofernes": {
+"q": "Q1246440",
+"creator": "Q37562",
+"ty": [
+"sculpture"
+],
+"years": [
+1500
+],
+"d": 40,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"well-of-moses": {
+"q": "Q1541884",
+"creator": "Q372367",
+"ty": [
+"statue"
+],
+"years": [
+2000
+],
+"d": 596,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"gero-cross": {
+"q": "Q653601",
+"creator": null,
+"ty": [
+"crucifix",
+"sculpture"
+],
+"years": [
+960
+],
+"d": 10,
+"titles": {
+"en": "Gero Crucifix (Gero Cross)"
+},
+"ids": {},
+"n": 14
+},
+"crouching-venus": {
+"q": "Q2063494",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-250
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"saint-proculus": {
+"q": "Q2418609",
+"creator": "Q5592",
+"ty": [
+"sculpture"
+],
+"years": [
+1500
+],
+"d": 5,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"chair-of-saint-peter": {
+"q": "Q733893",
+"creator": "Q160538",
+"ty": [
+"cathedra",
+"ceremonial chair",
+"reredos",
+"sculpture"
+],
+"years": [
+1700
+],
+"d": 34,
+"titles": {
+"en": "Chair of St. Peter (Cathedra Petri)"
+},
+"ids": {},
+"n": 28
+},
+"atlas": {
+"q": "Q2869431",
+"creator": "Q71409",
+"ty": [
+"built structure",
+"sculpture"
+],
+"years": [
+1937
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"crown-fountain": {
+"q": "Q3005469",
+"creator": "Q1396516",
+"ty": [
+"fountain",
+"sculpture"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"stravinsky-fountain": {
+"q": "Q281309",
+"creator": "Q168704",
+"ty": [
+"fountain",
+"sculpture"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"one-and-three-chairs": {
+"q": "Q1512163",
+"creator": "Q313113",
+"ty": [
+"installation artwork",
+"photograph",
+"sculpture"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"lady-of-baza": {
+"q": "Q2462568",
+"creator": null,
+"ty": [
+"sculpture in the round",
+"statue"
+],
+"years": [
+-400
+],
+"d": 20,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"kouros-of-tenea": {
+"q": "Q3494049",
+"creator": null,
+"ty": [
+"kouros",
+"sculpture"
+],
+"years": [
+-600
+],
+"d": 40,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"great-sphinx-of-tanis": {
+"q": "Q6028852",
+"creator": null,
+"ty": [
+"sphinx statue",
+"statue"
+],
+"years": [
+-2599
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"lion-hunt-of-ashurbanipal": {
+"q": "Q27920165",
+"creator": null,
+"ty": [
+"group of works",
+"sculpture"
+],
+"years": [
+-700
+],
+"d": 55,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"statue-of-ebih-il": {
+"q": "Q477556",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+-2399
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"antikythera-ephebe": {
+"q": "Q2668248",
+"creator": null,
+"ty": [
+"sculpture",
+"statue"
+],
+"years": [
+-339
+],
+"d": 1,
+"titles": {
+"en": "Antikythera Ephebe (Youth of Antikythera)"
+},
+"ids": {},
+"n": 18
+},
+"mesha-stele": {
+"q": "Q724954",
+"creator": null,
+"ty": [
+"archaeological artefact",
+"archaeological find",
+"discovered text",
+"inscription",
+"sculpture",
+"stele"
+],
+"years": [
+-839
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 37
+},
+"black-obelisk-of-shalmaneser-iii": {
+"q": "Q1471650",
+"creator": null,
+"ty": [
+"archaeological artefact",
+"inscription",
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 28
+},
+"serpent-column": {
+"q": "Q588892",
+"creator": null,
+"ty": [
+"sculpture",
+"spiral column",
+"victory column"
+],
+"years": [
+-500
+],
+"d": 22,
+"titles": {},
+"ids": {},
+"n": 28
+},
+"liver-of-piacenza": {
+"q": "Q776429",
+"creator": null,
+"ty": [
+"sculpture",
+"written work"
+],
+"years": [
+-200
+],
+"d": 100,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"pompeii-lakshmi": {
+"q": "Q24269542",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+100
+],
+"d": 50,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"lemnian-athena": {
+"q": "Q950701",
+"creator": "Q177302",
+"ty": [
+"lost sculpture",
+"sculpture"
+],
+"years": [
+-450
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"venus-of-arles": {
+"q": "Q2993019",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+-100
+],
+"d": 80,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"the-little-insurrectionist": {
+"q": "Q555792",
+"creator": "Q11724748",
+"ty": [
+"statue"
+],
+"years": [
+1946
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"statue-of-a-liberated-woman": {
+"q": "Q12836308",
+"creator": "Q622586",
+"ty": [
+"statue"
+],
+"years": [
+1960
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"boy-looking-at-the-moon": {
+"q": "Q500533",
+"creator": "Q525066",
+"ty": [
+"sculpture"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"spire-of-dublin": {
+"q": "Q1134365",
+"creator": "Q262049",
+"ty": [
+"monument",
+"sculpture"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 32
 }
 }
