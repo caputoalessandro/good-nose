@@ -4996,5 +4996,416 @@
 },
 "ids": {},
 "n": 10
+},
+"mask-of-tutankhamun": {
+"q": "Q9048095",
+"creator": null,
+"ty": [
+"death mask"
+],
+"years": [
+-1333,
+-1322
+],
+"d": 1,
+"titles": {
+"en": "Funerary Mask of Tutankhamun"
+},
+"ids": {},
+"n": 35
+},
+"stele-of-the-code-of-hammurabi": {
+"q": "Q93304",
+"creator": null,
+"ty": [
+"code of law"
+],
+"years": [
+-1751
+],
+"d": 4,
+"titles": {},
+"ids": {},
+"n": 100
+},
+"buddhas-of-bamiyan": {
+"q": "Q484458",
+"creator": null,
+"ty": [
+"archaeological site",
+"daibutsu",
+"destroyed artwork",
+"lost sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 87
+},
+"didarganj-yakshi": {
+"q": "Q5274083",
+"creator": null,
+"ty": [
+"archaeological artefact",
+"sculpture",
+"statue"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"statue-of-tara": {
+"q": "Q15297468",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+800
+],
+"d": 50,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"throne-of-maximian": {
+"q": "Q682296",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+600
+],
+"d": 50,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"frankfurter-engel": {
+"q": "Q553189",
+"creator": "Q65990",
+"ty": [
+"Holocaust memorial",
+"LGBT memorial",
+"cautionary memorial",
+"sculpture"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"venus-of-capua": {
+"q": "Q2364240",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+200
+],
+"d": 80,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"dedication-of-nikandre": {
+"q": "Q626757",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+-649
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"torslunda-plates": {
+"q": "Q24761074",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"the-men": {
+"q": "Q16364259",
+"creator": "Q16378737",
+"ty": [
+"group of sculptures",
+"statue"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"irish-hunger-memorial": {
+"q": "Q2899155",
+"creator": "Q22237375",
+"ty": [
+"sculpture"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"national-womens-monument": {
+"q": "Q795063",
+"creator": "Q2857055",
+"ty": [
+"memorial",
+"sculpture"
+],
+"years": [
+1913
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"maligawila-buddha": {
+"q": "Q6743492",
+"creator": null,
+"ty": [
+"colossal statue",
+"statue"
+],
+"years": [
+700
+],
+"d": 50,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"blond-kouros": {
+"q": "Q476532",
+"creator": null,
+"ty": [
+"statue"
+],
+"years": [
+-479
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"adam-of-macedonia": {
+"q": "Q4680067",
+"creator": null,
+"ty": [
+"archaeological find",
+"sculpture"
+],
+"years": [
+-5000
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"jules-rimet-trophy": {
+"q": "Q11867844",
+"creator": "Q1771339",
+"ty": [
+"association football trophy",
+"sculpture"
+],
+"years": [
+1929
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"gradiva": {
+"q": "Q1841379",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"molecule-man": {
+"q": "Q125620994",
+"creator": "Q321527",
+"ty": [
+"sculpture",
+"sculpture series"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"tuxtla-statuette": {
+"q": "Q389847",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+162
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"macgregor-plaque": {
+"q": "Q1590756",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+-2984
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"phra-bang": {
+"q": "Q1365002",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"santo-nino-de-cebu": {
+"q": "Q15054968",
+"creator": null,
+"ty": [
+"Pontifically crowned Christological image",
+"sculpture"
+],
+"years": [
+1600
+],
+"d": 79,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"fist-crushing-a-u-s-fighter-plane": {
+"q": "Q4115476",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"statue-of-humanity": {
+"q": "Q343981",
+"creator": "Q452042",
+"ty": [
+"destroyed building or structure",
+"sculpture"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"chiwara": {
+"q": "Q4892684",
+"creator": null,
+"ty": [
+"group of works"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"madama-lucrezia": {
+"q": "Q1115154",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"arca-di-san-domenico": {
+"q": "Q2417706",
+"creator": "Q5592",
+"ty": [
+"funerary structure",
+"sarcophagus",
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"statue-of-bruce-lee": {
+"q": "Q4353553",
+"creator": "Q8930589",
+"ty": [
+"statue"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
 }
 }

@@ -11982,5 +11982,1319 @@
 "openlibrary": "OL8444831W"
 },
 "n": 26
+},
+"the-narrative-of-arthur-gordon-pym-of-na": {
+"q": "Q615383",
+"creator": "Q16867",
+"ty": [
+"literary work"
+],
+"years": [
+1838
+],
+"d": 0,
+"titles": {
+"en": "The Narrative of Arthur Gordon Pym of Nantucket"
+},
+"ids": {
+"openlibrary": "OL40962W"
+},
+"n": 29
+},
+"confessions-rousseau": {
+"q": "Q1207595",
+"creator": "Q6527",
+"ty": [
+"literary work"
+],
+"years": [
+1782
+],
+"d": 0,
+"titles": {
+"fr": "Les Confessions"
+},
+"ids": {
+"openlibrary": "OL15369804W"
+},
+"n": 29
+},
+"the-end-of-eternity": {
+"q": "Q466196",
+"creator": "Q34981",
+"ty": [
+"literary work"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {
+"fr": "La Fin de l'Éternité",
+"en": "The End of Eternity"
+},
+"ids": {
+"openlibrary": "OL46108W"
+},
+"n": 28
+},
+"the-structure-of-scientific-revolutions": {
+"q": "Q951060",
+"creator": "Q184980",
+"ty": [
+"literary work"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"en": "The Structure of Scientific Revolutions"
+},
+"ids": {
+"openlibrary": "OL3259254W"
+},
+"n": 28
+},
+"shogun": {
+"q": "Q1336124",
+"creator": "Q316802",
+"ty": [
+"literary work"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"en": "Shōgun"
+},
+"ids": {
+"openlibrary": "OL26785215M"
+},
+"n": 28
+},
+"hard-times": {
+"q": "Q1340493",
+"creator": "Q5686",
+"ty": [
+"literary work"
+],
+"years": [
+1854
+],
+"d": 0,
+"titles": {
+"en": "Hard Times: For These Times"
+},
+"ids": {
+"openlibrary": "OL8193387W"
+},
+"n": 28
+},
+"heptameron": {
+"q": "Q1425915",
+"creator": "Q190058",
+"ty": [
+"literary work"
+],
+"years": [
+1558
+],
+"d": 0,
+"titles": {
+"fr": "L'Heptaméron"
+},
+"ids": {
+"openlibrary": "OL1147931W"
+},
+"n": 28
+},
+"fantastic-mr-fox": {
+"q": "Q2320903",
+"creator": "Q25161",
+"ty": [
+"literary work"
+],
+"years": [
+1962,
+1970
+],
+"d": 0,
+"titles": {
+"en": "Fantastic Mr Fox"
+},
+"ids": {
+"openlibrary": "OL45804W"
+},
+"n": 28
+},
+"the-perks-of-being-a-wallflower": {
+"q": "Q7723889",
+"creator": "Q2070360",
+"ty": [
+"literary work"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"en": "The Perks Of Being A Wallflower"
+},
+"ids": {
+"openlibrary": "OL875437W"
+},
+"n": 28
+},
+"the-long-walk": {
+"q": "Q384160",
+"creator": "Q39829",
+"ty": [
+"literary work"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {
+"en": "The Long Walk"
+},
+"ids": {
+"openlibrary": "OL14917769W"
+},
+"n": 27
+},
+"the-help": {
+"q": "Q461303",
+"creator": "Q240515",
+"ty": [
+"literary work"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "The Help"
+},
+"ids": {
+"openlibrary": "OL11999891W"
+},
+"n": 27
+},
+"first-love": {
+"q": "Q1189993",
+"creator": "Q42831",
+"ty": [
+"literary work"
+],
+"years": [
+1860
+],
+"d": 0,
+"titles": {
+"ru": "Первая любовь"
+},
+"ids": {
+"openlibrary": "OL43298W"
+},
+"n": 27
+},
+"the-sea-wolf": {
+"q": "Q1196857",
+"creator": "Q45765",
+"ty": [
+"literary work"
+],
+"years": [
+1904
+],
+"d": 0,
+"titles": {
+"en": "The Sea-Wolf"
+},
+"ids": {
+"openlibrary": "OL144824W"
+},
+"n": 27
+},
+"the-invincible": {
+"q": "Q1197675",
+"creator": "Q6530",
+"ty": [
+"literary work"
+],
+"years": [
+1955,
+1964
+],
+"d": 0,
+"titles": {
+"pl": "Niezwyciężony"
+},
+"ids": {
+"openlibrary": "OL109498W"
+},
+"n": 27
+},
+"an-american-tragedy": {
+"q": "Q604418",
+"creator": "Q486096",
+"ty": [
+"literary work"
+],
+"years": [
+1925
+],
+"d": 0,
+"titles": {
+"en": "An American Tragedy"
+},
+"ids": {
+"openlibrary": "OL7577154M"
+},
+"n": 27
+},
+"the-monkeys-paw": {
+"q": "Q1210939",
+"creator": "Q1385758",
+"ty": [
+"literary work"
+],
+"years": [
+1902
+],
+"d": 0,
+"titles": {
+"en": "The Monkey's Paw"
+},
+"ids": {},
+"n": 27
+},
+"the-lovely-bones": {
+"q": "Q1783411",
+"creator": "Q239934",
+"ty": [
+"literary work"
+],
+"years": [
+2003
+],
+"d": 1,
+"titles": {
+"en": "The Lovely Bones"
+},
+"ids": {
+"openlibrary": "OL5962664W"
+},
+"n": 27
+},
+"discourse-on-voluntary-servitude": {
+"q": "Q3030191",
+"creator": "Q290227",
+"ty": [
+"literary work"
+],
+"years": [
+1576
+],
+"d": 0,
+"titles": {
+"fr": "Le discours de la servitude volontaire"
+},
+"ids": {
+"openlibrary": "OL8690630W"
+},
+"n": 27
+},
+"red-dragon": {
+"q": "Q9144808",
+"creator": "Q313377",
+"ty": [
+"literary work"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"en": "Red Dragon"
+},
+"ids": {
+"openlibrary": "OL23480W"
+},
+"n": 27
+},
+"project-hail-mary": {
+"q": "Q106852836",
+"creator": "Q18590295",
+"ty": [
+"literary work"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "Project Hail Mary"
+},
+"ids": {
+"openlibrary": "OL21745884W"
+},
+"n": 27
+},
+"the-day-of-the-jackal": {
+"q": "Q26085",
+"creator": "Q249197",
+"ty": [
+"literary work"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"en": "The Day of the Jackal"
+},
+"ids": {
+"openlibrary": "OL20261655W"
+},
+"n": 26
+},
+"a-princess-of-mars": {
+"q": "Q475589",
+"creator": "Q148234",
+"ty": [
+"literary work"
+],
+"years": [
+1911,
+1912,
+1917
+],
+"d": 0,
+"titles": {
+"en": "Under the Moons of Mars"
+},
+"ids": {
+"openlibrary": "OL1418187W"
+},
+"n": 26
+},
+"great-hymn-to-the-aten": {
+"q": "Q737001",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 26
+},
+"tain-bo-cuailnge": {
+"q": "Q399113",
+"creator": null,
+"ty": [
+"Táin Bó",
+"legend",
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL18180162W"
+},
+"n": 26
+},
+"the-tinderbox": {
+"q": "Q1167862",
+"creator": "Q5673",
+"ty": [
+"literary work"
+],
+"years": [
+1835
+],
+"d": 0,
+"titles": {
+"da": "Fyrtøiet"
+},
+"ids": {
+"openlibrary": "OL25520W"
+},
+"n": 26
+},
+"muallaqat": {
+"q": "Q1179713",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"ar": "المعلقات"
+},
+"ids": {},
+"n": 26
+},
+"mort": {
+"q": "Q843400",
+"creator": "Q46248",
+"ty": [
+"literary work"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"en": "Mort"
+},
+"ids": {
+"openlibrary": "OL453658W"
+},
+"n": 26
+},
+"william-tell": {
+"q": "Q937281",
+"creator": "Q22670",
+"ty": [
+"literary work"
+],
+"years": [
+1803,
+1804
+],
+"d": 0,
+"titles": {
+"de": "Wilhelm Tell"
+},
+"ids": {
+"openlibrary": "OL20263239W"
+},
+"n": 26
+},
+"invictus": {
+"q": "Q623508",
+"creator": "Q552617",
+"ty": [
+"literary work"
+],
+"years": [
+1875,
+1888
+],
+"d": 0,
+"titles": {
+"la": "Hinde"
+},
+"ids": {},
+"n": 26
+},
+"tarzan-of-the-apes": {
+"q": "Q655296",
+"creator": "Q148234",
+"ty": [
+"literary work"
+],
+"years": [
+1912
+],
+"d": 2,
+"titles": {
+"en": "Tarzan of the Apes"
+},
+"ids": {
+"openlibrary": "OL3851241W"
+},
+"n": 26
+},
+"venus-in-furs": {
+"q": "Q677592",
+"creator": "Q78474",
+"ty": [
+"literary work"
+],
+"years": [
+1869,
+1870
+],
+"d": 0,
+"titles": {
+"de": "Venus im Pelz"
+},
+"ids": {
+"openlibrary": "OL20817561W"
+},
+"n": 26
+},
+"the-bad-beginning": {
+"q": "Q678277",
+"creator": "Q1060636",
+"ty": [
+"literary work"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"en": "The Bad Beginning"
+},
+"ids": {
+"openlibrary": "OL15104151W"
+},
+"n": 26
+},
+"the-time-travelers-wife": {
+"q": "Q1212645",
+"creator": "Q113233",
+"ty": [
+"literary work"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "The Time Traveler's Wife"
+},
+"ids": {
+"openlibrary": "OL4720160W"
+},
+"n": 26
+},
+"william-wilson": {
+"q": "Q1275853",
+"creator": "Q16867",
+"ty": [
+"literary work"
+],
+"years": [
+1839
+],
+"d": 0,
+"titles": {
+"en": "William Wilson"
+},
+"ids": {},
+"n": 26
+},
+"the-gunslinger": {
+"q": "Q1422318",
+"creator": "Q39829",
+"ty": [
+"literary work"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {
+"en": "The Dark Tower: The Gunslinger"
+},
+"ids": {
+"openlibrary": "OL81628W"
+},
+"n": 26
+},
+"the-hero-with-a-thousand-faces": {
+"q": "Q176734",
+"creator": "Q295516",
+"ty": [
+"literary work"
+],
+"years": [
+1949
+],
+"d": 0,
+"titles": {
+"en": "The Hero with a Thousand Faces"
+},
+"ids": {
+"openlibrary": "OL4888630W"
+},
+"n": 25
+},
+"therese-desqueyroux": {
+"q": "Q31285",
+"creator": "Q81685",
+"ty": [
+"literary work"
+],
+"years": [
+1927
+],
+"d": 0,
+"titles": {
+"fr": "Thérèse Desqueyroux"
+},
+"ids": {
+"openlibrary": "OL10340970W"
+},
+"n": 25
+},
+"stardust": {
+"q": "Q1166201",
+"creator": "Q210059",
+"ty": [
+"literary work"
+],
+"years": [
+1998,
+1999
+],
+"d": 0,
+"titles": {
+"en": "Stardust"
+},
+"ids": {
+"openlibrary": "OL9009332W"
+},
+"n": 25
+},
+"the-rebel": {
+"q": "Q1195789",
+"creator": "Q34670",
+"ty": [
+"literary work"
+],
+"years": [
+1951
+],
+"d": 0,
+"titles": {
+"fr": "L’Homme révolté"
+},
+"ids": {
+"openlibrary": "OL1230600W"
+},
+"n": 25
+},
+"the-black-tulip": {
+"q": "Q1141764",
+"creator": "Q38337",
+"ty": [
+"literary work"
+],
+"years": [
+1850
+],
+"d": 0,
+"titles": {
+"fr": "La Tulipe noire"
+},
+"ids": {
+"openlibrary": "OL1541688W"
+},
+"n": 25
+},
+"the-well-of-loneliness": {
+"q": "Q1514807",
+"creator": "Q237639",
+"ty": [
+"literary work"
+],
+"years": [
+1928
+],
+"d": 0,
+"titles": {
+"en": "The Well of Loneliness"
+},
+"ids": {
+"openlibrary": "OL3297469W"
+},
+"n": 25
+},
+"ms-found-in-a-bottle": {
+"q": "Q604098",
+"creator": "Q16867",
+"ty": [
+"literary work"
+],
+"years": [
+1833
+],
+"d": 0,
+"titles": {
+"en": "MS. Found in a Bottle"
+},
+"ids": {},
+"n": 25
+},
+"the-cossacks": {
+"q": "Q1214043",
+"creator": "Q7243",
+"ty": [
+"literary work"
+],
+"years": [
+1862,
+1863
+],
+"d": 0,
+"titles": {
+"ru": "Казаки"
+},
+"ids": {
+"openlibrary": "OL15698347W"
+},
+"n": 25
+},
+"the-lady-of-shalott-tennyson": {
+"q": "Q2091538",
+"creator": "Q173869",
+"ty": [
+"literary work"
+],
+"years": [
+1833
+],
+"d": 1,
+"titles": {
+"en": "The Lady of Shalott"
+},
+"ids": {},
+"n": 25
+},
+"tirukkural": {
+"q": "Q2167085",
+"creator": "Q2353373",
+"ty": [
+"literary work"
+],
+"years": [
+1296
+],
+"d": 796,
+"titles": {
+"ta": "திருக்குறள்"
+},
+"ids": {
+"openlibrary": "OL23221253W"
+},
+"n": 25
+},
+"dance-dance-dance": {
+"q": "Q2362776",
+"creator": "Q134798",
+"ty": [
+"literary work"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"ja": "ダンス・ダンス・ダンス"
+},
+"ids": {
+"openlibrary": "OL2625539W"
+},
+"n": 25
+},
+"the-iron-heel": {
+"q": "Q2465752",
+"creator": "Q45765",
+"ty": [
+"literary work"
+],
+"years": [
+1908
+],
+"d": 0,
+"titles": {
+"en": "The Iron Heel"
+},
+"ids": {
+"openlibrary": "OL25328209W"
+},
+"n": 25
+},
+"the-scarlet-plague": {
+"q": "Q2634129",
+"creator": "Q45765",
+"ty": [
+"literary work"
+],
+"years": [
+1912
+],
+"d": 0,
+"titles": {
+"en": "The Scarlet Plague"
+},
+"ids": {
+"openlibrary": "OL74485W"
+},
+"n": 25
+},
+"ready-player-one": {
+"q": "Q3906523",
+"creator": "Q3732112",
+"ty": [
+"literary work"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"en": "Ready Player One"
+},
+"ids": {
+"musicbrainz": "74cebfff-b24e-4e16-8761-86ec72a8f7a5",
+"openlibrary": "OL15936512W"
+},
+"n": 25
+},
+"world-war-z": {
+"q": "Q28172",
+"creator": "Q28170",
+"ty": [
+"literary work"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "World War Z"
+},
+"ids": {
+"openlibrary": "OL5969057W"
+},
+"n": 24
+},
+"zadig": {
+"q": "Q140057",
+"creator": "Q9068",
+"ty": [
+"literary work"
+],
+"years": [
+1747
+],
+"d": 0,
+"titles": {
+"fr": "Zadig ou la Destinée",
+"uk": "Задіґ, або Талан",
+"ru": "Задиг, или Судьба",
+"en": "Zadig; or, The Book of Fate",
+"fi": "Sallimus: itämainen kertomus"
+},
+"ids": {
+"openlibrary": "OL100665W"
+},
+"n": 24
+},
+"south-of-the-border-west-of-the-sun": {
+"q": "Q466412",
+"creator": "Q134798",
+"ty": [
+"literary work"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"ja": "国境の南、太陽の西"
+},
+"ids": {
+"openlibrary": "OL2625514W"
+},
+"n": 24
+},
+"the-prague-cemetery": {
+"q": "Q1193601",
+"creator": "Q12807",
+"ty": [
+"literary work"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"it": "Il cimitero di Praga"
+},
+"ids": {
+"openlibrary": "OL15653145W"
+},
+"n": 24
+},
+"ringworld": {
+"q": "Q1505793",
+"creator": "Q316610",
+"ty": [
+"literary work"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"en": "Ringworld"
+},
+"ids": {
+"musicbrainz": "73ee9d0f-97f5-474b-a0d1-4f4df29f7e5a",
+"openlibrary": "OL510405W"
+},
+"n": 24
+},
+"konjaku-monogatarishu": {
+"q": "Q1507085",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [
+1200
+],
+"d": 80,
+"titles": {
+"ja": "今昔物語集"
+},
+"ids": {},
+"n": 24
+},
+"exemplary-novels": {
+"q": "Q555699",
+"creator": "Q5682",
+"ty": [
+"literary work"
+],
+"years": [
+1613
+],
+"d": 0,
+"titles": {
+"es": "Novelas ejemplares"
+},
+"ids": {
+"openlibrary": "OL273392W"
+},
+"n": 24
+},
+"the-dark-forest": {
+"q": "Q607276",
+"creator": "Q607588",
+"ty": [
+"literary work"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"zh": "黑暗森林"
+},
+"ids": {
+"openlibrary": "OL20008029W"
+},
+"n": 24
+},
+"the-swiss-family-robinson": {
+"q": "Q665715",
+"creator": "Q115822",
+"ty": [
+"literary work"
+],
+"years": [
+1812
+],
+"d": 0,
+"titles": {
+"de": "Der Schweizerische Robinson"
+},
+"ids": {
+"openlibrary": "OL15406011W"
+},
+"n": 24
+},
+"o-captain-my-captain": {
+"q": "Q2008338",
+"creator": "Q81438",
+"ty": [
+"literary work"
+],
+"years": [
+1865
+],
+"d": 0,
+"titles": {
+"en": "O Captain! My Captain!"
+},
+"ids": {
+"openlibrary": "OL15437161W"
+},
+"n": 24
+},
+"the-sirens-of-titan": {
+"q": "Q2294155",
+"creator": "Q49074",
+"ty": [
+"literary work"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"en": "The Sirens of Titan"
+},
+"ids": {
+"musicbrainz": "62a362f3-ed1a-418d-b765-5231bac83e07",
+"openlibrary": "OL98485W"
+},
+"n": 24
+},
+"bridget-joness-diary": {
+"q": "Q2387225",
+"creator": "Q232359",
+"ty": [
+"literary work"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"en": "Bridget Jones's Diary"
+},
+"ids": {
+"openlibrary": "OL547745W"
+},
+"n": 24
+},
+"the-fate-of-a-man": {
+"q": "Q2655348",
+"creator": "Q42398",
+"ty": [
+"literary work"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {
+"ru": "Судьба человека"
+},
+"ids": {},
+"n": 24
+},
+"mother-goose-tales": {
+"q": "Q5104112",
+"creator": "Q128460",
+"ty": [
+"literary cycle",
+"literary work"
+],
+"years": [
+1695,
+1697
+],
+"d": 0,
+"titles": {
+"fr": "Les Contes de ma mère l'Oye"
+},
+"ids": {
+"openlibrary": "OL15234518W"
+},
+"n": 24
+},
+"the-forty-rules-of-love": {
+"q": "Q6097842",
+"creator": "Q270739",
+"ty": [
+"literary work"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"tr": "Aşk",
+"en": "The Forty Rules of Love"
+},
+"ids": {
+"openlibrary": "OL20411060W"
+},
+"n": 24
+},
+"miss-peregrines-home-for-peculiar-childr": {
+"q": "Q6877267",
+"creator": "Q7293486",
+"ty": [
+"literary work"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"en": "Miss Peregrine's Home for Peculiar Children"
+},
+"ids": {
+"openlibrary": "OL16151508W"
+},
+"n": 24
+},
+"submission": {
+"q": "Q18643289",
+"creator": "Q103114",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"fr": "Soumission"
+},
+"ids": {
+"openlibrary": "OL20000335W"
+},
+"n": 24
+},
+"bostan": {
+"q": "Q446972",
+"creator": "Q170302",
+"ty": [
+"literary work"
+],
+"years": [
+1257
+],
+"d": 0,
+"titles": {
+"fa": "بوستان"
+},
+"ids": {},
+"n": 29
+},
+"chu-ci": {
+"q": "Q874601",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL18235251W"
+},
+"n": 29
+},
+"greek-anthology": {
+"q": "Q8934183",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 26
+},
+"amores": {
+"q": "Q474088",
+"creator": "Q7198",
+"ty": [
+"literary work"
+],
+"years": [
+-14
+],
+"d": 2,
+"titles": {
+"la": "Amores"
+},
+"ids": {
+"openlibrary": "OL97772W"
+},
+"n": 24
+},
+"hypnerotomachia-poliphili": {
+"q": "Q914235",
+"creator": "Q27767305",
+"ty": [
+"literary work"
+],
+"years": [
+1499
+],
+"d": 0,
+"titles": {
+"la": "Hypnerotomachia Poliphili, ubi humana omnia non nisi somnium esse docet. Atque obiter plurima scitu sane quam digna commemorat."
+},
+"ids": {},
+"n": 27
+},
+"sidereus-nuncius": {
+"q": "Q1457297",
+"creator": "Q307",
+"ty": [
+"literary work",
+"scientific work"
+],
+"years": [
+1610
+],
+"d": 0,
+"titles": {
+"la": "Sidereus nuncius magna longeque admirabilia spectacula pandens, suspiciendaque proponens vnicuique praesertim vero philosophis"
+},
+"ids": {
+"openlibrary": "OL16806156W"
+},
+"n": 27
+},
+"madness-and-civilization": {
+"q": "Q2335578",
+"creator": "Q44272",
+"ty": [
+"literary work"
+],
+"years": [
+1961,
+1964
+],
+"d": 0,
+"titles": {
+"fr": "Histoire de la folie à l'âge classique"
+},
+"ids": {
+"openlibrary": "OL10477583W"
+},
+"n": 26
+},
+"the-fisherman-and-his-wife": {
+"q": "Q316990",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [
+1812
+],
+"d": 0,
+"titles": {
+"de": "Vom Fischer und seiner Frau"
+},
+"ids": {
+"openlibrary": "OL497651W"
+},
+"n": 26
 }
 }

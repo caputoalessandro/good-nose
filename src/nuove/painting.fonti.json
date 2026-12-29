@@ -9360,5 +9360,308 @@
 },
 "ids": {},
 "n": 16
+},
+"the-lunch": {
+"q": "Q2535473",
+"creator": "Q297",
+"ty": [
+"painting"
+],
+"years": [
+1617
+],
+"d": 1,
+"titles": {
+"es": "El almuerzo"
+},
+"ids": {},
+"n": 23
+},
+"the-rape-of-the-daughters-of-leucippus": {
+"q": "Q644936",
+"creator": "Q5599",
+"ty": [
+"painting"
+],
+"years": [
+1618
+],
+"d": 0,
+"titles": {
+"de": "Raub der Töchter des Leukippos",
+"en": "The Rape of the Daughters of Leuccipus"
+},
+"ids": {},
+"n": 21
+},
+"self-portrait-without-beard": {
+"q": "Q22329831",
+"creator": "Q5582",
+"ty": [
+"painting",
+"self-portrait"
+],
+"years": [
+1889
+],
+"d": 0,
+"titles": {
+"en": "Portrait of Vincent Willem van Gogh (1853-1890)",
+"nl": "Portret van Vincent Willem van Gogh (1853-1890)"
+},
+"ids": {},
+"n": 18
+},
+"the-constitution-of-3-may-1791": {
+"q": "Q4231515",
+"creator": "Q189117",
+"ty": [
+"painting"
+],
+"years": [
+1891
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"the-green-christ": {
+"q": "Q2504917",
+"creator": "Q37693",
+"ty": [
+"painting"
+],
+"years": [
+1889
+],
+"d": 0,
+"titles": {
+"fr": "Le Christ vert, ou Calvaire breton"
+},
+"ids": {},
+"n": 17
+},
+"portrait-of-emile-zola": {
+"q": "Q2529703",
+"creator": "Q40599",
+"ty": [
+"painting"
+],
+"years": [
+1868
+],
+"d": 0,
+"titles": {
+"fr": "Portrait d'Émile Zola"
+},
+"ids": {},
+"n": 17
+},
+"freedom-of-worship": {
+"q": "Q714794",
+"creator": "Q271884",
+"ty": [
+"painting"
+],
+"years": [
+1943
+],
+"d": 0,
+"titles": {
+"en": "Freedom of Worship"
+},
+"ids": {},
+"n": 16
+},
+"the-magdalen-reading": {
+"q": "Q3039856",
+"creator": "Q68631",
+"ty": [
+"painting"
+],
+"years": [
+1435
+],
+"d": 3,
+"titles": {
+"nl": "Marie-Madeleine lisant",
+"en": "The Magdalen Reading"
+},
+"ids": {},
+"n": 16
+},
+"the-annunciation-caravaggio": {
+"q": "Q1448728",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1609
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"tarquin-and-lucretia": {
+"q": "Q1652981",
+"creator": "Q47551",
+"ty": [
+"painting"
+],
+"years": [
+1571
+],
+"d": 0,
+"titles": {
+"en": "Tarquin and Lucretia"
+},
+"ids": {},
+"n": 16
+},
+"portrait-of-irene-cahen-danvers": {
+"q": "Q3937570",
+"creator": "Q39931",
+"ty": [
+"painting"
+],
+"years": [
+1880
+],
+"d": 0,
+"titles": {
+"de": "Irène Cahen d'Anvers (La Petite Irène)"
+},
+"ids": {},
+"n": 16
+},
+"manuel-osorio-manrique-de-zuniga": {
+"q": "Q3035829",
+"creator": "Q5432",
+"ty": [
+"painting"
+],
+"years": [
+1787
+],
+"d": 0,
+"titles": {
+"en": "Manuel Osorio Manrique de Zuñiga (1784–1792)"
+},
+"ids": {},
+"n": 15
+},
+"helena-fourment-in-a-fur-robe": {
+"q": "Q3788158",
+"creator": "Q5599",
+"ty": [
+"painting"
+],
+"years": [
+1637
+],
+"d": 1,
+"titles": {
+"en": "Helena Fourment in a Fur Robe",
+"nl": "Het pelsken"
+},
+"ids": {},
+"n": 15
+},
+"cross-in-the-mountains": {
+"q": "Q884782",
+"creator": "Q104884",
+"ty": [
+"painting"
+],
+"years": [
+1807
+],
+"d": 1,
+"titles": {
+"en": "The Tetschen Altar (The Cross in the Mountains)"
+},
+"ids": {},
+"n": 15
+},
+"ia-orana-maria": {
+"q": "Q1118465",
+"creator": "Q37693",
+"ty": [
+"painting"
+],
+"years": [
+1891
+],
+"d": 0,
+"titles": {
+"ty": "IA ORANA MARIA"
+},
+"ids": {},
+"n": 15
+},
+"bulb-fields": {
+"q": "Q4987244",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1883
+],
+"d": 0,
+"titles": {
+"en": "Flower Beds in Holland"
+},
+"ids": {},
+"n": 15
+},
+"cleopatra-and-caesar": {
+"q": "Q12899114",
+"creator": "Q212499",
+"ty": [
+"painting"
+],
+"years": [
+1866
+],
+"d": 0,
+"titles": {
+"fr": "Cléopâtre et César"
+},
+"ids": {},
+"n": 15
+},
+"circe-invidiosa": {
+"q": "Q5121363",
+"creator": "Q212754",
+"ty": [
+"painting"
+],
+"years": [
+1892
+],
+"d": 0,
+"titles": {
+"en": "Circe Invidiosa",
+"la": "Circe Invidiosa"
+},
+"ids": {},
+"n": 15
+},
+"siyah-qalam": {
+"q": "Q2470155",
+"creator": null,
+"ty": [
+"group of works",
+"human"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 11
 }
 }
