@@ -6791,5 +6791,616 @@
 "titles": {},
 "ids": {},
 "n": 12
+},
+"love-hina": {
+"q": "Q322613",
+"creator": "Q311589",
+"ty": [
+"manga series"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"ja": "ラブひな"
+},
+"ids": {},
+"n": 37
+},
+"vampire-knight": {
+"q": "Q270595",
+"creator": "Q239360",
+"ty": [
+"manga series"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"ja": "ヴァンパイア騎士"
+},
+"ids": {},
+"n": 35
+},
+"claymore": {
+"q": "Q476230",
+"creator": "Q622057",
+"ty": [
+"manga series"
+],
+"years": [
+2007
+],
+"d": 6,
+"titles": {
+"ja": "CLAYMORE"
+},
+"ids": {},
+"n": 33
+},
+"the-seven-deadly-sins": {
+"q": "Q9048543",
+"creator": "Q11648718",
+"ty": [
+"manga series"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"ja": "七つの大罪"
+},
+"ids": {},
+"n": 33
+},
+"black-clover": {
+"q": "Q20638503",
+"creator": "Q17161012",
+"ty": [
+"manga series"
+],
+"years": [
+2015,
+2019
+],
+"d": 0,
+"titles": {
+"ja": "ブラッククローバー"
+},
+"ids": {},
+"n": 33
+},
+"oh-my-goddess": {
+"q": "Q467681",
+"creator": "Q551551",
+"ty": [
+"manga series"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"ja": "ああっ女神さまっ"
+},
+"ids": {},
+"n": 32
+},
+"future-diary": {
+"q": "Q494357",
+"creator": "Q3469336",
+"ty": [
+"manga series"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"ja": "未来日記"
+},
+"ids": {},
+"n": 32
+},
+"tokyo-revengers": {
+"q": "Q63981675",
+"creator": "Q17221115",
+"ty": [
+"manga series"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"ja": "東京卍リベンジャーズ"
+},
+"ids": {},
+"n": 30
+},
+"my-dress-up-darling": {
+"q": "Q65235036",
+"creator": "Q11594179",
+"ty": [
+"manga series"
+],
+"years": [
+2018,
+2019,
+2020,
+2021,
+2022,
+2023,
+2024,
+2025
+],
+"d": 0,
+"titles": {
+"ja": "その着せ替え人形は恋をする"
+},
+"ids": {},
+"n": 28
+},
+"magi": {
+"q": "Q761921",
+"creator": "Q5973592",
+"ty": [
+"manga series"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"ja": "マギ"
+},
+"ids": {},
+"n": 27
+},
+"zatch-bell": {
+"q": "Q531298",
+"creator": "Q972529",
+"ty": [
+"manga series"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"ja": "金色のガッシュ!!"
+},
+"ids": {},
+"n": 26
+},
+"fushigi-yugi": {
+"q": "Q696210",
+"creator": "Q234417",
+"ty": [
+"manga series"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"ja": "ふしぎ遊戯"
+},
+"ids": {},
+"n": 26
+},
+"hamtaro": {
+"q": "Q696310",
+"creator": "Q3072264",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "とっとこハム太郎"
+},
+"ids": {},
+"n": 26
+},
+"sayonara-zetsubou-sensei": {
+"q": "Q844599",
+"creator": "Q531917",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "さよなら絶望先生"
+},
+"ids": {},
+"n": 26
+},
+"noragami": {
+"q": "Q11147846",
+"creator": "Q9128292",
+"ty": [
+"manga series"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"ja-kana": "ノラガミ"
+},
+"ids": {},
+"n": 26
+},
+"bungo-stray-dogs": {
+"q": "Q17215635",
+"creator": "Q18700410",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "文豪ストレイドッグス"
+},
+"ids": {},
+"n": 26
+},
+"basilisk": {
+"q": "Q282464",
+"creator": "Q11270027",
+"ty": [
+"manga series"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"ja": "バジリスク 〜甲賀忍法帖〜"
+},
+"ids": {},
+"n": 25
+},
+"blue-exorcist": {
+"q": "Q495919",
+"creator": "Q1093746",
+"ty": [
+"manga series"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"ja": "青の祓魔師"
+},
+"ids": {},
+"n": 25
+},
+"honey-and-clover": {
+"q": "Q546916",
+"creator": "Q271610",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "ハチミツとクローバー"
+},
+"ids": {
+"openlibrary": "OL13752799W"
+},
+"n": 25
+},
+"magic-knight-rayearth": {
+"q": "Q696236",
+"creator": "Q334471",
+"ty": [
+"manga series"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {
+"ja": "魔法騎士レイアース"
+},
+"ids": {},
+"n": 25
+},
+"rozen-maiden": {
+"q": "Q865487",
+"creator": "Q1053897",
+"ty": [
+"manga series"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"de": "Rozen Maiden"
+},
+"ids": {},
+"n": 25
+},
+"sakamoto-days": {
+"q": "Q105087026",
+"creator": "Q104013483",
+"ty": [
+"manga series"
+],
+"years": [
+2020,
+2021,
+2022,
+2023,
+2024,
+2025
+],
+"d": 0,
+"titles": {
+"ja": "SAKAMOTO DAYS"
+},
+"ids": {},
+"n": 25
+},
+"pandora-hearts": {
+"q": "Q868899",
+"creator": "Q290896",
+"ty": [
+"manga series"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"ja": "PandoraHearts"
+},
+"ids": {},
+"n": 24
+},
+"no-matter-how-i-look-at-it-its-you-guys": {
+"q": "Q1113182",
+"creator": "Q11632860",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "私がモテないのはどう考えてもお前らが悪い!"
+},
+"ids": {},
+"n": 23
+},
+"deadman-wonderland": {
+"q": "Q482790",
+"creator": "Q11569667",
+"ty": [
+"manga series"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"ja": "デッドマン・ワンダーランド"
+},
+"ids": {},
+"n": 23
+},
+"himouto-umaru-chan": {
+"q": "Q11481912",
+"creator": "Q11305485",
+"ty": [
+"manga series"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {
+"ja": "干物妹!うまるちゃん"
+},
+"ids": {},
+"n": 23
+},
+"kekkaishi": {
+"q": "Q526332",
+"creator": "Q3120545",
+"ty": [
+"manga series"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"ja": "結界師"
+},
+"ids": {},
+"n": 20
+},
+"cross-game": {
+"q": "Q583368",
+"creator": "Q351742",
+"ty": [
+"manga series"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"ja": "クロスゲーム"
+},
+"ids": {},
+"n": 16
+},
+"h2": {
+"q": "Q652892",
+"creator": "Q351742",
+"ty": [
+"manga series"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"ja": "H2"
+},
+"ids": {},
+"n": 16
+},
+"the-girl-from-the-other-side": {
+"q": "Q28684663",
+"creator": "Q99887237",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "とつくにの少女"
+},
+"ids": {
+"openlibrary": "OL20056423W"
+},
+"n": 16
+},
+"arte": {
+"q": "Q48746809",
+"creator": "Q42739028",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "アルテ"
+},
+"ids": {},
+"n": 16
+},
+"ranking-of-kings": {
+"q": "Q65273549",
+"creator": "Q108776616",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "王様ランキング"
+},
+"ids": {},
+"n": 16
+},
+"bastard": {
+"q": "Q60438528",
+"creator": "Q1343976",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "BASTARD!! -暗黒の破壊神-"
+},
+"ids": {},
+"n": 16
+},
+"i-s": {
+"q": "Q1139738",
+"creator": "Q452246",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "Is̎"
+},
+"ids": {},
+"n": 16
+},
+"detroit-metal-city": {
+"q": "Q1152489",
+"creator": "Q3196892",
+"ty": [
+"conflation",
+"manga series",
+"original video animation"
+],
+"years": [
+2008
+],
+"d": 3,
+"titles": {
+"ja": "デトロイト・メタル・シティ"
+},
+"ids": {
+"imdb": "tt1142972"
+},
+"n": 16
+},
+"pop-team-epic": {
+"q": "Q24875612",
+"creator": "Q30302044",
+"ty": [
+"manga"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"girl-genius": {
+"q": "Q2639409",
+"creator": "Q13476369",
+"ty": [
+"comic book series",
+"novel series",
+"webcomic"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"joe-bar-team": {
+"q": "Q1691333",
+"creator": "Q3066352",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"lou": {
+"q": "Q1856044",
+"creator": "Q3189602",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 10
 }
 }

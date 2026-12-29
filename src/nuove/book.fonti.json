@@ -19673,5 +19673,1276 @@
 },
 "ids": {},
 "n": 30
+},
+"harry-potter-and-the-order-of-the-phoeni": {
+"q": "Q80817",
+"creator": "Q34660",
+"ty": [
+"literary work"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "Harry Potter and the Order of the Phoenix"
+},
+"ids": {
+"openlibrary": "OL82548W"
+},
+"n": 93
+},
+"harry-potter-and-the-half-blood-prince": {
+"q": "Q46887",
+"creator": "Q34660",
+"ty": [
+"literary work"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "Harry Potter and the Half-Blood Prince"
+},
+"ids": {
+"openlibrary": "OL82565W"
+},
+"n": 91
+},
+"the-two-towers": {
+"q": "Q332388",
+"creator": "Q892",
+"ty": [
+"literary work",
+"volume"
+],
+"years": [
+1954
+],
+"d": 0,
+"titles": {
+"en": "The Two Towers"
+},
+"ids": {
+"openlibrary": "OL27479W"
+},
+"n": 58
+},
+"the-return-of-the-king": {
+"q": "Q332581",
+"creator": "Q892",
+"ty": [
+"literary work"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {
+"en": "The Return of the King"
+},
+"ids": {
+"openlibrary": "OL27455W"
+},
+"n": 52
+},
+"new-moon": {
+"q": "Q191540",
+"creator": "Q160219",
+"ty": [
+"literary work"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "New Moon"
+},
+"ids": {
+"openlibrary": "OL5720027W"
+},
+"n": 51
+},
+"atlas-shrugged": {
+"q": "Q374098",
+"creator": "Q132524",
+"ty": [
+"literary work"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {
+"en": "Atlas Shrugged"
+},
+"ids": {
+"openlibrary": "OL731735W"
+},
+"n": 47
+},
+"the-fountainhead": {
+"q": "Q612688",
+"creator": "Q132524",
+"ty": [
+"literary work"
+],
+"years": [
+1943
+],
+"d": 0,
+"titles": {
+"en": "The Fountainhead"
+},
+"ids": {
+"openlibrary": "OL22087629M"
+},
+"n": 47
+},
+"a-clash-of-kings": {
+"q": "Q300370",
+"creator": "Q181677",
+"ty": [
+"literary work"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"en": "A Clash of Kings"
+},
+"ids": {
+"openlibrary": "OL1955946W"
+},
+"n": 45
+},
+"a-storm-of-swords": {
+"q": "Q431927",
+"creator": "Q181677",
+"ty": [
+"literary work"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"en": "A Storm of Swords"
+},
+"ids": {
+"openlibrary": "OL257914W"
+},
+"n": 41
+},
+"angels-demons": {
+"q": "Q182502",
+"creator": "Q7345",
+"ty": [
+"literary work"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"en": "Angels & Demons"
+},
+"ids": {
+"openlibrary": "OL76833W"
+},
+"n": 63
+},
+"mortal-engines": {
+"q": "Q595950",
+"creator": "Q937084",
+"ty": [
+"literary work"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"en": "Mortal Engines"
+},
+"ids": {
+"openlibrary": "OL5826881W"
+},
+"n": 43
+},
+"the-voyage-of-the-dawn-treader": {
+"q": "Q331656",
+"creator": "Q9204",
+"ty": [
+"literary work"
+],
+"years": [
+1952
+],
+"d": 0,
+"titles": {
+"en": "The Voyage of the Dawn Treader"
+},
+"ids": {
+"musicbrainz": "be1ef6f6-91ad-4436-a18c-8a56153e78aa",
+"openlibrary": "OL71132W"
+},
+"n": 42
+},
+"prince-caspian": {
+"q": "Q218950",
+"creator": "Q9204",
+"ty": [
+"literary work"
+],
+"years": [
+1951
+],
+"d": 0,
+"titles": {
+"en": "Prince Caspianː The Return to Narnia"
+},
+"ids": {
+"openlibrary": "OL71174W"
+},
+"n": 49
+},
+"the-last-battle": {
+"q": "Q289130",
+"creator": "Q9204",
+"ty": [
+"literary work"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {
+"en": "The Last Battle"
+},
+"ids": {
+"openlibrary": "OL71169W"
+},
+"n": 40
+},
+"allegory-of-the-cave": {
+"q": "Q22738",
+"creator": "Q859",
+"ty": [
+"allegory",
+"literary work"
+],
+"years": [
+-400
+],
+"d": 25,
+"titles": {},
+"ids": {},
+"n": 64
+},
+"crito": {
+"q": "Q267634",
+"creator": "Q859",
+"ty": [
+"literary work"
+],
+"years": [
+-400
+],
+"d": 1,
+"titles": {
+"grc": "Κρίτων"
+},
+"ids": {
+"openlibrary": "OL51934W"
+},
+"n": 51
+},
+"euthyphro": {
+"q": "Q648889",
+"creator": "Q859",
+"ty": [
+"Platonic dialogue",
+"literary work"
+],
+"years": [
+-400
+],
+"d": 1,
+"titles": {
+"grc": "Εὐθύφρων"
+},
+"ids": {},
+"n": 44
+},
+"protagoras": {
+"q": "Q520328",
+"creator": "Q859",
+"ty": [
+"Platonic dialogue",
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Πρωταγόρας"
+},
+"ids": {
+"openlibrary": "OL51938W"
+},
+"n": 33
+},
+"parmenides": {
+"q": "Q1130762",
+"creator": "Q859",
+"ty": [
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Παρμενίδης"
+},
+"ids": {
+"openlibrary": "OL51802W"
+},
+"n": 34
+},
+"theaetetus": {
+"q": "Q846241",
+"creator": "Q859",
+"ty": [
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Θεαίτητος"
+},
+"ids": {
+"openlibrary": "OL51854W"
+},
+"n": 33
+},
+"ion": {
+"q": "Q1426781",
+"creator": "Q859",
+"ty": [
+"Platonic dialogue",
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Ἴων"
+},
+"ids": {},
+"n": 34
+},
+"laws": {
+"q": "Q752285",
+"creator": "Q859",
+"ty": [
+"Platonic dialogue",
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Νόμοι"
+},
+"ids": {
+"openlibrary": "OL15394649W"
+},
+"n": 39
+},
+"sophist": {
+"q": "Q471715",
+"creator": "Q859",
+"ty": [
+"Platonic dialogue",
+"written work"
+],
+"years": [
+-369
+],
+"d": 9,
+"titles": {
+"grc": "Σοφιστής"
+},
+"ids": {
+"openlibrary": "OL51847W"
+},
+"n": 26
+},
+"physics": {
+"q": "Q1051198",
+"creator": "Q868",
+"ty": [
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"el": "Φυσικά"
+},
+"ids": {
+"openlibrary": "OL14998263W"
+},
+"n": 37
+},
+"organon": {
+"q": "Q500930",
+"creator": "Q868",
+"ty": [
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL17623152W"
+},
+"n": 49
+},
+"rhetoric": {
+"q": "Q1896045",
+"creator": "Q868",
+"ty": [
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Ῥητορική",
+"ja": "弁論術",
+"en": "Rhetoric"
+},
+"ids": {
+"openlibrary": "OL34767349W"
+},
+"n": 25
+},
+"history-of-rome": {
+"q": "Q1155892",
+"creator": "Q2039",
+"ty": [
+"literary work"
+],
+"years": [
+10
+],
+"d": 35,
+"titles": {
+"la": "Ab Urbe condĭta"
+},
+"ids": {
+"openlibrary": "OL34039783W"
+},
+"n": 46
+},
+"moralia": {
+"q": "Q651941",
+"creator": "Q41523",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Ἠθικά",
+"la": "Moralia"
+},
+"ids": {
+"openlibrary": "OL723491W"
+},
+"n": 30
+},
+"bibliotheca": {
+"q": "Q817383",
+"creator": "Q12506564",
+"ty": [
+"literary work"
+],
+"years": [
+1
+],
+"d": 149,
+"titles": {
+"grc": "Βιβλιοθήκη"
+},
+"ids": {},
+"n": 40
+},
+"the-anabasis-of-alexander": {
+"q": "Q1236228",
+"creator": "Q31845",
+"ty": [
+"written work"
+],
+"years": [
+150
+],
+"d": 0,
+"titles": {
+"grc": "Αλεξάνδρου Ανάβαση"
+},
+"ids": {},
+"n": 25
+},
+"gospel-of-thomas": {
+"q": "Q131546",
+"creator": null,
+"ty": [
+"New Testament apocrypha",
+"apocryphal gospel",
+"literary work"
+],
+"years": [
+100,
+1000,
+1956
+],
+"d": 40,
+"titles": {
+"cop": "ⲡ·Ⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲡ·ⲕⲁⲧⲁ Ⲑⲱⲙⲁⲥ"
+},
+"ids": {},
+"n": 60
+},
+"gospel-of-judas": {
+"q": "Q185129",
+"creator": null,
+"ty": [
+"Gospel",
+"New Testament apocrypha",
+"literary work"
+],
+"years": [
+200
+],
+"d": 20,
+"titles": {
+"cop": "Ⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ̀ⲛⲭⲏⲙⲓ ⲕⲁⲧⲁ Ⲓⲟⲩⲇⲁⲥ"
+},
+"ids": {},
+"n": 55
+},
+"gospel-of-mary": {
+"q": "Q604981",
+"creator": null,
+"ty": [
+"New Testament apocrypha",
+"literary work"
+],
+"years": [
+200
+],
+"d": 50,
+"titles": {},
+"ids": {},
+"n": 44
+},
+"didache": {
+"q": "Q210752",
+"creator": null,
+"ty": [
+"ancient church order",
+"canonical collection",
+"literary work",
+"text"
+],
+"years": [
+50,
+1873
+],
+"d": 40,
+"titles": {},
+"ids": {},
+"n": 59
+},
+"book-of-judith": {
+"q": "Q202129",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Ιουδίθ"
+},
+"ids": {},
+"n": 78
+},
+"book-of-tobit": {
+"q": "Q131737",
+"creator": null,
+"ty": [
+"literary work",
+"religious text"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Βιβλίον τοῦ Τωβίθ"
+},
+"ids": {},
+"n": 77
+},
+"sirach": {
+"q": "Q155980",
+"creator": "Q3092598",
+"ty": [
+"literary work",
+"religious text"
+],
+"years": [
+-200
+],
+"d": 20,
+"titles": {
+"grc": "Σοφία Σειράχ"
+},
+"ids": {},
+"n": 86
+},
+"jataka-tales": {
+"q": "Q668439",
+"creator": null,
+"ty": [
+"Buddhist text",
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL8666050W"
+},
+"n": 58
+},
+"bhagavata-purana": {
+"q": "Q682958",
+"creator": null,
+"ty": [
+"Purana",
+"literary work"
+],
+"years": [
+1000,
+1871
+],
+"d": 100,
+"titles": {
+"sa": "श्रीमद्भागवतपुराणम्",
+"ml": "ശ്രീമഹാഭാഗവതം"
+},
+"ids": {},
+"n": 57
+},
+"samaveda": {
+"q": "Q236226",
+"creator": null,
+"ty": [
+"Hindu text",
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"sa": "सामवेद"
+},
+"ids": {},
+"n": 69
+},
+"zohar": {
+"q": "Q205388",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [
+1280
+],
+"d": 0,
+"titles": {
+"he": "זֹהַר"
+},
+"ids": {
+"openlibrary": "OL278829W"
+},
+"n": 54
+},
+"kebra-nagast": {
+"q": "Q1123371",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 35
+},
+"samguk-sagi": {
+"q": "Q485552",
+"creator": null,
+"ty": [
+"historical non-fiction work",
+"literary work"
+],
+"years": [
+1145
+],
+"d": 0,
+"titles": {
+"lzh": "삼국사기 (三國史記)"
+},
+"ids": {},
+"n": 37
+},
+"huangdi-neijing": {
+"q": "Q428448",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [
+1339
+],
+"d": 1439,
+"titles": {
+"zh-hant": "黃帝內經"
+},
+"ids": {},
+"n": 32
+},
+"book-of-han": {
+"q": "Q846905",
+"creator": "Q439681",
+"ty": [
+"history book",
+"written work"
+],
+"years": [
+200
+],
+"d": 89,
+"titles": {
+"zh-hant": "漢書"
+},
+"ids": {},
+"n": 50
+},
+"hippocratic-oath": {
+"q": "Q134990",
+"creator": "Q5264",
+"ty": [
+"vow",
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 86
+},
+"the-frog-prince": {
+"q": "Q11850",
+"creator": "Q2793",
+"ty": [
+"fairy tale",
+"literary work"
+],
+"years": [
+1812
+],
+"d": 0,
+"titles": {
+"de": "Der Froschkönig oder der eiserne Heinrich"
+},
+"ids": {},
+"n": 42
+},
+"the-wolf-and-the-seven-young-goats": {
+"q": "Q11848",
+"creator": "Q2793",
+"ty": [
+"literary work"
+],
+"years": [
+1812
+],
+"d": 0,
+"titles": {
+"de": "Der Wolf und die sieben jungen Geißlein"
+},
+"ids": {
+"openlibrary": "OL9922115W"
+},
+"n": 41
+},
+"snow-white-and-rose-red": {
+"q": "Q11843",
+"creator": "Q2793",
+"ty": [
+"literary work"
+],
+"years": [
+1827
+],
+"d": 10,
+"titles": {
+"de": "Schneeweißchen und Rosenrot"
+},
+"ids": {},
+"n": 31
+},
+"the-three-little-pigs": {
+"q": "Q651532",
+"creator": null,
+"ty": [
+"fable",
+"literary work"
+],
+"years": [
+1853,
+1900
+],
+"d": 0,
+"titles": {
+"en": "The Three Little Pigs"
+},
+"ids": {
+"openlibrary": "OL32933885W"
+},
+"n": 55
+},
+"diamonds-and-toads": {
+"q": "Q2985121",
+"creator": "Q128460",
+"ty": [
+"literary work"
+],
+"years": [
+1697
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 29
+},
+"the-boy-who-cried-wolf": {
+"q": "Q1190945",
+"creator": "Q43423",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Ποιμὴν παίζων"
+},
+"ids": {},
+"n": 38
+},
+"the-ant-and-the-grasshopper": {
+"q": "Q1211051",
+"creator": "Q43423",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Τέττιξ καὶ μύρμηκες"
+},
+"ids": {},
+"n": 38
+},
+"the-tortoise-and-the-hare": {
+"q": "Q1067484",
+"creator": "Q43423",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Χελώνη καὶ λαγωός"
+},
+"ids": {},
+"n": 32
+},
+"the-fox-and-the-crow": {
+"q": "Q963239",
+"creator": "Q43423",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 35
+},
+"the-lion-and-the-mouse": {
+"q": "Q1195308",
+"creator": "Q43423",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"el": "Λέων και μυς αντευεργέτης"
+},
+"ids": {},
+"n": 30
+},
+"twilight-of-the-idols": {
+"q": "Q1296318",
+"creator": "Q9358",
+"ty": [
+"literary work"
+],
+"years": [
+1888,
+1889
+],
+"d": 0,
+"titles": {
+"de": "Götzen-Dämmerung oder wie man mit dem Hammer philosophirt"
+},
+"ids": {
+"openlibrary": "OL15325906W"
+},
+"n": 35
+},
+"the-age-of-reason": {
+"q": "Q1983019",
+"creator": "Q126462",
+"ty": [
+"literary work"
+],
+"years": [
+1794,
+1795,
+1807
+],
+"d": 0,
+"titles": {
+"en": "The Age of Reason"
+},
+"ids": {
+"openlibrary": "OL266817W"
+},
+"n": 35
+},
+"opticks": {
+"q": "Q74263",
+"creator": "Q935",
+"ty": [
+"written work"
+],
+"years": [
+1704
+],
+"d": 0,
+"titles": {
+"en": "Opticks, or a Treatise of the Reflections, Refractions, Inflections and Colours of Light"
+},
+"ids": {
+"openlibrary": "OL104735W"
+},
+"n": 34
+},
+"harmonices-mundi": {
+"q": "Q1066757",
+"creator": "Q8963",
+"ty": [
+"written work"
+],
+"years": [
+1619
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 26
+},
+"orbis-pictus": {
+"q": "Q655794",
+"creator": "Q12735",
+"ty": [
+"written work"
+],
+"years": [
+1658
+],
+"d": 0,
+"titles": {
+"de": "Orbis sensualium pictus"
+},
+"ids": {},
+"n": 25
+},
+"a-writers-diary": {
+"q": "Q2618629",
+"creator": "Q991",
+"ty": [
+"written work"
+],
+"years": [
+1873
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL14942892W"
+},
+"n": 27
+},
+"the-vicomte-of-bragelonne": {
+"q": "Q769001",
+"creator": "Q38337",
+"ty": [
+"written work"
+],
+"years": [
+1847
+],
+"d": 0,
+"titles": {
+"fr": "Le Vicomte de Bragelonne"
+},
+"ids": {
+"openlibrary": "OL36856W"
+},
+"n": 32
+},
+"dick-sand-a-captain-at-fifteen": {
+"q": "Q472291",
+"creator": "Q33977",
+"ty": [
+"literary work"
+],
+"years": [
+1878
+],
+"d": 0,
+"titles": {
+"fr": "Un capitaine de quinze ans"
+},
+"ids": {
+"openlibrary": "OL24203947W"
+},
+"n": 39
+},
+"the-adventures-of-captain-hatteras": {
+"q": "Q319149",
+"creator": "Q33977",
+"ty": [
+"literary work"
+],
+"years": [
+1864
+],
+"d": 2,
+"titles": {
+"fr": "Les Aventures du capitaine Hatteras"
+},
+"ids": {
+"openlibrary": "OL13497725M"
+},
+"n": 36
+},
+"unfinished-tales": {
+"q": "Q309019",
+"creator": "Q892",
+"ty": [
+"literary work"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"en": "Unfinished Tales of Númenor and Middle-earth"
+},
+"ids": {
+"openlibrary": "OL14925984W"
+},
+"n": 34
+},
+"the-tales-of-beedle-the-bard": {
+"q": "Q165068",
+"creator": "Q34660",
+"ty": [
+"literary work"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "The Tales of Beedle the Bard"
+},
+"ids": {
+"openlibrary": "OL13716951W"
+},
+"n": 54
+},
+"mockingjay": {
+"q": "Q40354",
+"creator": "Q228624",
+"ty": [
+"literary work"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"en": "Mockingjay"
+},
+"ids": {
+"openlibrary": "OL14908941W"
+},
+"n": 37
+},
+"divergent": {
+"q": "Q627192",
+"creator": "Q328212",
+"ty": [
+"literary work"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"en": "Divergent"
+},
+"ids": {
+"openlibrary": "OL15719630W"
+},
+"n": 37
+},
+"the-girl-on-the-train": {
+"q": "Q19843206",
+"creator": "Q20732317",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "The Girl on the Train"
+},
+"ids": {
+"openlibrary": "OL17112428W"
+},
+"n": 29
+},
+"homo-deus": {
+"q": "Q21111997",
+"creator": "Q2484404",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"he": "ההיסטוריה של המחר"
+},
+"ids": {
+"openlibrary": "OL28133870M"
+},
+"n": 33
+},
+"scp-foundation": {
+"q": "Q17439649",
+"creator": null,
+"ty": [
+"literary work",
+"series of creative works",
+"wiki"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "SCP Foundation",
+"ru": "Фонд SCP"
+},
+"ids": {},
+"n": 37
+},
+"the-backrooms": {
+"q": "Q110904767",
+"creator": null,
+"ty": [
+"internet meme",
+"liminal space",
+"literary work",
+"series of creative works",
+"urban legend"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "levels 3667 son"
+},
+"ids": {},
+"n": 47
+},
+"fifty-shades-of-grey": {
+"q": "Q557867",
+"creator": "Q59896",
+"ty": [
+"literary work"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"en": "Fifty Shades of Grey"
+},
+"ids": {
+"openlibrary": "OL16336633W"
+},
+"n": 48
+},
+"eldest": {
+"q": "Q308982",
+"creator": "Q93620",
+"ty": [
+"literary work"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "Eldest"
+},
+"ids": {
+"openlibrary": "OL17732840W"
+},
+"n": 39
 }
 }

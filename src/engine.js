@@ -29,14 +29,17 @@ function makeEngine(CAT, LAB) {
   };
   SCALES.forEach(s => setStat(s, e => e.scales[s]));
   setStat('time', e => TIMES.indexOf(e.time));
-  const z = (e, s) => (stat[s].val(e) - stat[s].m) / stat[s].sd;
+  const zs = {};
+  const z = (e, s) => (zs[e.id] ??= Object.fromEntries(Object.keys(stat).map(k => [k, (stat[k].val(e) - stat[k].m) / stat[k].sd])))[s];
 
   const normOf = p => { let s = 0; for (const k in p) s += (W[k] || 0) * p[k] * p[k]; return Math.sqrt(s); };
   const own = {};
   for (const e of CAT) { const p = {}; tags[e.id].forEach(k => p[k] = 1); own[e.id] = normOf(p); }
   const AVG = CAT.reduce((a, e) => a + own[e.id], 0) / N;
   const cos = (p, e, n) => { let s = 0; for (const k of tags[e.id]) if (p[k]) s += W[k] * p[k]; return s / (n * own[e.id]); };
-  const sim = (a, b) => { const p = {}; tags[a.id].forEach(k => p[k] = 1); return cos(p, b, own[a.id]); };
+  const ones = {}; // tratti di ogni opera, preparati una volta sola
+  const onesOf = a => ones[a.id] ??= Object.fromEntries(tags[a.id].map(k => [k, 1]));
+  const sim = (a, b) => cos(onesOf(a), b, own[a.id]);
   const shared = (a, b) => { const s = new Set(tags[b.id]); return tags[a.id].filter(k => s.has(k)).sort((x, y) => W[y] - W[x]); };
 
   const reasonById = Object.fromEntries(LAB.reasons.map(r => [r.id, r]));
@@ -169,12 +172,13 @@ function makeEngine(CAT, LAB) {
     let cand = [], off = [];
     for (off of steps) { cand = pool.filter(e => Object.keys(rule).every(r => off.includes(r) || rule[r](e))); if (cand.length) break; }
     const age = e => recent.lastIndexOf(e.id);
-    cand.sort((x, y) => off.includes('recent') && age(x) !== age(y) ? age(x) - age(y) : score(y) - score(x));
-    const main = req.force && byId[req.force] || cand[0];
+    // serve solo la prima: un passaggio, senza ordinare tutto il catalogo
+    const top = (l, cmp) => l.reduce((b, e) => b === undefined || cmp(e, b) < 0 ? e : b, undefined);
+    const main = req.force && byId[req.force] || top(cand, (x, y) => off.includes('recent') && age(x) !== age(y) ? age(x) - age(y) : score(y) - score(x));
 
     // alternative: arti diverse tra loro e dalla principale, se si può
     const alts = [], ok = e => e !== main && !alts.includes(e) && rule.recent(e) && (!creatorKey(e) || ![main, ...alts].some(m => creatorKey(m) === creatorKey(e)));
-    const pickAlt = f => pool.filter(e => ok(e) && f(e)).sort((x, y) => score(y) - score(x))[0];
+    const pickAlt = f => top(pool.filter(e => ok(e) && f(e)), (x, y) => score(y) - score(x));
     const feelOk = e => off.includes('feel') || rule.feel(e), distOk = e => off.includes('dist') || rule.dist(e);
     while (alts.length < 2) {
       const e = pickAlt(e => feelOk(e) && distOk(e) && ![main, ...alts].some(m => m.art === e.art)) || pickAlt(e => feelOk(e) && distOk(e)) || pickAlt(distOk) || pickAlt(() => true);
