@@ -17206,5 +17206,1146 @@
 "imdb": "tt0119822"
 },
 "n": 60
+},
+"the-lion-king": {
+"q": "Q36479",
+"creator": "Q1151111",
+"ty": [
+"animated film"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"en": "The Lion King"
+},
+"ids": {
+"imdb": "tt0110357"
+},
+"n": 133
+},
+"snow-white-and-the-seven-dwarfs": {
+"q": "Q134430",
+"creator": "Q928976",
+"ty": [
+"animated film"
+],
+"years": [
+1930,
+1937
+],
+"d": 0,
+"titles": {
+"en": "Snow White and the Seven Dwarfs"
+},
+"ids": {
+"imdb": "tt0029583"
+},
+"n": 121
+},
+"bambi": {
+"q": "Q43051",
+"creator": "Q928976",
+"ty": [
+"animated film"
+],
+"years": [
+1942
+],
+"d": 0,
+"titles": {
+"en": "Bambi"
+},
+"ids": {
+"imdb": "tt0034492"
+},
+"n": 113
+},
+"dumbo": {
+"q": "Q40895",
+"creator": "Q2549739",
+"ty": [
+"animated film"
+],
+"years": [
+1941,
+2000
+],
+"d": 0,
+"titles": {
+"en": "Dumbo"
+},
+"ids": {
+"imdb": "tt0033563"
+},
+"n": 109
+},
+"pinocchio": {
+"q": "Q4341553",
+"creator": "Q926614",
+"ty": [
+"animated film"
+],
+"years": [
+1930,
+1940
+],
+"d": 0,
+"titles": {
+"en": "Pinocchio"
+},
+"ids": {
+"imdb": "tt0032910"
+},
+"n": 99
+},
+"fantasia": {
+"q": "Q943192",
+"creator": "Q2549739",
+"ty": [
+"animated film"
+],
+"years": [
+1930,
+1940,
+1942,
+1952
+],
+"d": 0,
+"titles": {
+"en": "Fantasia"
+},
+"ids": {
+"imdb": "tt0032455"
+},
+"n": 83
+},
+"cinderella": {
+"q": "Q191753",
+"creator": "Q579241",
+"ty": [
+"animated film"
+],
+"years": [
+1950
+],
+"d": 0,
+"titles": {
+"en": "Cinderella"
+},
+"ids": {
+"imdb": "tt0042332"
+},
+"n": 104
+},
+"alice-in-wonderland": {
+"q": "Q189875",
+"creator": "Q579241",
+"ty": [
+"animated film"
+],
+"years": [
+1951
+],
+"d": 0,
+"titles": {
+"en": "Alice in Wonderland"
+},
+"ids": {
+"imdb": "tt0043274"
+},
+"n": 77
+},
+"lady-and-the-tramp": {
+"q": "Q172284",
+"creator": "Q579241",
+"ty": [
+"animated film"
+],
+"years": [
+1955,
+1956
+],
+"d": 0,
+"titles": {
+"en": "Lady and the Tramp"
+},
+"ids": {
+"imdb": "tt0048280"
+},
+"n": 102
+},
+"sleeping-beauty": {
+"q": "Q215617",
+"creator": "Q579241",
+"ty": [
+"animated film"
+],
+"years": [
+1959,
+1969
+],
+"d": 0,
+"titles": {
+"en": "Sleeping Beauty"
+},
+"ids": {
+"imdb": "tt0053285"
+},
+"n": 90
+},
+"one-hundred-and-one-dalmatians": {
+"q": "Q165512",
+"creator": "Q703588",
+"ty": [
+"animated film"
+],
+"years": [
+1961
+],
+"d": 0,
+"titles": {
+"en": "One Hundred and One Dalmatians"
+},
+"ids": {
+"imdb": "tt0055254",
+"musicbrainz": "d7db5515-ccb3-36cd-86c5-f57b40bdce62"
+},
+"n": 94
+},
+"the-jungle-book-reitherman": {
+"q": "Q199839",
+"creator": "Q703588",
+"ty": [
+"animated film"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"en": "The Jungle Book"
+},
+"ids": {
+"imdb": "tt0061852"
+},
+"n": 94
+},
+"the-aristocats": {
+"q": "Q184701",
+"creator": "Q703588",
+"ty": [
+"animated film"
+],
+"years": [
+1970,
+1971
+],
+"d": 0,
+"titles": {
+"en": "The Aristocats"
+},
+"ids": {
+"imdb": "tt0065421"
+},
+"n": 82
+},
+"robin-hood": {
+"q": "Q19090",
+"creator": "Q703588",
+"ty": [
+"animated film"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"en": "Robin Hood"
+},
+"ids": {
+"imdb": "tt0070608"
+},
+"n": 87
+},
+"the-fox-and-the-hound": {
+"q": "Q40302",
+"creator": "Q3517016",
+"ty": [
+"animated film"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"en": "The Fox and the Hound"
+},
+"ids": {
+"imdb": "tt0082406"
+},
+"n": 135
+},
+"the-little-mermaid-clements": {
+"q": "Q190135",
+"creator": "Q930209",
+"ty": [
+"animated film"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {
+"en": "The Little Mermaid"
+},
+"ids": {
+"imdb": "tt0097757"
+},
+"n": 116
+},
+"beauty-and-the-beast": {
+"q": "Q179673",
+"creator": "Q1073959",
+"ty": [
+"animated film"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"en": "Beauty and the Beast"
+},
+"ids": {
+"imdb": "tt0101414"
+},
+"n": 100
+},
+"aladdin": {
+"q": "Q215518",
+"creator": "Q930209",
+"ty": [
+"animated film"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"en": "Aladdin"
+},
+"ids": {
+"imdb": "tt0103639"
+},
+"n": 105
+},
+"the-nightmare-before-christmas": {
+"q": "Q322328",
+"creator": "Q514859",
+"ty": [
+"animated film"
+],
+"years": [
+1993,
+1994
+],
+"d": 0,
+"titles": {
+"en": "The Nightmare Before Christmas"
+},
+"ids": {
+"imdb": "tt0107688"
+},
+"n": 64
+},
+"toy-story-3": {
+"q": "Q187278",
+"creator": "Q380920",
+"ty": [
+"animated film"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"en": "Toy Story 3"
+},
+"ids": {
+"imdb": "tt0435761"
+},
+"n": 86
+},
+"monsters-inc": {
+"q": "Q187726",
+"creator": "Q357627",
+"ty": [
+"animated film"
+],
+"years": [
+2001,
+2002
+],
+"d": 0,
+"titles": {
+"en": "Monsters, Inc."
+},
+"ids": {
+"imdb": "tt0198781"
+},
+"n": 88
+},
+"finding-nemo": {
+"q": "Q132863",
+"creator": "Q328723",
+"ty": [
+"animated film"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "Finding Nemo"
+},
+"ids": {
+"imdb": "tt0266543"
+},
+"n": 92
+},
+"the-incredibles": {
+"q": "Q213326",
+"creator": "Q310960",
+"ty": [
+"animated film"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"en": "The Incredibles"
+},
+"ids": {
+"imdb": "tt0317705"
+},
+"n": 84
+},
+"ratatouille": {
+"q": "Q170035",
+"creator": "Q310960",
+"ty": [
+"animated film"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"en": "Ratatouille"
+},
+"ids": {
+"imdb": "tt0382932"
+},
+"n": 90
+},
+"wall-e": {
+"q": "Q104905",
+"creator": "Q328723",
+"ty": [
+"animated film"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "WALL•E"
+},
+"ids": {
+"imdb": "tt0910970"
+},
+"n": 97
+},
+"up": {
+"q": "Q174811",
+"creator": "Q357627",
+"ty": [
+"animated film"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "Up"
+},
+"ids": {
+"imdb": "tt1049413"
+},
+"n": 85
+},
+"inside-out": {
+"q": "Q6144664",
+"creator": "Q357627",
+"ty": [
+"animated film"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "Inside Out",
+"es": "Del revés"
+},
+"ids": {
+"imdb": "tt2096673"
+},
+"n": 86
+},
+"coco": {
+"q": "Q5815826",
+"creator": "Q380920",
+"ty": [
+"animated film"
+],
+"years": [
+2017,
+2018
+],
+"d": 0,
+"titles": {
+"en": "Coco"
+},
+"ids": {
+"imdb": "tt2380307"
+},
+"n": 74
+},
+"soul": {
+"q": "Q64744044",
+"creator": "Q357627",
+"ty": [
+"animated film"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "Soul"
+},
+"ids": {
+"imdb": "tt2948372"
+},
+"n": 58
+},
+"shrek-adamson": {
+"q": "Q483815",
+"creator": "Q4011210",
+"ty": [
+"animated film"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"en": "Shrek"
+},
+"ids": {
+"imdb": "tt0126029"
+},
+"n": 113
+},
+"frozen": {
+"q": "Q246283",
+"creator": "Q156596",
+"ty": [
+"animated film"
+],
+"years": [
+2013,
+2014
+],
+"d": 0,
+"titles": {
+"en": "Frozen"
+},
+"ids": {
+"imdb": "tt2294629",
+"musicbrainz": "2da5a887-22e2-4fa2-ada8-78e7efed99d2"
+},
+"n": 110
+},
+"mulan": {
+"q": "Q537407",
+"creator": "Q11853913",
+"ty": [
+"animated film"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"en": "Mulan"
+},
+"ids": {
+"imdb": "tt0120762"
+},
+"n": 87
+},
+"the-hunchback-of-notre-dame-trousdale": {
+"q": "Q213787",
+"creator": "Q1152051",
+"ty": [
+"animated film"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"en": "The Hunchback of Notre Dame"
+},
+"ids": {
+"imdb": "tt0116583"
+},
+"n": 77
+},
+"lilo-stitch": {
+"q": "Q36092",
+"creator": "Q1181049",
+"ty": [
+"animated film"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"en": "Lilo & Stitch"
+},
+"ids": {
+"imdb": "tt0275847"
+},
+"n": 72
+},
+"the-emperors-new-groove": {
+"q": "Q223163",
+"creator": "Q1555425",
+"ty": [
+"animated film"
+],
+"years": [
+2000,
+2001
+],
+"d": 0,
+"titles": {
+"en": "The Emperor's New Groove"
+},
+"ids": {
+"imdb": "tt0120917"
+},
+"n": 70
+},
+"zootopia": {
+"q": "Q15270647",
+"creator": "Q1018606",
+"ty": [
+"animated film"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "Zootopia"
+},
+"ids": {
+"imdb": "tt2948356"
+},
+"n": 97
+},
+"moana": {
+"q": "Q18647981",
+"creator": "Q735440",
+"ty": [
+"animated film"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "Moana"
+},
+"ids": {
+"imdb": "tt3521164"
+},
+"n": 90
+},
+"encanto": {
+"q": "Q103372692",
+"creator": "Q1018606",
+"ty": [
+"animated film"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "Encanto"
+},
+"ids": {
+"imdb": "tt2953050"
+},
+"n": 95
+},
+"kung-fu-panda": {
+"q": "Q129193",
+"creator": "Q6263287",
+"ty": [
+"animated film"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "Kung Fu Panda"
+},
+"ids": {
+"imdb": "tt0441773",
+"musicbrainz": "d152c08d-a0a2-3e1f-b4c1-06bc4c64e381"
+},
+"n": 87
+},
+"how-to-train-your-dragon": {
+"q": "Q373096",
+"creator": "Q201641",
+"ty": [
+"animated film"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"en": "How to Train Your Dragon"
+},
+"ids": {
+"imdb": "tt0892769"
+},
+"n": 64
+},
+"chicken-run": {
+"q": "Q156401",
+"creator": "Q336206",
+"ty": [
+"animated film"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"en": "Chicken Run"
+},
+"ids": {
+"imdb": "tt0120630"
+},
+"n": 67
+},
+"wallace-gromit-the-curse-of-the-were-rab": {
+"q": "Q318428",
+"creator": "Q336206",
+"ty": [
+"animated film"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "Wallace & Gromit: The Curse of the Were-Rabbit"
+},
+"ids": {
+"imdb": "tt0312004",
+"musicbrainz": "73fba77b-56b0-39d2-b234-ae932066a858"
+},
+"n": 55
+},
+"coraline-selick": {
+"q": "Q632668",
+"creator": "Q514859",
+"ty": [
+"animated film"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "Coraline"
+},
+"ids": {
+"imdb": "tt0327597"
+},
+"n": 58
+},
+"corpse-bride": {
+"q": "Q164417",
+"creator": "Q6847408",
+"ty": [
+"animated film"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "Corpse Bride"
+},
+"ids": {
+"imdb": "tt0121164"
+},
+"n": 59
+},
+"fantastic-mr-fox-anderson": {
+"q": "Q465275",
+"creator": "Q223687",
+"ty": [
+"animated film"
+],
+"years": [
+2009,
+2010
+],
+"d": 0,
+"titles": {
+"en": "Fantastic Mr. Fox"
+},
+"ids": {
+"imdb": "tt0432283"
+},
+"n": 62
+},
+"princess-mononoke": {
+"q": "Q186572",
+"creator": "Q55400",
+"ty": [
+"anime film"
+],
+"years": [
+1997,
+2001
+],
+"d": 0,
+"titles": {
+"ja": "もののけ姫"
+},
+"ids": {
+"imdb": "tt0119698"
+},
+"n": 74
+},
+"kikis-delivery-service": {
+"q": "Q196602",
+"creator": "Q55400",
+"ty": [
+"anime film"
+],
+"years": [
+1989,
+1998,
+2004,
+2025
+],
+"d": 0,
+"titles": {
+"ja": "魔女の宅急便"
+},
+"ids": {
+"imdb": "tt0097814"
+},
+"n": 55
+},
+"castle-in-the-sky": {
+"q": "Q498577",
+"creator": "Q55400",
+"ty": [
+"anime film"
+],
+"years": [
+1986,
+1987,
+1989,
+1991,
+1992,
+2004,
+2006
+],
+"d": 0,
+"titles": {
+"ja": "天空の城ラピュタ"
+},
+"ids": {
+"imdb": "tt0092067"
+},
+"n": 57
+},
+"nausicaa-of-the-valley-of-the-wind": {
+"q": "Q8885676",
+"creator": "Q55400",
+"ty": [
+"anime film"
+],
+"years": [
+1984,
+1985
+],
+"d": 0,
+"titles": {
+"ja": "風の谷のナウシカ"
+},
+"ids": {
+"imdb": "tt0087544"
+},
+"n": 56
+},
+"porco-rosso": {
+"q": "Q498375",
+"creator": "Q55400",
+"ty": [
+"anime film"
+],
+"years": [
+1992,
+1994
+],
+"d": 0,
+"titles": {
+"en": "Porco Rosso",
+"ja": "紅の豚"
+},
+"ids": {
+"imdb": "tt0104652"
+},
+"n": 55
+},
+"howls-moving-castle-miyazaki": {
+"q": "Q29011",
+"creator": "Q55400",
+"ty": [
+"anime film"
+],
+"years": [
+2004,
+2005
+],
+"d": 0,
+"titles": {
+"ja": "ハウルの動く城"
+},
+"ids": {
+"imdb": "tt0347149"
+},
+"n": 70
+},
+"ponyo": {
+"q": "Q236728",
+"creator": "Q55400",
+"ty": [
+"anime film"
+],
+"years": [
+2008,
+2009,
+2010
+],
+"d": 0,
+"titles": {
+"en": "Ponyo",
+"ja": "崖の上のポニョ"
+},
+"ids": {
+"imdb": "tt0876563"
+},
+"n": 56
+},
+"the-wind-rises": {
+"q": "Q888131",
+"creator": "Q55400",
+"ty": [
+"anime film"
+],
+"years": [
+2013,
+2014
+],
+"d": 0,
+"titles": {
+"ja": "風立ちぬ"
+},
+"ids": {
+"imdb": "tt2013293"
+},
+"n": 52
+},
+"your-name": {
+"q": "Q21697406",
+"creator": "Q335080",
+"ty": [
+"anime film"
+],
+"years": [
+2016,
+2017,
+2018
+],
+"d": 0,
+"titles": {
+"ja": "君の名は。"
+},
+"ids": {
+"imdb": "tt5311514"
+},
+"n": 72
+},
+"spider-man-into-the-spider-verse": {
+"q": "Q29588607",
+"creator": "Q7357051",
+"ty": [
+"animated film"
+],
+"years": [
+2018,
+2019
+],
+"d": 0,
+"titles": {
+"en": "Spider-Man"
+},
+"ids": {
+"imdb": "tt4633694"
+},
+"n": 68
+},
+"the-prince-of-egypt": {
+"q": "Q245227",
+"creator": "Q3498952",
+"ty": [
+"animated film"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"en": "The Prince of Egypt"
+},
+"ids": {
+"imdb": "tt0120794"
+},
+"n": 65
+},
+"rango": {
+"q": "Q275432",
+"creator": "Q295463",
+"ty": [
+"animated film"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"en": "Rango"
+},
+"ids": {
+"imdb": "tt1192628"
+},
+"n": 57
+},
+"treasure-planet": {
+"q": "Q392530",
+"creator": "Q735440",
+"ty": [
+"animated film"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"en": "Treasure Planet"
+},
+"ids": {
+"imdb": "tt0133240"
+},
+"n": 64
+},
+"hercules": {
+"q": "Q271189",
+"creator": "Q735440",
+"ty": [
+"animated film"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"en": "Hercules"
+},
+"ids": {
+"imdb": "tt0119282"
+},
+"n": 83
+},
+"tarzan": {
+"q": "Q208696",
+"creator": "Q2336709",
+"ty": [
+"animated film"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"ru": "Тарзан",
+"en": "Tarzan"
+},
+"ids": {
+"imdb": "tt0120855"
+},
+"n": 77
+},
+"tangled": {
+"q": "Q188439",
+"creator": "Q1018606",
+"ty": [
+"animated film"
+],
+"years": [
+2010,
+2011
+],
+"d": 0,
+"titles": {
+"en": "Tangled"
+},
+"ids": {
+"imdb": "tt0398286"
+},
+"n": 92
 }
 }

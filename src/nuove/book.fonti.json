@@ -16664,5 +16664,1118 @@
 "openlibrary": "OL472526W"
 },
 "n": 29
+},
+"the-tartar-steppe": {
+"q": "Q1216707",
+"creator": "Q242095",
+"ty": [
+"written work"
+],
+"years": [
+1940
+],
+"d": 0,
+"titles": {
+"it": "Il deserto dei Tartari"
+},
+"ids": {
+"openlibrary": "OL1437339W"
+},
+"n": 29
+},
+"on-the-origin-of-species": {
+"q": "Q20124",
+"creator": "Q1035",
+"ty": [
+"written work"
+],
+"years": [
+1859
+],
+"d": 0,
+"titles": {
+"en": "On the origin of species by means of natural selection, or the preservation of favored races in the struggle for life"
+},
+"ids": {
+"openlibrary": "OL515051W"
+},
+"n": 86
+},
+"the-art-of-war": {
+"q": "Q8251",
+"creator": "Q37151",
+"ty": [
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"zh-hant": "孫子兵法"
+},
+"ids": {
+"openlibrary": "OL278851W"
+},
+"n": 129
+},
+"symposium": {
+"q": "Q486727",
+"creator": "Q859",
+"ty": [
+"Platonic dialogue",
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Συμπόσιον"
+},
+"ids": {
+"openlibrary": "OL51815W"
+},
+"n": 50
+},
+"apology-of-socrates": {
+"q": "Q273668",
+"creator": "Q859",
+"ty": [
+"Platonic dialogue",
+"apologia",
+"written work"
+],
+"years": [
+-395
+],
+"d": 0,
+"titles": {
+"grc": "Ἀπολογία Σωκράτους"
+},
+"ids": {
+"openlibrary": "OL51948W"
+},
+"n": 62
+},
+"histories": {
+"q": "Q746583",
+"creator": "Q26825",
+"ty": [
+"written work"
+],
+"years": [
+-440
+],
+"d": 10,
+"titles": {
+"grc": "Ἱστορίαι"
+},
+"ids": {
+"openlibrary": "OL15678068W"
+},
+"n": 58
+},
+"poetics": {
+"q": "Q264714",
+"creator": "Q868",
+"ty": [
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Περὶ ποιητικῆς"
+},
+"ids": {
+"openlibrary": "OL151515W"
+},
+"n": 58
+},
+"aesops-fables": {
+"q": "Q865902",
+"creator": "Q43423",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"el": "Αισώπου Μύθοι"
+},
+"ids": {
+"openlibrary": "OL18234319W"
+},
+"n": 72
+},
+"analects": {
+"q": "Q276015",
+"creator": "Q4604",
+"ty": [
+"literary work"
+],
+"years": [
+-480
+],
+"d": 80,
+"titles": {
+"lzh": "論語"
+},
+"ids": {
+"openlibrary": "OL15335450W"
+},
+"n": 66
+},
+"i-ching": {
+"q": "Q181937",
+"creator": null,
+"ty": [
+"divination",
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"lzh": "周易"
+},
+"ids": {
+"openlibrary": "OL33656774W"
+},
+"n": 78
+},
+"panchatantra": {
+"q": "Q233780",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [
+-299
+],
+"d": 99,
+"titles": {
+"sa": "पञ्चतन्त्र"
+},
+"ids": {},
+"n": 67
+},
+"the-jungle-book": {
+"q": "Q189509",
+"creator": "Q34743",
+"ty": [
+"literary work"
+],
+"years": [
+1894
+],
+"d": 0,
+"titles": {
+"en": "The Jungle Book"
+},
+"ids": {
+"openlibrary": "OL19870W"
+},
+"n": 69
+},
+"kim": {
+"q": "Q589868",
+"creator": "Q34743",
+"ty": [
+"written work"
+],
+"years": [
+1901
+],
+"d": 0,
+"titles": {
+"en-gb": "Kim"
+},
+"ids": {
+"openlibrary": "OL19908W"
+},
+"n": 36
+},
+"poetic-edda": {
+"q": "Q205874",
+"creator": null,
+"ty": [
+"collection of literary works",
+"literary work"
+],
+"years": [
+1260
+],
+"d": 10,
+"titles": {},
+"ids": {
+"openlibrary": "OL92249W"
+},
+"n": 60
+},
+"prose-edda": {
+"q": "Q205882",
+"creator": "Q102323",
+"ty": [
+"Norse cultural artifact",
+"literary work"
+],
+"years": [
+1225
+],
+"d": 5,
+"titles": {
+"en": "Prose Edda"
+},
+"ids": {
+"openlibrary": "OL1133520W"
+},
+"n": 59
+},
+"the-secret-history-of-the-mongols": {
+"q": "Q469930",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [
+1227,
+1240
+],
+"d": 0,
+"titles": {
+"mn": "ᠮᠣᠩᠭᠣᠯ ᠤᠨ ᠨᠢᠭᠤᠴᠠ ᠲᠣᠪᠴᠢᠶᠠᠨ"
+},
+"ids": {},
+"n": 48
+},
+"layla-and-majnun": {
+"q": "Q673156",
+"creator": "Q234908",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 50
+},
+"the-knight-in-the-panthers-skin": {
+"q": "Q204208",
+"creator": "Q132984",
+"ty": [
+"literary work"
+],
+"years": [
+1180
+],
+"d": 20,
+"titles": {
+"ka": "ვეფხისტყაოსანი"
+},
+"ids": {
+"openlibrary": "OL27282381W"
+},
+"n": 50
+},
+"manyoshu": {
+"q": "Q834321",
+"creator": null,
+"ty": [
+"ancient literature",
+"literary work",
+"wakashū"
+],
+"years": [
+759
+],
+"d": 0,
+"titles": {
+"ja": "万葉集",
+"ojp": "萬葉集"
+},
+"ids": {},
+"n": 45
+},
+"golden-legend": {
+"q": "Q129493",
+"creator": "Q313460",
+"ty": [
+"literary work"
+],
+"years": [
+1298
+],
+"d": 33,
+"titles": {},
+"ids": {
+"openlibrary": "OL813733W"
+},
+"n": 44
+},
+"the-pilgrims-progress": {
+"q": "Q268211",
+"creator": "Q108206",
+"ty": [
+"literary work"
+],
+"years": [
+1678
+],
+"d": 0,
+"titles": {
+"en": "The Pilgrim’s Progress from this world, to That which is to come"
+},
+"ids": {
+"openlibrary": "OL107195W"
+},
+"n": 46
+},
+"gospel-of-matthew": {
+"q": "Q392302",
+"creator": null,
+"ty": [
+"Gospel",
+"book of the Bible",
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Εὐαγγέλιον κατὰ Μαθθαῖον"
+},
+"ids": {},
+"n": 177
+},
+"gospel-of-john": {
+"q": "Q36766",
+"creator": null,
+"ty": [
+"Gospel",
+"book of the Bible",
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Εὐαγγέλιον κατὰ Ἰωάννην"
+},
+"ids": {},
+"n": 158
+},
+"book-of-genesis": {
+"q": "Q9184",
+"creator": null,
+"ty": [
+"book of the Bible",
+"literary work"
+],
+"years": [
+-500
+],
+"d": 0,
+"titles": {
+"hbo": "בראשית"
+},
+"ids": {
+"openlibrary": "OL2384588W"
+},
+"n": 179
+},
+"book-of-ruth": {
+"q": "Q80038",
+"creator": null,
+"ty": [
+"book of the Bible",
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"hbo": "מגילת רות"
+},
+"ids": {},
+"n": 115
+},
+"book-of-revelation": {
+"q": "Q42040",
+"creator": "Q2733634",
+"ty": [
+"book of the Bible",
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Ἀποκάλυψις Ἰωάννου"
+},
+"ids": {},
+"n": 142
+},
+"quran": {
+"q": "Q428",
+"creator": null,
+"ty": [
+"literary work",
+"religious text"
+],
+"years": [
+631
+],
+"d": 1,
+"titles": {
+"ar": "القرآن"
+},
+"ids": {
+"openlibrary": "OL9991493W"
+},
+"n": 282
+},
+"dhammapada": {
+"q": "Q748878",
+"creator": null,
+"ty": [
+"Buddhist text",
+"Pāli Canon",
+"religious text",
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL18935815W"
+},
+"n": 71
+},
+"rigveda": {
+"q": "Q727413",
+"creator": null,
+"ty": [
+"Hindu text",
+"collection",
+"literary work",
+"miscellany",
+"religious hymn",
+"Śruti"
+],
+"years": [
+-1499
+],
+"d": 299,
+"titles": {
+"sa": "ऋग्वेद"
+},
+"ids": {},
+"n": 110
+},
+"classic-of-poetry": {
+"q": "Q465108",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [
+-700
+],
+"d": 100,
+"titles": {},
+"ids": {},
+"n": 54
+},
+"parallel-lives": {
+"q": "Q842337",
+"creator": "Q41523",
+"ty": [
+"literary work"
+],
+"years": [
+110
+],
+"d": 0,
+"titles": {
+"grc": "Βίοι Παράλληλοι",
+"la": "Vitae parallelae"
+},
+"ids": {
+"openlibrary": "OL15436853W"
+},
+"n": 48
+},
+"anabasis": {
+"q": "Q73112",
+"creator": "Q129772",
+"ty": [
+"literary work",
+"reference work"
+],
+"years": [
+-369,
+1859
+],
+"d": 1,
+"titles": {
+"grc": "Ἀνάβασις"
+},
+"ids": {
+"openlibrary": "OL687015W"
+},
+"n": 48
+},
+"georgics": {
+"q": "Q674439",
+"creator": "Q1398",
+"ty": [
+"literary work"
+],
+"years": [
+-36
+],
+"d": 7,
+"titles": {
+"la": "Georgica"
+},
+"ids": {},
+"n": 47
+},
+"the-travels-of-marco-polo": {
+"q": "Q654562",
+"creator": "Q6101",
+"ty": [
+"written work"
+],
+"years": [
+1298
+],
+"d": 0,
+"titles": {
+"fr": "Le Devisement du monde"
+},
+"ids": {
+"openlibrary": "OL15584860W"
+},
+"n": 39
+},
+"muqaddimah": {
+"q": "Q1259616",
+"creator": "Q9294",
+"ty": [
+"creative work",
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"ar": "مقدّمة ابن خلدون"
+},
+"ids": {
+"openlibrary": "OL43428481W"
+},
+"n": 41
+},
+"baburnama": {
+"q": "Q1906014",
+"creator": "Q797848",
+"ty": [
+"written work"
+],
+"years": [
+1530
+],
+"d": 0,
+"titles": {
+"fa": "بابرنامه"
+},
+"ids": {},
+"n": 35
+},
+"utopia": {
+"q": "Q404158",
+"creator": "Q42544",
+"ty": [
+"written work"
+],
+"years": [
+1516
+],
+"d": 0,
+"titles": {
+"la": "Libellus vere aureus, nec minus salutaris quam festivus, de optimo rei publicae statu deque nova insula Utopia"
+},
+"ids": {
+"openlibrary": "OL15366912W"
+},
+"n": 53
+},
+"leviathan": {
+"q": "Q193034",
+"creator": "Q37621",
+"ty": [
+"written work"
+],
+"years": [
+1651
+],
+"d": 0,
+"titles": {
+"en": "Leviathan"
+},
+"ids": {
+"openlibrary": "OL653987W"
+},
+"n": 59
+},
+"pensees": {
+"q": "Q17360856",
+"creator": "Q1290",
+"ty": [
+"written work"
+],
+"years": [
+1670
+],
+"d": 0,
+"titles": {
+"fr": "Pensées"
+},
+"ids": {
+"openlibrary": "OL1262495W"
+},
+"n": 28
+},
+"a-vindication-of-the-rights-of-woman": {
+"q": "Q300646",
+"creator": "Q101638",
+"ty": [
+"written work"
+],
+"years": [
+1792
+],
+"d": 0,
+"titles": {
+"en": "A Vindication of the Rights of Woman"
+},
+"ids": {
+"openlibrary": "OL34685917W"
+},
+"n": 42
+},
+"theory-of-colours": {
+"q": "Q112667736",
+"creator": "Q5879",
+"ty": [
+"written work"
+],
+"years": [
+1810
+],
+"d": 0,
+"titles": {
+"de": "Zur Farbenlehre"
+},
+"ids": {
+"openlibrary": "OL17395122W"
+},
+"n": 26
+},
+"the-wealth-of-nations": {
+"q": "Q233562",
+"creator": "Q9381",
+"ty": [
+"literary work"
+],
+"years": [
+1776
+],
+"d": 0,
+"titles": {
+"en": "An Inquiry into the Nature and Causes of the Wealth of Nations"
+},
+"ids": {
+"openlibrary": "OL76827W"
+},
+"n": 66
+},
+"beyond-good-and-evil": {
+"q": "Q579794",
+"creator": "Q9358",
+"ty": [
+"literary work"
+],
+"years": [
+1886
+],
+"d": 0,
+"titles": {
+"de": "Jenseits von Gut und Böse"
+},
+"ids": {
+"openlibrary": "OL98174W"
+},
+"n": 43
+},
+"silent-spring": {
+"q": "Q591623",
+"creator": "Q100948",
+"ty": [
+"written work"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"en": "Silent Spring"
+},
+"ids": {
+"openlibrary": "OL1884862W"
+},
+"n": 41
+},
+"godel-escher-bach": {
+"q": "Q831517",
+"creator": "Q319308",
+"ty": [
+"written work"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {
+"en": "Gödel, Escher, Bach: an Eternal Golden Braid"
+},
+"ids": {
+"openlibrary": "OL716850W"
+},
+"n": 29
+},
+"homo-ludens": {
+"q": "Q1070024",
+"creator": "Q276280",
+"ty": [
+"written work"
+],
+"years": [
+1938
+],
+"d": 0,
+"titles": {
+"nds": "Homo ludens"
+},
+"ids": {
+"openlibrary": "OL20354198M"
+},
+"n": 26
+},
+"the-origins-of-totalitarianism": {
+"q": "Q1327843",
+"creator": "Q60025",
+"ty": [
+"monograph",
+"written work"
+],
+"years": [
+1951,
+1955
+],
+"d": 0,
+"titles": {
+"en": "The Origins of Totalitarianism"
+},
+"ids": {
+"openlibrary": "OL10460640W"
+},
+"n": 28
+},
+"discipline-and-punish": {
+"q": "Q334370",
+"creator": "Q44272",
+"ty": [
+"written work"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"fr": "Surveiller et punir",
+"ja": "監獄の誕生"
+},
+"ids": {
+"openlibrary": "OL26871W"
+},
+"n": 25
+},
+"the-feminine-mystique": {
+"q": "Q2438791",
+"creator": "Q234604",
+"ty": [
+"written work"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"en": "The Feminine Mystique"
+},
+"ids": {
+"openlibrary": "OL2643698W"
+},
+"n": 26
+},
+"mans-search-for-meaning": {
+"q": "Q426369",
+"creator": "Q154723",
+"ty": [
+"written work"
+],
+"years": [
+1946
+],
+"d": 0,
+"titles": {
+"en": "Man's Search for Meaning",
+"de": "…trotzdem Ja zum Leben sagen"
+},
+"ids": {
+"openlibrary": "OL8257090W"
+},
+"n": 31
+},
+"long-walk-to-freedom": {
+"q": "Q1199342",
+"creator": "Q8023",
+"ty": [
+"written work"
+],
+"years": [
+1994,
+1995
+],
+"d": 0,
+"titles": {
+"en": "Long Walk to Freedom"
+},
+"ids": {
+"openlibrary": "OL1783377W"
+},
+"n": 25
+},
+"the-counterfeiters": {
+"q": "Q276722",
+"creator": "Q47484",
+"ty": [
+"written work"
+],
+"years": [
+1925
+],
+"d": 0,
+"titles": {
+"fr": "Les Faux-monnayeurs"
+},
+"ids": {
+"openlibrary": "OL630997W"
+},
+"n": 31
+},
+"the-autumn-of-the-patriarch": {
+"q": "Q961566",
+"creator": "Q5878",
+"ty": [
+"written work"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"es": "El otoño del patriarca"
+},
+"ids": {
+"openlibrary": "OL274503W"
+},
+"n": 32
+},
+"tropic-of-cancer": {
+"q": "Q1501700",
+"creator": "Q187765",
+"ty": [
+"written work"
+],
+"years": [
+1934
+],
+"d": 0,
+"titles": {
+"en": "Tropic of Cancer"
+},
+"ids": {
+"openlibrary": "OL261866W"
+},
+"n": 34
+},
+"letter-from-an-unknown-woman": {
+"q": "Q914123",
+"creator": "Q78491",
+"ty": [
+"written work"
+],
+"years": [
+1922
+],
+"d": 0,
+"titles": {
+"de": "Brief einer Unbekannten"
+},
+"ids": {
+"openlibrary": "OL20083155W"
+},
+"n": 25
+},
+"poor-folk": {
+"q": "Q117293",
+"creator": "Q991",
+"ty": [
+"literary work"
+],
+"years": [
+1844,
+1846
+],
+"d": 0,
+"titles": {
+"ru": "Бедные люди"
+},
+"ids": {
+"openlibrary": "OL16444720W"
+},
+"n": 47
+},
+"the-sign-of-the-four": {
+"q": "Q500688",
+"creator": "Q35610",
+"ty": [
+"literary work"
+],
+"years": [
+1890
+],
+"d": 0,
+"titles": {
+"en": "The Sign of the Four"
+},
+"ids": {
+"openlibrary": "OL262438W"
+},
+"n": 47
+},
+"a-game-of-thrones": {
+"q": "Q1751870",
+"creator": "Q181677",
+"ty": [
+"literary work"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"en": "A Game of Thrones"
+},
+"ids": {
+"musicbrainz": "f4647bf2-3425-4b24-abce-8e5c887f5d5e",
+"openlibrary": "OL257943W"
+},
+"n": 62
+},
+"jonathan-livingston-seagull": {
+"q": "Q373536",
+"creator": "Q245407",
+"ty": [
+"literary work"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"en": "Jonathan Livingston Seagull"
+},
+"ids": {
+"openlibrary": "OL62107W"
+},
+"n": 45
+},
+"harry-potter-and-the-chamber-of-secrets": {
+"q": "Q47209",
+"creator": "Q34660",
+"ty": [
+"literary work"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"en": "Harry Potter and the Chamber of Secrets"
+},
+"ids": {
+"openlibrary": "OL82537W"
+},
+"n": 98
+},
+"bluebeard-perrault": {
+"q": "Q161138",
+"creator": "Q128460",
+"ty": [
+"literary work"
+],
+"years": [
+1697
+],
+"d": 0,
+"titles": {
+"fr": "La Barbe bleue"
+},
+"ids": {
+"openlibrary": "OL15234620W"
+},
+"n": 51
+},
+"thumbelina": {
+"q": "Q11870",
+"creator": "Q5673",
+"ty": [
+"literary work"
+],
+"years": [
+1835
+],
+"d": 0,
+"titles": {
+"da": "Tommelise"
+},
+"ids": {
+"openlibrary": "OL35351893W"
+},
+"n": 47
+},
+"hagakure": {
+"q": "Q387227",
+"creator": "Q548162",
+"ty": [
+"written work"
+],
+"years": [
+1906
+],
+"d": 190,
+"titles": {
+"ja": "葉隠"
+},
+"ids": {
+"openlibrary": "OL20024135M"
+},
+"n": 31
 }
 }

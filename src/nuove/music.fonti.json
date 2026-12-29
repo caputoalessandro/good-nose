@@ -12415,5 +12415,866 @@
 "musicbrainz": "75c2bddf-1799-3eda-b6b3-a0cf5189d8ed"
 },
 "n": 27
+},
+"queen": {
+"q": "Q193490",
+"creator": "Q15862",
+"ty": [
+"album"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"en": "Queen"
+},
+"ids": {
+"musicbrainz": "810068af-2b3c-3e9c-b2ab-68a3f3e3787d"
+},
+"n": 57
+},
+"queen-ii": {
+"q": "Q223181",
+"creator": "Q15862",
+"ty": [
+"album"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {
+"en": "Queen II"
+},
+"ids": {
+"musicbrainz": "93d91bd6-1b55-3751-bca7-8b9d33beb7ef"
+},
+"n": 50
+},
+"a-day-at-the-races": {
+"q": "Q220756",
+"creator": "Q15862",
+"ty": [
+"album"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"en": "A Day at the Races"
+},
+"ids": {
+"musicbrainz": "a106e33b-e440-3ff3-9250-c6408ed73e60"
+},
+"n": 48
+},
+"the-game": {
+"q": "Q211405",
+"creator": "Q15862",
+"ty": [
+"album"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"en": "The Game"
+},
+"ids": {
+"musicbrainz": "75702ddf-a46c-3cac-bace-0a466eb3c37c"
+},
+"n": 48
+},
+"with-the-beatles": {
+"q": "Q182389",
+"creator": "Q1299",
+"ty": [
+"album"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"en": "With the Beatles"
+},
+"ids": {
+"musicbrainz": "a63dc65f-09f2-359b-a10e-648f00ecd96c"
+},
+"n": 57
+},
+"beatles-for-sale": {
+"q": "Q207336",
+"creator": "Q1299",
+"ty": [
+"album"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {
+"en": "Beatles for Sale"
+},
+"ids": {
+"musicbrainz": "f50a3b6f-27f0-3832-bd3f-3568dc557d95"
+},
+"n": 51
+},
+"yellow-submarine": {
+"q": "Q206097",
+"creator": "Q1299",
+"ty": [
+"album"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"en": "Yellow Submarine"
+},
+"ids": {
+"musicbrainz": "8d5f4b07-7e2e-4ffa-ac90-e4772c4d8525"
+},
+"n": 54
+},
+"led-zeppelin-iii": {
+"q": "Q207438",
+"creator": "Q2331",
+"ty": [
+"album"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"en": "Led Zeppelin III"
+},
+"ids": {
+"musicbrainz": "53f80f76-f8af-3558-bfd5-e7221e055c75"
+},
+"n": 44
+},
+"houses-of-the-holy": {
+"q": "Q211413",
+"creator": "Q2331",
+"ty": [
+"album"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"en": "Houses of the Holy"
+},
+"ids": {
+"musicbrainz": "9b5006e5-b276-3a05-bcdd-8d986842320b"
+},
+"n": 39
+},
+"a-saucerful-of-secrets": {
+"q": "Q207661",
+"creator": "Q2306",
+"ty": [
+"album"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"en": "A Saucerful of Secrets"
+},
+"ids": {
+"musicbrainz": "8a9caa40-b7c6-33eb-a13c-6c15f09b1c44"
+},
+"n": 42
+},
+"atom-heart-mother": {
+"q": "Q210122",
+"creator": "Q2306",
+"ty": [
+"album"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"en": "Atom Heart Mother"
+},
+"ids": {
+"musicbrainz": "e2f503d7-5488-3fe1-b3ac-f236d9f1b44c"
+},
+"n": 42
+},
+"ummagumma": {
+"q": "Q206271",
+"creator": "Q2306",
+"ty": [
+"album"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"en": "Ummagumma"
+},
+"ids": {
+"musicbrainz": "b7aa61ae-3572-32c0-8b93-6af78ea83760"
+},
+"n": 41
+},
+"the-final-cut": {
+"q": "Q208227",
+"creator": "Q2306",
+"ty": [
+"album"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "The Final Cut"
+},
+"ids": {
+"musicbrainz": "e8b7e7a3-ef56-34a5-bedf-085783c9a076"
+},
+"n": 40
+},
+"the-division-bell": {
+"q": "Q208521",
+"creator": "Q2306",
+"ty": [
+"album"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"en": "The Division Bell"
+},
+"ids": {
+"musicbrainz": "90878b63-f639-3c8b-aefb-190bdf3d1790"
+},
+"n": 44
+},
+"waiting-for-the-sun": {
+"q": "Q214134",
+"creator": "Q45354",
+"ty": [
+"album"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"en": "Waiting for the Sun"
+},
+"ids": {
+"musicbrainz": "fcd64234-7729-3697-b5db-e172b739ef40"
+},
+"n": 42
+},
+"morrison-hotel": {
+"q": "Q214139",
+"creator": "Q45354",
+"ty": [
+"album"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"en": "Morrison Hotel"
+},
+"ids": {
+"musicbrainz": "deee6f92-2662-3095-8aea-6892b10b8265"
+},
+"n": 42
+},
+"the-fame-monster": {
+"q": "Q164621",
+"creator": "Q19848",
+"ty": [
+"album",
+"extended play"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "The Fame Monster"
+},
+"ids": {
+"musicbrainz": "20b4c8b3-e922-44a3-90e8-fa00acad8ed4"
+},
+"n": 54
+},
+"fearless": {
+"q": "Q842214",
+"creator": "Q26876",
+"ty": [
+"album"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "Fearless"
+},
+"ids": {
+"musicbrainz": "63eba062-847c-3b73-8b0f-6baf27bba6fa"
+},
+"n": 45
+},
+"red-swift": {
+"q": "Q858750",
+"creator": "Q26876",
+"ty": [
+"album"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"en": "Red"
+},
+"ids": {
+"musicbrainz": "a73cecde-0923-40ad-aad1-e8c24ba6c3d2"
+},
+"n": 42
+},
+"1989": {
+"q": "Q17544553",
+"creator": "Q26876",
+"ty": [
+"album"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"en": "1989"
+},
+"ids": {
+"musicbrainz": "4d9ec1c2-58ec-48a4-aa0a-916718adead0"
+},
+"n": 43
+},
+"teenage-dream": {
+"q": "Q186188",
+"creator": "Q42493",
+"ty": [
+"album"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"en": "Teenage Dream"
+},
+"ids": {
+"musicbrainz": "e6f683c9-fc85-412c-a352-d6e411fc2603"
+},
+"n": 44
+},
+"stadium-arcadium": {
+"q": "Q152605",
+"creator": "Q10708",
+"ty": [
+"album"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "19181d75-deda-366e-ace5-622293be9ef0"
+},
+"n": 40
+},
+"by-the-way": {
+"q": "Q153475",
+"creator": "Q10708",
+"ty": [
+"album"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"en": "By the Way"
+},
+"ids": {
+"musicbrainz": "bbf6eaa8-1340-35c8-9599-34056896ebab"
+},
+"n": 34
+},
+"madonna": {
+"q": "Q177943",
+"creator": "Q1744",
+"ty": [
+"album"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "Madonna"
+},
+"ids": {
+"musicbrainz": "cf44c73c-650d-3c67-9327-c99426ce464f"
+},
+"n": 40
+},
+"true-blue": {
+"q": "Q154467",
+"creator": "Q1744",
+"ty": [
+"album"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"en": "True Blue"
+},
+"ids": {
+"musicbrainz": "eb9c3e50-cfa9-3502-af63-41d39c4c3fa6"
+},
+"n": 37
+},
+"origin-of-symmetry": {
+"q": "Q210910",
+"creator": "Q22151",
+"ty": [
+"album"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"en": "Origin of Symmetry"
+},
+"ids": {
+"musicbrainz": "ef03fe86-b54c-3667-8768-029833e7e1cd"
+},
+"n": 34
+},
+"black-holes-and-revelations": {
+"q": "Q204240",
+"creator": "Q22151",
+"ty": [
+"album"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "Black Holes and Revelations"
+},
+"ids": {
+"musicbrainz": "af2e8e23-e9c3-4e67-8ad8-66387c5898fd"
+},
+"n": 38
+},
+"good-girl-gone-bad": {
+"q": "Q153391",
+"creator": "Q36844",
+"ty": [
+"album"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"en": "Good Girl Gone Bad"
+},
+"ids": {
+"musicbrainz": "7e48f018-b774-32e6-a68b-b42db04535c0"
+},
+"n": 39
+},
+"let-go": {
+"q": "Q213039",
+"creator": "Q30449",
+"ty": [
+"album"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"en": "Let Go"
+},
+"ids": {
+"musicbrainz": "0837aca2-319e-3f2f-a2d3-c525802068d6"
+},
+"n": 39
+},
+"19": {
+"q": "Q208902",
+"creator": "Q23215",
+"ty": [
+"album"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "19"
+},
+"ids": {
+"musicbrainz": "9796da06-2d59-3176-8598-2105f31ee54a"
+},
+"n": 37
+},
+"25": {
+"q": "Q21168841",
+"creator": "Q23215",
+"ty": [
+"album"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "25"
+},
+"ids": {
+"musicbrainz": "5537624c-3d2f-4f5c-8099-df916082c85c"
+},
+"n": 39
+},
+"iron-maiden": {
+"q": "Q209646",
+"creator": "Q42482",
+"ty": [
+"album"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"en": "Iron Maiden"
+},
+"ids": {
+"musicbrainz": "88a735ad-1f8a-3f96-b410-7e5058dff7f6"
+},
+"n": 38
+},
+"piece-of-mind": {
+"q": "Q476977",
+"creator": "Q42482",
+"ty": [
+"album"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "169361b5-af6f-34ca-b8f2-13605a7f9691"
+},
+"n": 38
+},
+"seventh-son-of-a-seventh-son": {
+"q": "Q641620",
+"creator": "Q42482",
+"ty": [
+"album"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"en": "Seventh Son of a Seventh Son"
+},
+"ids": {
+"musicbrainz": "1b0d4fdb-d4ee-308f-9755-ccb7dc31a001"
+},
+"n": 35
+},
+"fear-of-the-dark": {
+"q": "Q477065",
+"creator": "Q42482",
+"ty": [
+"album"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"en": "Fear of the Dark"
+},
+"ids": {
+"musicbrainz": "153c0331-41b2-33b9-b86e-c6717761aa80"
+},
+"n": 34
+},
+"system-of-a-down": {
+"q": "Q220348",
+"creator": "Q45165",
+"ty": [
+"album"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"en": "System of a Down"
+},
+"ids": {
+"musicbrainz": "97f37409-b91a-3495-8e70-56fd9f7658c2"
+},
+"n": 38
+},
+"boy": {
+"q": "Q207662",
+"creator": "Q396",
+"ty": [
+"album"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"en": "Boy"
+},
+"ids": {
+"musicbrainz": "53b0d89e-f856-3015-a3a6-a70e1e935fd6"
+},
+"n": 37
+},
+"all-that-you-cant-leave-behind": {
+"q": "Q296586",
+"creator": "Q396",
+"ty": [
+"album"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"en": "All That You Can't Leave Behind"
+},
+"ids": {
+"musicbrainz": "88c59b55-200d-3ac1-beff-8eb99830807e"
+},
+"n": 34
+},
+"the-slim-shady-lp": {
+"q": "Q383459",
+"creator": "Q5608",
+"ty": [
+"album"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"en": "The Slim Shady LP"
+},
+"ids": {
+"musicbrainz": "be725de4-4633-3c8a-9a03-f2c4392b6e0d"
+},
+"n": 37
+},
+"pablo-honey": {
+"q": "Q221241",
+"creator": "Q44190",
+"ty": [
+"album"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {
+"en": "Pablo Honey"
+},
+"ids": {
+"musicbrainz": "cd76f76b-ff15-3784-a71d-4da3078a6851"
+},
+"n": 36
+},
+"a-rush-of-blood-to-the-head": {
+"q": "Q207970",
+"creator": "Q45188",
+"ty": [
+"album"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"en": "A Rush of Blood to the Head"
+},
+"ids": {
+"musicbrainz": "120c786d-a3b2-3c19-b4ff-2b7b3b4435bf"
+},
+"n": 35
+},
+"future-nostalgia": {
+"q": "Q76962209",
+"creator": "Q21914464",
+"ty": [
+"album"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "Future Nostalgia"
+},
+"ids": {
+"musicbrainz": "aa366795-92d7-4d67-91fa-6741f82a4858"
+},
+"n": 36
+},
+"sehnsucht": {
+"q": "Q213578",
+"creator": "Q25177",
+"ty": [
+"album"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"de": "Sehnsucht"
+},
+"ids": {
+"musicbrainz": "2a323740-b615-35bc-9f58-1d2e6a5d9289"
+},
+"n": 34
+},
+"once": {
+"q": "Q628963",
+"creator": "Q43510",
+"ty": [
+"album"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"en": "Once"
+},
+"ids": {
+"musicbrainz": "84d8f181-8307-360f-bd50-8b6ce1309751"
+},
+"n": 36
+},
+"bday": {
+"q": "Q193950",
+"creator": "Q36153",
+"ty": [
+"album"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "B'Day"
+},
+"ids": {
+"musicbrainz": "9fdbccb2-9b51-36b7-b643-c7ae586b797d"
+},
+"n": 46
+},
+"dreaming-of-you": {
+"q": "Q115374",
+"creator": "Q23543",
+"ty": [
+"album"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {
+"en": "Dreaming of You"
+},
+"ids": {
+"musicbrainz": "b00edfa4-ae7a-3580-a904-85682bf6198d"
+},
+"n": 39
+},
+"greatest-hits": {
+"q": "Q157719",
+"creator": "Q15862",
+"ty": [
+"album"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"en": "Greatest Hits"
+},
+"ids": {
+"musicbrainz": "69ce61c8-127f-3809-95d8-62fdf3ae1347"
+},
+"n": 34
+},
+"evermore": {
+"q": "Q104092260",
+"creator": "Q26876",
+"ty": [
+"album"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "Evermore"
+},
+"ids": {
+"musicbrainz": "e86d6219-f5a2-4edd-bf2b-3f9eab190ae0"
+},
+"n": 33
 }
 }
