@@ -31709,5 +31709,1980 @@
 "openlibrary": "OL15825894W"
 },
 "n": 19
+},
+"king-lear": {
+"q": "Q181598",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1606,
+1608
+],
+"d": 0,
+"titles": {
+"en": "The Tragedy of King Lear"
+},
+"ids": {
+"openlibrary": "OL362704W"
+},
+"n": 94
+},
+"macbeth": {
+"q": "Q130283",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1606,
+1623
+],
+"d": 0,
+"titles": {
+"en": "Macbeth"
+},
+"ids": {
+"openlibrary": "OL258902W"
+},
+"n": 107
+},
+"othello": {
+"q": "Q26833",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1604,
+1622
+],
+"d": 0,
+"titles": {
+"en": "The Tragedy of Othello, The Moor of Venice"
+},
+"ids": {
+"openlibrary": "OL258850W"
+},
+"n": 94
+},
+"romeo-and-juliet-shakespeare": {
+"q": "Q83186",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1590,
+1597
+],
+"d": 2,
+"titles": {
+"en": "Romeo and Juliet"
+},
+"ids": {
+"imdb": "tt2428892",
+"openlibrary": "OL17931780W"
+},
+"n": 141
+},
+"a-midsummer-nights-dream": {
+"q": "Q104871",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1595,
+1600
+],
+"d": 0,
+"titles": {
+"en": "A Midsummer Night's Dream"
+},
+"ids": {
+"openlibrary": "OL362703W"
+},
+"n": 83
+},
+"the-tempest": {
+"q": "Q86440",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1611,
+1623
+],
+"d": 0,
+"titles": {
+"en": "The Tempest"
+},
+"ids": {
+"openlibrary": "OL362699W"
+},
+"n": 71
+},
+"twelfth-night": {
+"q": "Q221211",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1601,
+1623
+],
+"d": 0,
+"titles": {
+"en": "Twelfth Night, or What You Will"
+},
+"ids": {
+"openlibrary": "OL362694W"
+},
+"n": 62
+},
+"as-you-like-it": {
+"q": "Q237572",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1599,
+1623
+],
+"d": 0,
+"titles": {
+"en": "As You Like It"
+},
+"ids": {
+"openlibrary": "OL362698W"
+},
+"n": 61
+},
+"much-ado-about-nothing": {
+"q": "Q130851",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1599,
+1600
+],
+"d": 0,
+"titles": {
+"en": "Much Ado About Nothing"
+},
+"ids": {
+"openlibrary": "OL362691W"
+},
+"n": 50
+},
+"richard-iii": {
+"q": "Q652011",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1593
+],
+"d": 0,
+"titles": {
+"en": "Richard III"
+},
+"ids": {
+"openlibrary": "OL362684W"
+},
+"n": 48
+},
+"richard-ii": {
+"q": "Q649562",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1595
+],
+"d": 0,
+"titles": {
+"en": "Richard II"
+},
+"ids": {
+"openlibrary": "OL362665W"
+},
+"n": 38
+},
+"henry-v-shakespeare": {
+"q": "Q495954",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1599
+],
+"d": 0,
+"titles": {
+"en": "The Life of Henry the Fifth"
+},
+"ids": {
+"openlibrary": "OL361466W"
+},
+"n": 45
+},
+"julius-caesar": {
+"q": "Q215750",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1599
+],
+"d": 0,
+"titles": {
+"en": "The Tragedie of Ivlivs Ceasar"
+},
+"ids": {
+"openlibrary": "OL362702W"
+},
+"n": 73
+},
+"antony-and-cleopatra": {
+"q": "Q606830",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1606,
+1623
+],
+"d": 0,
+"titles": {
+"en": "Antony and Cleopatra"
+},
+"ids": {
+"openlibrary": "OL362695W"
+},
+"n": 55
+},
+"coriolanus": {
+"q": "Q463126",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1608,
+1623
+],
+"d": 0,
+"titles": {
+"en": "The Tragedy of Coriolanus"
+},
+"ids": {
+"openlibrary": "OL362166W"
+},
+"n": 47
+},
+"measure-for-measure": {
+"q": "Q665446",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1604,
+1623
+],
+"d": 0,
+"titles": {
+"en": "Measure for Measure"
+},
+"ids": {
+"openlibrary": "OL259017W"
+},
+"n": 46
+},
+"the-winters-tale": {
+"q": "Q743194",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1611,
+1623
+],
+"d": 0,
+"titles": {
+"en": "The Winter's Tale"
+},
+"ids": {
+"openlibrary": "OL362687W"
+},
+"n": 46
+},
+"titus-andronicus": {
+"q": "Q272169",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1592
+],
+"d": 0,
+"titles": {
+"en": "The Lamentable Tragedy of Titus Andronicus"
+},
+"ids": {
+"openlibrary": "OL31679346W"
+},
+"n": 47
+},
+"the-taming-of-the-shrew": {
+"q": "Q332387",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1591,
+1623
+],
+"d": 0,
+"titles": {
+"en": "The Taming of the Shrew"
+},
+"ids": {
+"openlibrary": "OL362690W"
+},
+"n": 52
+},
+"volpone": {
+"q": "Q1189332",
+"creator": "Q193857",
+"ty": [
+"comedy"
+],
+"years": [
+1606
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"the-duchess-of-malfi": {
+"q": "Q3408612",
+"creator": "Q225904",
+"ty": [
+"literary work"
+],
+"years": [
+1623
+],
+"d": 9,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"the-changeling": {
+"q": "Q7722086",
+"creator": "Q2248582",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"en-emodeng": "The Changeling"
+},
+"ids": {},
+"n": 6
+},
+"tis-pity-shes-a-whore": {
+"q": "Q602623",
+"creator": "Q503798",
+"ty": [
+"literary work"
+],
+"years": [
+1633
+],
+"d": 0,
+"titles": {
+"en": "’Tis Pitty Shee’s a Whore"
+},
+"ids": {},
+"n": 17
+},
+"the-spanish-tragedy": {
+"q": "Q1115255",
+"creator": "Q337082",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "The Spanish Tragedie"
+},
+"ids": {
+"openlibrary": "OL34983568W"
+},
+"n": 17
+},
+"fuenteovejuna": {
+"q": "Q2608537",
+"creator": "Q165257",
+"ty": [
+"literary work"
+],
+"years": [
+1619
+],
+"d": 0,
+"titles": {
+"es": "Fuenteovejuna"
+},
+"ids": {
+"openlibrary": "OL914527W"
+},
+"n": 17
+},
+"oedipus-rex": {
+"q": "Q148643",
+"creator": "Q7235",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Οἰδίπους Τύραννος"
+},
+"ids": {
+"openlibrary": "OL24773751W"
+},
+"n": 71
+},
+"antigone": {
+"q": "Q241077",
+"creator": "Q7235",
+"ty": [
+"dramatic work"
+],
+"years": [
+-441
+],
+"d": 0,
+"titles": {
+"grc": "Ἀντιγόνη"
+},
+"ids": {
+"openlibrary": "OL43860W"
+},
+"n": 71
+},
+"electra": {
+"q": "Q733444",
+"creator": "Q7235",
+"ty": [
+"dramatic work"
+],
+"years": [
+-401
+],
+"d": 14,
+"titles": {
+"grc": "Ἠλέκτρα"
+},
+"ids": {
+"openlibrary": "OL43858W"
+},
+"n": 42
+},
+"philoctetes": {
+"q": "Q1415903",
+"creator": "Q7235",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Φιλοκτήτης"
+},
+"ids": {
+"openlibrary": "OL43856W"
+},
+"n": 33
+},
+"ajax": {
+"q": "Q412341",
+"creator": "Q7235",
+"ty": [
+"dramatic work"
+],
+"years": [
+-467
+],
+"d": 22,
+"titles": {
+"grc": "Αἴας"
+},
+"ids": {
+"openlibrary": "OL7296541W"
+},
+"n": 32
+},
+"oedipus-at-colonus": {
+"q": "Q294001",
+"creator": "Q7235",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Οἰδίπους ἐπὶ Κολωνῷ"
+},
+"ids": {
+"openlibrary": "OL21603467W"
+},
+"n": 42
+},
+"medea": {
+"q": "Q286381",
+"creator": "Q48305",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Μήδεια"
+},
+"ids": {
+"openlibrary": "OL66501W"
+},
+"n": 50
+},
+"the-bacchae": {
+"q": "Q934597",
+"creator": "Q48305",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Βάκχαι"
+},
+"ids": {
+"openlibrary": "OL10306674W"
+},
+"n": 43
+},
+"the-trojan-women": {
+"q": "Q1216943",
+"creator": "Q48305",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Τρῳάδες"
+},
+"ids": {
+"openlibrary": "OL4858063W"
+},
+"n": 35
+},
+"hippolytus": {
+"q": "Q375786",
+"creator": "Q48305",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Ἱππόλυτος"
+},
+"ids": {
+"openlibrary": "OL66497W"
+},
+"n": 31
+},
+"iphigenia-in-aulis": {
+"q": "Q1233770",
+"creator": "Q48305",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Ἰφιγένεια ἐν Αὐλίδι"
+},
+"ids": {
+"openlibrary": "OL15006344W"
+},
+"n": 34
+},
+"helen": {
+"q": "Q1248812",
+"creator": "Q48305",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Ἑλένη"
+},
+"ids": {
+"openlibrary": "OL66486W"
+},
+"n": 24
+},
+"prometheus-bound": {
+"q": "Q846870",
+"creator": "Q40939",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Προμηθεὺς Δεσμώτης"
+},
+"ids": {
+"openlibrary": "OL856902W"
+},
+"n": 47
+},
+"the-persians": {
+"q": "Q788458",
+"creator": "Q40939",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Πέρσαι"
+},
+"ids": {
+"openlibrary": "OL856899W"
+},
+"n": 38
+},
+"oresteia": {
+"q": "Q249769",
+"creator": "Q40939",
+"ty": [
+"dramatic work",
+"theatrical trilogy"
+],
+"years": [
+-458
+],
+"d": 0,
+"titles": {
+"grc": "Ὀρέστεια"
+},
+"ids": {
+"openlibrary": "OL10328829W"
+},
+"n": 40
+},
+"lysistrata": {
+"q": "Q753907",
+"creator": "Q43353",
+"ty": [
+"dramatic work"
+],
+"years": [
+-411
+],
+"d": 0,
+"titles": {
+"grc": "Λυσιστράτη"
+},
+"ids": {},
+"n": 47
+},
+"the-birds-aristophanes": {
+"q": "Q1164079",
+"creator": "Q43353",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Ὄρνιθες"
+},
+"ids": {},
+"n": 35
+},
+"the-clouds": {
+"q": "Q868447",
+"creator": "Q43353",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Νεφέλαι"
+},
+"ids": {},
+"n": 30
+},
+"the-frogs": {
+"q": "Q815376",
+"creator": "Q43353",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Βάτραχοι"
+},
+"ids": {},
+"n": 40
+},
+"the-wasps": {
+"q": "Q1217552",
+"creator": "Q43353",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Σφῆκες"
+},
+"ids": {
+"openlibrary": "OL15729191W"
+},
+"n": 27
+},
+"a-true-story": {
+"q": "Q783244",
+"creator": "Q177847",
+"ty": [
+"literary work"
+],
+"years": [
+166
+],
+"d": 0,
+"titles": {
+"grc": "Ἀληθῆ διηγήματα",
+"la": "Vera Historia"
+},
+"ids": {},
+"n": 22
+},
+"tristia": {
+"q": "Q287323",
+"creator": "Q7198",
+"ty": [
+"literary work"
+],
+"years": [
+11
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 20
+},
+"pharsalia": {
+"q": "Q678375",
+"creator": "Q188646",
+"ty": [
+"literary work"
+],
+"years": [
+65
+],
+"d": 0,
+"titles": {
+"la": "De Bello Civili"
+},
+"ids": {
+"openlibrary": "OL2566239W"
+},
+"n": 21
+},
+"miles-gloriosus": {
+"q": "Q1230918",
+"creator": "Q47160",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"la": "Miles gloriosus"
+},
+"ids": {},
+"n": 22
+},
+"medea-seneca": {
+"q": "Q3332727",
+"creator": "Q2054",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"la": "Medea"
+},
+"ids": {
+"openlibrary": "OL38691657W"
+},
+"n": 13
+},
+"tartuffe": {
+"q": "Q205875",
+"creator": "Q687",
+"ty": [
+"dramatic work"
+],
+"years": [
+1664,
+1669
+],
+"d": 0,
+"titles": {
+"fr": "Le Tartuffe ou l'Imposteur"
+},
+"ids": {
+"openlibrary": "OL24281551W"
+},
+"n": 57
+},
+"don-juan-moliere": {
+"q": "Q179485",
+"creator": "Q687",
+"ty": [
+"dramatic work"
+],
+"years": [
+1665,
+1682
+],
+"d": 0,
+"titles": {
+"fr": "Dom Juan ou le Festin de Pierre"
+},
+"ids": {
+"openlibrary": "OL83250W"
+},
+"n": 25
+},
+"the-misanthrope-moliere": {
+"q": "Q1053387",
+"creator": "Q687",
+"ty": [
+"dramatic work"
+],
+"years": [
+1666
+],
+"d": 0,
+"titles": {
+"fr": "Le Misanthrope"
+},
+"ids": {
+"openlibrary": "OL27741696W"
+},
+"n": 39
+},
+"the-miser": {
+"q": "Q389933",
+"creator": "Q687",
+"ty": [
+"dramatic work"
+],
+"years": [
+1668
+],
+"d": 0,
+"titles": {
+"fr": "L'Avare"
+},
+"ids": {
+"openlibrary": "OL17741061W"
+},
+"n": 52
+},
+"the-imaginary-invalid": {
+"q": "Q588161",
+"creator": "Q687",
+"ty": [
+"dramatic work"
+],
+"years": [
+1673
+],
+"d": 0,
+"titles": {
+"fr": "Le Malade imaginaire"
+},
+"ids": {
+"openlibrary": "OL83248W"
+},
+"n": 40
+},
+"the-school-for-wives": {
+"q": "Q937443",
+"creator": "Q687",
+"ty": [
+"dramatic work"
+],
+"years": [
+1662
+],
+"d": 0,
+"titles": {
+"fr": "L'École des femmes"
+},
+"ids": {
+"openlibrary": "OL26419168W"
+},
+"n": 27
+},
+"le-bourgeois-gentilhomme": {
+"q": "Q1054372",
+"creator": "Q687",
+"ty": [
+"dramatic work"
+],
+"years": [
+1670,
+1671
+],
+"d": 0,
+"titles": {
+"fr": "Le Bourgeois gentilhomme"
+},
+"ids": {
+"openlibrary": "OL31950999W"
+},
+"n": 27
+},
+"phedre": {
+"q": "Q969098",
+"creator": "Q742",
+"ty": [
+"dramatic work"
+],
+"years": [
+1667,
+1677
+],
+"d": 0,
+"titles": {
+"fr": "Phèdre"
+},
+"ids": {
+"openlibrary": "OL15725634W"
+},
+"n": 31
+},
+"andromaque": {
+"q": "Q512807",
+"creator": "Q742",
+"ty": [
+"dramatic work"
+],
+"years": [
+1667
+],
+"d": 0,
+"titles": {
+"fr": "Andromaque"
+},
+"ids": {
+"openlibrary": "OL741416W"
+},
+"n": 23
+},
+"berenice-racine": {
+"q": "Q793366",
+"creator": "Q742",
+"ty": [
+"dramatic work"
+],
+"years": [
+1671
+],
+"d": 1,
+"titles": {
+"fr": "Bérénice"
+},
+"ids": {
+"openlibrary": "OL27387131W"
+},
+"n": 15
+},
+"the-game-of-love-and-chance": {
+"q": "Q1170425",
+"creator": "Q49478",
+"ty": [
+"literary work"
+],
+"years": [
+1730
+],
+"d": 0,
+"titles": {
+"fr": "Le Jeu de l'amour et du hasard"
+},
+"ids": {
+"openlibrary": "OL8381812W"
+},
+"n": 16
+},
+"the-barber-of-seville-beaumarchais": {
+"q": "Q632743",
+"creator": "Q70326",
+"ty": [
+"literary work"
+],
+"years": [
+1775
+],
+"d": 0,
+"titles": {
+"fr": "Le Barbier de Séville"
+},
+"ids": {
+"openlibrary": "OL8973123W"
+},
+"n": 15
+},
+"the-marriage-of-figaro": {
+"q": "Q1199684",
+"creator": "Q70326",
+"ty": [
+"literary work"
+],
+"years": [
+1778,
+1783
+],
+"d": 1,
+"titles": {
+"fr": "La Folle Journée, ou le Mariage de Figaro"
+},
+"ids": {
+"openlibrary": "OL24701663W"
+},
+"n": 21
+},
+"hedda-gabler": {
+"q": "Q176465",
+"creator": "Q36661",
+"ty": [
+"dramatic work"
+],
+"years": [
+1890
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL25129727W"
+},
+"n": 32
+},
+"ghosts": {
+"q": "Q1434818",
+"creator": "Q36661",
+"ty": [
+"dramatic work"
+],
+"years": [
+1881
+],
+"d": 0,
+"titles": {
+"no": "Gengangere"
+},
+"ids": {},
+"n": 30
+},
+"peer-gynt-ibsen": {
+"q": "Q208094",
+"creator": "Q36661",
+"ty": [
+"dramatic work"
+],
+"years": [
+1867
+],
+"d": 0,
+"titles": {
+"nb": "Peer Gynt"
+},
+"ids": {
+"openlibrary": "OL52430W"
+},
+"n": 46
+},
+"the-wild-duck": {
+"q": "Q1217608",
+"creator": "Q36661",
+"ty": [
+"dramatic work"
+],
+"years": [
+1884
+],
+"d": 0,
+"titles": {
+"no": "Vildanden"
+},
+"ids": {
+"openlibrary": "OL52351W"
+},
+"n": 27
+},
+"an-enemy-of-the-people": {
+"q": "Q1305319",
+"creator": "Q36661",
+"ty": [
+"dramatic work"
+],
+"years": [
+1882
+],
+"d": 0,
+"titles": {
+"no": "En Folkefiende"
+},
+"ids": {},
+"n": 31
+},
+"the-master-builder": {
+"q": "Q641378",
+"creator": "Q36661",
+"ty": [
+"dramatic work"
+],
+"years": [
+1892
+],
+"d": 0,
+"titles": {
+"nb": "Bygmester Solness"
+},
+"ids": {},
+"n": 21
+},
+"rosmersholm": {
+"q": "Q1432009",
+"creator": "Q36661",
+"ty": [
+"dramatic work"
+],
+"years": [
+1886
+],
+"d": 0,
+"titles": {
+"nb": "Rosmersholm"
+},
+"ids": {},
+"n": 20
+},
+"a-dream-play": {
+"q": "Q1305285",
+"creator": "Q7724",
+"ty": [
+"literary work"
+],
+"years": [
+1902
+],
+"d": 0,
+"titles": {
+"sv": "Ett drömspel"
+},
+"ids": {},
+"n": 15
+},
+"the-father-strindberg": {
+"q": "Q1197789",
+"creator": "Q7724",
+"ty": [
+"literary work"
+],
+"years": [
+1887
+],
+"d": 0,
+"titles": {
+"da": "Fadren"
+},
+"ids": {
+"openlibrary": "OL789571W"
+},
+"n": 16
+},
+"the-ghost-sonata": {
+"q": "Q1213009",
+"creator": "Q7724",
+"ty": [
+"literary work"
+],
+"years": [
+1907
+],
+"d": 0,
+"titles": {
+"sv": "Spöksonaten"
+},
+"ids": {},
+"n": 8
+},
+"inferno-strindberg": {
+"q": "Q3300421",
+"creator": "Q7724",
+"ty": [
+"literary work"
+],
+"years": [
+1898
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"the-red-room": {
+"q": "Q178563",
+"creator": "Q7724",
+"ty": [
+"literary work"
+],
+"years": [
+1879
+],
+"d": 0,
+"titles": {
+"sv": "Röda rummet"
+},
+"ids": {},
+"n": 8
+},
+"pygmalion": {
+"q": "Q637200",
+"creator": "Q19185",
+"ty": [
+"dramatic work"
+],
+"years": [
+1912,
+1913
+],
+"d": 0,
+"titles": {
+"en": "Pygmalion"
+},
+"ids": {
+"openlibrary": "OL1066524W"
+},
+"n": 43
+},
+"saint-joan": {
+"q": "Q1218620",
+"creator": "Q19185",
+"ty": [
+"dramatic work"
+],
+"years": [
+1923,
+1924
+],
+"d": 0,
+"titles": {
+"en": "Saint Joan"
+},
+"ids": {
+"openlibrary": "OL15151190W"
+},
+"n": 20
+},
+"the-importance-of-being-earnest": {
+"q": "Q830501",
+"creator": "Q30875",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "The Importance of Being Earnest"
+},
+"ids": {
+"openlibrary": "OL27776452W"
+},
+"n": 44
+},
+"lady-windermeres-fan": {
+"q": "Q1469224",
+"creator": "Q30875",
+"ty": [
+"dramatic work"
+],
+"years": [
+1892
+],
+"d": 0,
+"titles": {
+"en": "Lady Windermere's Fan"
+},
+"ids": {
+"openlibrary": "OL41609640W"
+},
+"n": 26
+},
+"an-ideal-husband": {
+"q": "Q1143075",
+"creator": "Q30875",
+"ty": [
+"dramatic work"
+],
+"years": [
+1895,
+1899
+],
+"d": 0,
+"titles": {
+"en-gb": "An Ideal Husband"
+},
+"ids": {
+"openlibrary": "OL14877875W"
+},
+"n": 26
+},
+"life-of-galileo": {
+"q": "Q302750",
+"creator": "Q38757",
+"ty": [
+"literary work"
+],
+"years": [
+1939,
+1940,
+1955
+],
+"d": 0,
+"titles": {
+"de": "Leben des Galilei"
+},
+"ids": {
+"openlibrary": "OL9072682W"
+},
+"n": 23
+},
+"the-good-person-of-szechwan": {
+"q": "Q555959",
+"creator": "Q38757",
+"ty": [
+"literary work"
+],
+"years": [
+1941,
+1943
+],
+"d": 0,
+"titles": {
+"de": "Der gute Mensch von Sezuan"
+},
+"ids": {
+"openlibrary": "OL8089139W"
+},
+"n": 23
+},
+"the-caucasian-chalk-circle": {
+"q": "Q891857",
+"creator": "Q38757",
+"ty": [
+"literary work"
+],
+"years": [
+1944,
+1949
+],
+"d": 0,
+"titles": {
+"de": "Der kaukasische Kreidekreis"
+},
+"ids": {
+"openlibrary": "OL3802685W"
+},
+"n": 23
+},
+"the-resistible-rise-of-arturo-ui": {
+"q": "Q1198320",
+"creator": "Q38757",
+"ty": [
+"literary work"
+],
+"years": [
+1941,
+1957
+],
+"d": 0,
+"titles": {
+"de": "Der aufhaltsame Aufstieg des Arturo Ui"
+},
+"ids": {
+"openlibrary": "OL3802661W"
+},
+"n": 19
+},
+"spring-awakening": {
+"q": "Q2549073",
+"creator": "Q57619",
+"ty": [
+"literary work"
+],
+"years": [
+1891
+],
+"d": 0,
+"titles": {
+"de": "Frühlings Erwachen"
+},
+"ids": {
+"openlibrary": "OL9920245W"
+},
+"n": 18
+},
+"dantons-death": {
+"q": "Q920590",
+"creator": "Q154014",
+"ty": [
+"literary work"
+],
+"years": [
+1835
+],
+"d": 0,
+"titles": {
+"de": "Dantons Tod"
+},
+"ids": {
+"openlibrary": "OL20235356W"
+},
+"n": 15
+},
+"lenz": {
+"q": "Q353180",
+"creator": "Q154014",
+"ty": [
+"literary work"
+],
+"years": [
+1835,
+1839
+],
+"d": 0,
+"titles": {
+"de": "Lenz"
+},
+"ids": {
+"openlibrary": "OL771121W"
+},
+"n": 11
+},
+"the-prince-of-homburg": {
+"q": "Q366146",
+"creator": "Q28494",
+"ty": [
+"literary work"
+],
+"years": [
+1809,
+1821
+],
+"d": 1,
+"titles": {
+"de": "Prinz Friedrich von Homburg oder die Schlacht bei Fehrbellin"
+},
+"ids": {
+"openlibrary": "OL1451504W"
+},
+"n": 9
+},
+"michael-kohlhaas": {
+"q": "Q279676",
+"creator": "Q28494",
+"ty": [
+"literary work"
+],
+"years": [
+1810
+],
+"d": 0,
+"titles": {
+"de": "Michael Kohlhaas"
+},
+"ids": {
+"openlibrary": "OL1451547W"
+},
+"n": 20
+},
+"the-broken-jug": {
+"q": "Q486602",
+"creator": "Q28494",
+"ty": [
+"literary work"
+],
+"years": [
+1806,
+1811
+],
+"d": 2,
+"titles": {
+"de": "Der zerbrochne Krug"
+},
+"ids": {
+"openlibrary": "OL8485880W"
+},
+"n": 16
+},
+"penthesilea": {
+"q": "Q451932",
+"creator": "Q28494",
+"ty": [
+"literary work"
+],
+"years": [
+1806
+],
+"d": 2,
+"titles": {
+"de": "Penthesilea"
+},
+"ids": {
+"openlibrary": "OL1451543W"
+},
+"n": 7
+},
+"the-marquise-of-o": {
+"q": "Q1214716",
+"creator": "Q28494",
+"ty": [
+"written work"
+],
+"years": [
+1808
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL1451519W"
+},
+"n": 9
+},
+"pelleas-and-melisande": {
+"q": "Q652182",
+"creator": "Q49747",
+"ty": [
+"literary work"
+],
+"years": [
+1892
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"the-blue-bird": {
+"q": "Q1367544",
+"creator": "Q49747",
+"ty": [
+"literary work"
+],
+"years": [
+1908
+],
+"d": 0,
+"titles": {
+"fr": "L'Oiseau bleu"
+},
+"ids": {
+"openlibrary": "OL29834614W"
+},
+"n": 17
+},
+"the-flies": {
+"q": "Q1212496",
+"creator": "Q9364",
+"ty": [
+"literary work"
+],
+"years": [
+1943,
+1947
+],
+"d": 0,
+"titles": {
+"fr": "Les Mouches"
+},
+"ids": {},
+"n": 20
+},
+"the-wall-sartre": {
+"q": "Q2398227",
+"creator": "Q9364",
+"ty": [
+"literary work"
+],
+"years": [
+1939
+],
+"d": 0,
+"titles": {
+"fr": "Le Mur"
+},
+"ids": {
+"openlibrary": "OL1161314W"
+},
+"n": 19
+},
+"caligula": {
+"q": "Q2632077",
+"creator": "Q34670",
+"ty": [
+"literary work"
+],
+"years": [
+1944
+],
+"d": 0,
+"titles": {
+"fr": "Caligula"
+},
+"ids": {
+"openlibrary": "OL1230575W"
+},
+"n": 20
+},
+"antigone-anouilh": {
+"q": "Q1823045",
+"creator": "Q179025",
+"ty": [
+"literary work"
+],
+"years": [
+1946
+],
+"d": 2,
+"titles": {
+"fr": "Antigone"
+},
+"ids": {
+"openlibrary": "OL1326949W"
+},
+"n": 18
+},
+"yerma": {
+"q": "Q944112",
+"creator": "Q41408",
+"ty": [
+"literary work"
+],
+"years": [
+1934
+],
+"d": 0,
+"titles": {
+"es": "Yerma"
+},
+"ids": {
+"openlibrary": "OL26452095W"
+},
+"n": 22
+},
+"henry-iv": {
+"q": "Q667340",
+"creator": "Q1403",
+"ty": [
+"literary work"
+],
+"years": [
+1922
+],
+"d": 0,
+"titles": {
+"it": "Enrico IV"
+},
+"ids": {},
+"n": 15
+},
+"the-mandrake": {
+"q": "Q1245589",
+"creator": "Q1399",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"it": "La mandragola"
+},
+"ids": {},
+"n": 23
+},
+"the-mistress-of-the-inn": {
+"q": "Q1232053",
+"creator": "Q165534",
+"ty": [
+"literary work"
+],
+"years": [
+1752,
+1753
+],
+"d": 0,
+"titles": {
+"it": "La locandiera"
+},
+"ids": {
+"openlibrary": "OL654717W"
+},
+"n": 13
+},
+"mistero-buffo": {
+"q": "Q1246586",
+"creator": "Q765",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"accidental-death-of-an-anarchist": {
+"q": "Q2704227",
+"creator": "Q765",
+"ty": [
+"literary work"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"it": "Morte accidentale di un anarchico"
+},
+"ids": {
+"openlibrary": "OL10504886W"
+},
+"n": 18
+},
+"endgame": {
+"q": "Q1235448",
+"creator": "Q37327",
+"ty": [
+"literary work"
+],
+"years": [
+1954,
+1957
+],
+"d": 0,
+"titles": {
+"fr": "Fin de partie"
+},
+"ids": {
+"openlibrary": "OL15210975W"
+},
+"n": 19
+},
+"happy-days": {
+"q": "Q1189196",
+"creator": "Q37327",
+"ty": [
+"literary work"
+],
+"years": [
+1960
+],
+"d": 1,
+"titles": {
+"en": "Happy Days"
+},
+"ids": {
+"openlibrary": "OL15160791W"
+},
+"n": 13
+},
+"krapps-last-tape": {
+"q": "Q1171426",
+"creator": "Q37327",
+"ty": [
+"literary work"
+],
+"years": [
+1959
+],
+"d": 1,
+"titles": {
+"en": "Krapp's Last Tape"
+},
+"ids": {},
+"n": 14
+},
+"malone-dies": {
+"q": "Q540991",
+"creator": "Q37327",
+"ty": [
+"literary work"
+],
+"years": [
+1951
+],
+"d": 0,
+"titles": {
+"fr": "Malone Meurt",
+"en": "Malone Dies"
+},
+"ids": {
+"openlibrary": "OL15210980W"
+},
+"n": 13
+},
+"murphy": {
+"q": "Q1431476",
+"creator": "Q37327",
+"ty": [
+"written work"
+],
+"years": [
+1938
+],
+"d": 0,
+"titles": {
+"en": "Murphy"
+},
+"ids": {
+"openlibrary": "OL20942111W"
+},
+"n": 8
+},
+"the-chairs": {
+"q": "Q1216613",
+"creator": "Q46706",
+"ty": [
+"literary work"
+],
+"years": [
+1953
+],
+"d": 1,
+"titles": {
+"fr": "Les Chaises"
+},
+"ids": {},
+"n": 14
+},
+"the-balcony-genet": {
+"q": "Q3026044",
+"creator": "Q184622",
+"ty": [
+"literary work"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {
+"fr": "Le balcon"
+},
+"ids": {
+"openlibrary": "OL7435395W"
+},
+"n": 10
+},
+"the-maids": {
+"q": "Q2068744",
+"creator": "Q184622",
+"ty": [
+"literary work"
+],
+"years": [
+1947
+],
+"d": 0,
+"titles": {
+"fr": "Les Bonnes"
+},
+"ids": {
+"openlibrary": "OL26418089W"
+},
+"n": 15
+},
+"our-lady-of-the-flowers": {
+"q": "Q2562794",
+"creator": "Q184622",
+"ty": [
+"literary work"
+],
+"years": [
+1943
+],
+"d": 0,
+"titles": {
+"fr": "Notre Dame des Fleurs"
+},
+"ids": {},
+"n": 14
+},
+"the-thiefs-journal": {
+"q": "Q1225809",
+"creator": "Q184622",
+"ty": [
+"literary work"
+],
+"years": [
+1949
+],
+"d": 0,
+"titles": {
+"fr": "Journal du voleur"
+},
+"ids": {
+"openlibrary": "OL19890723M"
+},
+"n": 8
 }
 }
