@@ -4,7 +4,7 @@ function makeEngine(CAT, LAB) {
   const N = CAT.length;
   const TIMES = LAB.tags.time.map(x => x.id);
   // peso di ogni famiglia di tag: "method" conta più di tutto
-  const FW = { method: 3, theme: 1.6, tone: 1.5, sensation: 1.5, movement: 1.3, genre: 1, context: 1, goal: .7, scene: .7, period: .4 };
+  const FW = { method: 2, theme: 1.6, tone: 1.5, sensation: 1.5, genre: 1.5, movement: 1.3, context: 1, scene: 1, goal: .7, period: .7 };
   const DEEP = ['method', 'theme', 'sensation', 'tone'];
   const SCALES = Object.keys(LAB.scales);
   const STATUSES = ['totry', 'liked', 'soso', 'disliked', 'known', 'notnow'];
@@ -187,6 +187,8 @@ function makeEngine(CAT, LAB) {
     const moved = [...SCALES, 'time'].filter(k => T.scales[k]);
     const ties = new Map(); // opere legate a una di quelle amate, in un verso o nell'altro
     for (const id of refIds) for (const l of [...byId[id].links, ...linksTo(id)]) { const x = l.to === id ? l.from : l.to; if (!ties.has(x)) ties.set(x, l.kind === 'reading' ? .05 : .09); }
+    // atmosfera: a parità di etichette viene prima chi ha cupezza, ritmo, intensità, stranezza e difficoltà simili
+    const FEEL = SCALES.filter(k => k !== 'fame'), far = e => focus ? FEEL.reduce((a, k) => a + Math.abs(focus.scales[k] - e.scales[k]), 0) / FEEL.length : 0;
     const memo = {}, before = new Set((st.shown || []).slice(0, -RECENT));
     const score = e => memo[e.id] ??= (() => {
       let s = 0;
@@ -200,9 +202,9 @@ function makeEngine(CAT, LAB) {
         return s + rnd() * .45;
       }
       const best = near2 ? near2[num[e.id]] : 0, linked = ties.get(e.id) || 0;
-      if (dist === 'close') return s + c * .55 + best * .45 - hub(e) + linked;
+      if (dist === 'close') return s + c * .55 + best * .45 - hub(e) + linked - far(e) * .06;
       const nov = novelty(e);
-      if (dist === 'step') return s + c * .45 - hub(e) * .5 + .45 * (1 - Math.min(1, Math.max(0, Math.abs(nov - .55) - .06) * 2.2)) + best * .15 + linked;
+      if (dist === 'step') return s + c * .45 - hub(e) * .5 + .45 * (1 - Math.min(1, Math.max(0, Math.abs(nov - .55) - .06) * 2.2)) + best * .15 + linked - far(e) * .03;
       const ch = changes(e), dk = deepKeys(e);
       return s + (ch.includes('art') ? .22 : 0) + (ch.includes('movement') ? .16 : 0) + (ch.includes('scene') ? .16 : 0)
         + (dk.some(k => facet(k) === 'method') ? .06 : 0) + (dk.length > 1 ? .1 : 0) + Math.min(nov, .8) * .25;
@@ -351,11 +353,14 @@ function makeEngine(CAT, LAB) {
     return { e, title: ' ' + title, who: ' ' + who, tg: ' ' + tg };
   });
   const hit = (hay, w) => hay.includes(' ' + w) || (/[^\u0000-\u024f]/.test(w) && hay.includes(w));
+  // parola intera prima dell'inizio di parola («monet» non è «moneta»), titolo esatto prima di tutto; a parità, l'opera più nota
+  const whole = (hay, w) => (hay + ' ').includes(' ' + w + ' ');
+  const exact = (e, ws) => [e.title.it, e.title.en, e.title.original].some(t => t && norm(t) === ws.join(' '));
   function search(query, { art, time, feel } = {}) {
     const ws = norm(query || '').split(' ').filter(Boolean);
     return idx().filter(x => fits(x.e, art, time) && (!feel || feels(x.e, feel)) && ws.every(w => hit(x.title, w) || hit(x.who, w) || hit(x.tg, w)))
-      .map((x, i) => ({ e: x.e, i, r: ws.length ? ws.reduce((a, w) => a + (hit(x.title, w) ? 3 : hit(x.who, w) ? 2 : 0), 0) : 0 }))
-      .sort((a, b) => b.r - a.r || a.i - b.i).map(x => x.e);
+      .map((x, i) => ({ e: x.e, i, r: ws.length ? ws.reduce((a, w) => a + (whole(x.title, w) ? 5 : whole(x.who, w) ? 4 : hit(x.title, w) ? 3 : hit(x.who, w) ? 2 : 0), exact(x.e, ws) ? 10 : 0) : 0 }))
+      .sort((a, b) => b.r - a.r || (ws.length ? b.e.scales.fame - a.e.scales.fame : 0) || a.i - b.i).map(x => x.e);
   }
   const findWork = q => { const ws = norm(q).split(' ').filter(Boolean); return !ws.length ? [] : idx().filter(x => ws.every(w => hit(x.title, w) || hit(x.who, w))).map(x => x.e); };
 

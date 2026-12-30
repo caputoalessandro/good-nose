@@ -51,3 +51,5 @@ Ogni opera ha in media 13 etichette (metodo, temi, tono, sensazione, movimento, 
 I testi della sezione “Background / Il contesto” stanno in `src/contesto/<arte>.txt` (`id|inglese|italiano`); per le opere senza un testo proprio la scheda usa quello generale di epoca e movimento, in `comuni.txt`. `python3 tools/contesto.py <arte>` elenca le opere che non hanno ancora un testo proprio.
 
 Titoli, autori e anni sono fatti; frasi, etichette, scale e legami "Our reading" sono letture. I legami delle 9385 schede nuove sono calcolati dai tratti in comune (frasi in `tools/legami.json`).
+
+La popolarità (sesta cifra delle scale) è misurata, non stimata: visite alle pagine Wikipedia (QRank) e numero di lingue in cui l'opera ha una voce, confrontate con tutto il catalogo e con la stessa arte. Le etichette di movimento valgono solo per il loro periodo: "New Hollywood" fino ai primi anni Ottanta, "Hollywood classica" dal sonoro al 1964, "Accademica" solo per pittura e scultura; chi non sta in nessun movimento è "Fuori dai movimenti".
