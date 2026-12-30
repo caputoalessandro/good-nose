@@ -32,7 +32,7 @@ Ogni opera ha in media 13 etichette (metodo, temi, tono, sensazione, movimento, 
 `clarity`, `hub` e legami li ricalcola `tools/aggiungi.mjs` a ogni aggiunta.
 
 ## Il catalogo
-9114 schede. 263 vengono dal catalogo iniziale; le altre 8851 da `src/nuove/<arte>.txt`, una riga per opera.
+9253 schede. 263 vengono dal catalogo iniziale; le altre 8990 da `src/nuove/<arte>.txt`, una riga per opera.
 
 1. `python3 tools/verifica-fonti.py film` cerca ogni opera su Wikidata: titolo e autore devono coincidere, e segnala le date lontane o assenti. Le corrispondenze indicate a mano stanno in `src/nuove/indicati.json`.
 2. `python3 tools/candidati.py film` propone alternative per quelle senza riscontro.
@@ -40,4 +40,4 @@ Ogni opera ha in media 13 etichette (metodo, temi, tono, sensazione, movimento, 
 
 I testi della sezione “Background / Il contesto” stanno in `src/contesto/<arte>.txt` (`id|inglese|italiano`); per le opere senza un testo proprio la scheda usa quello generale di epoca e movimento, in `comuni.txt`. `python3 tools/contesto.py <arte>` elenca le opere che non hanno ancora un testo proprio.
 
-Titoli, autori e anni sono fatti; frasi, etichette, scale e legami "Our reading" sono letture. I legami delle 8851 schede nuove sono calcolati dai tratti in comune (frasi in `tools/legami.json`).
+Titoli, autori e anni sono fatti; frasi, etichette, scale e legami "Our reading" sono letture. I legami delle 8990 schede nuove sono calcolati dai tratti in comune (frasi in `tools/legami.json`).
