@@ -133,7 +133,7 @@ const V = {
     return { g: LOOK[e.art], nonav: 1, title: T(e), bar: answerBar(e), html: topBar(start) + `<article class="wrap"><div class="hero">${collage(e, E.W)}<div class="txt">${head(e)}${background(e)}${where(e)}${tip(e)}
       ${r.notes.map(n => `<p class="note">${S0[{ feel: 'relaxFeel', dist: 'relaxDist', recent: 'relaxRecent' }[n]]}</p>`).join('')}
       <section class="card gap why" aria-labelledby="w"><h3 id="w" style="margin-bottom:9px">${S0.why}</h3><ul>${r.reasons.map(x => `<li>${reason(x, e)}</li>`).join('')}</ul></section>
-      <div class="list gap"><button class="go" data-do="another" data-f="more">${S0.more}</button><a class="go line" href="#work-${e.id}" data-e="${e.id}" data-f="full">${S0.full}</a></div></div></div>
+      <div class="list gap"><button class="go" data-do="another" data-f="more">${S0.more}</button><button class="go" data-do="same" data-f="same"><span>${S0.same}<small>${S0.sameS}</small></span></button><a class="go line" href="#work-${e.id}" data-e="${e.id}" data-f="full">${S0.full}</a></div></div></div>
       <section class="sec"><h2>${S0.alts}</h2>${alts.length ? `<div class="list cols">${alts.map(a => `<button class="card row" data-do="alt" data-v="${a.id}" data-f="a${a.id}">${thumb(a, E.W)}<span><b>${esc(T(a))}</b><small>${esc(kindOf(a))}. ${esc(by(a))}</small><small>${esc(L(a.hook))}</small>${a.rare && a.scales.fame <= 2 ? `<small><b>${S0.rare}</b></small>` : ''}</span></button>`).join('')}</div>` : `<p>${S0.noAlt}</p>`}</section>
       ${r.conn.length ? `<section class="sec"><h2>${S0.conn}</h2><div class="list cols">${r.conn.map(i => { const l = e.links[i]; return `<div class="card">${row(ent(l.to), `<small style="margin-top:4px">${esc(L(l))}</small>`)}</div>`; }).join('')}</div></section>` : ''}</article>` };
   },
@@ -187,6 +187,7 @@ function reason(x, e) {
   switch (x.y) {
     case 'feel': return esc(x.keys.length ? t(S0.whyFeel[x.feel], { k: names(x.keys) }) : S0.whyFeelGoal[x.feel]);
     case 'link': { const o = ent(x.of), l = o.links.find(l => l.to === (x.of === e.id ? x.from : e.id)); return from() + ' ' + esc(L(l)); }
+    case 'same': return t(esc(S0.whySame), { t: lk(x.from), k: esc(names(x.keys)) });
     case 'like': return from() + ' ' + esc(t(S0.common, { k: names(x.keys) }));
     case 'leap': return esc(t(S0.whyLeap, { c: x.ch.map(c => S0.change[c]).join(', ').replace(/, ([^,]*)$/, S0.and + '$1'), k: names([x.key]) }));
     case 'traits': return esc(t(S0.whyTraits, { k: names(x.keys) }));
@@ -294,9 +295,11 @@ const DO = {
     if (i + 1 < z.list.length) return go('vs', { i: i + 1 });
     recommend({ distance: 'close', art: z.art, picks: z.got.filter(Boolean), exclude: z.list.flat() });
   },
-  another() { const r = curRec(); recommend(r.req); },
+  another() { const { same, ...q } = curRec().req; recommend(q); },
+  // resta nel gruppo dell'opera da cui si è partiti, anche premendo più volte
+  same() { const r = curRec(); recommend({ ...r.req, same: r.req.same || r.id }); },
   alt(v) {
-    const r = curRec(), n = E.recommend({ ...r.req, force: v }, S); if (!n.id) return;
+    const r = curRec(), n = E.recommend({ ...r.req, same: undefined, force: v }, S); if (!n.id) return;
     const prev = [r.id, ...r.alts].filter(id => id !== v && !(status(id) && status(id).a !== 'notnow'));
     n.req = r.req; n.alts = [...new Set([...prev, ...n.alts])].filter(id => id !== v).slice(0, 2); n.notes = n.notes.filter(x => x === 'feel'); n.k = ++Z.k;
     S.shown = [...S.shown, v].slice(-200); save(); Z.recs = [...Z.recs, n].slice(-40); Z.edit = null; go('rec', { k: n.k });

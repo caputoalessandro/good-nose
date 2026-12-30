@@ -97,4 +97,4 @@ dialog{border:0;border-radius:8px;background:var(--paper);color:var(--ink);--x:#
 @media(forced-colors:active){.chip[aria-pressed=true],.opt[aria-pressed=true],nav a[aria-current]{outline:3px solid Highlight}.pips .on,.mt i{background:Highlight}}
 .ctx{margin-top:18px}.ctx p+p{margin-top:10px}
 /* I link per vedere, ascoltare o leggere: blocco nero, primo pulsante giallo */
-.where{background:var(--ink);color:var(--paper);--x:#FFF6E4;border:2.5px solid var(--paper)}.where h2{margin-bottom:12px}.where .go:not(.line){background:#EBF542;color:var(--ink)}.where .go::after{content:"↗"}
+.where h2{margin-bottom:12px}.where .go::after{content:"↗"}

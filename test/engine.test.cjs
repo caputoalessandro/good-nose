@@ -3,7 +3,7 @@ const E=mk(CAT,LAB);let s=7;const rnd=()=>(s=(s*16807)%2147483647)/2147483647;
 const st=(log=[],x={})=>({v:1,log,notes:{},muted:[],shown:[],opt:{distance:'close'},...x});
 const ev=(id,a,r=[])=>({id,a,t:Date.now(),r});let n=0;// node test/engine.test.cjs        tutto;   node test/engine.test.cjs 0/3   una parte su tre (0, 1, 2 insieme = tutto)
 const [PART,OF]=(process.argv[2]||'0/1').split('/').map(Number),mine=l=>l.filter((x,i)=>i%OF===PART);let seen=0;
-const T=(name,f,split)=>{if(!split&&seen++%OF!==PART)return;f();n++;console.log('ok',name)};
+const T=(name,f,split)=>{if(!split&&seen++%OF!==PART)return;const t0=Date.now();f();n++;console.log('ok',name,((Date.now()-t0)/1000).toFixed(1)+'s')};
 const liked=['la-jetee','pedro-paramo','austerlitz','disintegration'].map(i=>ev(i,'liked'));
 T('filtri arte/tempo sempre rispettati, mai opere già risposte',()=>{for(const art of mine([null,...LAB.tags.art.map(a=>a.id)]))for(const time of [null,'t10','t60','t120'])for(const feel of [null,...E.FEELS])for(const distance of E.DISTANCES)for(const S of [st(),st(liked)]){
   const r=E.recommend({art,time,feel,distance},S,rnd);if(r.fail){A(r.loosen.length||!art&&!time,JSON.stringify(r));continue}
@@ -29,6 +29,14 @@ T('sensazioni: copertura',()=>{for(const f of E.FEELS){const c=CAT.filter(e=>E.f
 T('equità: stessa domanda, opere diverse ma tutte vicine; nessuna opera fuori dalla rete',()=>{const ids=new Set();let v=0;for(let i=0;i<30;i++){const r=E.recommend({distance:'close'},st(liked),rnd);ids.add(r.id);v+=Math.max(...liked.map(l=>E.sim(E.byId[l.id],E.byId[r.id])))}
   console.log('  30 volte:',ids.size,'opere, vicinanza',(v/30).toFixed(2));A(ids.size>=6);const best=Math.max(...CAT.filter(e=>!liked.some(l=>l.id===e.id)).map(e=>Math.max(...liked.map(l=>E.sim(E.byId[l.id],e)))));A(v/30>best*.6,v/30+' '+best);
   const inn=new Set(CAT.flatMap(e=>e.links.map(l=>l.to)));A(CAT.filter(e=>!inn.has(e.id)).length<=CAT.length*.005)});
+T('stesse categorie: ogni opera sta nel gruppo di un\'altra, quindi nessuna è irraggiungibile',()=>{const by={},hit=new Set();for(const e of CAT)(by[e.art]||=[]).push(e);
+  for(const a in by)for(const r of by[a]){const top=[];for(const e of by[a]){if(e===r)continue;const v=E.sim(r,e);if(top.length<30||v>top[29][0]){let i=top.length;while(i&&top[i-1][0]<v)i--;top.splice(i,0,[v,e.id]);top.length>30&&top.pop()}}top.forEach(x=>hit.add(x[1]))}
+  A.deepEqual(CAT.filter(e=>!hit.has(e.id)&&e.type!=='creator').map(e=>e.id),[])});
+T('stesse categorie: stessa arte, filtri rispettati, niente doppioni in 40 pressioni, spesso opere che escono di rado',()=>{let rare=0,tot=0;for(const root of CAT.filter((e,i)=>i%1250===5)){const S=st(liked,{shown:[root.id]});
+  for(let i=0;i<40;i++){const r=E.recommend({distance:'close',same:root.id},S,rnd),e=E.byId[r.id];A(!S.shown.includes(r.id),r.id);S.shown.push(r.id);A.equal(e.art,root.art);A.equal(r.reasons[0].y,'same');A(r.reasons[0].keys.every(k=>E.tags[root.id].includes(k)&&E.tags[e.id].includes(k)));tot++;if(e.rare)rare++}
+  rare=tot=0;const f=E.recommend({same:root.id,fame:'hidden'},st(),rnd);A(f.fail||E.byId[f.id].scales.fame<=2)}
+  for(let i=3;i<CAT.length;i+=40){const S=st([],{shown:[CAT[i].id]});for(let k=0;k<3;k++){const r=E.recommend({same:CAT[i].id},S,rnd);S.shown.push(r.id);tot++;if(E.byId[r.id].rare)rare++}}
+  const c=CAT.filter(e=>e.rare).length/CAT.length;console.log('  di rado:',Math.round(rare/tot*100)+'%, nel catalogo',Math.round(c*100)+'%');A(rare/tot>c*1.2)});
 T('dove vederle: ogni indirizzo appartiene a un\'opera e ha la forma giusta',()=>{const D=require('../src/dove.json'),F={img:/^[^\/<>|]+\.\w{3,4}$/,yt:/^[\w-]{11}$/,sp:/^[A-Za-z0-9]{22}$/,gut:/^\d+$/};for(const i in D){A(E.byId[i],i);for(const k in D[i])A(F[k].test(D[i][k]),i+' '+k+' '+D[i][k])}A(Object.keys(D).length>2000)});
 T('coppie',()=>{for(let i=0;i<50;i++){const p=E.pairs(st(),rnd);A.equal(p.length,6);A.equal(new Set(p.flat()).size,12);p.forEach(([a,b])=>A(E.byId[a].art!==E.byId[b].art))}});
 T('ricerca',()=>{const q=(x,f)=>E.search(x,f).map(e=>e.id);A(q('JETEE marker').includes('la-jetee'));{const w=CAT.filter(e=>e.creator&&/Brâncuși/.test(e.creator.name)).map(e=>e.id);A(w.length>=3);A.deepEqual(q('brancusi').sort(),w.sort())};A(q('la jetée')[0]==='la-jetee');A.equal(q('zzzz').length,0);A.equal(q('').length,CAT.length);A(q('memoria film').length>0);A(q('Тарковский').includes('tarkovsky'));A(q('giappone',{art:'photo'}).every(i=>E.byId[i].art==='photo'))});

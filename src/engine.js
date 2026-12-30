@@ -117,7 +117,8 @@ function makeEngine(CAT, LAB) {
   const FAMES = { known: [4, 5], mid: [3, 3], hidden: [1, 2] };
   const fits = (e, art, time, fame) => (!art || e.art === art) && (!time || TIMES.indexOf(e.time) <= TIMES.indexOf(time)) && (!FAMES[fame] || e.scales.fame >= FAMES[fame][0] && e.scales.fame <= FAMES[fame][1]);
 
-  /* req: { distance, feel, time, art, fame, near, love, picks[], exclude[], force } */
+  /* req: { distance, feel, time, art, fame, near, love, picks[], exclude[], force, same }
+     same: resta nel gruppo di quell'opera, cioè la stessa arte e le etichette più in comune */
   function recommend(req, st, rnd = Math.random, now = Date.now()) {
     const status = {}, when = {}; st.log.forEach(ev => { status[ev.id] = ev.a; when[ev.id] = ev.t; });
     const T = taste(st.log, st.muted);
@@ -194,32 +195,57 @@ function makeEngine(CAT, LAB) {
     };
     const steps = [[], ['art'], ['art', 'creator'], ['art', 'creator', 'dist'], ['art', 'creator', 'dist', 'recent'],
       ['art', 'creator', 'dist', 'feel'], ['art', 'creator', 'dist', 'feel', 'recent'], Object.keys(rule)];
-    let cand = [], off = [];
-    for (off of steps) { const on = Object.keys(rule).filter(r => !off.includes(r)).map(r => rule[r]); cand = pool.filter(e => on.every(f => f(e))); if (cand.length) break; }
     const age = e => recent.lastIndexOf(e.id);
     // serve solo la prima: un passaggio, senza ordinare tutto il catalogo
     const top = (l, cmp) => l.reduce((b, e) => b === undefined || cmp(e, b) < 0 ? e : b, undefined);
     /* Fra opere quasi a pari merito non vince sempre la stessa: si sorteggia nella fascia alta,
        con più probabilità a chi è più in alto. Fuori dalla fascia non si pesca mai. */
     const [WIDE, TEMP] = { close: [.09, .045], step: [.11, .06], leap: [.15, .08] }[dist];
-    const draw = l => {
-      if (!l.length) return undefined;
-      const b = Math.max(...l.map(score)); if (!informed) return l.find(e => score(e) === b);
-      let near = l.filter(e => score(e) >= b - WIDE);
-      if (near.length < 12) near = l.filter(e => score(e) >= b - 3 * WIDE).sort((x, y) => score(y) - score(x)).slice(0, 12); // un vincitore solitario non basta
-      const ws = near.map(e => Math.exp((score(e) - b) / TEMP));
+    // la classifica si fa una volta sola; ogni sorteggio la scorre dall'alto e si ferma appena esce dalla fascia
+    const ranked = pool.map(e => ({ e, v: score(e) })).sort((x, y) => y.v - x.v);
+    const draw = f => {
+      const near = []; let b;
+      for (const x of ranked) {
+        if (near.length && (x.v < b - 3 * WIDE || near.length >= 12 && x.v < b - WIDE)) break; // un vincitore solitario non basta: almeno 12, se non sono troppo lontane
+        if (!f(x.e)) continue;
+        if (!informed) return x.e;
+        if (!near.length) b = x.v;
+        near.push(x);
+      }
+      if (!near.length) return undefined;
+      const ws = near.map(x => Math.exp((x.v - b) / TEMP));
       let x = rnd() * ws.reduce((a, w) => a + w, 0), i = 0; while (i < near.length - 1 && (x -= ws[i]) > 0) i++;
-      return near[i];
+      return near[i].e;
     };
-    const main = req.force && byId[req.force] || (off.includes('recent') ? top(cand, (x, y) => age(x) - age(y) || score(y) - score(x)) : draw(cand));
+    let off = [], found;
+    for (off of steps) {
+      const on = Object.keys(rule).filter(r => !off.includes(r)).map(r => rule[r]), f = e => on.every(g => g(e));
+      found = off.includes('recent') ? top(pool.filter(f), (x, y) => age(x) - age(y) || score(y) - score(x)) : draw(f);
+      if (found) break;
+    }
+    /* Stesse categorie: si sorteggia fra le 30 opere della stessa arte che hanno più etichette in comune con quella
+       di partenza, saltando quelle già viste. Ogni opera del catalogo sta nel gruppo di almeno un'altra (c'è un test),
+       e chi esce di rado ha cinque volte le probabilità: da qui si arriva a tutto. */
+    const root = byId[req.same], KIN = 30;
+    const kin = () => {
+      const seen = new Set(shown), first = (l, ...fs) => fs.reduce((l, f) => { const m = l.filter(f); return m.length ? m : l; }, l);
+      const s = cosAll(tw[root.id], own[root.id]), v = e => s[num[e.id]];
+      const group = pool.filter(e => e !== root && e.art === root.art && v(e) > 0);
+      const l = first(group, e => !seen.has(e.id), e => !req.feel || feels(e, req.feel)).sort((x, y) => v(y) - v(x)).slice(0, KIN);
+      const c = first(l, rule.last, rule.creator); if (!c.length) return undefined;
+      const ws = c.map(e => Math.exp((v(e) - v(c[0])) / .1) * (e.rare ? 5 : 1));
+      let x = rnd() * ws.reduce((a, w) => a + w, 0), i = 0; while (i < c.length - 1 && (x -= ws[i]) > 0) i++;
+      return c[i];
+    };
+    const main = req.force && byId[req.force] || root && kin() || found;
 
     // alternative: arti diverse tra loro e dalla principale, se si può
     const aside = new Set(st.aside || []), alts = [], ok = e => e !== main && !aside.has(e.id) && !alts.includes(e) && rule.recent(e) && (!creatorKey(e) || ![main, ...alts].some(m => creatorKey(m) === creatorKey(e)));
-    const pickAlt = f => draw(pool.filter(e => ok(e) && f(e)));
+    const pickAlt = f => draw(e => ok(e) && f(e));
     const feelOk = e => off.includes('feel') || rule.feel(e), distOk = e => off.includes('dist') || rule.dist(e);
     // un posto è riservato a chi non arriverebbe mai in cima da solo, se resta vicino al gusto
-    const seat = informed && draw(pool.filter(e => e.rare && ok(e) && feelOk(e) && distOk(e) && score(e) > score(main) - .12 && e.art !== main.art))
-      || informed && draw(pool.filter(e => e.rare && ok(e) && feelOk(e) && distOk(e) && score(e) > score(main) - .12));
+    const seat = informed && draw(e => e.rare && ok(e) && feelOk(e) && distOk(e) && score(e) > score(main) - .12 && e.art !== main.art)
+      || informed && draw(e => e.rare && ok(e) && feelOk(e) && distOk(e) && score(e) > score(main) - .12);
     if (seat) alts.push(seat);
     while (alts.length < 2) {
       const e = pickAlt(e => feelOk(e) && distOk(e) && ![main, ...alts].some(m => m.art === e.art)) || pickAlt(e => feelOk(e) && distOk(e)) || pickAlt(distOk) || pickAlt(() => true);
@@ -229,7 +255,7 @@ function makeEngine(CAT, LAB) {
 
     const notes = [];
     if (req.feel && !feels(main, req.feel)) notes.push('feel');
-    if (off.includes('dist') && !rule.dist(main)) notes.push('dist');
+    if (!root && off.includes('dist') && !rule.dist(main)) notes.push('dist');
     if (off.includes('recent') && !rule.recent(main)) notes.push('recent');
     return { ...describe(main, req, st, rnd), alts: alts.map(e => e.id), notes, req };
 
@@ -257,6 +283,10 @@ function makeEngine(CAT, LAB) {
       if (out.length < 3 && FAMES[req.fame]) out.push({ y: 'fame', fame: req.fame });
       if (out.length < 3 && req.time) out.push({ y: 'time', time: req.time });
       if (!T.positive && !anchors.length) { out.length = Math.min(out.length, 2); out.push({ y: out.length ? 'guess2' : 'guess' }); }
+      if (root && e !== root && e.art === root.art) {
+        const ks = shared(root, e).filter(k => !/^(goal|period)/.test(k)).slice(0, 3);
+        if (ks.length) return [{ y: 'same', from: root.id, keys: ks }, ...out.filter(r => !/^guess/.test(r.y) && !(r.y === 'like' && r.from === root.id))].slice(0, 3);
+      }
       return out.slice(0, 3);
     }
   }

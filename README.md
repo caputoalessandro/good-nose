@@ -25,13 +25,14 @@ Ogni opera ha in media 13 etichette (metodo, temi, tono, sensazione, movimento, 
 - **Calamite**: `hub` dice quanto un'opera somiglia un po' a tutto; chi ha un valore alto parte svantaggiato.
 - **Pari merito**: fra le opere della fascia alta si sorteggia, con più probabilità a chi è più in alto; quelle mostrate di recente non tornano, quelle viste tempo fa vengono dopo.
 - **Fuoco**: ogni consiglio parte da una delle opere amate, a rotazione, non dalla media di tutte. Se un'alternativa vicina è fra quelle che compaiono di rado, ha un posto riservato.
+- **Un’altra come questa**: sulla pagina del consiglio, sorteggia fra le 30 opere della stessa arte con più etichette in comune, saltando quelle già viste; chi esce di rado ha cinque volte le probabilità. Ogni opera sta nel gruppo di almeno un'altra, quindi nessuna è irraggiungibile (lo controlla un test).
 - **Legami**: prima i richiami veri, cioè le opere citate per nome nel contesto di un'altra (`tools/richiami.py`; le coppie dubbie controllate a mano stanno in `tools/richiami_si.txt`), poi quelli calcolati. Ogni opera ne riceve almeno uno, salvo pochissime eccezioni.
 - **Vedere, ascoltare, leggere**: `tools/dove.py` prende da Wikidata immagini su Commons, video YouTube, album Spotify e testi di Project Gutenberg (`src/dove.json`); per le altre l'app apre una ricerca.
 
 `clarity`, `hub` e legami li ricalcola `tools/aggiungi.mjs` a ogni aggiunta.
 
 ## Il catalogo
-8469 schede. 263 vengono dal catalogo iniziale; le altre 8206 da `src/nuove/<arte>.txt`, una riga per opera.
+8785 schede. 263 vengono dal catalogo iniziale; le altre 8522 da `src/nuove/<arte>.txt`, una riga per opera.
 
 1. `python3 tools/verifica-fonti.py film` cerca ogni opera su Wikidata: titolo e autore devono coincidere, e segnala le date lontane o assenti. Le corrispondenze indicate a mano stanno in `src/nuove/indicati.json`.
 2. `python3 tools/candidati.py film` propone alternative per quelle senza riscontro.
@@ -39,4 +40,4 @@ Ogni opera ha in media 13 etichette (metodo, temi, tono, sensazione, movimento, 
 
 I testi della sezione “Background / Il contesto” stanno in `src/contesto/<arte>.txt` (`id|inglese|italiano`); per le opere senza un testo proprio la scheda usa quello generale di epoca e movimento, in `comuni.txt`. `python3 tools/contesto.py <arte>` elenca le opere che non hanno ancora un testo proprio.
 
-Titoli, autori e anni sono fatti; frasi, etichette, scale e legami "Our reading" sono letture. I legami delle 8206 schede nuove sono calcolati dai tratti in comune (frasi in `tools/legami.json`).
+Titoli, autori e anni sono fatti; frasi, etichette, scale e legami "Our reading" sono letture. I legami delle 8522 schede nuove sono calcolati dai tratti in comune (frasi in `tools/legami.json`).
