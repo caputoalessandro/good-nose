@@ -42,6 +42,8 @@ Ogni opera ha in media 13 etichette (metodo, temi, tono, sensazione, movimento, 
 - **Stanze** (`src/rooms.json`): mostre di otto opere scelte a mano; quella in evidenza cambia ogni settimana.
 - **Opera del giorno** (pagina iniziale, `dayWork` in `src/app.js`): cambia a mezzanotte, è la stessa per tutti e non si ripete finché non è passato l'intero catalogo.
 
+- **Identikit** (taccuino, `E.portrait` in `src/engine.js`): da tre opere piaciute o attraenti in su, un ritratto a parole e tre grafici (arti, epoche, carattere rispetto alla media del catalogo). Tutto si calcola sul dispositivo; un tratto si nomina solo se torna in almeno due opere, e quelli tolti dalla persona non compaiono.
+
 ## Il catalogo
 9648 schede. 263 vengono dal catalogo iniziale; le altre 9385 da `src/nuove/<arte>.txt`, una riga per opera.
 

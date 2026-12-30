@@ -117,6 +117,24 @@ function makeEngine(CAT, LAB) {
   }
   const scalePrefs = t => SCALES.filter(s => Math.abs(t.scales[s]) >= .2).map(s => ({ s, v: t.scales[s] })).sort((a, b) => Math.abs(b.v) - Math.abs(a.v));
 
+  /* Identikit: solo conti sulle opere che piacciono o attirano. Un tratto si nomina quando torna in almeno due opere. */
+  const ERAS = [-1e9, 1800, 1900, 1945, 1970, 1990, 2010];
+  let means;
+  function portrait(log, muted = []) {
+    const up = log.filter(x => (x.a === 'liked' || x.a === 'totry') && byId[x.id]).map(x => byId[x.id]), n = up.length;
+    if (n < 3) return { n, need: 3 - n };
+    const works = CAT.filter(e => e.type !== 'creator'), T = taste(log, muted), count = (l, f) => l.reduce((o, e) => { arr(f(e)).forEach(k => o[k] = (o[k] || 0) + 1); return o; }, {});
+    means ||= Object.fromEntries(SCALES.map(s => [s, works.reduce((a, e) => a + e.scales[s], 0) / works.length]));
+    const top = (f, k) => Object.keys(T.p).filter(x => facet(x) === f && T.p[x] > 0 && (T.support[x] || []).length > 1).sort((a, b) => T.p[b] - T.p[a]).slice(0, k);
+    const arts = count(up, e => e.art), eras = ERAS.map((y, i) => up.filter(e => Number.isFinite(e.year) && e.year >= y && e.year < (ERAS[i + 1] ?? 1e9)).length);
+    const scales = SCALES.filter(s => !muted.includes('scale:' + s)).map(s => { const you = up.reduce((a, e) => a + e.scales[s], 0) / n; return { s, you, all: means[s], d: you - means[s] }; });
+    const place = Object.entries(count(up, e => e.scene)).filter(([k]) => !muted.includes('scene:' + k)).sort((a, b) => b[1] - a[1])[0];
+    const no = Object.entries(count(log.filter(x => x.a === 'disliked'), x => x.r || [])).filter(([k, v]) => v > 1 && k.startsWith('too-') && k !== 'too-familiar').sort((a, b) => b[1] - a[1]).map(x => x[0]).slice(0, 2);
+    // la più simile alle altre e la più lontana
+    let heart, odd; if (n > 4) { const l = up.slice(-80), v = l.map(a => l.reduce((t, b) => t + (a === b ? 0 : sim(a, b)), 0)); heart = l[v.indexOf(Math.max(...v))].id; odd = l[v.indexOf(Math.min(...v))].id; if (heart === odd) heart = odd = undefined; }
+    return { n, arts, eras, scales, tones: top('tone', 2), feels: top('sensation', 2), themes: top('theme', 3), place: place && place[1] > 2 && place[1] / n >= .3 ? { k: 'scene:' + place[0], n: place[1] } : undefined, no, heart, odd };
+  }
+
   /* Sensazioni chieste dall'utente -> tag del catalogo */
   const FEEL = {
     calm: { t: { sensation: ['calm', 'consolation'], goal: ['slow-down', 'comfort'], tone: ['contemplative'] }, ok: e => e.scales.intensity <= 3 },
@@ -399,6 +417,6 @@ function makeEngine(CAT, LAB) {
   }
   const makeBackup = st => JSON.stringify({ app: 'goodnose', ...st }, null, 1);
 
-  return { byId, tags, weights: tw, W, FEELS, DISTANCES, SCALES, STATUSES, TIMES, MAXNOTE, label, arr, facet, taste, traits, scalePrefs, recommend, connected, pairs, search, findWork, feels, sim, shared, path, linkBetween, parseBackup, makeBackup, norm, fits, creatorKey };
+  return { byId, tags, weights: tw, W, FEELS, DISTANCES, SCALES, STATUSES, TIMES, MAXNOTE, label, arr, facet, taste, traits, scalePrefs, portrait, recommend, connected, pairs, search, findWork, feels, sim, shared, path, linkBetween, parseBackup, makeBackup, norm, fits, creatorKey };
 }
 if (typeof module !== 'undefined') module.exports = makeEngine;

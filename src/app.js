@@ -31,7 +31,7 @@ const keep = () => { try { sessionStorage.setItem(SKEY, JSON.stringify(Z)); } ca
 
 /* ---------- navigazione ---------- */
 let cur = { i: 0, r: 'home', p: {} };
-const HASH = { home: 'home', q: 'questions', vs: 'choices', rec: 'pick', cat: 'catalogue', nb: 'notebook', ex: 'explore', map: 'map', time: 'timeline', path: 'path', rooms: 'rooms' };
+const HASH = { home: 'home', q: 'questions', vs: 'choices', rec: 'pick', cat: 'catalogue', nb: 'notebook', ex: 'explore', map: 'map', time: 'timeline', path: 'path', rooms: 'rooms', how: 'how' };
 const hashOf = c => '#' + (c.r === 'e' ? 'work-' + c.p.id : HASH[c.r]);
 function parse() {
   const h = location.hash.slice(1); if (h.startsWith('work-')) return { r: 'e', p: { id: h.slice(5) } };
@@ -101,6 +101,7 @@ const dayCard = () => {
   return `<section class="wrap day" aria-labelledby="dayh"><h2 id="dayh">${S0.dayT}</h2><p>${esc(day[0].toUpperCase() + day.slice(1))}</p>${go2(e.id, 'tile', collage(e, E.W, 1) + `<div><span class="big">${esc(T(e))}</span><small><b>${esc(kindOf(e))}</b><br>${esc(by(e))}</small><p>${esc(L(e.hook))}</p></div>`, css(e))}${answerBar(e, 1)}</section>`;
 };
 const V = {
+  how: () => ({ g: [C.verde, C.rosa, PAPER], title: S0.howL, html: topBar() + `<div class="wrap how">${h1(S0.howL, size(S0.howL))}<ol>${S0.how.map(([a, b], i) => `<li class="card"><span class="big" aria-hidden="true">${i + 1}</span><div><h3>${a}</h3><p>${b}</p></div></li>`).join('')}</ol><button class="go gap" data-do="suggest" data-f="go"><span>${S0.suggest}<small>${S0.suggestS}</small></span></button></div>` }),
   home() {
     const last = Z.recs.find(r => r.k === Z.k && r.id), nW = CAT.filter(e => e.type !== 'creator').length.toLocaleString(LANG);
     return { g: [C.verde, C.rosa, PAPER], cls: 'h', title: S0.tabHome, html: `<div class="wrap home-p">${brand()}${h1(S0.homeT)}
@@ -110,8 +111,7 @@ const V = {
       <button class="go" data-do="suggest" data-f="go"><span>${S0.suggest}<small>${S0.suggestS}</small></span></button>
       <div class="doors"><button class="door" style="background:${C.rosa}" data-do="vs" data-f="vs"><span class="big">${S0.this}</span><small>${S0.thisS}</small></button><button class="door" style="background:${C.arancio}" data-do="quiz" data-f="quiz"><span class="big">${S0.tailored}</span><small>${S0.tailoredS}</small></button></div>
       ${last ? `<a class="resume" href="#pick" data-do="resume" data-f="res">${esc(t(S0.homeResume, { t: T(ent(last.id)) }))}</a>` : ''}</div></div>
-      ${dayCard()}
-      <section class="wrap how" id="how"><h2 tabindex="-1">${S0.howL}</h2><ol>${S0.how.map(([a, b], i) => `<li class="card"><span class="big" aria-hidden="true">${i + 1}</span><div><h3>${a}</h3><p>${b}</p></div></li>`).join('')}</ol></section>` };
+      ${dayCard()}` };
   },
   q(p) {
     const q = Z.quiz; if (!q) return V.home();
@@ -179,6 +179,7 @@ const V = {
     const item = (x, g) => { const e = ent(x.id); return `<li class="card it">${row(e, g === 'other' ? `<small>${S0.st[x.a]}</small>` : '')}${g === 'notes' ? `<q>${esc(S.notes[x.id])}</q>` : `<div class="act">${g === 'totry' ? `<span>${S0.tried}</span>${['liked', 'soso', 'disliked'].map(a => `<button class="chip" data-do="set" data-v="${a}" data-id="${e.id}" data-f="n${a + e.id}">${S0.st[a]}</button>`).join('')}` : ''}<button class="lnk rm" data-do="unset" data-id="${e.id}" data-f="u${e.id}" aria-label="${esc(t(S0.rmA, { t: T(e) }))}">${S0.rm}</button></div>`}</li>`; };
     const mName = k => k.startsWith('scale:') ? L(LAB.scales[k.slice(6)]) : lab(k);
     return { g: [C.rosa, C.blu, INK], title: S0.noteT, html: `<div class="wrap" style="padding-top:18px">${h1(S0.noteT, size(S0.noteT))}<div class="jump">${Object.keys(G).map(k => `<a href="#g-${k}" data-do="jump" data-v="g-${k}"><span class="big">${G[k].length}</span>${S0.gr[k]}</a>`).join('')}</div>
+      ${none ? '' : identikit()}
       ${none ? `<div class="empty sec"><p>${S0.emptyN}</p><button class="go" data-do="restart">${S0.toHome}</button></div>` : Object.keys(G).map(k => `<section class="sec" id="g-${k}"><h2 tabindex="-1">${S0.gr[k]} (${G[k].length})</h2>${G[k].length ? `<ul class="list cols">${G[k].map(x => item(x, k)).join('')}</ul>` : `<p>${S0.grE[k]}</p>`}</section>`).join('')}
       <section class="sec"><h2>${S0.learn}</h2>${tr.length || pr.length ? `<div class="cols">${tr.length ? `<div class="card"><p style="margin-bottom:8px">${S0.learnS}</p>${tr.map(x => { const n = Math.round(x.rel * 100); return `<div class="tr"><div><b>${esc(lab(x.k))}</b> <small>${S0.facet[E.facet(x.k)]}</small></div><div class="mt" role="img" aria-label="${t(S0.strength, { n })}"><i style="width:${n}%"></i></div><button class="lnk" data-do="mute" data-v="${x.k}" data-f="m${x.k}" aria-label="${esc(t(S0.rmA, { t: lab(x.k) }))}">${S0.rm}</button></div>`; }).join('')}</div>` : ''}
         ${pr.length ? `<div class="card"><h3 style="margin-bottom:8px">${S0.prefs}</h3>${pr.map(x => { const d = LAB.scales[x.s]; return `<div class="tr"><div><b>${esc(L(d))}</b> ${esc(t(S0.prefTo, { w: d[(x.v > 0 ? 'high_' : 'low_') + LANG] }))}</div><button class="lnk" data-do="mute" data-v="scale:${x.s}" data-f="mscale:${x.s}" aria-label="${esc(t(S0.rmA, { t: L(d) }))}">${S0.rm}</button></div>`; }).join('')}</div>` : ''}</div>` : `<p>${S0.learnE}</p>`}
@@ -189,6 +190,28 @@ const V = {
       <section class="sec"><h2>${S0.erase}</h2><p style="margin-bottom:14px">${S0.eraseS}</p><button class="go plain line" style="max-width:420px" data-do="erase" data-f="era">${S0.erase}</button></section></div>` };
   }
 };
+/* Identikit: frasi e grafici fatti solo dalle risposte salvate qui (conti in E.portrait). Ogni numero è anche scritto. */
+const listOf = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + S0.and + l.at(-1);
+const dec = v => v.toLocaleString(LANG, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+function identikit() {
+  const p = E.portrait(S.log, S.muted), I = S0.id, box = x => `<section class="sec" id="idk"><h2>${I.t}</h2>${x}</section>`;
+  if (p.need) return box(`<div class="card face"><svg viewBox="0 0 88 104" aria-hidden="true"><path d="${NOSE}"/></svg><div><p>${p.need === 1 ? I.need1 : t(I.need, { n: p.need })}</p></div></div>`);
+  const arts = Object.entries(p.arts).sort((a, b) => b[1] - a[1]), share = arts[0][1] / p.n, an = arts.map(x => I.arts[x[0]]), say = [];
+  say.push(share >= .65 ? t(I.one, { a: an[0] }) : arts.length > 4 && share < .4 ? t(I.many, { n: arts.length }) : t(I.two, { a: an[0], b: an[1] }));
+  if (p.tones[1]) say.push(t(I.tone2, { a: low(lab(p.tones[0])), b: low(lab(p.tones[1])) })); else if (p.tones[0]) say.push(t(I.tone1, { a: low(lab(p.tones[0])) }));
+  if (p.feels.length) say.push(t(p.feels[1] ? I.feel : I.feel1, { k: names(p.feels) }));
+  if (p.themes.length) say.push(t(p.themes[1] ? I.themes : I.theme, { k: listOf(p.themes.map(k => low(lab(k)))) }));
+  const strong = p.scales.filter(x => Math.abs(x.d) >= .5).sort((a, b) => Math.abs(b.d) - Math.abs(a.d)).slice(0, 2).map(x => I.sc[x.s][x.d > 0 ? 1 : 0]);
+  if (strong.length) { const s = strong.join(I.join); say.push(s[0].toUpperCase() + s.slice(1) + '.'); }
+  if (p.place) say.push(t(I.place, { p: lab(p.place.k), a: p.place.n, n: p.n }));
+  if (p.no.length) say.push(t(I.no, { k: listOf(p.no.map(r => low(L(LAB.reasons.find(x => x.id === r))))) }));
+  const max = Math.max(...Object.values(p.arts)), eraMax = Math.max(...p.eras), pos = v => (v - 1) / 4 * 100;
+  return box(`<div class="card face"><svg viewBox="0 0 88 104" aria-hidden="true"><path d="${NOSE}"/></svg><div><h3 class="big">${esc(p.tones[0] ? t(I.name, { a: low(lab(p.tones[0])) }) : I.plain)}</h3></div><div class="say"><p>${esc(say.join(' '))}</p><small>${t(I.from, { n: p.n })}</small></div></div>
+    ${p.heart ? `<div class="cols gap"><div class="card"><h3>${I.heart}</h3>${row(ent(p.heart), '')}</div><div class="card"><h3>${I.odd}</h3>${row(ent(p.odd), '')}</div></div>` : ''}
+    <div class="charts gap"><div class="card"><h3>${I.artsT}</h3><ul class="bars">${LAB.tags.art.map(x => [x, p.arts[x.id] || 0]).sort((a, b) => b[1] - a[1]).map(([x, n]) => `<li><span>${esc(I.arts[x.id][0].toUpperCase() + I.arts[x.id].slice(1))}</span><i aria-hidden="true">${n ? `<b style="width:${n / max * 100}%"></b>` : ''}</i><span class="n">${n}</span></li>`).join('')}</ul></div>
+    <div class="card"><h3>${I.erasT}</h3><ul class="colu">${p.eras.map((n, i) => `<li aria-label="${esc(I.eras[i])}: ${n}"><span class="n" aria-hidden="true" style="--h:${n / eraMax * 116}px">${n || ''}</span><i aria-hidden="true" style="height:${n / eraMax * 100}%"></i><span aria-hidden="true">${['&lt;1800', 1800, 1900, 1945, 1970, 1990, 2010][i]}</span></li>`).join('')}</ul><small>${I.erasS}</small></div>
+    <div class="card wide"><h3>${I.scT}</h3><p class="lgd"><span><i class="you"></i>${I.you}</span><span><i class="all"></i>${I.all}</span></p><ul class="dots">${p.scales.map(x => { const d = LAB.scales[x.s]; return `<li aria-label="${esc(t(I.scA, { n: L(d), y: dec(x.you), c: dec(x.all), l: d['low_' + LANG], h: d['high_' + LANG] }))}"><div aria-hidden="true"><b>${esc(L(d))}</b><span class="n">${dec(x.you)}</span></div><div class="trk" aria-hidden="true"><i class="you" style="left:${pos(x.you)}%"></i><i class="all" style="left:${pos(x.all)}%"></i></div><div aria-hidden="true"><small>${esc(d['low_' + LANG])}</small><small>${esc(d['high_' + LANG])}</small></div></li>`; }).join('')}</ul></div></div>`);
+}
 /* nel riquadro «Da dove iniziare» ogni opera nominata porta alla sua scheda */
 const stepHtml = st => (st.refs || []).reduce((h, r) => h.replace(esc(L(r)), () => `<a href="#work-${r.to}" data-e="${r.to}" data-f="st${r.to}">${esc(L(r))}</a>`), esc(L(st)));
 function head(e, full) {
@@ -264,7 +287,7 @@ function render(moved) {
   $('#warn').innerHTML = !storeOk || dataErr ? `<p class="warn">${!storeOk ? S0.noStore : S0.dataErr}</p>` : '';
   m.className = (v.cls || '') + (moved ? '' : ' still');
   m.innerHTML = v.html; if (v.after) v.after();
-  const nav = $('nav'); nav.hidden = false; nav.innerHTML = TABS.map(([r, k, i]) => `<a href="#${HASH[r]}" data-tab="${r}" ${cur.r === r || r === 'home' && ['q', 'vs', 'rec'].includes(cur.r) || r === 'ex' && ['map', 'time', 'path', 'rooms'].includes(cur.r) ? 'aria-current="page"' : ''}>${i}${S0[k]}</a>`).join('');
+  const nav = $('nav'); nav.hidden = false; nav.innerHTML = TABS.map(([r, k, i]) => `<a href="#${HASH[r]}" data-tab="${r}" ${cur.r === r || r === 'home' && ['q', 'vs', 'rec', 'how'].includes(cur.r) || r === 'ex' && ['map', 'time', 'path', 'rooms'].includes(cur.r) ? 'aria-current="page"' : ''}>${i}${S0[k]}</a>`).join('');
   scrollTo(0, y);
   if (moved) $('main h1')?.focus({ preventScroll: true }); else if (f) document.querySelector(`[data-f="${CSS.escape(f)}"]`)?.focus({ preventScroll: true });
 }
@@ -297,7 +320,7 @@ const DO = {
   back, restart: () => go('home'), tocat: () => go('cat', { ...Z.cat }), resume: () => go('rec', { k: Z.k }),
   suggest: () => recommend({ distance: 'close', art: kindSel() || undefined }),
   kind(v) { S.opt.art = v; save(); document.querySelectorAll('.ctl .chip').forEach(b => { b.setAttribute('aria-pressed', b.dataset.v === v); b.classList.toggle('on', b.dataset.v === v); }); },
-  how() { const h = $('#how'); h.scrollIntoView(); h.querySelector('h2').focus({ preventScroll: true }); },
+  how: () => go('how'),
   quiz() { Z.quiz = { a: {}, txt: '', kind: kindSel() || undefined, steps: ['feel', 'time', ...(S.log.filter(x => x.a === 'liked').length >= 3 ? [] : ['love']), ...(kindSel() ? [] : ['art']), 'fame', 'distance'] }; go('q', { i: 0 }); },
   pick(v) { const q = Z.quiz; q.a[q.steps[cur.p.i]] = v; nextQ(); },
   skipq() { const q = Z.quiz, s = q.steps[cur.p.i]; delete q.a[s]; if (s === 'love') q.txt = ''; nextQ(); }, next: nextQ,
