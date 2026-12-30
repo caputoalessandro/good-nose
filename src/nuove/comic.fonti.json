@@ -9131,5 +9131,388 @@
 },
 "ids": {},
 "n": 14
+},
+"torpedo-1936": {
+"q": "Q2299404",
+"creator": "Q1344147",
+"ty": [
+"comic book series"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"planetary": {
+"q": "Q95061",
+"creator": "Q540787",
+"ty": [
+"comic book series"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"paper-girls": {
+"q": "Q28403922",
+"creator": "Q849628",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "Paper Girls"
+},
+"ids": {},
+"n": 8
+},
+"chew": {
+"q": "Q2055645",
+"creator": "Q15502397",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"black-hammer": {
+"q": "Q48990106",
+"creator": "Q1686329",
+"ty": [
+"comic book series"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "Black Hammer"
+},
+"ids": {},
+"n": 5
+},
+"monstress": {
+"q": "Q21775821",
+"creator": "Q6766303",
+"ty": [
+"comic book series"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"bitch-planet": {
+"q": "Q18786504",
+"creator": "Q6386311",
+"ty": [
+"comic book series"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"lumberjanes": {
+"q": "Q18636746",
+"creator": "Q28588552",
+"ty": [
+"comic book series"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"en": "Lumberjanes"
+},
+"ids": {},
+"n": 4
+},
+"nimona": {
+"q": "Q7037733",
+"creator": "Q21062531",
+"ty": [
+"webcomic"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"seconds": {
+"q": "Q17481085",
+"creator": "Q712562",
+"ty": [
+"graphic novel"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL17050148W"
+},
+"n": 6
+},
+"east-of-west": {
+"q": "Q16992204",
+"creator": "Q3809926",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"hitman": {
+"q": "Q1755780",
+"creator": "Q724195",
+"ty": [
+"comic book"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL858596W"
+},
+"n": 8
+},
+"the-invisibles": {
+"q": "Q92802",
+"creator": "Q943047",
+"ty": [
+"ongoing series"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL16600103W"
+},
+"n": 7
+},
+"we3": {
+"q": "Q449084",
+"creator": "Q943047",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"animal-man": {
+"q": "Q4764848",
+"creator": "Q943047",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"look-back": {
+"q": "Q107801214",
+"creator": "Q24864023",
+"ty": [
+"one-shot manga"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"ja": "ルックバック"
+},
+"ids": {
+"openlibrary": "OL29319045W"
+},
+"n": 19
+},
+"patoruzu": {
+"q": "Q3776422",
+"creator": "Q2906689",
+"ty": [
+"comics character"
+],
+"years": [
+1928
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"judge-dredd": {
+"q": "Q1065786",
+"creator": "Q5042063",
+"ty": [
+"comics character",
+"fictional human",
+"film character"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 28
+},
+"solo-leveling": {
+"q": "Q65551313",
+"creator": "Q106588690",
+"ty": [
+"novel series"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"ko": "나 혼자만 레벨업"
+},
+"ids": {},
+"n": 26
+},
+"snow-white-with-the-red-hair": {
+"q": "Q3020680",
+"creator": "Q9321815",
+"ty": [
+"manga series"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"ja": "赤髪の白雪姫"
+},
+"ids": {},
+"n": 15
+},
+"kamisama-kiss": {
+"q": "Q484259",
+"creator": "Q6308970",
+"ty": [
+"manga series"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"ja": "神様はじめました"
+},
+"ids": {},
+"n": 16
+},
+"one-outs": {
+"q": "Q1188984",
+"creator": "Q872923",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "ONE OUTS"
+},
+"ids": {},
+"n": 14
+},
+"gunsmith-cats": {
+"q": "Q1363696",
+"creator": "Q1738755",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "ガンスミスキャッツ"
+},
+"ids": {},
+"n": 15
+},
+"angel-densetsu": {
+"q": "Q1329708",
+"creator": "Q622057",
+"ty": [
+"manga series"
+],
+"years": [
+1993
+],
+"d": 1,
+"titles": {
+"ja": "エンジェル伝説"
+},
+"ids": {},
+"n": 13
+},
+"blade-of-the-phantom-master": {
+"q": "Q482780",
+"creator": "Q562776",
+"ty": [
+"manhwa series"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"ja": "新暗行御史",
+"ko": "신암행어사"
+},
+"ids": {},
+"n": 17
+},
+"witchblade": {
+"q": "Q848381",
+"creator": "Q685944",
+"ty": [
+"comic book series"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {
+"en": "Witchblade"
+},
+"ids": {},
+"n": 16
 }
 }
