@@ -27337,5 +27337,1929 @@
 "imdb": "tt5923026"
 },
 "n": 12
+},
+"mother-joon-ho": {
+"q": "Q483761",
+"creator": "Q495980",
+"ty": [
+"film"
+],
+"years": [
+2009,
+2010
+],
+"d": 0,
+"titles": {
+"ko": "마더"
+},
+"ids": {
+"imdb": "tt1216496"
+},
+"n": 24
+},
+"the-handmaiden": {
+"q": "Q20444585",
+"creator": "Q315484",
+"ty": [
+"film"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"ko": "아가씨"
+},
+"ids": {
+"imdb": "tt4016934"
+},
+"n": 34
+},
+"burning": {
+"q": "Q27964354",
+"creator": "Q239656",
+"ty": [
+"film"
+],
+"years": [
+2018,
+2019
+],
+"d": 0,
+"titles": {
+"ko": "버닝"
+},
+"ids": {
+"imdb": "tt7282468"
+},
+"n": 28
+},
+"secret-sunshine": {
+"q": "Q496752",
+"creator": "Q239656",
+"ty": [
+"film"
+],
+"years": [
+2007,
+2009,
+2010
+],
+"d": 0,
+"titles": {
+"ko": "밀양"
+},
+"ids": {
+"imdb": "tt0817225"
+},
+"n": 17
+},
+"peppermint-candy": {
+"q": "Q448464",
+"creator": "Q239656",
+"ty": [
+"film"
+],
+"years": [
+2000
+],
+"d": 1,
+"titles": {
+"ko": "박하사탕"
+},
+"ids": {
+"imdb": "tt0247613"
+},
+"n": 10
+},
+"oasis": {
+"q": "Q487216",
+"creator": "Q239656",
+"ty": [
+"film"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"ko": "오아시스"
+},
+"ids": {
+"imdb": "tt0320193"
+},
+"n": 14
+},
+"aimless-bullet": {
+"q": "Q498548",
+"creator": "Q496429",
+"ty": [
+"film"
+],
+"years": [
+1961
+],
+"d": 0,
+"titles": {
+"ko": "오발탄"
+},
+"ids": {
+"imdb": "tt0053577"
+},
+"n": 8
+},
+"spring-summer-fall-winter-and-spring": {
+"q": "Q494871",
+"creator": "Q212990",
+"ty": [
+"film"
+],
+"years": [
+2003,
+2004
+],
+"d": 0,
+"titles": {
+"ko": "봄 여름 가을 겨울 그리고 봄"
+},
+"ids": {
+"imdb": "tt0374546"
+},
+"n": 38
+},
+"3-iron": {
+"q": "Q489818",
+"creator": "Q212990",
+"ty": [
+"film"
+],
+"years": [
+2004,
+2005
+],
+"d": 0,
+"titles": {
+"ko": "빈집"
+},
+"ids": {
+"imdb": "tt0423866"
+},
+"n": 30
+},
+"joint-security-area": {
+"q": "Q202681",
+"creator": "Q315484",
+"ty": [
+"film"
+],
+"years": [
+2000,
+2002,
+2005
+],
+"d": 0,
+"titles": {
+"ko": "공동경비구역 JSA"
+},
+"ids": {
+"imdb": "tt0260991"
+},
+"n": 26
+},
+"sympathy-for-mr-vengeance": {
+"q": "Q483849",
+"creator": "Q315484",
+"ty": [
+"film"
+],
+"years": [
+2002,
+2005
+],
+"d": 0,
+"titles": {
+"ko": "복수는 나의 것"
+},
+"ids": {
+"imdb": "tt0310775"
+},
+"n": 29
+},
+"lady-vengeance": {
+"q": "Q495134",
+"creator": "Q315484",
+"ty": [
+"film"
+],
+"years": [
+2005,
+2006,
+2007
+],
+"d": 0,
+"titles": {
+"ko": "친절한 금자씨"
+},
+"ids": {
+"imdb": "tt0451094"
+},
+"n": 29
+},
+"thirst": {
+"q": "Q483780",
+"creator": "Q315484",
+"ty": [
+"film"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"ko": "박쥐"
+},
+"ids": {
+"imdb": "tt0762073"
+},
+"n": 23
+},
+"decision-to-leave": {
+"q": "Q100889636",
+"creator": "Q315484",
+"ty": [
+"film"
+],
+"years": [
+2022,
+2023
+],
+"d": 0,
+"titles": {
+"ko": "헤어질 결심"
+},
+"ids": {
+"imdb": "tt12477480"
+},
+"n": 23
+},
+"the-wailing": {
+"q": "Q22972803",
+"creator": "Q490406",
+"ty": [
+"film"
+],
+"years": [
+2016,
+2017,
+2018
+],
+"d": 0,
+"titles": {
+"ko": "곡성"
+},
+"ids": {
+"imdb": "tt5215952"
+},
+"n": 27
+},
+"the-chaser": {
+"q": "Q496724",
+"creator": "Q490406",
+"ty": [
+"film"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"ko": "추격자"
+},
+"ids": {
+"imdb": "tt1190539",
+"musicbrainz": "9efb3fcd-fa27-4001-bdb5-89535565089b"
+},
+"n": 20
+},
+"a-taxi-driver": {
+"q": "Q28698824",
+"creator": "Q495879",
+"ty": [
+"film"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"ko": "택시 운전사"
+},
+"ids": {
+"imdb": "tt6878038"
+},
+"n": 24
+},
+"right-now-wrong-then": {
+"q": "Q20652078",
+"creator": "Q484572",
+"ty": [
+"film"
+],
+"years": [
+2015,
+2016
+],
+"d": 0,
+"titles": {
+"ko": "지금은맞고그때는틀리다"
+},
+"ids": {
+"imdb": "tt4768776"
+},
+"n": 16
+},
+"on-the-beach-at-night-alone": {
+"q": "Q28193328",
+"creator": "Q484572",
+"ty": [
+"film"
+],
+"years": [
+2017,
+2018
+],
+"d": 0,
+"titles": {
+"ko": "밤의 해변에서 혼자"
+},
+"ids": {
+"imdb": "tt6412864"
+},
+"n": 18
+},
+"sopyonje": {
+"q": "Q384906",
+"creator": "Q488312",
+"ty": [
+"film"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {
+"ko": "서편제"
+},
+"ids": {
+"imdb": "tt0108192"
+},
+"n": 9
+},
+"house-of-hummingbird": {
+"q": "Q60685726",
+"creator": "Q65115272",
+"ty": [
+"film"
+],
+"years": [
+2018,
+2019
+],
+"d": 0,
+"titles": {
+"ko": "벌새"
+},
+"ids": {
+"imdb": "tt8951086"
+},
+"n": 14
+},
+"my-sassy-girl": {
+"q": "Q483166",
+"creator": "Q484686",
+"ty": [
+"film",
+"web series"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"ko": "엽기적인 그녀"
+},
+"ids": {
+"imdb": "tt0293715"
+},
+"n": 31
+},
+"the-time-to-live-and-the-time-to-die": {
+"q": "Q697070",
+"creator": "Q435626",
+"ty": [
+"film"
+],
+"years": [
+1985
+],
+"d": 0,
+"titles": {
+"zh": "童年往事"
+},
+"ids": {
+"imdb": "tt0090185"
+},
+"n": 10
+},
+"a-brighter-summer-day": {
+"q": "Q710745",
+"creator": "Q716700",
+"ty": [
+"film"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"zh": "牯嶺街少年殺人事件",
+"zh-tw": "牯嶺街少年殺人事件"
+},
+"ids": {
+"imdb": "tt0101985"
+},
+"n": 19
+},
+"eat-drink-man-woman": {
+"q": "Q696905",
+"creator": "Q160726",
+"ty": [
+"film"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"zh": "飲食男女"
+},
+"ids": {
+"imdb": "tt0111797"
+},
+"n": 22
+},
+"vive-lamour": {
+"q": "Q711684",
+"creator": "Q698710",
+"ty": [
+"film"
+],
+"years": [
+1994,
+1996
+],
+"d": 0,
+"titles": {
+"zh": "愛情萬歲"
+},
+"ids": {
+"imdb": "tt0109066"
+},
+"n": 12
+},
+"goodbye-dragon-inn": {
+"q": "Q3110692",
+"creator": "Q698710",
+"ty": [
+"film"
+],
+"years": [
+2003,
+2004
+],
+"d": 0,
+"titles": {},
+"ids": {
+"imdb": "tt0377556"
+},
+"n": 7
+},
+"the-hole": {
+"q": "Q1748266",
+"creator": "Q698710",
+"ty": [
+"film"
+],
+"years": [
+1998,
+1999,
+2026
+],
+"d": 0,
+"titles": {
+"zh": "洞"
+},
+"ids": {
+"imdb": "tt0156610"
+},
+"n": 7
+},
+"still-life": {
+"q": "Q1371155",
+"creator": "Q461079",
+"ty": [
+"film"
+],
+"years": [
+2006,
+2007
+],
+"d": 0,
+"titles": {
+"zh": "Sānxiá hǎorén"
+},
+"ids": {
+"imdb": "tt0859765"
+},
+"n": 15
+},
+"platform": {
+"q": "Q197412",
+"creator": "Q461079",
+"ty": [
+"film"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {},
+"ids": {
+"imdb": "tt0258885"
+},
+"n": 13
+},
+"a-touch-of-sin": {
+"q": "Q13218237",
+"creator": "Q461079",
+"ty": [
+"film"
+],
+"years": [
+2013,
+2014
+],
+"d": 0,
+"titles": {
+"zh": "天注定"
+},
+"ids": {
+"imdb": "tt2852400"
+},
+"n": 19
+},
+"ash-is-purest-white": {
+"q": "Q51797794",
+"creator": "Q461079",
+"ty": [
+"film"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"zh": "江湖儿女"
+},
+"ids": {
+"imdb": "tt7298400"
+},
+"n": 17
+},
+"spring-in-a-small-town": {
+"q": "Q2995574",
+"creator": "Q705561",
+"ty": [
+"film"
+],
+"years": [
+1948
+],
+"d": 0,
+"titles": {
+"zh": "小城之春"
+},
+"ids": {
+"imdb": "tt0189219"
+},
+"n": 20
+},
+"the-goddess": {
+"q": "Q2057159",
+"creator": "Q351230",
+"ty": [
+"film"
+],
+"years": [
+1934
+],
+"d": 0,
+"titles": {
+"zh": "神女"
+},
+"ids": {
+"imdb": "tt0195256"
+},
+"n": 16
+},
+"yellow-earth": {
+"q": "Q975564",
+"creator": "Q202597",
+"ty": [
+"film"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {},
+"ids": {
+"imdb": "tt0087433"
+},
+"n": 17
+},
+"the-horse-thief": {
+"q": "Q2456917",
+"creator": "Q532645",
+"ty": [
+"film"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {},
+"ids": {
+"imdb": "tt0090907"
+},
+"n": 6
+},
+"the-blue-kite": {
+"q": "Q1012825",
+"creator": "Q532645",
+"ty": [
+"film"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {},
+"ids": {
+"imdb": "tt0107358"
+},
+"n": 7
+},
+"to-live-yimou": {
+"q": "Q151784",
+"creator": "Q55430",
+"ty": [
+"film"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"zh-cn": "活着"
+},
+"ids": {
+"imdb": "tt0110081"
+},
+"n": 23
+},
+"red-sorghum": {
+"q": "Q166588",
+"creator": "Q55430",
+"ty": [
+"film"
+],
+"years": [
+1988,
+1989,
+1990,
+1991,
+1992
+],
+"d": 0,
+"titles": {
+"zh-hans": "红高粱"
+},
+"ids": {
+"imdb": "tt0093206"
+},
+"n": 30
+},
+"suzhou-river": {
+"q": "Q1421185",
+"creator": "Q423313",
+"ty": [
+"film"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"zh": "蘇州河"
+},
+"ids": {
+"imdb": "tt0234837"
+},
+"n": 12
+},
+"an-elephant-sitting-still": {
+"q": "Q56874855",
+"creator": "Q57265516",
+"ty": [
+"film"
+],
+"years": [
+2018,
+2019
+],
+"d": 0,
+"titles": {
+"zh-hans": "大象席地而坐"
+},
+"ids": {
+"imdb": "tt8020896"
+},
+"n": 12
+},
+"long-days-journey-into-night-gan": {
+"q": "Q51879925",
+"creator": "Q24833063",
+"ty": [
+"film"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {},
+"ids": {
+"imdb": "tt8185182"
+},
+"n": 11
+},
+"kaili-blues": {
+"q": "Q20687830",
+"creator": "Q24833063",
+"ty": [
+"film"
+],
+"years": [
+2015,
+2016
+],
+"d": 0,
+"titles": {},
+"ids": {
+"imdb": "tt4613272"
+},
+"n": 7
+},
+"days-of-being-wild": {
+"q": "Q1306553",
+"creator": "Q55431",
+"ty": [
+"film"
+],
+"years": [
+1990,
+1992,
+1994,
+1995,
+1996,
+1998,
+2006,
+2008
+],
+"d": 0,
+"titles": {
+"yue": "阿飛正傳"
+},
+"ids": {
+"imdb": "tt0101258"
+},
+"n": 19
+},
+"happy-together": {
+"q": "Q1204213",
+"creator": "Q55431",
+"ty": [
+"film"
+],
+"years": [
+1997,
+1999
+],
+"d": 0,
+"titles": {
+"zh-hant": "春光乍洩"
+},
+"ids": {
+"imdb": "tt0118845"
+},
+"n": 24
+},
+"rouge": {
+"q": "Q834800",
+"creator": "Q705995",
+"ty": [
+"film"
+],
+"years": [
+1987,
+1988,
+1989
+],
+"d": 0,
+"titles": {
+"yue": "胭脂扣"
+},
+"ids": {
+"imdb": "tt0093258"
+},
+"n": 13
+},
+"comrades-almost-a-love-story": {
+"q": "Q708888",
+"creator": "Q716064",
+"ty": [
+"film"
+],
+"years": [
+1996,
+1997,
+1998,
+1999,
+2015
+],
+"d": 0,
+"titles": {
+"yue": "甜蜜蜜"
+},
+"ids": {
+"imdb": "tt0117905"
+},
+"n": 14
+},
+"a-better-tomorrow": {
+"q": "Q641346",
+"creator": "Q55432",
+"ty": [
+"film"
+],
+"years": [
+1986,
+1987,
+1988,
+1991,
+1993,
+1996
+],
+"d": 0,
+"titles": {
+"zh": "英雄本色"
+},
+"ids": {
+"imdb": "tt0092263"
+},
+"n": 29
+},
+"hard-boiled": {
+"q": "Q573823",
+"creator": "Q55432",
+"ty": [
+"film"
+],
+"years": [
+1992,
+2002
+],
+"d": 0,
+"titles": {},
+"ids": {
+"imdb": "tt0104684"
+},
+"n": 21
+},
+"police-story": {
+"q": "Q594033",
+"creator": "Q36970",
+"ty": [
+"film"
+],
+"years": [
+1985,
+1986,
+1987,
+1988,
+1992
+],
+"d": 0,
+"titles": {
+"yue": "警察故事"
+},
+"ids": {
+"imdb": "tt0089374"
+},
+"n": 29
+},
+"kung-fu-hustle": {
+"q": "Q470759",
+"creator": "Q311179",
+"ty": [
+"film"
+],
+"years": [
+2004,
+2005
+],
+"d": 0,
+"titles": {
+"yue": "功夫"
+},
+"ids": {
+"imdb": "tt0373074"
+},
+"n": 40
+},
+"ornamental-hairpin": {
+"q": "Q11603909",
+"creator": "Q537232",
+"ty": [
+"film"
+],
+"years": [
+1941
+],
+"d": 0,
+"titles": {
+"en": "Ornamental Hairpin",
+"ja": "簪"
+},
+"ids": {
+"imdb": "tt0427424"
+},
+"n": 5
+},
+"early-summer": {
+"q": "Q1761192",
+"creator": "Q55402",
+"ty": [
+"film"
+],
+"years": [
+1951,
+1972
+],
+"d": 0,
+"titles": {
+"ja": "麦秋"
+},
+"ids": {
+"imdb": "tt0043313"
+},
+"n": 20
+},
+"an-autumn-afternoon": {
+"q": "Q1189572",
+"creator": "Q55402",
+"ty": [
+"film"
+],
+"years": [
+1962,
+1963
+],
+"d": 0,
+"titles": {
+"ja": "秋刀魚の味"
+},
+"ids": {
+"imdb": "tt0056444"
+},
+"n": 23
+},
+"floating-weeds": {
+"q": "Q425719",
+"creator": "Q55402",
+"ty": [
+"film"
+],
+"years": [
+1959,
+1962,
+1965,
+1970
+],
+"d": 0,
+"titles": {
+"ja": "浮草"
+},
+"ids": {
+"imdb": "tt0053390"
+},
+"n": 16
+},
+"good-morning": {
+"q": "Q618118",
+"creator": "Q55402",
+"ty": [
+"film"
+],
+"years": [
+1959,
+1962
+],
+"d": 0,
+"titles": {
+"ja": "お早よう"
+},
+"ids": {
+"imdb": "tt0053134"
+},
+"n": 14
+},
+"i-was-born-but": {
+"q": "Q2461978",
+"creator": "Q55402",
+"ty": [
+"film"
+],
+"years": [
+1932
+],
+"d": 0,
+"titles": {
+"ja": "大人の見る繪本 生れてはみたけれど"
+},
+"ids": {
+"imdb": "tt0023634"
+},
+"n": 17
+},
+"sansho-the-bailiff": {
+"q": "Q2633405",
+"creator": "Q55401",
+"ty": [
+"film"
+],
+"years": [
+1954
+],
+"d": 0,
+"titles": {
+"ja": "山椒大夫"
+},
+"ids": {
+"imdb": "tt0047445"
+},
+"n": 28
+},
+"the-life-of-oharu": {
+"q": "Q2537602",
+"creator": "Q55401",
+"ty": [
+"film"
+],
+"years": [
+1952
+],
+"d": 0,
+"titles": {
+"ja": "西鶴一代女"
+},
+"ids": {
+"imdb": "tt0045112"
+},
+"n": 23
+},
+"when-a-woman-ascends-the-stairs": {
+"q": "Q2714058",
+"creator": "Q1371306",
+"ty": [
+"film"
+],
+"years": [
+1960,
+1963
+],
+"d": 0,
+"titles": {
+"ja": "女が階段を上る時"
+},
+"ids": {
+"imdb": "tt0054144"
+},
+"n": 9
+},
+"floating-clouds": {
+"q": "Q3346017",
+"creator": "Q1371306",
+"ty": [
+"film"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {
+"ja": "浮雲"
+},
+"ids": {
+"imdb": "tt0048757"
+},
+"n": 13
+},
+"onibaba": {
+"q": "Q1190090",
+"creator": "Q380846",
+"ty": [
+"film"
+],
+"years": [
+1964,
+1965,
+1966
+],
+"d": 0,
+"titles": {
+"ja": "鬼婆"
+},
+"ids": {
+"imdb": "tt0058430"
+},
+"n": 21
+},
+"the-naked-island": {
+"q": "Q779032",
+"creator": "Q380846",
+"ty": [
+"film"
+],
+"years": [
+1960,
+1961,
+1962,
+1963,
+1970
+],
+"d": 0,
+"titles": {
+"ja": "裸の島"
+},
+"ids": {
+"imdb": "tt0056049",
+"musicbrainz": "0bdd801f-f92f-4d5f-970f-530d1d445dac"
+},
+"n": 16
+},
+"kuroneko": {
+"q": "Q2698704",
+"creator": "Q380846",
+"ty": [
+"film"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"ja": "藪の中の黒猫"
+},
+"ids": {
+"imdb": "tt0122136"
+},
+"n": 14
+},
+"kwaidan": {
+"q": "Q133488",
+"creator": "Q445807",
+"ty": [
+"film"
+],
+"years": [
+1964,
+1965
+],
+"d": 0,
+"titles": {
+"ja": "怪談"
+},
+"ids": {
+"imdb": "tt0058279"
+},
+"n": 24
+},
+"the-ballad-of-narayama": {
+"q": "Q1140513",
+"creator": "Q309950",
+"ty": [
+"film"
+],
+"years": [
+1983,
+2018
+],
+"d": 0,
+"titles": {
+"ja": "楢山節考"
+},
+"ids": {
+"imdb": "tt0084390"
+},
+"n": 27
+},
+"the-eel": {
+"q": "Q1156892",
+"creator": "Q309950",
+"ty": [
+"film"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"ja": "うなぎ"
+},
+"ids": {
+"imdb": "tt0120408"
+},
+"n": 25
+},
+"vengeance-is-mine": {
+"q": "Q2456608",
+"creator": "Q309950",
+"ty": [
+"film"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {
+"ja": "復讐するは我にあり"
+},
+"ids": {
+"imdb": "tt0079182"
+},
+"n": 10
+},
+"tokyo-drifter": {
+"q": "Q128320",
+"creator": "Q2296663",
+"ty": [
+"film"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"ja": "東京流れ者"
+},
+"ids": {
+"imdb": "tt0061101"
+},
+"n": 13
+},
+"branded-to-kill": {
+"q": "Q729671",
+"creator": "Q2296663",
+"ty": [
+"film"
+],
+"years": [
+1967,
+2023
+],
+"d": 0,
+"titles": {
+"ja": "殺しの烙印",
+"pl": "Namaszczony do zabijania"
+},
+"ids": {
+"imdb": "tt0061882"
+},
+"n": 13
+},
+"house": {
+"q": "Q1132905",
+"creator": "Q3342565",
+"ty": [
+"film"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"ja": "ハウス"
+},
+"ids": {
+"imdb": "tt0076162"
+},
+"n": 12
+},
+"tampopo": {
+"q": "Q2142996",
+"creator": "Q1325171",
+"ty": [
+"film"
+],
+"years": [
+1985,
+1987,
+1989
+],
+"d": 0,
+"titles": {
+"ja": "タンポポ"
+},
+"ids": {
+"imdb": "tt0092048"
+},
+"n": 17
+},
+"maborosi": {
+"q": "Q3273809",
+"creator": "Q740758",
+"ty": [
+"film"
+],
+"years": [
+1995,
+1996,
+1997,
+2003,
+2026
+],
+"d": 0,
+"titles": {
+"ja": "幻の光"
+},
+"ids": {
+"imdb": "tt0113725"
+},
+"n": 14
+},
+"after-life": {
+"q": "Q1139458",
+"creator": "Q740758",
+"ty": [
+"film"
+],
+"years": [
+1998,
+1999
+],
+"d": 0,
+"titles": {
+"ja": "ワンダフルライフ"
+},
+"ids": {
+"imdb": "tt0165078"
+},
+"n": 17
+},
+"nobody-knows": {
+"q": "Q612298",
+"creator": "Q740758",
+"ty": [
+"film"
+],
+"years": [
+2004,
+2005,
+2026
+],
+"d": 0,
+"titles": {
+"ja": "誰も知らない"
+},
+"ids": {
+"imdb": "tt0408664"
+},
+"n": 25
+},
+"still-walking": {
+"q": "Q874074",
+"creator": "Q740758",
+"ty": [
+"film"
+],
+"years": [
+2008,
+2010
+],
+"d": 0,
+"titles": {
+"ja": "歩いても 歩いても"
+},
+"ids": {
+"imdb": "tt1087578"
+},
+"n": 16
+},
+"shoplifters": {
+"q": "Q48765577",
+"creator": "Q740758",
+"ty": [
+"film"
+],
+"years": [
+2018,
+2019
+],
+"d": 0,
+"titles": {
+"ja": "万引き家族"
+},
+"ids": {
+"imdb": "tt8075192"
+},
+"n": 39
+},
+"cure": {
+"q": "Q1144476",
+"creator": "Q53834",
+"ty": [
+"film"
+],
+"years": [
+1997,
+2001
+],
+"d": 0,
+"titles": {
+"ja": "キュア"
+},
+"ids": {
+"imdb": "tt0123948"
+},
+"n": 18
+},
+"pulse": {
+"q": "Q196184",
+"creator": "Q53834",
+"ty": [
+"film"
+],
+"years": [
+2001,
+2005
+],
+"d": 0,
+"titles": {
+"ja": "回路"
+},
+"ids": {
+"imdb": "tt0286751"
+},
+"n": 17
+},
+"tokyo-sonata": {
+"q": "Q1368350",
+"creator": "Q53834",
+"ty": [
+"film"
+],
+"years": [
+2008,
+2009
+],
+"d": 0,
+"titles": {
+"ja": "トウキョウソナタ"
+},
+"ids": {
+"imdb": "tt0938341"
+},
+"n": 12
+},
+"sonatine": {
+"q": "Q1339178",
+"creator": "Q26372",
+"ty": [
+"film"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {
+"ja": "ソナチネ"
+},
+"ids": {
+"imdb": "tt0108188"
+},
+"n": 19
+},
+"hana-bi": {
+"q": "Q1125897",
+"creator": "Q26372",
+"ty": [
+"film"
+],
+"years": [
+1997,
+1998
+],
+"d": 0,
+"titles": {
+"ja": "HANA-BI"
+},
+"ids": {
+"imdb": "tt0119250"
+},
+"n": 28
+},
+"drive-my-car": {
+"q": "Q107107865",
+"creator": "Q17220313",
+"ty": [
+"film"
+],
+"years": [
+2021,
+2022
+],
+"d": 0,
+"titles": {
+"ja": "ドライブ・マイ・カー"
+},
+"ids": {
+"imdb": "tt14039582"
+},
+"n": 33
+},
+"happy-hour": {
+"q": "Q28682695",
+"creator": "Q17220313",
+"ty": [
+"film"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"ja": "ハッピーアワー"
+},
+"ids": {
+"imdb": "tt4780662"
+},
+"n": 8
+},
+"evil-does-not-exist": {
+"q": "Q120897557",
+"creator": "Q17220313",
+"ty": [
+"film"
+],
+"years": [
+2023,
+2024
+],
+"d": 0,
+"titles": {
+"ja": "悪は存在しない"
+},
+"ids": {
+"imdb": "tt28490044"
+},
+"n": 20
+},
+"linda-linda-linda": {
+"q": "Q1066199",
+"creator": "Q908962",
+"ty": [
+"film"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"ja": "リンダ リンダ リンダ"
+},
+"ids": {
+"imdb": "tt0468795"
+},
+"n": 12
+},
+"all-about-lily-chou-chou": {
+"q": "Q1329381",
+"creator": "Q1323347",
+"ty": [
+"film"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"ja": "リリイ・シュシュのすべて"
+},
+"ids": {
+"imdb": "tt0297721"
+},
+"n": 16
+},
+"love-letter": {
+"q": "Q958125",
+"creator": "Q1323347",
+"ty": [
+"film"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {
+"ja": "Love Letter"
+},
+"ids": {
+"imdb": "tt0113703"
+},
+"n": 11
+},
+"a-page-of-madness": {
+"q": "Q1165285",
+"creator": "Q723042",
+"ty": [
+"film"
+],
+"years": [
+1926,
+1975
+],
+"d": 0,
+"titles": {
+"ja": "狂つた一頁"
+},
+"ids": {
+"imdb": "tt0017048"
+},
+"n": 14
+},
+"departures": {
+"q": "Q1044598",
+"creator": "Q788070",
+"ty": [
+"film"
+],
+"years": [
+2008,
+2009
+],
+"d": 0,
+"titles": {
+"ja": "おくりびと"
+},
+"ids": {
+"imdb": "tt1069238"
+},
+"n": 40
+},
+"the-big-city": {
+"q": "Q177438",
+"creator": "Q8873",
+"ty": [
+"film"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"en": "Mahanagar"
+},
+"ids": {
+"imdb": "tt0057277"
+},
+"n": 21
+},
+"days-and-nights-in-the-forest": {
+"q": "Q626101",
+"creator": "Q8873",
+"ty": [
+"film"
+],
+"years": [
+1970,
+1973
+],
+"d": 0,
+"titles": {
+"bn": "অরণ্যের দিনরাত্রি"
+},
+"ids": {
+"imdb": "tt0065417"
+},
+"n": 16
+},
+"pyaasa": {
+"q": "Q2066234",
+"creator": "Q149136",
+"ty": [
+"film"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {
+"hi": "प्यासा"
+},
+"ids": {
+"imdb": "tt0050870"
+},
+"n": 21
+},
+"kaagaz-ke-phool": {
+"q": "Q1719471",
+"creator": "Q149136",
+"ty": [
+"film"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"hi": "कागज़ के फूल"
+},
+"ids": {
+"imdb": "tt0052954"
+},
+"n": 17
+},
+"mother-india": {
+"q": "Q1411238",
+"creator": "Q55409",
+"ty": [
+"film"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {
+"hi": "मदर इण्डिया"
+},
+"ids": {
+"imdb": "tt0050188"
+},
+"n": 39
+},
+"mughal-e-azam": {
+"q": "Q1367294",
+"creator": "Q1729384",
+"ty": [
+"film"
+],
+"years": [
+1960
+],
+"d": 0,
+"titles": {
+"hi": "मुग़ल-ए-आज़म"
+},
+"ids": {
+"imdb": "tt0054098",
+"musicbrainz": "f952c58a-be7d-3754-97c7-c38c30a0face"
+},
+"n": 34
+},
+"monsoon-wedding": {
+"q": "Q945586",
+"creator": "Q466320",
+"ty": [
+"film"
+],
+"years": [
+2001,
+2002
+],
+"d": 0,
+"titles": {
+"en": "Monsoon Wedding"
+},
+"ids": {
+"imdb": "tt0265343"
+},
+"n": 23
+},
+"bandit-queen": {
+"q": "Q2762808",
+"creator": "Q522232",
+"ty": [
+"film"
+],
+"years": [
+1994,
+1995
+],
+"d": 0,
+"titles": {
+"hi": "बैन्डिट क्वीन"
+},
+"ids": {
+"imdb": "tt0109206",
+"musicbrainz": "f6dbb923-9312-3218-ac11-bbbf7f68db50"
+},
+"n": 25
+},
+"the-lunchbox": {
+"q": "Q13423399",
+"creator": "Q15814128",
+"ty": [
+"film"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {
+"en": "The Lunchbox",
+"hi": "द लंच बॉक्स"
+},
+"ids": {
+"imdb": "tt2350496"
+},
+"n": 31
+},
+"court": {
+"q": "Q19891224",
+"creator": "Q21043259",
+"ty": [
+"film"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"en": "Court"
+},
+"ids": {
+"imdb": "tt3717068"
+},
+"n": 17
+},
+"all-we-imagine-as-light": {
+"q": "Q125422662",
+"creator": "Q107803283",
+"ty": [
+"film"
+],
+"years": [
+2024,
+2025
+],
+"d": 0,
+"titles": {
+"en": "All We Imagine as Light",
+"ml": "ഓൾ വീ ഇമാജിൻ ആസ് ലൈറ്റ്"
+},
+"ids": {
+"imdb": "tt32086077"
+},
+"n": 28
+},
+"dangal": {
+"q": "Q20762668",
+"creator": "Q16908467",
+"ty": [
+"film"
+],
+"years": [
+2016,
+2017
+],
+"d": 0,
+"titles": {
+"hi": "दंगल"
+},
+"ids": {
+"imdb": "tt5074352"
+},
+"n": 41
 }
 }

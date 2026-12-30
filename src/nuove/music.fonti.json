@@ -17097,5 +17097,882 @@
 "titles": {},
 "ids": {},
 "n": 3
+},
+"yellow-magic-orchestra": {
+"q": "Q8051764",
+"creator": "Q854590",
+"ty": [
+"album"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {
+"en": "Yellow Magic Orchestra"
+},
+"ids": {
+"musicbrainz": "e92c42f1-acc8-3ad9-8a6c-8d1593f3a9a3"
+},
+"n": 7
+},
+"kazemachi-roman": {
+"q": "Q6381035",
+"creator": "Q1137427",
+"ty": [
+"album"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"hosono-house": {
+"q": "Q11222815",
+"creator": "Q705221",
+"ty": [
+"album"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"en": "Hosono House"
+},
+"ids": {
+"musicbrainz": "1b26af73-11ba-407b-95c2-1a0b3c09b9ea"
+},
+"n": 3
+},
+"a-long-vacation": {
+"q": "Q11189883",
+"creator": "Q5349194",
+"ty": [
+"album"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"en": "A Long Vacation"
+},
+"ids": {
+"musicbrainz": "72f4f65e-18be-4d99-8dae-72a652deb98c"
+},
+"n": 4
+},
+"ride-on-time": {
+"q": "Q7332530",
+"creator": "Q1154190",
+"ty": [
+"album"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"en": "RIDE ON TIME"
+},
+"ids": {
+"musicbrainz": "74d1b9bc-552c-4b20-ac4d-7ecdb68ea9c3"
+},
+"n": 5
+},
+"plastic-love": {
+"q": "Q65242207",
+"creator": "Q1143704",
+"ty": [
+"music video",
+"single",
+"song"
+],
+"years": [
+1985
+],
+"d": 1,
+"titles": {
+"ja": "プラスティック・ラブ"
+},
+"ids": {
+"musicbrainz": "d08965cf-708a-44b8-8318-3f09345d8b5d"
+},
+"n": 15
+},
+"thousand-knives": {
+"q": "Q11405209",
+"creator": "Q345494",
+"ty": [
+"album"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "e47e1a1f-5060-3ec2-9444-f93c2212ec49"
+},
+"n": 4
+},
+"12": {
+"q": "Q116701273",
+"creator": "Q345494",
+"ty": [
+"album"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"mul": "12"
+},
+"ids": {
+"musicbrainz": "30514031-8561-4338-b9bf-8970e1e2a214"
+},
+"n": 3
+},
+"green": {
+"q": "Q107388794",
+"creator": "Q11413264",
+"ty": [
+"album"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"musicbrainz": "85c1cd64-3c83-4b3d-b2c2-5888739a28cb"
+},
+"n": 1
+},
+"through-the-looking-glass-takada": {
+"q": "Q141564249",
+"creator": "Q22341183",
+"ty": [
+"album"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "Through the Looking Glass"
+},
+"ids": {
+"musicbrainz": "b6bc0e8a-ef2c-4892-8c5c-d9e5df96b43d"
+},
+"n": 1
+},
+"point": {
+"q": "Q1612991",
+"creator": "Q778539",
+"ty": [
+"album"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "f237df8f-cc6f-39a5-99cd-b66df9e84913"
+},
+"n": 4
+},
+"long-season": {
+"q": "Q16976570",
+"creator": "Q5455118",
+"ty": [
+"album"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "fc38cdba-ea52-328c-aa3d-41edf8811a0c"
+},
+"n": 7
+},
+"98-12-28-otokotachi-no-wakare": {
+"q": "Q16740217",
+"creator": "Q5455118",
+"ty": [
+"album"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "9fcb2418-1d16-4d22-b6bd-3bf1a7928530"
+},
+"n": 2
+},
+"kalk-samen-kuri-no-hana": {
+"q": "Q849100",
+"creator": "Q234591",
+"ty": [
+"album"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "e1dd240c-7bf2-3216-82c2-5f2d5d7707a5"
+},
+"n": 4
+},
+"first-love-utada": {
+"q": "Q645514",
+"creator": "Q234598",
+"ty": [
+"album"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"mul": "First Love"
+},
+"ids": {
+"musicbrainz": "c60fcd45-9420-30aa-98e5-2bffb894021a"
+},
+"n": 11
+},
+"pink": {
+"q": "Q7195948",
+"creator": "Q893604",
+"ty": [
+"album"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "6c8b3082-65a6-367c-b35f-140ede4ac855"
+},
+"n": 4
+},
+"satori": {
+"q": "Q20016119",
+"creator": "Q5462201",
+"ty": [
+"album"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "6eb2d39e-69f0-3db4-9d1e-c547069998e2"
+},
+"n": 2
+},
+"you-are-there": {
+"q": "Q3285103",
+"creator": "Q1143745",
+"ty": [
+"album"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "b64d1b6d-a1e9-36ed-b7b0-d03207715525"
+},
+"n": 9
+},
+"babymetal": {
+"q": "Q15648748",
+"creator": "Q11190781",
+"ty": [
+"album"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"en": "Babymetal"
+},
+"ids": {
+"musicbrainz": "4bd02db1-3592-4d15-9aa5-23c9591e49ce"
+},
+"n": 14
+},
+"gangnam-style": {
+"q": "Q890",
+"creator": "Q20150",
+"ty": [
+"single"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"en": "Gangnam Style"
+},
+"ids": {
+"musicbrainz": "101d1723-bf41-4e22-bd0b-5ad980ef4808"
+},
+"n": 77
+},
+"love-yourself-tear": {
+"q": "Q52063223",
+"creator": "Q13580495",
+"ty": [
+"album"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"ko": "LOVE YOURSELF 轉 'Tear'"
+},
+"ids": {
+"musicbrainz": "bdc4aa4d-bfba-4ef1-b3b6-ffc68055877e"
+},
+"n": 22
+},
+"ditto": {
+"q": "Q115766358",
+"creator": "Q113189277",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Ditto"
+},
+"ids": {
+"musicbrainz": "f99c9e74-52e3-47cb-9286-ce0019a9b69a"
+},
+"n": 10
+},
+"mauthausen-trilogy": {
+"q": "Q7210700",
+"creator": "Q151976",
+"ty": [
+"musical work/composition"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"albedo-0-39": {
+"q": "Q593691",
+"creator": "Q153172",
+"ty": [
+"album"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"en": "Albedo 0.39"
+},
+"ids": {
+"musicbrainz": "dfcaf668-ce9d-359c-9d2a-042b21ea0374"
+},
+"n": 15
+},
+"metastaseis": {
+"q": "Q3307303",
+"creator": "Q152880",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1954
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"pithoprakta": {
+"q": "Q7198947",
+"creator": "Q152880",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {
+"el": "Pithoprakta"
+},
+"ids": {},
+"n": 3
+},
+"pleiades": {
+"q": "Q3392845",
+"creator": "Q152880",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"the-sounds-of-india": {
+"q": "Q1319816",
+"creator": "Q103774",
+"ty": [
+"album"
+],
+"years": [
+1968
+],
+"d": 11,
+"titles": {},
+"ids": {
+"musicbrainz": "f1d60bab-675d-35e1-9804-a28b28cc96da"
+},
+"n": 3
+},
+"call-of-the-valley": {
+"q": "Q857509",
+"creator": "Q212512",
+"ty": [
+"album"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "6329db5a-77c2-30b4-9fa0-aca1151f7e26"
+},
+"n": 4
+},
+"jai-ho": {
+"q": "Q2735985",
+"creator": "Q108560",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 16
+},
+"roja": {
+"q": "Q7359900",
+"creator": "Q108560",
+"ty": [
+"album"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "290038dd-f332-3687-b033-d5e887f44f65"
+},
+"n": 1
+},
+"night-song": {
+"q": "Q17012470",
+"creator": "Q299073",
+"ty": [
+"album"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "944642d4-a8a0-3bea-89ef-fe6120ee3362"
+},
+"n": 1
+},
+"ten-ragas-to-a-disco-beat": {
+"q": "Q18122739",
+"creator": "Q5073933",
+"ty": [
+"album"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "0cbe8a70-c2a4-42ac-b7f7-86a91a306a20"
+},
+"n": 1
+},
+"naatu-naatu": {
+"q": "Q112039704",
+"creator": "Q3765059",
+"ty": [
+"song"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"te": "Naatu Naatu"
+},
+"ids": {},
+"n": 19
+},
+"inta-omri": {
+"q": "Q2910611",
+"creator": "Q1110560",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"zahrat-al-madaen": {
+"q": "Q12214696",
+"creator": "Q3247658",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"ar": "زهرة المدائن",
+"fr": "La Fleur des Cités"
+},
+"ids": {},
+"n": 4
+},
+"aicha": {
+"q": "Q794635",
+"creator": "Q312609",
+"ty": [
+"single",
+"song"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "530e5501-9e10-320c-ac5b-302ad44f701e"
+},
+"n": 10
+},
+"a-vava-inouva": {
+"q": "Q2819946",
+"creator": "Q2272870",
+"ty": [
+"song"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "c3750aa4-9554-4fcc-93c6-7d0efc01bd0d"
+},
+"n": 10
+},
+"the-astounding-eyes-of-rita": {
+"q": "Q16208451",
+"creator": "Q548428",
+"ty": [
+"album"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "a87e1a79-a005-41df-9e24-7b1b2306b8a6"
+},
+"n": 4
+},
+"mannenberg": {
+"q": "Q6750794",
+"creator": "Q317677",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"grazing-in-the-grass": {
+"q": "Q5598500",
+"creator": "Q246594",
+"ty": [
+"single"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"mbube": {
+"q": "Q753923",
+"creator": "Q775883",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1939
+],
+"d": 0,
+"titles": {
+"en": "The Lion Sleeps Tonight"
+},
+"ids": {
+"musicbrainz": "9c6cc2fd-6fc6-4857-9489-914dba2f5442"
+},
+"n": 25
+},
+"asimbonanga": {
+"q": "Q2866642",
+"creator": "Q561596",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "05e9a019-fd62-4b8a-99a8-8d4fca489d59"
+},
+"n": 4
+},
+"adios-nonino": {
+"q": "Q2158791",
+"creator": "Q172505",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"oblivion": {
+"q": "Q25394475",
+"creator": "Q172505",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {
+"en": "Oblivion"
+},
+"ids": {
+"imdb": "tt8752058"
+},
+"n": 6
+},
+"maria-de-buenos-aires": {
+"q": "Q1422674",
+"creator": "Q172505",
+"ty": [
+"dramatico-musical work"
+],
+"years": [
+2000
+],
+"d": 32,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"la-cumparsita": {
+"q": "Q765883",
+"creator": "Q937502",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1914,
+1916
+],
+"d": 0,
+"titles": {
+"es": "La cumparsita"
+},
+"ids": {},
+"n": 21
+},
+"el-dia-que-me-quieras": {
+"q": "Q3942947",
+"creator": "Q229613",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1935
+],
+"d": 0,
+"titles": {
+"es": "El día que me quieras"
+},
+"ids": {},
+"n": 8
+},
+"volver-gardel": {
+"q": "Q11901890",
+"creator": "Q229613",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1934
+],
+"d": 0,
+"titles": {
+"es": "Volver"
+},
+"ids": {},
+"n": 5
+},
+"dynamo": {
+"q": "Q5319103",
+"creator": "Q1816849",
+"ty": [
+"album"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"es": "Dynamo"
+},
+"ids": {
+"musicbrainz": "37a12231-c07d-31f8-9cbd-63a741cc2e02"
+},
+"n": 2
+},
+"el-amor-despues-del-amor": {
+"q": "Q526068",
+"creator": "Q1393935",
+"ty": [
+"album"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"es": "El amor después del amor"
+},
+"ids": {
+"musicbrainz": "4126c357-fb4d-3e30-97c6-6c8b0e09781a"
+},
+"n": 4
+},
+"huapango": {
+"q": "Q5903899",
+"creator": "Q732490",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1941
+],
+"d": 0,
+"titles": {
+"es": "Huapango"
+},
+"ids": {},
+"n": 2
+},
+"sensemaya": {
+"q": "Q3478626",
+"creator": "Q332421",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1937
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"sinfonia-india": {
+"q": "Q3484919",
+"creator": "Q357326",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1936
+],
+"d": 0,
+"titles": {
+"es": "Sinfonía india"
+},
+"ids": {},
+"n": 6
 }
 }

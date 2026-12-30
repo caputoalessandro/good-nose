@@ -22946,5 +22946,1380 @@
 },
 "ids": {},
 "n": 0
+},
+"the-white-book": {
+"q": "Q111913999",
+"creator": "Q5646626",
+"ty": [
+"literary work"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"ko": "흰"
+},
+"ids": {
+"openlibrary": "OL20034706W"
+},
+"n": 7
+},
+"we-do-not-part": {
+"q": "Q131247017",
+"creator": "Q5646626",
+"ty": [
+"literary work"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "We Do Not Part",
+"ko": "작별하지 않는다"
+},
+"ids": {
+"openlibrary": "OL42357462W"
+},
+"n": 6
+},
+"pachinko": {
+"q": "Q55641363",
+"creator": "Q13563026",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL17762217W"
+},
+"n": 7
+},
+"our-twisted-hero": {
+"q": "Q11263161",
+"creator": "Q116288",
+"ty": [
+"literary work"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"ko": "우리들의 일그러진 영웅"
+},
+"ids": {
+"openlibrary": "OL8571434W"
+},
+"n": 4
+},
+"the-cloud-dream-of-the-nine": {
+"q": "Q4254265",
+"creator": "Q496510",
+"ty": [
+"literary work"
+],
+"years": [
+1689
+],
+"d": 0,
+"titles": {
+"ko": "구운몽"
+},
+"ids": {
+"openlibrary": "OL20153097W"
+},
+"n": 8
+},
+"bestiario": {
+"q": "Q3639062",
+"creator": "Q174210",
+"ty": [
+"literary work"
+],
+"years": [
+1951
+],
+"d": 0,
+"titles": {
+"es": "Bestiario"
+},
+"ids": {
+"openlibrary": "OL14860396W"
+},
+"n": 5
+},
+"the-aleph": {
+"q": "Q743304",
+"creator": "Q909",
+"ty": [
+"literary work"
+],
+"years": [
+1949
+],
+"d": 0,
+"titles": {
+"es": "El Aleph"
+},
+"ids": {
+"openlibrary": "OL16074654W"
+},
+"n": 23
+},
+"the-book-of-sand": {
+"q": "Q20761845",
+"creator": "Q909",
+"ty": [
+"literary work"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"es": "El libro de arena"
+},
+"ids": {
+"openlibrary": "OL104863W"
+},
+"n": 10
+},
+"betrayed-by-rita-hayworth": {
+"q": "Q4898214",
+"creator": "Q284560",
+"ty": [
+"literary work"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"es": "La traición de Rita Hayworth"
+},
+"ids": {
+"openlibrary": "OL27235W"
+},
+"n": 2
+},
+"the-seven-madmen": {
+"q": "Q5981187",
+"creator": "Q188838",
+"ty": [
+"literary work"
+],
+"years": [
+1929
+],
+"d": 0,
+"titles": {
+"es": "Los siete locos"
+},
+"ids": {},
+"n": 2
+},
+"fever-dream": {
+"q": "Q56122354",
+"creator": "Q7408607",
+"ty": [
+"literary work"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"es": "Distancia de rescate"
+},
+"ids": {
+"openlibrary": "OL17317216W"
+},
+"n": 4
+},
+"tender-is-the-flesh": {
+"q": "Q106610620",
+"creator": "Q93736537",
+"ty": [
+"literary work"
+],
+"years": [
+2012
+],
+"d": 5,
+"titles": {
+"de": "Wie die Schweine",
+"en": "Tender Is the Flesh",
+"es": "Cadáver exquisito",
+"fr": "Cadavre exquis"
+},
+"ids": {
+"openlibrary": "OL17864836W"
+},
+"n": 3
+},
+"respiracion-artificial": {
+"q": "Q5681593",
+"creator": "Q583814",
+"ty": [
+"literary work"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"quincas-borba": {
+"q": "Q240087",
+"creator": "Q311145",
+"ty": [
+"literary work"
+],
+"years": [
+1891
+],
+"d": 0,
+"titles": {
+"pt": "Quincas Borba"
+},
+"ids": {},
+"n": 8
+},
+"near-to-the-wild-heart": {
+"q": "Q3284029",
+"creator": "Q235955",
+"ty": [
+"literary work"
+],
+"years": [
+1943
+],
+"d": 0,
+"titles": {
+"pt": "Perto do coração selvagem"
+},
+"ids": {},
+"n": 7
+},
+"agua-viva": {
+"q": "Q10395654",
+"creator": "Q235955",
+"ty": [
+"literary work"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"pt-br": "Água Viva"
+},
+"ids": {},
+"n": 3
+},
+"gabriela-clove-and-cinnamon": {
+"q": "Q140050",
+"creator": "Q184440",
+"ty": [
+"literary work"
+],
+"years": [
+1958
+],
+"d": 0,
+"titles": {
+"pt": "Gabriela, Cravo e Canela"
+},
+"ids": {
+"openlibrary": "OL1248178W"
+},
+"n": 15
+},
+"torto-arado": {
+"q": "Q105546412",
+"creator": "Q59309236",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"pt-br": "Torto Arado"
+},
+"ids": {
+"openlibrary": "OL24141556W"
+},
+"n": 5
+},
+"the-underdogs": {
+"q": "Q3890709",
+"creator": "Q355676",
+"ty": [
+"literary work"
+],
+"years": [
+1916
+],
+"d": 0,
+"titles": {
+"es": "Los de abajo"
+},
+"ids": {
+"openlibrary": "OL1209983W"
+},
+"n": 7
+},
+"the-death-of-artemio-cruz": {
+"q": "Q2030203",
+"creator": "Q154691",
+"ty": [
+"literary work"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"es": "La muerte de Artemio Cruz"
+},
+"ids": {
+"openlibrary": "OL872224W"
+},
+"n": 10
+},
+"aura": {
+"q": "Q4822053",
+"creator": "Q154691",
+"ty": [
+"literary work"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL872225W"
+},
+"n": 6
+},
+"the-burning-plain": {
+"q": "Q1195272",
+"creator": "Q200661",
+"ty": [
+"literary work"
+],
+"years": [
+1953
+],
+"d": 0,
+"titles": {
+"es": "El llano en llamas"
+},
+"ids": {
+"openlibrary": "OL17732899W"
+},
+"n": 11
+},
+"recollections-of-things-to-come": {
+"q": "Q21084636",
+"creator": "Q446437",
+"ty": [
+"literary work"
+],
+"years": [
+1965
+],
+"d": 2,
+"titles": {
+"es": "Los recuerdos del porvenir"
+},
+"ids": {
+"openlibrary": "OL677320W"
+},
+"n": 2
+},
+"faces-in-the-crowd": {
+"q": "Q55643023",
+"creator": "Q15449810",
+"ty": [
+"literary work"
+],
+"years": [
+2010
+],
+"d": 1,
+"titles": {},
+"ids": {
+"openlibrary": "OL19638097W"
+},
+"n": 1
+},
+"hurricane-season": {
+"q": "Q66134812",
+"creator": "Q60448241",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"es": "Temporada de huracanes"
+},
+"ids": {
+"openlibrary": "OL17792692W"
+},
+"n": 4
+},
+"by-night-in-chile": {
+"q": "Q432236",
+"creator": "Q297532",
+"ty": [
+"written work"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"es": "Nocturno de Chile"
+},
+"ids": {
+"openlibrary": "OL712026W"
+},
+"n": 5
+},
+"distant-star": {
+"q": "Q3972947",
+"creator": "Q297532",
+"ty": [
+"literary work"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"es": "Estrella distante"
+},
+"ids": {
+"openlibrary": "OL712028W"
+},
+"n": 4
+},
+"altazor": {
+"q": "Q5670870",
+"creator": "Q117018",
+"ty": [
+"literary work"
+],
+"years": [
+1931
+],
+"d": 0,
+"titles": {
+"es": "Altazor"
+},
+"ids": {},
+"n": 4
+},
+"canto-general": {
+"q": "Q1033840",
+"creator": "Q34189",
+"ty": [
+"literary work"
+],
+"years": [
+1950
+],
+"d": 0,
+"titles": {
+"es": "Canto General"
+},
+"ids": {},
+"n": 16
+},
+"desolacion": {
+"q": "Q19426480",
+"creator": "Q80871",
+"ty": [
+"literary work"
+],
+"years": [
+1922
+],
+"d": 0,
+"titles": {
+"es": "Desolación"
+},
+"ids": {
+"openlibrary": "OL34092289W"
+},
+"n": 3
+},
+"the-feast-of-the-goat": {
+"q": "Q650314",
+"creator": "Q39803",
+"ty": [
+"written work"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"es": "La Fiesta del Chivo"
+},
+"ids": {
+"openlibrary": "OL857600W"
+},
+"n": 18
+},
+"los-heraldos-negros": {
+"q": "Q5980918",
+"creator": "Q222744",
+"ty": [
+"literary work"
+],
+"years": [
+1919
+],
+"d": 0,
+"titles": {
+"es": "Los heraldos negros"
+},
+"ids": {
+"openlibrary": "OL24879334W"
+},
+"n": 4
+},
+"the-vortex": {
+"q": "Q7773101",
+"creator": "Q940428",
+"ty": [
+"literary work"
+],
+"years": [
+1924
+],
+"d": 0,
+"titles": {
+"es-419": "La vorágine"
+},
+"ids": {
+"openlibrary": "OL20183596W"
+},
+"n": 5
+},
+"maria": {
+"q": "Q1474079",
+"creator": "Q1703852",
+"ty": [
+"literary work"
+],
+"years": [
+1867
+],
+"d": 0,
+"titles": {
+"es": "María"
+},
+"ids": {},
+"n": 13
+},
+"open-veins-of-latin-america": {
+"q": "Q1084670",
+"creator": "Q44575",
+"ty": [
+"written work"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"es": "Las venas abiertas de América Latina"
+},
+"ids": {
+"openlibrary": "OL698173W"
+},
+"n": 15
+},
+"the-truce": {
+"q": "Q5968310",
+"creator": "Q16285",
+"ty": [
+"literary work"
+],
+"years": [
+1961
+],
+"d": 1,
+"titles": {
+"es": "La tregua"
+},
+"ids": {
+"openlibrary": "OL741877W"
+},
+"n": 8
+},
+"thousand-cranes": {
+"q": "Q1132230",
+"creator": "Q43736",
+"ty": [
+"written work"
+],
+"years": [
+1952
+],
+"d": 0,
+"titles": {
+"ja": "千羽鶴"
+},
+"ids": {
+"openlibrary": "OL15840436W"
+},
+"n": 21
+},
+"the-sound-of-the-mountain": {
+"q": "Q3109211",
+"creator": "Q43736",
+"ty": [
+"written work"
+],
+"years": [
+1954
+],
+"d": 0,
+"titles": {
+"ja": "山の音"
+},
+"ids": {
+"openlibrary": "OL2045109W"
+},
+"n": 12
+},
+"the-house-of-the-sleeping-beauties": {
+"q": "Q588686",
+"creator": "Q43736",
+"ty": [
+"literary work"
+],
+"years": [
+1961
+],
+"d": 0,
+"titles": {
+"ja": "眠れる美女"
+},
+"ids": {
+"openlibrary": "OL260530W"
+},
+"n": 16
+},
+"confessions-of-a-mask": {
+"q": "Q2444853",
+"creator": "Q134456",
+"ty": [
+"written work"
+],
+"years": [
+1949
+],
+"d": 0,
+"titles": {
+"ja": "仮面の告白"
+},
+"ids": {
+"openlibrary": "OL1845180W"
+},
+"n": 22
+},
+"the-sailor-who-fell-from-grace-with-the": {
+"q": "Q2397134",
+"creator": "Q134456",
+"ty": [
+"literary work"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"ja": "午後の曳航"
+},
+"ids": {
+"openlibrary": "OL21644618W"
+},
+"n": 14
+},
+"spring-snow": {
+"q": "Q2557709",
+"creator": "Q134456",
+"ty": [
+"literary work"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"ja": "春の雪"
+},
+"ids": {
+"openlibrary": "OL1845213W"
+},
+"n": 14
+},
+"i-am-a-cat": {
+"q": "Q35690",
+"creator": "Q180903",
+"ty": [
+"literary work"
+],
+"years": [
+1905
+],
+"d": 0,
+"titles": {
+"ja": "吾輩は猫である"
+},
+"ids": {
+"openlibrary": "OL1174971W"
+},
+"n": 22
+},
+"botchan": {
+"q": "Q1190533",
+"creator": "Q180903",
+"ty": [
+"literary work"
+],
+"years": [
+1906
+],
+"d": 0,
+"titles": {
+"ja": "坊つちゃん"
+},
+"ids": {
+"openlibrary": "OL1174969W"
+},
+"n": 17
+},
+"the-makioka-sisters": {
+"q": "Q2354342",
+"creator": "Q316213",
+"ty": [
+"literary work"
+],
+"years": [
+1948
+],
+"d": 0,
+"titles": {
+"ja": "細雪"
+},
+"ids": {
+"openlibrary": "OL668682W"
+},
+"n": 10
+},
+"in-praise-of-shadows": {
+"q": "Q1368382",
+"creator": "Q316213",
+"ty": [
+"written work"
+],
+"years": [
+1933
+],
+"d": 0,
+"titles": {
+"ja": "陰翳礼讃"
+},
+"ids": {
+"openlibrary": "OL668670W"
+},
+"n": 14
+},
+"some-prefer-nettles": {
+"q": "Q7559478",
+"creator": "Q316213",
+"ty": [
+"literary work"
+],
+"years": [
+1929
+],
+"d": 0,
+"titles": {
+"en": "Some Prefer Nettles"
+},
+"ids": {
+"openlibrary": "OL10357215W"
+},
+"n": 4
+},
+"the-face-of-another": {
+"q": "Q8189271",
+"creator": "Q186273",
+"ty": [
+"literary work"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {
+"ja": "他人の顔"
+},
+"ids": {
+"openlibrary": "OL19364869W"
+},
+"n": 8
+},
+"the-box-man": {
+"q": "Q11603406",
+"creator": "Q186273",
+"ty": [
+"literary work"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"ja": "箱男"
+},
+"ids": {
+"openlibrary": "OL13569872M"
+},
+"n": 8
+},
+"the-sea-and-poison": {
+"q": "Q11558598",
+"creator": "Q316217",
+"ty": [
+"literary work"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"black-rain": {
+"q": "Q81810",
+"creator": "Q705464",
+"ty": [
+"literary work"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"ja": "黒い雨"
+},
+"ids": {
+"openlibrary": "OL5279412W"
+},
+"n": 15
+},
+"a-personal-matter": {
+"q": "Q2378189",
+"creator": "Q80095",
+"ty": [
+"literary work"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {
+"ja": "個人的な体験"
+},
+"ids": {},
+"n": 11
+},
+"the-setting-sun": {
+"q": "Q1007788",
+"creator": "Q317685",
+"ty": [
+"literary work"
+],
+"years": [
+1947
+],
+"d": 0,
+"titles": {
+"ja": "斜陽"
+},
+"ids": {
+"openlibrary": "OL25346737W"
+},
+"n": 12
+},
+"the-memory-police": {
+"q": "Q85721227",
+"creator": "Q449473",
+"ty": [
+"literary work"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"en": "The Memory Police",
+"ja": "密やかな結晶"
+},
+"ids": {
+"openlibrary": "OL11690127W"
+},
+"n": 6
+},
+"the-housekeeper-and-the-professor": {
+"q": "Q1072975",
+"creator": "Q449473",
+"ty": [
+"literary work"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"ja": "博士の愛した数式"
+},
+"ids": {
+"openlibrary": "OL11690126W"
+},
+"n": 11
+},
+"breasts-and-eggs": {
+"q": "Q102249619",
+"creator": "Q455930",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Breasts and Eggs",
+"ja": "夏物語"
+},
+"ids": {
+"openlibrary": "OL20835348W"
+},
+"n": 3
+},
+"out": {
+"q": "Q3829007",
+"creator": "Q236684",
+"ty": [
+"written work"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"ja": "アウト"
+},
+"ids": {
+"openlibrary": "OL17011880W"
+},
+"n": 7
+},
+"the-devotion-of-suspect-x": {
+"q": "Q847426",
+"creator": "Q125970",
+"ty": [
+"literary work"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"ko": "용의자 X의 헌신",
+"ja": "容疑者Xの献身"
+},
+"ids": {
+"openlibrary": "OL23042465M"
+},
+"n": 12
+},
+"tokyo-express": {
+"q": "Q3738975",
+"creator": "Q201580",
+"ty": [
+"literary work"
+],
+"years": [
+1958,
+2007
+],
+"d": 0,
+"titles": {
+"ja": "点と線"
+},
+"ids": {
+"openlibrary": "OL9048874W"
+},
+"n": 4
+},
+"tokyo-ueno-station": {
+"q": "Q104526013",
+"creator": "Q439860",
+"ty": [
+"literary work"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"en": "Tokyo Ueno Station"
+},
+"ids": {
+"openlibrary": "OL21177270W"
+},
+"n": 3
+},
+"gora": {
+"q": "Q28003160",
+"creator": "Q7241",
+"ty": [
+"literary work"
+],
+"years": [
+1910
+],
+"d": 0,
+"titles": {
+"bn": "গোরা"
+},
+"ids": {
+"openlibrary": "OL308963W"
+},
+"n": 10
+},
+"pather-panchali-bandyopadhyay": {
+"q": "Q2948187",
+"creator": "Q2900953",
+"ty": [
+"literary work"
+],
+"years": [
+1929
+],
+"d": 0,
+"titles": {
+"bn": "পথের পাঁচালী"
+},
+"ids": {
+"openlibrary": "OL16251853W"
+},
+"n": 10
+},
+"devdas-chattopadhyay": {
+"q": "Q11169650",
+"creator": "Q404622",
+"ty": [
+"literary work"
+],
+"years": [
+1917
+],
+"d": 0,
+"titles": {
+"bn": "দেবদাস"
+},
+"ids": {},
+"n": 17
+},
+"godan": {
+"q": "Q904382",
+"creator": "Q174152",
+"ty": [
+"written work"
+],
+"years": [
+1936
+],
+"d": 0,
+"titles": {
+"en": "Godaan",
+"hi": "गोदान"
+},
+"ids": {
+"openlibrary": "OL332076W"
+},
+"n": 14
+},
+"untouchable": {
+"q": "Q3641802",
+"creator": "Q732434",
+"ty": [
+"literary work"
+],
+"years": [
+1935
+],
+"d": 0,
+"titles": {
+"en": "Untouchable"
+},
+"ids": {
+"openlibrary": "OL7349690M"
+},
+"n": 8
+},
+"malgudi-days": {
+"q": "Q6743218",
+"creator": "Q334252",
+"ty": [
+"literary work"
+],
+"years": [
+1943
+],
+"d": 0,
+"titles": {
+"en": "Malgudi Days"
+},
+"ids": {
+"openlibrary": "OL28017476M"
+},
+"n": 9
+},
+"the-guide": {
+"q": "Q7738453",
+"creator": "Q334252",
+"ty": [
+"literary work"
+],
+"years": [
+1958
+],
+"d": 0,
+"titles": {
+"en": "The Guide"
+},
+"ids": {
+"openlibrary": "OL1057183W"
+},
+"n": 8
+},
+"train-to-pakistan": {
+"q": "Q3764753",
+"creator": "Q1740716",
+"ty": [
+"literary work"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {
+"en": "Train to Pakistan"
+},
+"ids": {
+"openlibrary": "OL318479W"
+},
+"n": 8
+},
+"a-fine-balance": {
+"q": "Q48829",
+"creator": "Q732338",
+"ty": [
+"literary work"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {
+"en": "A Fine Balance"
+},
+"ids": {
+"openlibrary": "OL32004267W"
+},
+"n": 9
+},
+"the-white-tiger": {
+"q": "Q2301826",
+"creator": "Q296299",
+"ty": [
+"written work"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "The White Tiger"
+},
+"ids": {
+"openlibrary": "OL9740815W"
+},
+"n": 19
+},
+"the-inheritance-of-loss": {
+"q": "Q2657435",
+"creator": "Q228589",
+"ty": [
+"literary work"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "The Inheritance of Loss"
+},
+"ids": {
+"openlibrary": "OL21627612M"
+},
+"n": 10
+},
+"clear-light-of-day": {
+"q": "Q3667522",
+"creator": "Q268495",
+"ty": [
+"literary work"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"en": "Clear Light of Day"
+},
+"ids": {},
+"n": 4
+},
+"a-suitable-boy": {
+"q": "Q2918491",
+"creator": "Q379762",
+"ty": [
+"literary work"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {
+"en": "A Suitable Boy"
+},
+"ids": {
+"openlibrary": "OL11930W"
+},
+"n": 15
+},
+"toba-tek-singh": {
+"q": "Q156410",
+"creator": "Q156501",
+"ty": [
+"literary work"
+],
+"years": [
+1995
+],
+"d": 40,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"annihilation-of-caste": {
+"q": "Q16134186",
+"creator": "Q231690",
+"ty": [
+"literary work"
+],
+"years": [
+1936
+],
+"d": 0,
+"titles": {
+"en": "Annihilation of Caste"
+},
+"ids": {
+"openlibrary": "OL19988447W"
+},
+"n": 13
+},
+"tomb-of-sand": {
+"q": "Q111914387",
+"creator": "Q539835",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"hi": "रेत समाधि"
+},
+"ids": {
+"openlibrary": "OL27972198W"
+},
+"n": 7
+},
+"the-reluctant-fundamentalist": {
+"q": "Q597545",
+"creator": "Q3243146",
+"ty": [
+"literary work"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"en": "The Reluctant Fundamentalist"
+},
+"ids": {
+"openlibrary": "OL489097W"
+},
+"n": 7
+},
+"exit-west": {
+"q": "Q29344661",
+"creator": "Q3243146",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "Exit West"
+},
+"ids": {
+"openlibrary": "OL17635446W"
+},
+"n": 4
 }
 }
