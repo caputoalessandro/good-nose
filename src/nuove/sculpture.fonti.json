@@ -8648,5 +8648,318 @@
 "titles": {},
 "ids": {},
 "n": 6
+},
+"stalin-monument-prague": {
+"q": "Q1706629",
+"creator": "Q2031751",
+"ty": [
+"destroyed artwork",
+"destroyed building or structure",
+"lost sculpture",
+"monument",
+"statue"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 20
+},
+"stalin-monument-budapest": {
+"q": "Q543753",
+"creator": "Q390353",
+"ty": [
+"colossal statue",
+"destroyed building or structure",
+"monument",
+"sculpture"
+],
+"years": [
+1951
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"victory-arch": {
+"q": "Q1340523",
+"creator": "Q6765105",
+"ty": [
+"sculpture",
+"triumphal arch"
+],
+"years": [
+1986
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"saint-cecilia": {
+"q": "Q1401615",
+"creator": "Q1348891",
+"ty": [
+"statue"
+],
+"years": [
+1600
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"le-marron-inconnu": {
+"q": "Q24204915",
+"creator": "Q2831378",
+"ty": [
+"slavery memorial",
+"statue"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"fr": "Le Marron Inconnu de Saint-Domingue"
+},
+"ids": {},
+"n": 7
+},
+"statue-of-millicent-fawcett": {
+"q": "Q52157841",
+"creator": "Q10444417",
+"ty": [
+"statue"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"girl-with-an-oar": {
+"q": "Q4156470",
+"creator": "Q1065242",
+"ty": [
+"artistic type",
+"sculpture"
+],
+"years": [
+1936
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"imperia": {
+"q": "Q449017",
+"creator": "Q314556",
+"ty": [
+"statue"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"b-of-the-bang": {
+"q": "Q1405527",
+"creator": "Q3051023",
+"ty": [
+"sculpture"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"monument-of-the-four-moors": {
+"q": "Q3481460",
+"creator": "Q1350673",
+"ty": [
+"monument",
+"statue"
+],
+"years": [
+1626
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"krumlov-madonna": {
+"q": "Q3842718",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+1390
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"emancipation-memorial": {
+"q": "Q5368987",
+"creator": "Q721881",
+"ty": [
+"monument",
+"sculpture",
+"slavery memorial"
+],
+"years": [
+1876
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"george-washington-houdon": {
+"q": "Q5545910",
+"creator": "Q318741",
+"ty": [
+"statue"
+],
+"years": [
+1785,
+1932
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"george-washington-greenough": {
+"q": "Q10288976",
+"creator": "Q978253",
+"ty": [
+"sculpture",
+"statue"
+],
+"years": [
+1840
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"pulpit-of-santandrea-pistoia": {
+"q": "Q3925522",
+"creator": "Q314932",
+"ty": [
+"ambon",
+"sculpture",
+"work of art"
+],
+"years": [
+1298,
+1301
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"desolation": {
+"q": "Q3815359",
+"creator": "Q3138880",
+"ty": [
+"sculpture"
+],
+"years": [
+1907
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"the-resurrection": {
+"q": "Q3933560",
+"creator": "Q472646",
+"ty": [
+"sculpture"
+],
+"years": [
+1970
+],
+"d": 7,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"the-kiss-of-death-barba": {
+"q": "Q7744744",
+"creator": "Q123129004",
+"ty": [
+"sculpture"
+],
+"years": [
+1930
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"chollima-statue": {
+"q": "Q867247",
+"creator": "Q1045171",
+"ty": [
+"sculpture"
+],
+"years": [
+1961
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 21
+},
+"superlambanana": {
+"q": "Q2455251",
+"creator": "Q7686498",
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"men-at-sea": {
+"q": "Q1195780",
+"creator": "Q7652122",
+"ty": [
+"colossal statue",
+"sculpture"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
 }
 }

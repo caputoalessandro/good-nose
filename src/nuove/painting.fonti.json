@@ -17968,5 +17968,380 @@
 },
 "ids": {},
 "n": 12
+},
+"leda-and-the-swan": {
+"q": "Q2308934",
+"creator": "Q762",
+"ty": [
+"lost painting",
+"painting"
+],
+"years": [
+1510
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"saint-george-and-the-dragon-raphael": {
+"q": "Q2622161",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1505
+],
+"d": 1,
+"titles": {
+"en": "Saint George and the Dragon"
+},
+"ids": {},
+"n": 15
+},
+"tempi-madonna": {
+"q": "Q2535486",
+"creator": "Q5597",
+"ty": [
+"painting"
+],
+"years": [
+1508
+],
+"d": 0,
+"titles": {
+"de": "Die Madonna Tempi"
+},
+"ids": {},
+"n": 15
+},
+"death-of-the-virgin-mantegna": {
+"q": "Q959537",
+"creator": "Q5681",
+"ty": [
+"painting"
+],
+"years": [
+1462
+],
+"d": 0,
+"titles": {
+"en": "Death of the Virgin (Dormition of the Virgin)"
+},
+"ids": {},
+"n": 14
+},
+"portrait-of-a-man-with-a-blue-chaperon": {
+"q": "Q3553389",
+"creator": "Q102272",
+"ty": [
+"painting"
+],
+"years": [
+1435
+],
+"d": 5,
+"titles": {
+"nl": "Portret van onbekende een man met blauwe kaproen"
+},
+"ids": {},
+"n": 14
+},
+"heller-altarpiece": {
+"q": "Q323141",
+"creator": "Q154338",
+"ty": [
+"painting",
+"reredos",
+"triptych",
+"winged altarpiece"
+],
+"years": [
+1500,
+1610
+],
+"d": 9,
+"titles": {
+"en": "Heller Altarpiece"
+},
+"ids": {},
+"n": 15
+},
+"annunciation-angelico": {
+"q": "Q2378567",
+"creator": "Q5664",
+"ty": [
+"altarpiece",
+"painting"
+],
+"years": [
+1425
+],
+"d": 1,
+"titles": {
+"pl": "Zwiastowanie"
+},
+"ids": {},
+"n": 14
+},
+"the-worship-of-venus": {
+"q": "Q3743879",
+"creator": "Q47551",
+"ty": [
+"painting"
+],
+"years": [
+1518
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"portrait-of-charles-v-with-a-dog": {
+"q": "Q19798137",
+"creator": "Q47551",
+"ty": [
+"painting"
+],
+"years": [
+1533
+],
+"d": 0,
+"titles": {
+"es": "El emperador Carlos V con un perro"
+},
+"ids": {},
+"n": 14
+},
+"landscape-with-the-flight-into-egypt": {
+"q": "Q1803755",
+"creator": "Q43270",
+"ty": [
+"painting"
+],
+"years": [
+1563
+],
+"d": 0,
+"titles": {
+"nl": "De vlucht naar Egypte (Mattheus 2:13-15)",
+"en": "The flight into Egypt (Matthew 2:13-15)"
+},
+"ids": {},
+"n": 14
+},
+"christ-in-the-house-of-martha-and-mary-velazquez": {
+"q": "Q1087226",
+"creator": "Q297",
+"ty": [
+"painting"
+],
+"years": [
+1618
+],
+"d": 0,
+"titles": {
+"es": "Cristo en casa de Marta y María",
+"en": "Christ in the House of Martha and Mary"
+},
+"ids": {},
+"n": 14
+},
+"andromeda-chained-to-the-rocks": {
+"q": "Q1130734",
+"creator": "Q5598",
+"ty": [
+"painting"
+],
+"years": [
+1630
+],
+"d": 0,
+"titles": {
+"en": "Andromeda Chained to the Rocks",
+"it": "Andromeda"
+},
+"ids": {},
+"n": 14
+},
+"andromache-mourning-hector": {
+"q": "Q3208369",
+"creator": "Q83155",
+"ty": [
+"painting"
+],
+"years": [
+1782
+],
+"d": 1,
+"titles": {
+"fr": "La Douleur et les Regrets d'Andromaque sur le corps d'Hector son mari"
+},
+"ids": {},
+"n": 14
+},
+"atropos-the-fates": {
+"q": "Q3543882",
+"creator": "Q5432",
+"ty": [
+"painting"
+],
+"years": [
+1820
+],
+"d": 3,
+"titles": {
+"es": "Atropos"
+},
+"ids": {},
+"n": 14
+},
+"bonaparte-crossing-the-alps": {
+"q": "Q1224572",
+"creator": "Q322582",
+"ty": [
+"painting"
+],
+"years": [
+1848
+],
+"d": 2,
+"titles": {
+"en": "Napoleon Crossing the Alps",
+"fr": "Bonaparte franchissant les Alpes"
+},
+"ids": {},
+"n": 14
+},
+"reclining-nude": {
+"q": "Q4808368",
+"creator": "Q34618",
+"ty": [
+"painting"
+],
+"years": [
+1862
+],
+"d": 0,
+"titles": {
+"fr": "Femme nue couchée"
+},
+"ids": {},
+"n": 15
+},
+"the-chess-players-eakins": {
+"q": "Q1196533",
+"creator": "Q214905",
+"ty": [
+"painting"
+],
+"years": [
+1876
+],
+"d": 0,
+"titles": {
+"en": "The Chess Players"
+},
+"ids": {},
+"n": 14
+},
+"prussian-homage": {
+"q": "Q317261",
+"creator": "Q189117",
+"ty": [
+"painting"
+],
+"years": [
+1880
+],
+"d": 2,
+"titles": {
+"en": "Prussian Homage",
+"pl": "Hołd pruski"
+},
+"ids": {},
+"n": 14
+},
+"the-artists-garden-at-giverny": {
+"q": "Q3794124",
+"creator": "Q296",
+"ty": [
+"painting"
+],
+"years": [
+1900
+],
+"d": 0,
+"titles": {
+"fr": "Le Jardin de l'artiste à Giverny"
+},
+"ids": {},
+"n": 14
+},
+"lilac-bush": {
+"q": "Q3832428",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1889
+],
+"d": 0,
+"titles": {
+"en": "Lilac Bush (Lilacs)"
+},
+"ids": {},
+"n": 14
+},
+"view-of-the-sea-at-scheveningen": {
+"q": "Q4110564",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1882
+],
+"d": 0,
+"titles": {
+"nl": "Zeegezicht bij Scheveningen"
+},
+"ids": {},
+"n": 14
+},
+"les-alyscamps": {
+"q": "Q4924524",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"fr": "Les Alyscamps"
+},
+"ids": {},
+"n": 14
+},
+"crab-on-its-back": {
+"q": "Q17511613",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1887
+],
+"d": 1,
+"titles": {
+"en": "A crab on its back"
+},
+"ids": {},
+"n": 14
 }
 }
