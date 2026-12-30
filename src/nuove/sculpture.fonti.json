@@ -7110,5 +7110,749 @@
 "titles": {},
 "ids": {},
 "n": 35
+},
+"the-destroyed-city": {
+"q": "Q1219934",
+"creator": "Q160172",
+"ty": [
+"sculpture",
+"war memorial"
+],
+"years": [
+1947,
+1953
+],
+"d": 0,
+"titles": {
+"en": "The Destroyed City"
+},
+"ids": {},
+"n": 8
+},
+"eternal-springtime": {
+"q": "Q3205458",
+"creator": "Q30755",
+"ty": [
+"sculpture"
+],
+"years": [
+1884
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"needle-tower": {
+"q": "Q6986594",
+"creator": "Q931065",
+"ty": [
+"sculpture"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"apennine-colossus": {
+"q": "Q22683776",
+"creator": "Q220136",
+"ty": [
+"sculpture",
+"stone sculpture"
+],
+"years": [
+1589
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"the-dance": {
+"q": "Q3208129",
+"creator": "Q182791",
+"ty": [
+"sculpture"
+],
+"years": [
+1865
+],
+"d": 4,
+"titles": {
+"en": "The Dance (La Danse)"
+},
+"ids": {},
+"n": 7
+},
+"the-waltz": {
+"q": "Q19945289",
+"creator": "Q120582",
+"ty": [
+"sculpture"
+],
+"years": [
+1883,
+1904
+],
+"d": 10,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"lamentation-over-the-dead-christ": {
+"q": "Q1155583",
+"creator": "Q2715131",
+"ty": [
+"sculpture"
+],
+"years": [
+1460,
+1463
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"chicago-picasso": {
+"q": "Q5095736",
+"creator": "Q5593",
+"ty": [
+"sculpture",
+"untitled work of art"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"the-veiled-rebecca": {
+"q": "Q7918673",
+"creator": "Q434452",
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"cadaver-tomb-of-rene-of-chalon": {
+"q": "Q3537615",
+"creator": "Q1343122",
+"ty": [
+"cadaver tomb",
+"sculpture",
+"statue"
+],
+"years": [
+1545
+],
+"d": 2,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"topos-v": {
+"q": "Q3819918",
+"creator": "Q156736",
+"ty": [
+"sculpture"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"throne-of-weapons": {
+"q": "Q2900029",
+"creator": "Q19801037",
+"ty": [
+"sculpture"
+],
+"years": [
+2002
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"cavalcanti-annunciation": {
+"q": "Q1636032",
+"creator": "Q37562",
+"ty": [
+"sculpture"
+],
+"years": [
+1433
+],
+"d": 2,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"cirque-calder": {
+"q": "Q2974254",
+"creator": "Q151580",
+"ty": [
+"sculpture"
+],
+"years": [
+1926,
+1931
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"rabbit": {
+"q": "Q65090699",
+"creator": "Q297525",
+"ty": [
+"sculpture"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"sakuntala": {
+"q": "Q31842466",
+"creator": "Q120582",
+"ty": [
+"group of sculptures",
+"sculpture"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"development-of-a-bottle-in-space": {
+"q": "Q3978536",
+"creator": "Q152797",
+"ty": [
+"sculpture"
+],
+"years": [
+1912
+],
+"d": 0,
+"titles": {
+"it": "Sviluppo di una bottiglia nello spazio"
+},
+"ids": {},
+"n": 5
+},
+"quantum-cloud": {
+"q": "Q4218496",
+"creator": "Q360371",
+"ty": [
+"sculpture"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"levitated-mass": {
+"q": "Q3237234",
+"creator": "Q558432",
+"ty": [
+"sculpture"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"nimrod-danziger": {
+"q": "Q4321401",
+"creator": "Q499555",
+"ty": [
+"sculpture"
+],
+"years": [
+1939
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"the-gate-of-the-kiss": {
+"q": "Q2443657",
+"creator": "Q153048",
+"ty": [
+"sculpture"
+],
+"years": [
+1938
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"michael-jackson-and-bubbles": {
+"q": "Q1928002",
+"creator": "Q297525",
+"ty": [
+"sculpture"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"en": "Michael Jackson and Bubbles"
+},
+"ids": {},
+"n": 5
+},
+"1-26": {
+"q": "Q4028116",
+"creator": "Q2346435",
+"ty": [
+"sculpture"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"the-passion-pulpit": {
+"q": "Q3825329",
+"creator": "Q37562",
+"ty": [
+"sculpture"
+],
+"years": [
+1460
+],
+"d": 5,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"marzocco": {
+"q": "Q2280695",
+"creator": "Q37562",
+"ty": [
+"sculpture"
+],
+"years": [
+1419
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"hercules-and-cacus": {
+"q": "Q3731230",
+"creator": "Q358348",
+"ty": [
+"sculpture"
+],
+"years": [
+1530
+],
+"d": 4,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"athena-and-marsyas": {
+"q": "Q3627892",
+"creator": "Q192211",
+"ty": [
+"sculpture"
+],
+"years": [
+-450
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"bust-of-pericles": {
+"q": "Q860957",
+"creator": "Q450661",
+"ty": [
+"artistic type",
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"theseus-and-the-minotaur": {
+"q": "Q3984954",
+"creator": "Q5547",
+"ty": [
+"sculpture"
+],
+"years": [
+1781
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"daedalus-and-icarus": {
+"q": "Q3704613",
+"creator": "Q5547",
+"ty": [
+"sculpture"
+],
+"years": [
+1779
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"tomb-of-pope-clement-xiv": {
+"q": "Q24942415",
+"creator": "Q5547",
+"ty": [
+"sculpture",
+"sepulchral monument",
+"tomb"
+],
+"years": [
+1780
+],
+"d": 7,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"man-with-the-broken-nose": {
+"q": "Q24555700",
+"creator": "Q30755",
+"ty": [
+"sculpture"
+],
+"years": [
+1863
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"the-cathedral": {
+"q": "Q26834197",
+"creator": "Q30755",
+"ty": [
+"sculpture"
+],
+"years": [
+1908
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"the-shade": {
+"q": "Q24531358",
+"creator": "Q30755",
+"ty": [
+"sculpture"
+],
+"years": [
+1880
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"john-the-baptist": {
+"q": "Q3463880",
+"creator": "Q30755",
+"ty": [
+"group of casts",
+"sculpture",
+"statue"
+],
+"years": [
+1878,
+1880
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"equestrian-statue-of-louis-xiv": {
+"q": "Q3497625",
+"creator": "Q160538",
+"ty": [
+"sculpture"
+],
+"years": [
+1677
+],
+"d": 7,
+"titles": {
+"fr": "Louis XIV sous les traits de Marcus Curtius"
+},
+"ids": {},
+"n": 7
+},
+"damned-soul": {
+"q": "Q5212750",
+"creator": "Q160538",
+"ty": [
+"sculpture"
+],
+"years": [
+1619
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"medusa": {
+"q": "Q6807341",
+"creator": "Q160538",
+"ty": [
+"sculpture"
+],
+"years": [
+1700
+],
+"d": 60,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"saint-george-and-the-dragon": {
+"q": "Q10661353",
+"creator": "Q450490",
+"ty": [
+"sculpture"
+],
+"years": [
+1489
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"princesses-monument": {
+"q": "Q2110740",
+"creator": "Q51989",
+"ty": [
+"sculpture"
+],
+"years": [
+1795
+],
+"d": 2,
+"titles": {
+"de": "Prinzessinnengruppe"
+},
+"ids": {},
+"n": 7
+},
+"survival-of-the-fattest": {
+"q": "Q3502628",
+"creator": "Q469665",
+"ty": [
+"sculpture"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"vaartkapoen": {
+"q": "Q3553062",
+"creator": "Q24690743",
+"ty": [
+"sculpture"
+],
+"years": [
+1985
+],
+"d": 0,
+"titles": {
+"nl-be": "Vaartkapoen",
+"fr": "Vaartkapoen"
+},
+"ids": {},
+"n": 7
+},
+"hammering-man": {
+"q": "Q685987",
+"creator": "Q321527",
+"ty": [
+"sculpture"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"the-green-cathedral": {
+"q": "Q2802179",
+"creator": "Q477388",
+"ty": [
+"sculpture"
+],
+"years": [
+1987
+],
+"d": 9,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"senster": {
+"q": "Q1231464",
+"creator": "Q5343589",
+"ty": [
+"sculpture",
+"work of art"
+],
+"years": [
+1968,
+1970
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"la-princesse": {
+"q": "Q734188",
+"creator": "Q3084398",
+"ty": [
+"performance",
+"sculpture"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"appeal-to-the-great-spirit": {
+"q": "Q4780980",
+"creator": "Q1148931",
+"ty": [
+"sculpture"
+],
+"years": [
+1909
+],
+"d": 1,
+"titles": {
+"en": "Appeal to the Great Spirit."
+},
+"ids": {},
+"n": 7
+},
+"death-and-the-sculptor": {
+"q": "Q3884111",
+"creator": "Q720910",
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"the-knife-wrestlers": {
+"q": "Q10438503",
+"creator": "Q820709",
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"the-zouave-of-the-pont-de-lalma": {
+"q": "Q3576150",
+"creator": "Q3102610",
+"ty": [
+"sculpture"
+],
+"years": [
+1856
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"cobblestone-the-weapon-of-the-proletaria": {
+"q": "Q4098991",
+"creator": "Q1065242",
+"ty": [
+"group of casts",
+"prime version",
+"sculpture"
+],
+"years": [
+1927
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
 }
 }

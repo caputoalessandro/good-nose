@@ -113,9 +113,11 @@ function makeEngine(CAT, LAB) {
   let back; // legami in arrivo, per opera
   const linksTo = id => { if (!back) { back = {}; for (const e of CAT) for (const l of e.links) (back[l.to] ||= []).push({ from: e.id, to: l.to, kind: l.kind }); } return back[id] || []; };
   const linkBetween = (a, b) => { const l = a.links.find(l => l.to === b.id); return l ? { l, of: a.id } : (l2 => l2 ? { l: l2, of: b.id } : null)(b.links.find(l => l.to === a.id)); };
-  const fits = (e, art, time) => (!art || e.art === art) && (!time || TIMES.indexOf(e.time) <= TIMES.indexOf(time));
+  // notorietà: tre fasce della scala "fame", ciascuna con circa un terzo del catalogo
+  const FAMES = { known: [4, 5], mid: [3, 3], hidden: [1, 2] };
+  const fits = (e, art, time, fame) => (!art || e.art === art) && (!time || TIMES.indexOf(e.time) <= TIMES.indexOf(time)) && (!FAMES[fame] || e.scales.fame >= FAMES[fame][0] && e.scales.fame <= FAMES[fame][1]);
 
-  /* req: { distance, feel, time, art, near, love, picks[], exclude[], force } */
+  /* req: { distance, feel, time, art, fame, near, love, picks[], exclude[], force } */
   function recommend(req, st, rnd = Math.random, now = Date.now()) {
     const status = {}, when = {}; st.log.forEach(ev => { status[ev.id] = ev.a; when[ev.id] = ev.t; });
     const T = taste(st.log, st.muted);
@@ -129,15 +131,14 @@ function makeEngine(CAT, LAB) {
     const nP = normOf(P) || 1, informed = T.positive || nq > 0;
     const dist = DISTANCES.includes(req.distance) ? req.distance : 'close';
 
-    const base = CAT.filter(e => fits(e, req.art, req.time));
+    const base = CAT.filter(e => fits(e, req.art, req.time, req.fame));
     const taken = e => status[e.id] && status[e.id] !== 'notnow' || e.id === req.near;
     const pool = base.filter(e => !taken(e) && !(req.exclude || []).includes(e.id));
-    const free = (art, time) => CAT.filter(e => fits(e, art, time) && !taken(e)).length;
+    const free = drop => { const v = k => drop.includes(k) ? null : req[k]; return CAT.filter(e => fits(e, v('art'), v('time'), v('fame')) && !taken(e)).length; };
     if (!pool.length) {
-      const loosen = [];
-      if (req.time && free(req.art, null)) loosen.push({ drop: ['time'], n: free(req.art, null) });
-      if (req.art && free(null, req.time)) loosen.push({ drop: ['art'], n: free(null, req.time) });
-      if (!loosen.length && (req.art || req.time) && free(null, null)) loosen.push({ drop: ['art', 'time'], n: free(null, null) });
+      const on = ['time', 'fame', 'art'].filter(k => req[k]), open = l => l.map(drop => ({ drop, n: free(drop) })).filter(x => x.n);
+      let loosen = open(on.map(k => [k]));
+      if (!loosen.length && on.length > 1) loosen = open([on]);
       return { fail: base.length ? 'answered' : 'filters', loosen, req };
     }
 
@@ -253,6 +254,7 @@ function makeEngine(CAT, LAB) {
       const rec = tags[e.id].filter(k => (T.support[k] || []).length >= 2 && T.p[k] > 0 && !used.has(k) && !/^(goal|period|scene)/.test(k)).sort((x, y) => T.p[y] * W[y] - T.p[x] * W[x]).slice(0, 2);
       if (rec.length) out.push({ y: 'traits', keys: rec });
       if (out.length < 3) { const s = SCALES.find(s => Math.abs(T.scales[s]) > .35 && T.scales[s] * z(e, s) > .4); if (s) out.push({ y: 'scale', s, up: T.scales[s] > 0 }); }
+      if (out.length < 3 && FAMES[req.fame]) out.push({ y: 'fame', fame: req.fame });
       if (out.length < 3 && req.time) out.push({ y: 'time', time: req.time });
       if (!T.positive && !anchors.length) { out.length = Math.min(out.length, 2); out.push({ y: out.length ? 'guess2' : 'guess' }); }
       return out.slice(0, 3);

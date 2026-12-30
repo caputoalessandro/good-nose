@@ -11,6 +11,9 @@ T('filtri arte/tempo sempre rispettati, mai opere già risposte',()=>{for(const 
   A(r.reasons.length>=1&&r.reasons.length<=3);A(new Set([r.id,...r.alts]).size===1+r.alts.length);
   if(feel&&!E.feels(E.byId[r.id],feel))A(r.notes.includes('feel'))}},1);
 T('filtro impossibile: fallisce e suggerisce',()=>{const r=mk(CAT.filter(e=>!(e.art==='film'&&e.time==='t10')),LAB).recommend({art:'film',time:'t10'},st(),rnd);A.equal(r.fail,'filters');A.equal(r.loosen.length,2)});
+T('notorietà: ogni fascia rispettata da consiglio e alternative, in ogni arte e distanza; senza scelta entrano tutte',()=>{const F={known:[4,5],mid:[3,3],hidden:[1,2]},by=Object.fromEntries(CAT.map(e=>[e.id,e]));
+  for(const S of [st(),st([ev('la-jetee','liked'),ev('pedro-paramo','liked')])])for(const f in F)for(const art of [undefined,...new Set(CAT.map(e=>e.art))])for(const distance of ['close','step','leap']){const r=E.recommend({fame:f,art,distance},S,rnd);A(!r.fail);for(const i of [r.id,...r.alts]){const v=by[i].scales.fame;A(v>=F[f][0]&&v<=F[f][1],f+' '+i)}}
+  const r=mk(CAT.filter(e=>e.scales.fame>2),LAB).recommend({fame:'hidden'},st(),rnd);A.equal(r.fail,'filters');A.deepEqual(r.loosen.map(x=>x.drop),[['fame']])});
 T('tutto già risposto',()=>{const r=E.recommend({},st(CAT.map(e=>ev(e.id,'soso'))),rnd);A.equal(r.fail,'answered');A.equal(r.loosen.length,0)});
 T('togliere una risposta annulla tutto',()=>{const a=E.taste(liked),b=E.taste([...liked,ev('great-wave','disliked',['too-slow','theme'])].slice(0,4));A.deepEqual(a,b)});
 T('rifiuto: solo tratti profondi, poco; soso/notnow neutri',()=>{const t=E.taste([ev('la-jetee','disliked')]);for(const k in t.p){A(/^(method|theme|tone|sensation):/.test(k));A(t.p[k]<0&&t.p[k]>-.5)}
@@ -28,7 +31,7 @@ T('equità: stessa domanda, opere diverse ma tutte vicine; nessuna opera fuori d
   const inn=new Set(CAT.flatMap(e=>e.links.map(l=>l.to)));A(CAT.filter(e=>!inn.has(e.id)).length<=CAT.length*.005)});
 T('dove vederle: ogni indirizzo appartiene a un\'opera e ha la forma giusta',()=>{const D=require('../src/dove.json'),F={img:/^[^\/<>|]+\.\w{3,4}$/,yt:/^[\w-]{11}$/,sp:/^[A-Za-z0-9]{22}$/,gut:/^\d+$/};for(const i in D){A(E.byId[i],i);for(const k in D[i])A(F[k].test(D[i][k]),i+' '+k+' '+D[i][k])}A(Object.keys(D).length>2000)});
 T('coppie',()=>{for(let i=0;i<50;i++){const p=E.pairs(st(),rnd);A.equal(p.length,6);A.equal(new Set(p.flat()).size,12);p.forEach(([a,b])=>A(E.byId[a].art!==E.byId[b].art))}});
-T('ricerca',()=>{const q=(x,f)=>E.search(x,f).map(e=>e.id);A(q('JETEE marker').includes('la-jetee'));A(q('brancusi').length===3);A(q('la jetée')[0]==='la-jetee');A.equal(q('zzzz').length,0);A.equal(q('').length,CAT.length);A(q('memoria film').length>0);A(q('Тарковский').includes('tarkovsky'));A(q('giappone',{art:'photo'}).every(i=>E.byId[i].art==='photo'))});
+T('ricerca',()=>{const q=(x,f)=>E.search(x,f).map(e=>e.id);A(q('JETEE marker').includes('la-jetee'));{const w=CAT.filter(e=>e.creator&&/Brâncuși/.test(e.creator.name)).map(e=>e.id);A(w.length>=3);A.deepEqual(q('brancusi').sort(),w.sort())};A(q('la jetée')[0]==='la-jetee');A.equal(q('zzzz').length,0);A.equal(q('').length,CAT.length);A(q('memoria film').length>0);A(q('Тарковский').includes('tarkovsky'));A(q('giappone',{art:'photo'}).every(i=>E.byId[i].art==='photo'))});
 T('schede doppie unite: voti e note passano su quella rimasta, il resto non cambia',()=>{
   const S=st([ev('la-jetee','liked'),ev('harvest-death','liked'),ev('heavy-metal','soso'),ev('heavy-metal-2','liked')],{notes:{'harvest-death':'nebbia','heavy-metal':'uno','heavy-metal-2':'due'},shown:['harvest-death','la-jetee']});
   const r=E.parseBackup(E.makeBackup(S)).ok;A(r);A.deepEqual(r.log.map(x=>[x.id,x.a]),[['la-jetee','liked'],['a-harvest-of-death','liked'],['heavy-metal','soso']]);

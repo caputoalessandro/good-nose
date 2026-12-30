@@ -26957,5 +26957,1652 @@
 "openlibrary": "OL3522859W"
 },
 "n": 12
+},
+"jesus-son": {
+"q": "Q6188048",
+"creator": "Q340016",
+"ty": [
+"literary work"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"en": "Jesus' Son"
+},
+"ids": {
+"openlibrary": "OL545418W"
+},
+"n": 1
+},
+"house-made-of-dawn": {
+"q": "Q5913691",
+"creator": "Q736570",
+"ty": [
+"literary work"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"en": "House Made of Dawn"
+},
+"ids": {
+"openlibrary": "OL25930W"
+},
+"n": 4
+},
+"geek-love": {
+"q": "Q5529789",
+"creator": "Q3813366",
+"ty": [
+"literary work"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {
+"en": "Geek Love"
+},
+"ids": {
+"openlibrary": "OL4286640W"
+},
+"n": 1
+},
+"the-moviegoer": {
+"q": "Q7752560",
+"creator": "Q176909",
+"ty": [
+"literary work"
+],
+"years": [
+1961
+],
+"d": 0,
+"titles": {
+"en": "The Moviegoer"
+},
+"ids": {
+"openlibrary": "OL38282W"
+},
+"n": 7
+},
+"gilead": {
+"q": "Q5561577",
+"creator": "Q253926",
+"ty": [
+"literary work"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"en": "Gilead"
+},
+"ids": {
+"openlibrary": "OL1875009W"
+},
+"n": 9
+},
+"housekeeping": {
+"q": "Q5915883",
+"creator": "Q253926",
+"ty": [
+"literary work"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"en": "Housekeeping"
+},
+"ids": {
+"openlibrary": "OL1875010W"
+},
+"n": 4
+},
+"arturos-island": {
+"q": "Q2778917",
+"creator": "Q275979",
+"ty": [
+"written work"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {
+"it": "L'isola di Arturo",
+"pl": "Wyspa Artura"
+},
+"ids": {
+"openlibrary": "OL2883788W"
+},
+"n": 8
+},
+"silk": {
+"q": "Q960929",
+"creator": "Q295589",
+"ty": [
+"literary work"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"it": "Seta"
+},
+"ids": {
+"openlibrary": "OL876508W"
+},
+"n": 15
+},
+"the-baron-in-the-trees": {
+"q": "Q2450161",
+"creator": "Q154756",
+"ty": [
+"literary work"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {
+"it": "Il barone rampante"
+},
+"ids": {
+"openlibrary": "OL15322W"
+},
+"n": 21
+},
+"cosmicomics": {
+"q": "Q902990",
+"creator": "Q154756",
+"ty": [
+"literary work"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"it": "Le cosmicomiche"
+},
+"ids": {
+"openlibrary": "OL15344W"
+},
+"n": 10
+},
+"christ-stopped-at-eboli": {
+"q": "Q1087239",
+"creator": "Q312628",
+"ty": [
+"literary work"
+],
+"years": [
+1943,
+1945
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL14857571W"
+},
+"n": 16
+},
+"the-truce-levi": {
+"q": "Q3824693",
+"creator": "Q153670",
+"ty": [
+"literary work"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"it": "La tregua"
+},
+"ids": {
+"openlibrary": "OL860032W"
+},
+"n": 6
+},
+"things-a-story-of-the-sixties": {
+"q": "Q2916018",
+"creator": "Q157303",
+"ty": [
+"literary work"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"fr": "Les Choses"
+},
+"ids": {
+"openlibrary": "OL1715337W"
+},
+"n": 6
+},
+"exercises-in-style": {
+"q": "Q2712266",
+"creator": "Q218690",
+"ty": [
+"literary work"
+],
+"years": [
+1947
+],
+"d": 0,
+"titles": {
+"fr": "Exercices de style"
+},
+"ids": {
+"openlibrary": "OL24295857W"
+},
+"n": 16
+},
+"zazie-in-the-metro": {
+"q": "Q167906",
+"creator": "Q218690",
+"ty": [
+"literary work"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"fr": "Zazie dans le métro"
+},
+"ids": {
+"openlibrary": "OL1364490W"
+},
+"n": 19
+},
+"the-opposing-shore": {
+"q": "Q3226484",
+"creator": "Q298051",
+"ty": [
+"written work"
+],
+"years": [
+1951
+],
+"d": 0,
+"titles": {
+"fr": "Le Rivage des Syrtes"
+},
+"ids": {
+"openlibrary": "OL1260919W"
+},
+"n": 9
+},
+"happening": {
+"q": "Q30742322",
+"creator": "Q1153825",
+"ty": [
+"literary work"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL15052230W"
+},
+"n": 7
+},
+"dora-bruder": {
+"q": "Q3036950",
+"creator": "Q222944",
+"ty": [
+"literary work"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"fr": "Dora Bruder"
+},
+"ids": {
+"openlibrary": "OL742747W"
+},
+"n": 9
+},
+"missing-person": {
+"q": "Q3452094",
+"creator": "Q222944",
+"ty": [
+"literary work"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {
+"fr": "Rue des Boutiques Obscures"
+},
+"ids": {
+"openlibrary": "OL742762W"
+},
+"n": 16
+},
+"nadja": {
+"q": "Q1816820",
+"creator": "Q161955",
+"ty": [
+"literary work"
+],
+"years": [
+1928
+],
+"d": 0,
+"titles": {
+"fr": "Nadja"
+},
+"ids": {
+"openlibrary": "OL16071588W"
+},
+"n": 17
+},
+"the-kindly-ones": {
+"q": "Q634288",
+"creator": "Q314969",
+"ty": [
+"literary work"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"fr": "Les Bienveillantes"
+},
+"ids": {
+"openlibrary": "OL8165095W"
+},
+"n": 21
+},
+"cities-of-salt": {
+"q": "Q6854984",
+"creator": "Q307440",
+"ty": [
+"literary work"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"memed-my-hawk": {
+"q": "Q1919989",
+"creator": "Q327142",
+"ty": [
+"literary work"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {
+"tr": "İnce Memed I"
+},
+"ids": {
+"openlibrary": "OL35315444W"
+},
+"n": 10
+},
+"the-time-regulation-institute": {
+"q": "Q6052411",
+"creator": "Q401875",
+"ty": [
+"literary work"
+],
+"years": [
+1954,
+1961
+],
+"d": 0,
+"titles": {
+"tr": "Saatleri Ayarlama Enstitüsü"
+},
+"ids": {
+"openlibrary": "OL19704278W"
+},
+"n": 6
+},
+"madonna-in-a-fur-coat": {
+"q": "Q6092439",
+"creator": "Q982838",
+"ty": [
+"literary work"
+],
+"years": [
+1943
+],
+"d": 0,
+"titles": {
+"tr": "Kürk Mantolu Madonna"
+},
+"ids": {
+"openlibrary": "OL24327596W"
+},
+"n": 10
+},
+"a-tale-of-love-and-darkness": {
+"q": "Q1124669",
+"creator": "Q151872",
+"ty": [
+"literary work"
+],
+"years": [
+2003
+],
+"d": 1,
+"titles": {
+"it": "Una storia di amore e di tenebra"
+},
+"ids": {
+"openlibrary": "OL24221251M"
+},
+"n": 14
+},
+"the-shadow-lines": {
+"q": "Q7763545",
+"creator": "Q336125",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "The Shadow Lines"
+},
+"ids": {},
+"n": 3
+},
+"the-sympathizer": {
+"q": "Q21162257",
+"creator": "Q23887092",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "The Sympathizer"
+},
+"ids": {
+"openlibrary": "OL17345497W"
+},
+"n": 15
+},
+"soul-mountain": {
+"q": "Q1760054",
+"creator": "Q18143",
+"ty": [
+"literary work"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"zh-hant": "靈山"
+},
+"ids": {
+"openlibrary": "OL4049087W"
+},
+"n": 15
+},
+"fortress-besieged": {
+"q": "Q3209149",
+"creator": "Q559750",
+"ty": [
+"literary work"
+],
+"years": [
+1947
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL28433570M"
+},
+"n": 8
+},
+"rickshaw-boy": {
+"q": "Q3140506",
+"creator": "Q315167",
+"ty": [
+"literary work"
+],
+"years": [
+1937
+],
+"d": 0,
+"titles": {
+"zh-hant": "駱駝祥子"
+},
+"ids": {
+"openlibrary": "OL51427W"
+},
+"n": 14
+},
+"wolf-totem": {
+"q": "Q3115559",
+"creator": "Q206676",
+"ty": [
+"written work"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"zh": "狼图腾"
+},
+"ids": {
+"openlibrary": "OL11785553W"
+},
+"n": 9
+},
+"terra-nostra": {
+"q": "Q209632",
+"creator": "Q154691",
+"ty": [
+"literary work"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"es": "Terra Nostra"
+},
+"ids": {
+"openlibrary": "OL872223W"
+},
+"n": 9
+},
+"almond": {
+"q": "Q85981899",
+"creator": "Q97338773",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"ko": "아몬드"
+},
+"ids": {
+"openlibrary": "OL20814234W"
+},
+"n": 2
+},
+"things-we-lost-in-the-fire": {
+"q": "Q111596718",
+"creator": "Q5997426",
+"ty": [
+"literary work"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"es": "Las cosas que perdimos en el fuego"
+},
+"ids": {},
+"n": 0
+},
+"lost-children-archive": {
+"q": "Q65042611",
+"creator": "Q15449810",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Lost Children Archive"
+},
+"ids": {},
+"n": 3
+},
+"the-common-reader": {
+"q": "Q64230947",
+"creator": "Q40909",
+"ty": [
+"group of works",
+"literary work"
+],
+"years": [
+1925
+],
+"d": 0,
+"titles": {
+"en": "The Common Reader"
+},
+"ids": {},
+"n": 2
+},
+"netochka-nezvanova": {
+"q": "Q1458754",
+"creator": "Q991",
+"ty": [
+"literary work"
+],
+"years": [
+1849
+],
+"d": 0,
+"titles": {
+"ru": "Неточка Незванова"
+},
+"ids": {
+"openlibrary": "OL166951W"
+},
+"n": 29
+},
+"justine": {
+"q": "Q1329470",
+"creator": "Q123867",
+"ty": [
+"literary work"
+],
+"years": [
+1791
+],
+"d": 0,
+"titles": {
+"fr": "Justine ou les Malheurs de la vertu"
+},
+"ids": {
+"openlibrary": "OL962240W"
+},
+"n": 27
+},
+"edicts-of-ashoka": {
+"q": "Q779933",
+"creator": "Q8589",
+"ty": [
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 42
+},
+"kaputt": {
+"q": "Q3192879",
+"creator": "Q312637",
+"ty": [
+"literary work"
+],
+"years": [
+1944
+],
+"d": 0,
+"titles": {
+"it": "Kaputt"
+},
+"ids": {
+"openlibrary": "OL1272994W"
+},
+"n": 7
+},
+"atomised": {
+"q": "Q700483",
+"creator": "Q103114",
+"ty": [
+"literary work"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"fr": "Les Particules élémentaires"
+},
+"ids": {
+"openlibrary": "OL2286729W"
+},
+"n": 17
+},
+"butchers-crossing": {
+"q": "Q23050231",
+"creator": "Q2077062",
+"ty": [
+"literary work"
+],
+"years": [
+1960
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"the-garden-of-the-finzi-continis-bassani": {
+"q": "Q533391",
+"creator": "Q318309",
+"ty": [
+"written work"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"it": "Il giardino dei Finzi-Contini"
+},
+"ids": {
+"openlibrary": "OL136820W"
+},
+"n": 13
+},
+"the-day-of-the-owl": {
+"q": "Q3794211",
+"creator": "Q317142",
+"ty": [
+"written work"
+],
+"years": [
+1961
+],
+"d": 0,
+"titles": {
+"it": "Il giorno della civetta"
+},
+"ids": {
+"openlibrary": "OL665748W"
+},
+"n": 8
+},
+"independent-people": {
+"q": "Q3449499",
+"creator": "Q80321",
+"ty": [
+"literary work"
+],
+"years": [
+1934
+],
+"d": 0,
+"titles": {
+"en": "Independent People",
+"is": "Sjálfstætt fólk"
+},
+"ids": {
+"openlibrary": "OL758038W"
+},
+"n": 10
+},
+"the-last-samurai-dewitt": {
+"q": "Q7745995",
+"creator": "Q546374",
+"ty": [
+"literary work"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"en": "The Last Samurai"
+},
+"ids": {
+"openlibrary": "OL221348W"
+},
+"n": 3
+},
+"libra": {
+"q": "Q1093807",
+"creator": "Q310048",
+"ty": [
+"written work"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"en": "Libra"
+},
+"ids": {
+"openlibrary": "OL1921198W"
+},
+"n": 7
+},
+"suttree": {
+"q": "Q3978367",
+"creator": "Q272610",
+"ty": [
+"literary work"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {
+"en": "Suttree"
+},
+"ids": {
+"openlibrary": "OL40885W"
+},
+"n": 5
+},
+"all-the-pretty-horses": {
+"q": "Q264519",
+"creator": "Q272610",
+"ty": [
+"literary work"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"en": "All the Pretty Horses"
+},
+"ids": {
+"openlibrary": "OL40882W"
+},
+"n": 14
+},
+"jazz-morrison": {
+"q": "Q3163324",
+"creator": "Q72334",
+"ty": [
+"literary work"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"en": "Jazz"
+},
+"ids": {
+"openlibrary": "OL50563W"
+},
+"n": 11
+},
+"wild-seed": {
+"q": "Q8000801",
+"creator": "Q239739",
+"ty": [
+"literary work"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"de": "Wilde Saat",
+"it": "Seme selvaggio",
+"pt": "Semente originária",
+"ru": "Дикое племя",
+"en": "Wild Seed"
+},
+"ids": {
+"openlibrary": "OL35627W"
+},
+"n": 3
+},
+"dawn-butler": {
+"q": "Q9321397",
+"creator": "Q239739",
+"ty": [
+"literary work"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"it": "Ultima genesi (Complete Novel)",
+"en": "Dawn"
+},
+"ids": {
+"openlibrary": "OL35628W"
+},
+"n": 2
+},
+"babel-17": {
+"q": "Q2722309",
+"creator": "Q438164",
+"ty": [
+"literary work"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"en": "Babel-17",
+"fr": "Babel 17"
+},
+"ids": {
+"openlibrary": "OL56834W"
+},
+"n": 15
+},
+"dhalgren": {
+"q": "Q3706366",
+"creator": "Q438164",
+"ty": [
+"literary work"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"en": "Dhalgren",
+"de": "Dhalgren",
+"fr": "Dhalgren",
+"it": "Dhalgren"
+},
+"ids": {
+"openlibrary": "OL56835W"
+},
+"n": 5
+},
+"nova": {
+"q": "Q3345309",
+"creator": "Q438164",
+"ty": [
+"literary work"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"fr": "Nova",
+"en": "Nova"
+},
+"ids": {
+"openlibrary": "OL56833W"
+},
+"n": 6
+},
+"hard-to-be-a-god": {
+"q": "Q211927",
+"creator": "Q153796",
+"ty": [
+"literary work"
+],
+"years": [
+1963,
+1964
+],
+"d": 0,
+"titles": {
+"en": "Hard to Be a God",
+"ru": "Трудно быть богом"
+},
+"ids": {
+"openlibrary": "OL1639191W"
+},
+"n": 21
+},
+"the-stars-my-destination": {
+"q": "Q1063587",
+"creator": "Q286116",
+"ty": [
+"literary work"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {
+"en": "Tiger! Tiger!"
+},
+"ids": {
+"openlibrary": "OL1819353W"
+},
+"n": 17
+},
+"the-demolished-man": {
+"q": "Q2350387",
+"creator": "Q286116",
+"ty": [
+"literary work"
+],
+"years": [
+1953
+],
+"d": 0,
+"titles": {
+"en": "The Demolished Man",
+"fr": "L'Homme démoli"
+},
+"ids": {
+"openlibrary": "OL16027965W"
+},
+"n": 17
+},
+"the-forever-war": {
+"q": "Q5406934",
+"creator": "Q347461",
+"ty": [
+"literary work"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {
+"fi": "Loputon sota",
+"fr": "La Guerre éternelle",
+"hr": "Večni rat",
+"hu": "Örök háború",
+"it": "Guerra eterna",
+"nl": "De eeuwige oorlog",
+"pt": "Guerra sem fim",
+"ro": "Războiul etern",
+"en": "The Forever War",
+"de": "Der ewige Krieg",
+"es": "La guerra interminable"
+},
+"ids": {
+"openlibrary": "OL19788821W"
+},
+"n": 18
+},
+"snow-crash": {
+"q": "Q768389",
+"creator": "Q312853",
+"ty": [
+"literary work"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"de": "Snow Crash",
+"en": "Snow Crash",
+"pt": "Snow crash",
+"es": "Snow crash",
+"fr": "Le Samouraï virtuel",
+"hu": "Snow crash",
+"ja": "スノウ・クラッシュ",
+"nl": "Het Babelvirus"
+},
+"ids": {
+"openlibrary": "OL38485W"
+},
+"n": 23
+},
+"annihilation-vandermeer": {
+"q": "Q16961640",
+"creator": "Q1038440",
+"ty": [
+"literary work"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"en": "Annihilation"
+},
+"ids": {
+"openlibrary": "OL17268007W"
+},
+"n": 18
+},
+"the-fifth-season": {
+"q": "Q25217632",
+"creator": "Q2427544",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "The Fifth Season"
+},
+"ids": {
+"openlibrary": "OL17363125W"
+},
+"n": 16
+},
+"ancillary-justice": {
+"q": "Q17001721",
+"creator": "Q16204354",
+"ty": [
+"literary work"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {
+"en": "Ancillary Justice"
+},
+"ids": {
+"musicbrainz": "696f25e8-eb05-46fd-95ae-22b7a112acaa",
+"openlibrary": "OL17062644W"
+},
+"n": 14
+},
+"a-fire-upon-the-deep": {
+"q": "Q58221164",
+"creator": "Q312405",
+"ty": [
+"literary work"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"en-us": "A Fire Upon the Deep"
+},
+"ids": {
+"openlibrary": "OL1975714W"
+},
+"n": 15
+},
+"blindsight": {
+"q": "Q2511421",
+"creator": "Q983672",
+"ty": [
+"literary work"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"de": "Blindflug",
+"es": "Visión ciega",
+"ja": "ブラインドサイト",
+"fr": "Vision aveugle",
+"zh": "盲视",
+"en": "Blindsight"
+},
+"ids": {
+"openlibrary": "OL8514692W"
+},
+"n": 15
+},
+"gateway": {
+"q": "Q651682",
+"creator": "Q312641",
+"ty": [
+"literary work"
+],
+"years": [
+1976
+],
+"d": 1,
+"titles": {
+"en": "Gateway",
+"fr": "La Grande Porte"
+},
+"ids": {
+"openlibrary": "OL10587218W"
+},
+"n": 17
+},
+"city": {
+"q": "Q478110",
+"creator": "Q294625",
+"ty": [
+"literary work"
+],
+"years": [
+1944,
+1952
+],
+"d": 0,
+"titles": {
+"en": "City"
+},
+"ids": {
+"openlibrary": "OL4088358W"
+},
+"n": 15
+},
+"way-station": {
+"q": "Q427110",
+"creator": "Q294625",
+"ty": [
+"literary work"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"en": "Way Station"
+},
+"ids": {
+"openlibrary": "OL4088396W"
+},
+"n": 15
+},
+"more-than-human": {
+"q": "Q845613",
+"creator": "Q240253",
+"ty": [
+"literary work"
+],
+"years": [
+1953
+],
+"d": 0,
+"titles": {
+"en": "More Than Human"
+},
+"ids": {
+"openlibrary": "OL14868317W"
+},
+"n": 12
+},
+"the-drowned-world": {
+"q": "Q2519711",
+"creator": "Q140201",
+"ty": [
+"literary work"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"en": "The Drowned World"
+},
+"ids": {
+"openlibrary": "OL2745976W"
+},
+"n": 12
+},
+"high-rise": {
+"q": "Q2249908",
+"creator": "Q140201",
+"ty": [
+"literary work"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"en": "High-Rise"
+},
+"ids": {
+"openlibrary": "OL2745965W"
+},
+"n": 12
+},
+"crash-ballard": {
+"q": "Q1093988",
+"creator": "Q140201",
+"ty": [
+"written work"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"en": "Crash"
+},
+"ids": {
+"openlibrary": "OL2745977W"
+},
+"n": 12
+},
+"a-scanner-darkly": {
+"q": "Q1198489",
+"creator": "Q171091",
+"ty": [
+"literary work"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"en": "A Scanner Darkly"
+},
+"ids": {
+"openlibrary": "OL2172516W"
+},
+"n": 20
+},
+"the-city-the-city": {
+"q": "Q3520291",
+"creator": "Q319196",
+"ty": [
+"literary work"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "The City & the City"
+},
+"ids": {
+"openlibrary": "OL14990802W"
+},
+"n": 15
+},
+"perdido-street-station": {
+"q": "Q1143215",
+"creator": "Q319196",
+"ty": [
+"literary work"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"en": "Perdido Street Station"
+},
+"ids": {
+"openlibrary": "OL8718786W"
+},
+"n": 11
+},
+"jonathan-strange-mr-norrell": {
+"q": "Q1474920",
+"creator": "Q232772",
+"ty": [
+"literary work"
+],
+"years": [
+1993,
+2004
+],
+"d": 0,
+"titles": {
+"en": "Jonathan Strange & Mr Norrell"
+},
+"ids": {
+"openlibrary": "OL5703422W"
+},
+"n": 21
+},
+"piranesi": {
+"q": "Q99434216",
+"creator": "Q232772",
+"ty": [
+"literary work"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "Piranesi"
+},
+"ids": {
+"openlibrary": "OL20893680W"
+},
+"n": 10
+},
+"little-big": {
+"q": "Q2906934",
+"creator": "Q736447",
+"ty": [
+"literary work"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"en": "Little, Big: or, The Fairies' Parliament"
+},
+"ids": {
+"openlibrary": "OL482575W"
+},
+"n": 7
+},
+"gormenghast": {
+"q": "Q728841",
+"creator": "Q6515",
+"ty": [
+"literary trilogy",
+"novel series"
+],
+"years": [
+1946
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"the-king-of-elflands-daughter": {
+"q": "Q2470392",
+"creator": "Q458658",
+"ty": [
+"literary work"
+],
+"years": [
+1924
+],
+"d": 0,
+"titles": {
+"en": "The King of Elfland's Daughter"
+},
+"ids": {
+"openlibrary": "OL8199791W"
+},
+"n": 10
+},
+"lud-in-the-mist": {
+"q": "Q6698664",
+"creator": "Q4296277",
+"ty": [
+"literary work"
+],
+"years": [
+1926
+],
+"d": 0,
+"titles": {
+"en": "Lud-in-the-Mist"
+},
+"ids": {
+"openlibrary": "OL6945563W"
+},
+"n": 3
+},
+"the-last-unicorn": {
+"q": "Q967268",
+"creator": "Q285007",
+"ty": [
+"literary work"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"en": "The Last Unicorn"
+},
+"ids": {
+"openlibrary": "OL26459W"
+},
+"n": 18
+},
+"the-lathe-of-heaven": {
+"q": "Q132062",
+"creator": "Q181659",
+"ty": [
+"literary work"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"en": "The Lathe of Heaven"
+},
+"ids": {
+"openlibrary": "OL59858W"
+},
+"n": 17
+},
+"the-haunting-of-hill-house": {
+"q": "Q3819311",
+"creator": "Q239910",
+"ty": [
+"literary work"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"en": "The Haunting of Hill House"
+},
+"ids": {
+"openlibrary": "OL4614184W"
+},
+"n": 15
+},
+"we-have-always-lived-in-the-castle": {
+"q": "Q3603302",
+"creator": "Q239910",
+"ty": [
+"literary work"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"en": "We Have Always Lived in the Castle"
+},
+"ids": {
+"openlibrary": "OL3171087W"
+},
+"n": 9
+},
+"the-exorcist-blatty": {
+"q": "Q1193210",
+"creator": "Q540784",
+"ty": [
+"literary work"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"en": "The Exorcist"
+},
+"ids": {
+"openlibrary": "OL927199W"
+},
+"n": 13
+},
+"rosemarys-baby-levin": {
+"q": "Q1194339",
+"creator": "Q317631",
+"ty": [
+"literary work"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"en": "Rosemary's Baby"
+},
+"ids": {
+"openlibrary": "OL28322W"
+},
+"n": 19
+},
+"hell-house": {
+"q": "Q615807",
+"creator": "Q325130",
+"ty": [
+"literary work"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL64222W"
+},
+"n": 6
+},
+"the-little-stranger": {
+"q": "Q3819724",
+"creator": "Q237555",
+"ty": [
+"literary work"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "The Little Stranger"
+},
+"ids": {
+"openlibrary": "OL551022W"
+},
+"n": 3
+},
+"fingersmith": {
+"q": "Q2756027",
+"creator": "Q237555",
+"ty": [
+"literary work"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"en": "Fingersmith"
+},
+"ids": {
+"openlibrary": "OL35581651W"
+},
+"n": 10
 }
 }

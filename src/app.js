@@ -107,6 +107,7 @@ const V = {
     if (s === 'feel') body = deco('heart') + `<div class="opts two">${E.FEELS.map(f => opt(f, S0.feelN[f])).join('')}</div>`;
     if (s === 'time') body = deco('hourglass') + `<div class="opts">${Object.entries(S0.time).sort((x, y) => (x[0] ? 0 : 1) - (y[0] ? 0 : 1)).map(([k, v]) => opt(k, v)).join('')}</div>`;
     if (s === 'art') body = `<div class="opts two">${LAB.tags.art.map(x => opt(x.id, L(x), `<svg class="thu" viewBox="-60 -60 120 120" style="background:${LOOK[x.id][0]}" aria-hidden="true">${OBJ[ART_OBJ[x.id][0]]()}</svg>`)).join('')}${opt('', S0.anyArt)}</div>`;
+    if (s === 'fame') body = deco('crown') + `<div class="opts">${Object.keys(S0.fame).map(k => opt(k, S0.fame[k], '', S0.fameS[k])).join('')}${opt('', S0.anyArt)}</div>`;
     if (s === 'distance') body = deco('boat') + `<div class="opts">${E.DISTANCES.map(d => opt(d, S0.dist[d], '', S0.distS[d])).join('')}</div>`;
     if (s === 'love') {
       body = `<div><p style="margin-bottom:16px">${S0.loveHint}</p><label class="l" for="love">${S0.loveLabel}</label><input class="field" id="love" data-f="love" data-in="love" type="search" autocomplete="off" enterkeyhint="search" value="${esc(q.txt || '')}"><div id="loveR" class="list" style="margin-top:10px">${loveList()}</div><p class="sr" id="loveC" aria-live="polite"></p></div>`;
@@ -126,7 +127,7 @@ const V = {
     if (!r) return { g: [C.sabbia, INK, INK], title: S0.noRec, html: topBar() + `<div class="wrap empty">${h1(S0.noRec, size(S0.noRec))}<p>${S0.noRecS}</p><button class="go" data-do="restart">${S0.toHome}</button></div>` };
     if (r.fail) {
       const all = !r.loosen.length, T0 = r.fail === 'filters' ? S0.failFilters : S0.failAnswered;
-      return { g: [C.arancio, INK, INK], nonav: 1, title: T0, html: topBar(start) + `<div class="wrap empty">${h1(T0, size(T0))}<p>${r.fail === 'filters' ? S0.failFiltersS : all ? S0.failAll : S0.failAnsweredS}</p>${r.loosen.map(l => `<button class="go" data-do="loosen" data-v="${l.drop.join(',')}"><span>${S0.loosen[l.drop.join(',')]}<br><small style="font-weight:500">${l.n === 1 ? S0.works1 : t(S0.worksN, { n: l.n })}</small></span></button>`).join('')}</div>` };
+      return { g: [C.arancio, INK, INK], nonav: 1, title: T0, html: topBar(start) + `<div class="wrap empty">${h1(T0, size(T0))}<p>${r.fail === 'filters' ? S0.failFiltersS : all ? S0.failAll : S0.failAnsweredS}</p>${r.loosen.map(l => `<button class="go" data-do="loosen" data-v="${l.drop.join(',')}"><span>${S0.loosen[l.drop.length > 1 ? 'all' : l.drop[0]]}<br><small style="font-weight:500">${l.n === 1 ? S0.works1 : t(S0.worksN, { n: l.n })}</small></span></button>`).join('')}</div>` };
     }
     const e = ent(r.id), alts = r.alts.map(ent);
     return { g: LOOK[e.art], nonav: 1, title: T(e), bar: answerBar(e), html: topBar(start) + `<article class="wrap"><div class="hero">${collage(e, E.W)}<div class="txt">${head(e)}
@@ -189,6 +190,7 @@ function reason(x, e) {
     case 'leap': return esc(t(S0.whyLeap, { c: x.ch.map(c => S0.change[c]).join(', ').replace(/, ([^,]*)$/, S0.and + '$1'), k: names([x.key]) }));
     case 'traits': return esc(t(S0.whyTraits, { k: names(x.keys) }));
     case 'scale': { const d = LAB.scales[x.s]; return esc(t(S0.whyScale, { s: L(d), w: d[(x.up ? 'high_' : 'low_') + LANG] })); }
+    case 'fame': return S0.whyFame[x.fame];
     case 'time': return S0.whyTime;
     default: return S0[x.y];
   }
@@ -272,7 +274,7 @@ const curRec = () => Z.recs.find(r => r.k === cur.p.k);
 function nextQ() {
   const q = Z.quiz, i = cur.p.i; if (i + 1 < q.steps.length) return go('q', { i: i + 1 });
   const a = q.a; if (a.love && status(a.love)?.a !== 'liked') setAnswer(a.love, 'liked');
-  recommend({ distance: a.distance || 'close', feel: a.feel, time: a.time, art: a.art || q.kind, love: a.love });
+  recommend({ distance: a.distance || 'close', feel: a.feel, time: a.time, fame: a.fame || undefined, art: a.art || q.kind, love: a.love });
 }
 const DO = {
   // i testi si leggono all'avvio: si salva la scelta e si ricarica nello stesso punto
@@ -281,7 +283,7 @@ const DO = {
   suggest: () => recommend({ distance: 'close', art: kindSel() || undefined }),
   kind(v) { S.opt.art = v; save(); document.querySelectorAll('.ctl .chip').forEach(b => { b.setAttribute('aria-pressed', b.dataset.v === v); b.classList.toggle('on', b.dataset.v === v); }); },
   how() { const h = $('#how'); h.scrollIntoView(); h.querySelector('h2').focus({ preventScroll: true }); },
-  quiz() { Z.quiz = { a: {}, txt: '', kind: kindSel() || undefined, steps: ['feel', 'time', ...(S.log.filter(x => x.a === 'liked').length >= 3 ? [] : ['love']), ...(kindSel() ? [] : ['art']), 'distance'] }; go('q', { i: 0 }); },
+  quiz() { Z.quiz = { a: {}, txt: '', kind: kindSel() || undefined, steps: ['feel', 'time', ...(S.log.filter(x => x.a === 'liked').length >= 3 ? [] : ['love']), ...(kindSel() ? [] : ['art']), 'fame', 'distance'] }; go('q', { i: 0 }); },
   pick(v) { const q = Z.quiz; q.a[q.steps[cur.p.i]] = v; nextQ(); },
   skipq() { const q = Z.quiz, s = q.steps[cur.p.i]; delete q.a[s]; if (s === 'love') q.txt = ''; nextQ(); }, next: nextQ,
   love(v) { Z.quiz.a.love = v; nextQ(); }, unlove() { delete Z.quiz.a.love; keep(); render(); $('#love').focus(); },

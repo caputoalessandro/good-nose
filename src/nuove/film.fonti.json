@@ -37094,5 +37094,927 @@
 "imdb": "tt0088323"
 },
 "n": 38
+},
+"the-day-of-the-jackal-zinnemann": {
+"q": "Q901140",
+"creator": "Q55420",
+"ty": [
+"film"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"en": "The Day of the Jackal"
+},
+"ids": {
+"imdb": "tt0069947"
+},
+"n": 44
+},
+"fahrenheit-451": {
+"q": "Q261546",
+"creator": "Q53002",
+"ty": [
+"film"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"en": "Fahrenheit 451"
+},
+"ids": {
+"imdb": "tt0060390"
+},
+"n": 43
+},
+"an-american-werewolf-in-london": {
+"q": "Q467290",
+"creator": "Q51564",
+"ty": [
+"film"
+],
+"years": [
+1981,
+1982
+],
+"d": 0,
+"titles": {
+"en": "An American Werewolf in London"
+},
+"ids": {
+"imdb": "tt0082010"
+},
+"n": 42
+},
+"angel-heart": {
+"q": "Q493807",
+"creator": "Q271284",
+"ty": [
+"film"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"en": "Angel Heart"
+},
+"ids": {
+"imdb": "tt0092563"
+},
+"n": 42
+},
+"romeo-and-juliet": {
+"q": "Q517265",
+"creator": "Q53040",
+"ty": [
+"film"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"en": "Romeo and Juliet"
+},
+"ids": {
+"imdb": "tt0063518"
+},
+"n": 42
+},
+"hot-fuzz": {
+"q": "Q729788",
+"creator": "Q522057",
+"ty": [
+"film"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"en": "Hot Fuzz"
+},
+"ids": {
+"imdb": "tt0425112",
+"musicbrainz": "f78fb10f-2b4d-4d60-9234-7650272d05c0"
+},
+"n": 41
+},
+"still-alice": {
+"q": "Q16354843",
+"creator": "Q455482",
+"ty": [
+"film"
+],
+"years": [
+2014,
+2015
+],
+"d": 0,
+"titles": {
+"en": "Still Alice"
+},
+"ids": {
+"imdb": "tt3316960"
+},
+"n": 41
+},
+"paddington-2": {
+"q": "Q27590871",
+"creator": "Q7151786",
+"ty": [
+"film"
+],
+"years": [
+2017,
+2018
+],
+"d": 0,
+"titles": {
+"en": "Paddington 2"
+},
+"ids": {
+"imdb": "tt4468740"
+},
+"n": 41
+},
+"gosford-park": {
+"q": "Q165392",
+"creator": "Q55163",
+"ty": [
+"film"
+],
+"years": [
+2001,
+2002
+],
+"d": 0,
+"titles": {
+"en": "Gosford Park"
+},
+"ids": {
+"imdb": "tt0280707"
+},
+"n": 40
+},
+"arizona-dream": {
+"q": "Q260616",
+"creator": "Q94882",
+"ty": [
+"film"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {
+"en": "Arizona Dream"
+},
+"ids": {
+"imdb": "tt0106307"
+},
+"n": 40
+},
+"philomena": {
+"q": "Q3381163",
+"creator": "Q55258",
+"ty": [
+"film"
+],
+"years": [
+2013,
+2014
+],
+"d": 0,
+"titles": {
+"en": "Philomena"
+},
+"ids": {
+"imdb": "tt2431286"
+},
+"n": 40
+},
+"barbarella-vadim": {
+"q": "Q41132",
+"creator": "Q383420",
+"ty": [
+"film"
+],
+"years": [
+1968,
+1969,
+1970,
+1972
+],
+"d": 0,
+"titles": {
+"en": "Barbarella"
+},
+"ids": {
+"imdb": "tt0062711"
+},
+"n": 39
+},
+"hanna": {
+"q": "Q170268",
+"creator": "Q118817",
+"ty": [
+"film"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"en": "Hanna"
+},
+"ids": {
+"imdb": "tt0993842"
+},
+"n": 38
+},
+"bend-it-like-beckham": {
+"q": "Q369492",
+"creator": "Q259348",
+"ty": [
+"film"
+],
+"years": [
+2002,
+2003
+],
+"d": 0,
+"titles": {
+"en": "Bend It Like Beckham"
+},
+"ids": {
+"imdb": "tt0286499"
+},
+"n": 38
+},
+"a-passage-to-india-lean": {
+"q": "Q1323132",
+"creator": "Q55260",
+"ty": [
+"film"
+],
+"years": [
+1984,
+1985
+],
+"d": 0,
+"titles": {
+"en": "A Passage to India"
+},
+"ids": {
+"imdb": "tt0087892"
+},
+"n": 38
+},
+"the-invisible-man-whannell": {
+"q": "Q64004122",
+"creator": "Q471215",
+"ty": [
+"film"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "The Invisible Man"
+},
+"ids": {
+"imdb": "tt1051906"
+},
+"n": 38
+},
+"jackie": {
+"q": "Q22350767",
+"creator": "Q1985090",
+"ty": [
+"film"
+],
+"years": [
+2016,
+2017
+],
+"d": 0,
+"titles": {
+"en": "Jackie"
+},
+"ids": {
+"imdb": "tt1619029",
+"musicbrainz": "8749a8db-d800-4e96-8ab5-00a7af286d5a"
+},
+"n": 38
+},
+"olympia-riefenstahl": {
+"q": "Q158069",
+"creator": "Q55415",
+"ty": [
+"film",
+"film duology"
+],
+"years": [
+1938
+],
+"d": 0,
+"titles": {
+"de": "Olympia"
+},
+"ids": {
+"imdb": "tt0030522"
+},
+"n": 35
+},
+"dead-ringers": {
+"q": "Q635569",
+"creator": "Q55422",
+"ty": [
+"film"
+],
+"years": [
+1988,
+1989
+],
+"d": 0,
+"titles": {
+"en": "Dead Ringers"
+},
+"ids": {
+"imdb": "tt0094964"
+},
+"n": 34
+},
+"under-the-skin": {
+"q": "Q4366287",
+"creator": "Q1703182",
+"ty": [
+"film"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {
+"en": "Under the Skin"
+},
+"ids": {
+"imdb": "tt1441395"
+},
+"n": 34
+},
+"straw-dogs": {
+"q": "Q1163628",
+"creator": "Q51461",
+"ty": [
+"film"
+],
+"years": [
+1971,
+1972,
+1973,
+1975
+],
+"d": 0,
+"titles": {
+"en": "Straw Dogs"
+},
+"ids": {
+"imdb": "tt0067800"
+},
+"n": 34
+},
+"the-french-dispatch": {
+"q": "Q59551547",
+"creator": "Q223687",
+"ty": [
+"film"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "The French Dispatch of the Liberty, Kansas Evening Sun"
+},
+"ids": {
+"imdb": "tt8847712"
+},
+"n": 34
+},
+"night-on-earth": {
+"q": "Q506279",
+"creator": "Q191755",
+"ty": [
+"film"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"en": "Night on Earth"
+},
+"ids": {
+"imdb": "tt0102536"
+},
+"n": 34
+},
+"inland-empire": {
+"q": "Q862058",
+"creator": "Q2071",
+"ty": [
+"film"
+],
+"years": [
+2006,
+2007
+],
+"d": 0,
+"titles": {
+"en": "Inland Empire"
+},
+"ids": {
+"imdb": "tt0460829"
+},
+"n": 34
+},
+"ghost-dog-the-way-of-the-samurai": {
+"q": "Q327332",
+"creator": "Q191755",
+"ty": [
+"film"
+],
+"years": [
+1999,
+2000
+],
+"d": 0,
+"titles": {
+"en": "Ghost Dog: The Way of the Samurai"
+},
+"ids": {
+"imdb": "tt0165798"
+},
+"n": 33
+},
+"uncut-gems": {
+"q": "Q56312570",
+"creator": "Q56604143",
+"ty": [
+"film"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Uncut Gems"
+},
+"ids": {
+"imdb": "tt5727208"
+},
+"n": 33
+},
+"a-real-pain": {
+"q": "Q123690368",
+"creator": "Q219512",
+"ty": [
+"film"
+],
+"years": [
+2024,
+2025
+],
+"d": 0,
+"titles": {
+"en": "A Real Pain"
+},
+"ids": {
+"imdb": "tt21823606"
+},
+"n": 33
+},
+"once-carney": {
+"q": "Q137754",
+"creator": "Q3181205",
+"ty": [
+"film"
+],
+"years": [
+2007,
+2008
+],
+"d": 0,
+"titles": {
+"en": "Once"
+},
+"ids": {
+"imdb": "tt0907657"
+},
+"n": 32
+},
+"stranger-than-paradise": {
+"q": "Q1345409",
+"creator": "Q191755",
+"ty": [
+"film"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"en": "Stranger than Paradise"
+},
+"ids": {
+"imdb": "tt0088184"
+},
+"n": 32
+},
+"cross-of-iron": {
+"q": "Q699679",
+"creator": "Q51461",
+"ty": [
+"film"
+],
+"years": [
+1977,
+1978,
+1982
+],
+"d": 0,
+"titles": {
+"en": "Cross of Iron"
+},
+"ids": {
+"imdb": "tt0074695"
+},
+"n": 32
+},
+"the-guns-of-navarone": {
+"q": "Q756882",
+"creator": "Q456979",
+"ty": [
+"film"
+],
+"years": [
+1961
+],
+"d": 0,
+"titles": {
+"el": "Τα Κανόνια του Ναβαρόνε",
+"en": "The Guns of Navarone"
+},
+"ids": {
+"imdb": "tt0054953"
+},
+"n": 42
+},
+"death-on-the-nile-guillermin": {
+"q": "Q1059914",
+"creator": "Q137489",
+"ty": [
+"film"
+],
+"years": [
+1978,
+1979
+],
+"d": 0,
+"titles": {
+"en": "Death on the Nile"
+},
+"ids": {
+"imdb": "tt0077413"
+},
+"n": 42
+},
+"fatal-attraction": {
+"q": "Q504157",
+"creator": "Q373474",
+"ty": [
+"film"
+],
+"years": [
+1987,
+1988
+],
+"d": 0,
+"titles": {
+"en": "Fatal Attraction"
+},
+"ids": {
+"imdb": "tt0093010"
+},
+"n": 41
+},
+"field-of-dreams": {
+"q": "Q517958",
+"creator": "Q1387617",
+"ty": [
+"film"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {
+"en": "Field of Dreams"
+},
+"ids": {
+"imdb": "tt0097351"
+},
+"n": 41
+},
+"the-verdict": {
+"q": "Q679373",
+"creator": "Q51559",
+"ty": [
+"film"
+],
+"years": [
+1982,
+1983
+],
+"d": 0,
+"titles": {
+"en": "The Verdict"
+},
+"ids": {
+"imdb": "tt0084855"
+},
+"n": 41
+},
+"army-of-darkness": {
+"q": "Q471992",
+"creator": "Q275402",
+"ty": [
+"film"
+],
+"years": [
+1992,
+1993
+],
+"d": 0,
+"titles": {
+"en": "Army of Darkness"
+},
+"ids": {
+"imdb": "tt0106308"
+},
+"n": 41
+},
+"reds": {
+"q": "Q597239",
+"creator": "Q95030",
+"ty": [
+"film"
+],
+"years": [
+1981,
+1982
+],
+"d": 0,
+"titles": {
+"en": "Reds"
+},
+"ids": {
+"imdb": "tt0082979"
+},
+"n": 41
+},
+"on-golden-pond": {
+"q": "Q451603",
+"creator": "Q953627",
+"ty": [
+"film"
+],
+"years": [
+1982
+],
+"d": 1,
+"titles": {
+"en": "On Golden Pond"
+},
+"ids": {
+"imdb": "tt0082846"
+},
+"n": 40
+},
+"the-dirty-dozen": {
+"q": "Q470735",
+"creator": "Q95133",
+"ty": [
+"film"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"en": "The Dirty Dozen"
+},
+"ids": {
+"imdb": "tt0061578"
+},
+"n": 39
+},
+"monty-pythons-the-meaning-of-life": {
+"q": "Q24980",
+"creator": "Q166159",
+"ty": [
+"film"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "Monty Python's The Meaning of Life"
+},
+"ids": {
+"imdb": "tt0085959"
+},
+"n": 39
+},
+"midnight-run": {
+"q": "Q847802",
+"creator": "Q363117",
+"ty": [
+"film"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"en": "Midnight Run"
+},
+"ids": {
+"imdb": "tt0095631"
+},
+"n": 38
+},
+"children-of-a-lesser-god": {
+"q": "Q1323446",
+"creator": "Q2536001",
+"ty": [
+"film"
+],
+"years": [
+1986,
+1987
+],
+"d": 0,
+"titles": {
+"en": "Children of a Lesser God"
+},
+"ids": {
+"imdb": "tt0090830"
+},
+"n": 38
+},
+"2010-the-year-we-make-contact": {
+"q": "Q211784",
+"creator": "Q458766",
+"ty": [
+"film"
+],
+"years": [
+1984,
+1985
+],
+"d": 0,
+"titles": {
+"en": "2010: The Year We Make Contact"
+},
+"ids": {
+"imdb": "tt0086837"
+},
+"n": 34
+},
+"waynes-world": {
+"q": "Q1146194",
+"creator": "Q441578",
+"ty": [
+"film"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"en": "Wayne's World"
+},
+"ids": {
+"imdb": "tt0105793"
+},
+"n": 34
+},
+"the-last-detail": {
+"q": "Q1171440",
+"creator": "Q358370",
+"ty": [
+"film"
+],
+"years": [
+1973,
+1974,
+1975,
+1976,
+1977
+],
+"d": 0,
+"titles": {
+"en": "The Last Detail"
+},
+"ids": {
+"imdb": "tt0070290"
+},
+"n": 34
+},
+"victor-victoria": {
+"q": "Q936037",
+"creator": "Q56093",
+"ty": [
+"film"
+],
+"years": [
+1982,
+1983
+],
+"d": 0,
+"titles": {
+"en": "Victor Victoria"
+},
+"ids": {
+"imdb": "tt0084865"
+},
+"n": 33
+},
+"scarecrow": {
+"q": "Q1344329",
+"creator": "Q935852",
+"ty": [
+"film"
+],
+"years": [
+1973,
+1974,
+1975
+],
+"d": 0,
+"titles": {
+"en": "Scarecrow"
+},
+"ids": {
+"imdb": "tt0070643"
+},
+"n": 33
+},
+"irma-la-douce": {
+"q": "Q387370",
+"creator": "Q51547",
+"ty": [
+"film"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"en": "Irma la Douce"
+},
+"ids": {
+"imdb": "tt0057187"
+},
+"n": 32
+},
+"runaway-train": {
+"q": "Q1137213",
+"creator": "Q55208",
+"ty": [
+"film"
+],
+"years": [
+1985,
+1986
+],
+"d": 0,
+"titles": {
+"en": "Runaway Train"
+},
+"ids": {
+"imdb": "tt0089941"
+},
+"n": 32
 }
 }
