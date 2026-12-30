@@ -16967,5 +16967,1006 @@
 },
 "ids": {},
 "n": 12
+},
+"freedom-from-want": {
+"q": "Q713199",
+"creator": "Q271884",
+"ty": [
+"painting"
+],
+"years": [
+1943
+],
+"d": 0,
+"titles": {
+"en": "Freedom from Want"
+},
+"ids": {},
+"n": 13
+},
+"the-origin-of-the-milky-way-rubens": {
+"q": "Q3885854",
+"creator": "Q5599",
+"ty": [
+"painting"
+],
+"years": [
+1637
+],
+"d": 0,
+"titles": {
+"nl": "De schepping van het heelal (Ovidius, Metamorfosen, I, 168-171)",
+"en": "The creation of the milky way (Ovid, Metamorphoses, I, 168-171)"
+},
+"ids": {},
+"n": 13
+},
+"marie-antoinette-and-her-children": {
+"q": "Q3937621",
+"creator": "Q213163",
+"ty": [
+"painting"
+],
+"years": [
+1787
+],
+"d": 0,
+"titles": {
+"fr": "Marie-Antoinette de Lorraine-Habsbourg, reine de France et ses enfants"
+},
+"ids": {},
+"n": 13
+},
+"en-lan-2000": {
+"q": "Q3724913",
+"creator": "Q74642292",
+"ty": [
+"painting",
+"postcard"
+],
+"years": [
+1900
+],
+"d": 0,
+"titles": {
+"fr": "En L'An 2000"
+},
+"ids": {},
+"n": 13
+},
+"portrait-of-antoine-laurent-lavoisier-an": {
+"q": "Q613928",
+"creator": "Q83155",
+"ty": [
+"painting"
+],
+"years": [
+1788
+],
+"d": 0,
+"titles": {
+"en": "Antoine Laurent Lavoisier (1743–1794) and His Wife (Marie Anne Pierrette Paulze, 1758–1836)"
+},
+"ids": {},
+"n": 13
+},
+"ecce-ancilla-domini": {
+"q": "Q2425901",
+"creator": "Q186748",
+"ty": [
+"painting"
+],
+"years": [
+1850
+],
+"d": 0,
+"titles": {
+"en": "Ecce Ancilla Domini! (The Annunciation)"
+},
+"ids": {},
+"n": 13
+},
+"the-death-of-hyacinthos": {
+"q": "Q2717601",
+"creator": "Q2564276",
+"ty": [
+"painting"
+],
+"years": [
+1801
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"the-stonemasons-yard": {
+"q": "Q2943415",
+"creator": "Q182664",
+"ty": [
+"painting"
+],
+"years": [
+1725
+],
+"d": 0,
+"titles": {
+"en": "The Stonemason\\",
+"pl": "Wenecja: plac Santa Vidal i kościół Santa Maria Della Carità"
+},
+"ids": {},
+"n": 13
+},
+"music-matisse": {
+"q": "Q1999166",
+"creator": "Q5589",
+"ty": [
+"painting"
+],
+"years": [
+1910
+],
+"d": 0,
+"titles": {
+"en": "Music",
+"pl": "Muzyka"
+},
+"ids": {},
+"n": 13
+},
+"the-lady-with-a-fan": {
+"q": "Q1211943",
+"creator": "Q297",
+"ty": [
+"painting"
+],
+"years": [
+1637
+],
+"d": 0,
+"titles": {
+"es": "La dama del abanico"
+},
+"ids": {},
+"n": 13
+},
+"girl-at-sewing-machine": {
+"q": "Q5564463",
+"creator": "Q203401",
+"ty": [
+"painting"
+],
+"years": [
+1921
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"our-english-coasts": {
+"q": "Q18689510",
+"creator": "Q211763",
+"ty": [
+"painting"
+],
+"years": [
+1852
+],
+"d": 0,
+"titles": {
+"en": "Our English Coasts, 1852 (‘Strayed Sheep’)"
+},
+"ids": {},
+"n": 13
+},
+"inger-on-the-beach": {
+"q": "Q18748731",
+"creator": "Q41406",
+"ty": [
+"painting"
+],
+"years": [
+1889
+],
+"d": 0,
+"titles": {
+"en": "Summer Night. Inger on the Beach",
+"no": "Sommernatt. Inger på stranden"
+},
+"ids": {},
+"n": 13
+},
+"my-wifes-lovers": {
+"q": "Q22330063",
+"creator": "Q22583666",
+"ty": [
+"painting"
+],
+"years": [
+1891
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"lilith": {
+"q": "Q39926338",
+"creator": "Q453972",
+"ty": [
+"painting"
+],
+"years": [
+1889
+],
+"d": 0,
+"titles": {
+"en": "Lilith"
+},
+"ids": {},
+"n": 13
+},
+"portrait-of-elisabeth-lederer": {
+"q": "Q136433749",
+"creator": "Q34661",
+"ty": [
+"painting"
+],
+"years": [
+1914
+],
+"d": 0,
+"titles": {
+"de": "Bildnis der Elisabeth Lederer"
+},
+"ids": {},
+"n": 13
+},
+"bubbles": {
+"q": "Q4147036",
+"creator": "Q159606",
+"ty": [
+"painting"
+],
+"years": [
+1886
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"charles-i-at-the-hunt": {
+"q": "Q3937485",
+"creator": "Q150679",
+"ty": [
+"painting"
+],
+"years": [
+1635
+],
+"d": 0,
+"titles": {
+"fr": "Portrait du roi Charles Ier d’Angleterre, dit « Le Roi à la chasse »",
+"pl": "Król Anglii Karol I na łowach"
+},
+"ids": {},
+"n": 12
+},
+"the-fortune-teller-tour": {
+"q": "Q379906",
+"creator": "Q203371",
+"ty": [
+"painting"
+],
+"years": [
+1630
+],
+"d": 0,
+"titles": {
+"pl": "Wróżka",
+"en": "The Fortune Teller",
+"fr": "La Diseuse de bonne aventure"
+},
+"ids": {},
+"n": 12
+},
+"diptych-of-maarten-van-nieuwenhove": {
+"q": "Q2711706",
+"creator": "Q106851",
+"ty": [
+"diptych",
+"painting"
+],
+"years": [
+1487
+],
+"d": 0,
+"titles": {
+"nl": "Diptiek van Maarten van Nieuwenhoven: Maria met kind op een kussen"
+},
+"ids": {},
+"n": 12
+},
+"red-cavalry-riding": {
+"q": "Q1523506",
+"creator": "Q130777",
+"ty": [
+"painting"
+],
+"years": [
+1932
+],
+"d": 0,
+"titles": {
+"ru": "Скачет красная конница"
+},
+"ids": {},
+"n": 12
+},
+"the-just-judges": {
+"q": "Q2157202",
+"creator": "Q102272",
+"ty": [
+"painting"
+],
+"years": [
+1432
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"the-martyrdom-of-saint-ursula": {
+"q": "Q1132486",
+"creator": "Q42207",
+"ty": [
+"painting"
+],
+"years": [
+1610
+],
+"d": 0,
+"titles": {
+"en": "The Martyrdom of Saint Ursula"
+},
+"ids": {},
+"n": 12
+},
+"masked-ball-at-the-opera": {
+"q": "Q1163504",
+"creator": "Q40599",
+"ty": [
+"painting"
+],
+"years": [
+1873
+],
+"d": 0,
+"titles": {
+"en": "Masked Ball at the Opera"
+},
+"ids": {},
+"n": 12
+},
+"the-tower-of-blue-horses": {
+"q": "Q1197647",
+"creator": "Q44054",
+"ty": [
+"painting"
+],
+"years": [
+1913
+],
+"d": 0,
+"titles": {
+"de": "Der Turm der blauen Pferde"
+},
+"ids": {},
+"n": 12
+},
+"bonaparte-at-the-pont-darcole": {
+"q": "Q1282978",
+"creator": "Q216999",
+"ty": [
+"painting"
+],
+"years": [
+1796
+],
+"d": 0,
+"titles": {
+"fr": "Le Général Bonaparte au pont d'Arcole.17 novembre 1796"
+},
+"ids": {},
+"n": 12
+},
+"rye-fields": {
+"q": "Q4396378",
+"creator": "Q193064",
+"ty": [
+"painting"
+],
+"years": [
+1878
+],
+"d": 0,
+"titles": {
+"pl": "Żyto",
+"ru": "Рожь"
+},
+"ids": {},
+"n": 12
+},
+"the-swan-princess": {
+"q": "Q4503153",
+"creator": "Q215100",
+"ty": [
+"painting"
+],
+"years": [
+1900
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"black-circle": {
+"q": "Q4518897",
+"creator": "Q130777",
+"ty": [
+"painting"
+],
+"years": [
+1924
+],
+"d": 0,
+"titles": {
+"ru": "Чёрный круг"
+},
+"ids": {},
+"n": 12
+},
+"saturn": {
+"q": "Q6122115",
+"creator": "Q5599",
+"ty": [
+"painting"
+],
+"years": [
+1637
+],
+"d": 0,
+"titles": {
+"en": "Saturn (Ovid, Fasti, IV, 197-200)",
+"nl": "Saturnus (Ovidius, Fasti, IV, 197-200)"
+},
+"ids": {},
+"n": 12
+},
+"portrait-of-winston-churchill": {
+"q": "Q7649946",
+"creator": "Q581763",
+"ty": [
+"destroyed artwork",
+"painting"
+],
+"years": [
+1954
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"sleep-and-his-half-brother-death": {
+"q": "Q7539742",
+"creator": "Q212754",
+"ty": [
+"painting"
+],
+"years": [
+1874
+],
+"d": 0,
+"titles": {
+"pl": "Sen i jego brat Śmierć"
+},
+"ids": {},
+"n": 12
+},
+"three-studies-of-lucian-freud": {
+"q": "Q15148999",
+"creator": "Q154340",
+"ty": [
+"painting",
+"triptych"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"witches-flight": {
+"q": "Q15728649",
+"creator": "Q5432",
+"ty": [
+"painting"
+],
+"years": [
+1798
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"snow-storm-steam-boat-off-a-harbours-mou": {
+"q": "Q16038731",
+"creator": "Q159758",
+"ty": [
+"painting"
+],
+"years": [
+1842
+],
+"d": 0,
+"titles": {
+"en": "Snow Storm – Steam Boat off a Harbour’s Mouth"
+},
+"ids": {},
+"n": 12
+},
+"comtesse-dhaussonville": {
+"q": "Q17189258",
+"creator": "Q23380",
+"ty": [
+"painting"
+],
+"years": [
+1845
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"madame-de-pompadour": {
+"q": "Q18552705",
+"creator": "Q180932",
+"ty": [
+"painting"
+],
+"years": [
+1759
+],
+"d": 0,
+"titles": {
+"en": "Madame de Pompadour"
+},
+"ids": {},
+"n": 12
+},
+"self-portrait-with-a-bandaged-ear": {
+"q": "Q19363214",
+"creator": "Q5582",
+"ty": [
+"painting"
+],
+"years": [
+1889
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"hope-ii": {
+"q": "Q19883512",
+"creator": "Q34661",
+"ty": [
+"painting"
+],
+"years": [
+1907
+],
+"d": 0,
+"titles": {
+"en": "Hope, II"
+},
+"ids": {},
+"n": 12
+},
+"gas": {
+"q": "Q21655444",
+"creator": "Q203401",
+"ty": [
+"painting"
+],
+"years": [
+1940
+],
+"d": 0,
+"titles": {
+"en": "Gas"
+},
+"ids": {},
+"n": 12
+},
+"christ-of-saint-john-of-the-cross": {
+"q": "Q25749",
+"creator": "Q5577",
+"ty": [
+"painting"
+],
+"years": [
+1951
+],
+"d": 0,
+"titles": {
+"en": "Christ of St John of the Cross"
+},
+"ids": {},
+"n": 12
+},
+"leda-atomica": {
+"q": "Q133508",
+"creator": "Q5577",
+"ty": [
+"painting"
+],
+"years": [
+1949
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"swans-reflecting-elephants": {
+"q": "Q172558",
+"creator": "Q5577",
+"ty": [
+"painting"
+],
+"years": [
+1937
+],
+"d": 0,
+"titles": {
+"pl": "Łabędzie odbijające się w wodzie jako słonie",
+"en": "Swans Reflecting Elephants"
+},
+"ids": {},
+"n": 11
+},
+"the-temptation-of-st-anthony": {
+"q": "Q94845",
+"creator": "Q5577",
+"ty": [
+"painting"
+],
+"years": [
+1946
+],
+"d": 0,
+"titles": {
+"en": "The Temptation of St. Anthony"
+},
+"ids": {},
+"n": 11
+},
+"the-unequal-marriage": {
+"q": "Q3918079",
+"creator": "Q6394591",
+"ty": [
+"painting"
+],
+"years": [
+1875
+],
+"d": 13,
+"titles": {
+"ru": "Неравный брак"
+},
+"ids": {},
+"n": 11
+},
+"boyarina-morozova": {
+"q": "Q4095553",
+"creator": "Q110228",
+"ty": [
+"painting"
+],
+"years": [
+1887
+],
+"d": 0,
+"titles": {
+"ru": "Боярыня Морозова"
+},
+"ids": {},
+"n": 11
+},
+"the-vladimirka": {
+"q": "Q4113083",
+"creator": "Q211356",
+"ty": [
+"painting"
+],
+"years": [
+1892
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"consequences-of-war": {
+"q": "Q3687201",
+"creator": "Q5599",
+"ty": [
+"painting"
+],
+"years": [
+1637
+],
+"d": 0,
+"titles": {
+"en": "Horrors of War (Consequences of War)"
+},
+"ids": {},
+"n": 11
+},
+"the-hanged-mans-house": {
+"q": "Q3821663",
+"creator": "Q35548",
+"ty": [
+"painting"
+],
+"years": [
+1873
+],
+"d": 0,
+"titles": {
+"fr": "La Maison du pendu, Auvers-sur-Oise"
+},
+"ids": {},
+"n": 11
+},
+"portrait-of-a-kleptomaniac": {
+"q": "Q2459266",
+"creator": "Q184212",
+"ty": [
+"painting"
+],
+"years": [
+1820
+],
+"d": 0,
+"titles": {
+"en": "Portrait of a Kleptomaniac",
+"fr": "Portrait d'un cleptomane",
+"nl": "Portret van een kleptomaan"
+},
+"ids": {},
+"n": 11
+},
+"a-dance-to-the-music-of-time": {
+"q": "Q2513438",
+"creator": "Q41554",
+"ty": [
+"painting"
+],
+"years": [
+1635
+],
+"d": 0,
+"titles": {
+"en": "A Dance to the Music of Time"
+},
+"ids": {},
+"n": 11
+},
+"the-agnew-clinic": {
+"q": "Q2811576",
+"creator": "Q214905",
+"ty": [
+"painting"
+],
+"years": [
+1889
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"autumn-rhythm-number-30": {
+"q": "Q2873092",
+"creator": "Q37571",
+"ty": [
+"painting"
+],
+"years": [
+1950
+],
+"d": 0,
+"titles": {
+"en": "Autumn Rhythm (Number 30)"
+},
+"ids": {},
+"n": 11
+},
+"the-death-of-actaeon": {
+"q": "Q2898121",
+"creator": "Q47551",
+"ty": [
+"painting"
+],
+"years": [
+1567
+],
+"d": 0,
+"titles": {
+"en": "The Death of Actaeon"
+},
+"ids": {},
+"n": 11
+},
+"the-dead-toreador": {
+"q": "Q3203711",
+"creator": "Q40599",
+"ty": [
+"painting"
+],
+"years": [
+1864
+],
+"d": 0,
+"titles": {
+"en": "The Dead Toreador"
+},
+"ids": {},
+"n": 11
+},
+"death-of-the-virgin-goes": {
+"q": "Q655657",
+"creator": "Q215251",
+"ty": [
+"painting"
+],
+"years": [
+1500
+],
+"d": 25,
+"titles": {
+"en": "Death of the Virgin",
+"nl": "Het sterfbed van Maria"
+},
+"ids": {},
+"n": 11
+},
+"madonnina": {
+"q": "Q6728432",
+"creator": "Q2159499",
+"ty": [
+"painting"
+],
+"years": [
+1897
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"landscape-with-charon-crossing-the-styx": {
+"q": "Q3897210",
+"creator": "Q442491",
+"ty": [
+"painting"
+],
+"years": [
+1520
+],
+"d": 0,
+"titles": {
+"en": "Landscape with the crossing of the Styx",
+"nl": "Landschap met het oversteken van de Styx"
+},
+"ids": {},
+"n": 11
+},
+"king-cophetua-and-the-beggar-maid": {
+"q": "Q6411359",
+"creator": "Q216406",
+"ty": [
+"painting"
+],
+"years": [
+1884
+],
+"d": 0,
+"titles": {
+"en": "King Cophetua and the Beggar Maid",
+"pl": "Król Cophetua i żebraczka"
+},
+"ids": {},
+"n": 12
+},
+"jealousy": {
+"q": "Q16939042",
+"creator": "Q41406",
+"ty": [
+"painting"
+],
+"years": [
+1895
+],
+"d": 0,
+"titles": {
+"en": "Jealousy"
+},
+"ids": {},
+"n": 13
+},
+"ulysses-and-the-sirens": {
+"q": "Q5651584",
+"creator": "Q212754",
+"ty": [
+"painting"
+],
+"years": [
+1891
+],
+"d": 0,
+"titles": {
+"en": "Ulysses and the Sirens",
+"cs": "Odysseus a sirény"
+},
+"ids": {},
+"n": 12
+},
+"at-the-moulin-rouge-the-dance": {
+"q": "Q3633443",
+"creator": "Q82445",
+"ty": [
+"painting"
+],
+"years": [
+1890
+],
+"d": 0,
+"titles": {
+"en": "At the Moulin Rouge: The Dance"
+},
+"ids": {},
+"n": 11
+},
+"the-gallant-conversation": {
+"q": "Q5227835",
+"creator": "Q346808",
+"ty": [
+"painting"
+],
+"years": [
+1654
+],
+"d": 0,
+"titles": {
+"fr": "La Remontrance paternelle",
+"nl": "Galante conversatie, bekend als ‘De vaderlijke vermaning’",
+"en": "Gallant Conversation, Known as ‘The Paternal Admonition’",
+"hu": "Gáláns beszélgetés"
+},
+"ids": {},
+"n": 12
 }
 }

@@ -2488,5 +2488,168 @@
 "titles": {},
 "ids": {},
 "n": 3
+},
+"face-to-face": {
+"q": "Q97666444",
+"creator": "Q97666455",
+"ty": [
+"photograph"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"en": "Face to Face"
+},
+"ids": {},
+"n": 2
+},
+"tulsa": {
+"q": "Q7852319",
+"creator": "Q714496",
+"ty": [
+"literary work"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL7209552W"
+},
+"n": 2
+},
+"suburbia": {
+"q": "Q7632409",
+"creator": "Q4910416",
+"ty": [
+"literary work"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL15204121W"
+},
+"n": 1
+},
+"vietnam-inc": {
+"q": "Q7928520",
+"creator": "Q3395389",
+"ty": [
+"literary work"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL3373608W"
+},
+"n": 3
+},
+"kings-of-hollywood": {
+"q": "Q114159402",
+"creator": "Q929707",
+"ty": [
+"photograph"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {
+"en": "Kings of Hollywood"
+},
+"ids": {},
+"n": 1
+},
+"coronation-of-king-george-vi-london": {
+"q": "Q116006654",
+"creator": "Q156567",
+"ty": [
+"photograph"
+],
+"years": [
+1937
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"barricades-on-rue-saint-maur-25-26-june": {
+"q": "Q138652631",
+"creator": "Q136369653",
+"ty": [
+"daguerreotype image",
+"photograph"
+],
+"years": [
+1848
+],
+"d": 0,
+"titles": {
+"fr": "La barricade de la rue Saint-Maur-Popincourt après l'attaque par les troupes du général Lamoricière, le lundi 26 juin 1848"
+},
+"ids": {},
+"n": 1
+},
+"i-scrubs": {
+"q": "Q143249282",
+"creator": "Q379211",
+"ty": [
+"photograph"
+],
+"years": [
+1890
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"winston-churchill-with-a-tommy-gun": {
+"q": "Q135650360",
+"creator": "Q124790656",
+"ty": [
+"photograph"
+],
+"years": [
+1940
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"donald-trump-raised-fist-photographs": {
+"q": "Q127425638",
+"creator": "Q5415560",
+"ty": [
+"photograph"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"rhodes-ufo-photographs": {
+"q": "Q112039795",
+"creator": "Q114163983",
+"ty": [
+"photograph"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 2
 }
 }
