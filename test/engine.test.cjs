@@ -29,6 +29,11 @@ T('equità: stessa domanda, opere diverse ma tutte vicine; nessuna opera fuori d
 T('dove vederle: ogni indirizzo appartiene a un\'opera e ha la forma giusta',()=>{const D=require('../src/dove.json'),F={img:/^[^\/<>|]+\.\w{3,4}$/,yt:/^[\w-]{11}$/,sp:/^[A-Za-z0-9]{22}$/,gut:/^\d+$/};for(const i in D){A(E.byId[i],i);for(const k in D[i])A(F[k].test(D[i][k]),i+' '+k+' '+D[i][k])}A(Object.keys(D).length>2000)});
 T('coppie',()=>{for(let i=0;i<50;i++){const p=E.pairs(st(),rnd);A.equal(p.length,6);A.equal(new Set(p.flat()).size,12);p.forEach(([a,b])=>A(E.byId[a].art!==E.byId[b].art))}});
 T('ricerca',()=>{const q=(x,f)=>E.search(x,f).map(e=>e.id);A(q('JETEE marker').includes('la-jetee'));A(q('brancusi').length===3);A(q('la jetée')[0]==='la-jetee');A.equal(q('zzzz').length,0);A.equal(q('').length,CAT.length);A(q('memoria film').length>0);A(q('Тарковский').includes('tarkovsky'));A(q('giappone',{art:'photo'}).every(i=>E.byId[i].art==='photo'))});
+T('schede doppie unite: voti e note passano su quella rimasta, il resto non cambia',()=>{
+  const S=st([ev('la-jetee','liked'),ev('harvest-death','liked'),ev('heavy-metal','soso'),ev('heavy-metal-2','liked')],{notes:{'harvest-death':'nebbia','heavy-metal':'uno','heavy-metal-2':'due'},shown:['harvest-death','la-jetee']});
+  const r=E.parseBackup(E.makeBackup(S)).ok;A(r);A.deepEqual(r.log.map(x=>[x.id,x.a]),[['la-jetee','liked'],['a-harvest-of-death','liked'],['heavy-metal','soso']]);
+  A.deepEqual(r.notes,{'heavy-metal':'uno\ndue','a-harvest-of-death':'nebbia'});A.deepEqual(r.shown,['a-harvest-of-death','la-jetee']);
+  for(const i of ['harvest-death','heavy-metal-2'])A(!E.byId[i])});
 T('backup',()=>{const S=st(liked,{notes:{'la-jetee':'ciao "x"'},muted:['theme:love','scale:pace']});A.deepEqual(E.parseBackup(E.makeBackup(S)).ok,S);
   for(const bad of ['','{}','[]','null','ciao','{"app":"goodnose","v":9}',E.makeBackup({...S,log:[{id:'opera-che-non-esiste',a:'liked',t:1,r:[]}]}),E.makeBackup({...S,log:[{id:'constructor',a:'liked',t:1,r:[]}]}),E.makeBackup({...S,log:[...liked,liked[0]]}),E.makeBackup({...S,notes:[]}),E.makeBackup({...S,muted:['x:y']}),E.makeBackup(S).slice(0,-5)])A(E.parseBackup(bad).err,bad)});
 T('tratto rimosso',()=>{A(!('theme:memory' in E.taste(liked,['theme:memory']).p));A(E.traits(E.taste(liked)).length>3)});

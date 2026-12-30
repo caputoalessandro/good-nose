@@ -305,10 +305,26 @@ function makeEngine(CAT, LAB) {
   const MAXNOTE = 5000;
   const isObj = v => v && typeof v === 'object' && !Array.isArray(v);
   const okKey = k => typeof k === 'string' && (Object.hasOwn(W, k) || (k.startsWith('scale:') && SCALES.includes(k.slice(6))));
+  /* Schede doppie unite in una: chi le aveva nel taccuino ritrova voti e note su quella rimasta */
+  const MERGED = { 'harvest-death': 'a-harvest-of-death', 'heavy-metal-2': 'heavy-metal' };
+  function renamed(d) {
+    const to = i => Object.hasOwn(MERGED, i) ? MERGED[i] : i;
+    if (Array.isArray(d.log) && d.log.some(x => isObj(x) && to(x.id) !== x.id)) {
+      const ids = d.log.map(x => isObj(x) ? to(x.id) : x);
+      d.log = d.log.map((x, i) => isObj(x) ? { ...x, id: ids[i] } : x).filter((x, i) => ids[i] === d.log[i]?.id || !d.log.some(y => isObj(y) && y.id === ids[i]));
+    }
+    if (isObj(d.notes)) for (const old of Object.keys(MERGED)) if (Object.hasOwn(d.notes, old)) {
+      const a = d.notes[MERGED[old]], b = d.notes[old]; delete d.notes[old];
+      d.notes[MERGED[old]] = typeof a === 'string' && a && typeof b === 'string' ? (a + '\n' + b).slice(0, MAXNOTE) : b;
+    }
+    if (Array.isArray(d.shown)) d.shown = d.shown.map(to);
+    return d;
+  }
   function parseBackup(text) {
     let d; try { d = JSON.parse(text); } catch { return { err: 'json' }; }
     if (!isObj(d) || d.app !== 'goodnose') return { err: 'app' };
     if (d.v !== 1) return { err: 'version' };
+    d = renamed(d);
     const seen = new Set(), isId = i => typeof i === 'string' && Object.hasOwn(byId, i);
     const good = Array.isArray(d.log) && d.log.every(x => isObj(x) && isId(x.id) && !seen.has(x.id) && seen.add(x.id) && STATUSES.includes(x.a) && Number.isFinite(x.t) && Array.isArray(x.r) && x.r.every(r => Object.hasOwn(reasonById, r)))
       && isObj(d.notes) && Object.entries(d.notes).every(([k, v]) => isId(k) && typeof v === 'string' && v.length <= MAXNOTE)
