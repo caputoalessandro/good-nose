@@ -35149,5 +35149,1950 @@
 "imdb": "tt0063850"
 },
 "n": 31
+},
+"army-of-shadows": {
+"q": "Q681225",
+"creator": "Q168693",
+"ty": [
+"film"
+],
+"years": [
+1969,
+1970,
+1971,
+1972,
+1975,
+1978,
+1983
+],
+"d": 0,
+"titles": {
+"fr": "L'Armée des ombres"
+},
+"ids": {
+"imdb": "tt0064040"
+},
+"n": 34
+},
+"le-cercle-rouge": {
+"q": "Q1416440",
+"creator": "Q168693",
+"ty": [
+"film"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"fr": "Le Cercle rouge"
+},
+"ids": {
+"imdb": "tt0065531"
+},
+"n": 32
+},
+"elevator-to-the-gallows": {
+"q": "Q950893",
+"creator": "Q55392",
+"ty": [
+"film"
+],
+"years": [
+1958
+],
+"d": 0,
+"titles": {
+"fr": "Ascenseur pour l'échafaud"
+},
+"ids": {
+"imdb": "tt0051378"
+},
+"n": 33
+},
+"la-piscine": {
+"q": "Q210182",
+"creator": "Q599020",
+"ty": [
+"film"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"fr": "La Piscine"
+},
+"ids": {
+"imdb": "tt0064816"
+},
+"n": 33
+},
+"a-woman-is-a-woman": {
+"q": "Q2625031",
+"creator": "Q53001",
+"ty": [
+"film"
+],
+"years": [
+1961
+],
+"d": 0,
+"titles": {
+"fr": "Une femme est une femme"
+},
+"ids": {
+"imdb": "tt0055572"
+},
+"n": 33
+},
+"port-of-shadows": {
+"q": "Q1544333",
+"creator": "Q52409",
+"ty": [
+"film"
+],
+"years": [
+1938,
+1939
+],
+"d": 0,
+"titles": {
+"fr": "Le Quai des brumes"
+},
+"ids": {
+"imdb": "tt0030643"
+},
+"n": 30
+},
+"la-grande-bouffe": {
+"q": "Q470330",
+"creator": "Q53018",
+"ty": [
+"film"
+],
+"years": [
+1973,
+1974,
+1975,
+1977,
+1978,
+1979,
+1984
+],
+"d": 0,
+"titles": {
+"fr": "La Grande Bouffe"
+},
+"ids": {
+"imdb": "tt0070130"
+},
+"n": 32
+},
+"the-exterminating-angel": {
+"q": "Q332427",
+"creator": "Q51545",
+"ty": [
+"film"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"es": "El ángel exterminador"
+},
+"ids": {
+"imdb": "tt0056732"
+},
+"n": 32
+},
+"tristana": {
+"q": "Q1321880",
+"creator": "Q51545",
+"ty": [
+"film"
+],
+"years": [
+1970,
+1971,
+1972,
+1975
+],
+"d": 0,
+"titles": {
+"es": "Tristana"
+},
+"ids": {
+"imdb": "tt0066491"
+},
+"n": 34
+},
+"leclisse": {
+"q": "Q1468980",
+"creator": "Q55433",
+"ty": [
+"film"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"it": "L'eclisse"
+},
+"ids": {
+"imdb": "tt0056736"
+},
+"n": 32
+},
+"the-passenger": {
+"q": "Q828725",
+"creator": "Q55433",
+"ty": [
+"film"
+],
+"years": [
+1975,
+1976,
+1980
+],
+"d": 0,
+"titles": {
+"it": "Professione: reporter",
+"en": "The Passenger"
+},
+"ids": {
+"imdb": "tt0073580"
+},
+"n": 30
+},
+"bitter-rice": {
+"q": "Q147921",
+"creator": "Q53016",
+"ty": [
+"film"
+],
+"years": [
+1949
+],
+"d": 0,
+"titles": {
+"it": "Riso amaro"
+},
+"ids": {
+"imdb": "tt0040737"
+},
+"n": 32
+},
+"ossessione": {
+"q": "Q547226",
+"creator": "Q13888",
+"ty": [
+"film"
+],
+"years": [
+1943
+],
+"d": 0,
+"titles": {
+"it": "Ossessione"
+},
+"ids": {
+"imdb": "tt0035160"
+},
+"n": 33
+},
+"the-damned": {
+"q": "Q637849",
+"creator": "Q13888",
+"ty": [
+"film"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"en": "The Damned"
+},
+"ids": {
+"imdb": "tt0064118"
+},
+"n": 34
+},
+"ludwig": {
+"q": "Q700765",
+"creator": "Q13888",
+"ty": [
+"film"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"it": "Ludwig"
+},
+"ids": {
+"imdb": "tt0068883"
+},
+"n": 29
+},
+"the-garden-of-the-finzi-continis": {
+"q": "Q683014",
+"creator": "Q53004",
+"ty": [
+"film"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"it": "Il giardino dei Finzi-Contini"
+},
+"ids": {
+"imdb": "tt0065777"
+},
+"n": 34
+},
+"a-special-day": {
+"q": "Q249782",
+"creator": "Q53037",
+"ty": [
+"film"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"it": "Una giornata particolare"
+},
+"ids": {
+"imdb": "tt0076085"
+},
+"n": 33
+},
+"big-deal-on-madonna-street": {
+"q": "Q1233716",
+"creator": "Q53026",
+"ty": [
+"film"
+],
+"years": [
+1958
+],
+"d": 0,
+"titles": {
+"it": "I soliti ignoti"
+},
+"ids": {
+"imdb": "tt0052216"
+},
+"n": 33
+},
+"they-call-me-trinity": {
+"q": "Q598709",
+"creator": "Q938708",
+"ty": [
+"film"
+],
+"years": [
+1970,
+1971,
+1972,
+1973,
+1976,
+1979,
+1988
+],
+"d": 0,
+"titles": {
+"it": "Lo chiamavano Trinità…"
+},
+"ids": {
+"imdb": "tt0067355"
+},
+"n": 34
+},
+"caesar-must-die": {
+"q": "Q1059540",
+"creator": "Q7008165",
+"ty": [
+"film"
+],
+"years": [
+2012,
+2013
+],
+"d": 0,
+"titles": {
+"it": "Cesare deve morire"
+},
+"ids": {
+"imdb": "tt2177511"
+},
+"n": 34
+},
+"germany-year-zero": {
+"q": "Q540624",
+"creator": "Q53003",
+"ty": [
+"film"
+],
+"years": [
+1948,
+1949,
+1951,
+1952
+],
+"d": 0,
+"titles": {
+"it": "Germania anno zero"
+},
+"ids": {
+"imdb": "tt0039417"
+},
+"n": 32
+},
+"the-last-laugh": {
+"q": "Q258830",
+"creator": "Q55412",
+"ty": [
+"film"
+],
+"years": [
+1924,
+1925
+],
+"d": 0,
+"titles": {
+"de": "Der letzte Mann"
+},
+"ids": {
+"imdb": "tt0015064"
+},
+"n": 32
+},
+"the-phantom-carriage": {
+"q": "Q1193655",
+"creator": "Q55170",
+"ty": [
+"film"
+],
+"years": [
+1921,
+1922
+],
+"d": 0,
+"titles": {
+"sv": "Körkarlen"
+},
+"ids": {
+"imdb": "tt0012364"
+},
+"n": 32
+},
+"winter-light": {
+"q": "Q842067",
+"creator": "Q7546",
+"ty": [
+"film"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"sv": "Nattvardsgästerna"
+},
+"ids": {
+"imdb": "tt0057358"
+},
+"n": 33
+},
+"the-silence": {
+"q": "Q464651",
+"creator": "Q7546",
+"ty": [
+"film"
+],
+"years": [
+1963,
+1964
+],
+"d": 0,
+"titles": {
+"sv": "Tystnaden"
+},
+"ids": {
+"imdb": "tt0057611"
+},
+"n": 32
+},
+"hour-of-the-wolf": {
+"q": "Q918111",
+"creator": "Q7546",
+"ty": [
+"film"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"sv": "Vargtimmen"
+},
+"ids": {
+"imdb": "tt0063759"
+},
+"n": 32
+},
+"the-magician": {
+"q": "Q1078890",
+"creator": "Q7546",
+"ty": [
+"film"
+],
+"years": [
+1958
+],
+"d": 0,
+"titles": {
+"sv": "Ansiktet"
+},
+"ids": {
+"imdb": "tt0051365"
+},
+"n": 29
+},
+"the-emigrants": {
+"q": "Q564802",
+"creator": "Q381876",
+"ty": [
+"film"
+],
+"years": [
+1971,
+1972,
+1973,
+1974,
+1975,
+1977
+],
+"d": 0,
+"titles": {
+"sv": "Utvandrarna"
+},
+"ids": {
+"imdb": "tt0067919"
+},
+"n": 29
+},
+"the-celebration": {
+"q": "Q841958",
+"creator": "Q314287",
+"ty": [
+"film"
+],
+"years": [
+1998,
+1999
+],
+"d": 0,
+"titles": {
+"da": "Festen"
+},
+"ids": {
+"imdb": "tt0154420"
+},
+"n": 34
+},
+"in-a-better-world": {
+"q": "Q954182",
+"creator": "Q236148",
+"ty": [
+"film"
+],
+"years": [
+2010,
+2011
+],
+"d": 0,
+"titles": {
+"da": "Hævnen"
+},
+"ids": {
+"imdb": "tt1340107"
+},
+"n": 33
+},
+"the-man-without-a-past": {
+"q": "Q944984",
+"creator": "Q276186",
+"ty": [
+"film"
+],
+"years": [
+2002,
+2003
+],
+"d": 0,
+"titles": {
+"fi": "Mies vailla menneisyyttä"
+},
+"ids": {
+"imdb": "tt0311519"
+},
+"n": 33
+},
+"show-me-love": {
+"q": "Q304394",
+"creator": "Q319849",
+"ty": [
+"film"
+],
+"years": [
+1998,
+1999,
+2000,
+2001,
+2003
+],
+"d": 0,
+"titles": {
+"sv": "Fucking Åmål"
+},
+"ids": {
+"imdb": "tt0150662"
+},
+"n": 32
+},
+"a-man-called-ove": {
+"q": "Q21935502",
+"creator": "Q5649107",
+"ty": [
+"film"
+],
+"years": [
+2015,
+2016
+],
+"d": 0,
+"titles": {
+"sv": "En man som heter Ove"
+},
+"ids": {
+"imdb": "tt4080728"
+},
+"n": 34
+},
+"the-worst-person-in-the-world": {
+"q": "Q107089587",
+"creator": "Q653571",
+"ty": [
+"film"
+],
+"years": [
+2021,
+2022
+],
+"d": 0,
+"titles": {
+"no": "Verdens verste menneske",
+"en": "The Worst Person in the World",
+"fr": "Julie (en 12 chapitres)"
+},
+"ids": {
+"imdb": "tt10370710"
+},
+"n": 33
+},
+"sentimental-value": {
+"q": "Q130284179",
+"creator": "Q653571",
+"ty": [
+"film"
+],
+"years": [
+2025,
+2026
+],
+"d": 0,
+"titles": {
+"no": "Affeksjonsverdi"
+},
+"ids": {
+"imdb": "tt27714581"
+},
+"n": 42
+},
+"the-square-ostlund": {
+"q": "Q27237522",
+"creator": "Q211228",
+"ty": [
+"film"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "The Square"
+},
+"ids": {
+"imdb": "tt4995790",
+"musicbrainz": "84dc2080-6494-4099-a7cf-2d3c02159fd0"
+},
+"n": 41
+},
+"the-enigma-of-kaspar-hauser": {
+"q": "Q695888",
+"creator": "Q44131",
+"ty": [
+"film"
+],
+"years": [
+1974,
+1975
+],
+"d": 0,
+"titles": {
+"de": "Jeder für sich und Gott gegen alle"
+},
+"ids": {
+"imdb": "tt0071691"
+},
+"n": 32
+},
+"the-bridge-wicki": {
+"q": "Q509003",
+"creator": "Q78924",
+"ty": [
+"film"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"de": "Die Brücke"
+},
+"ids": {
+"imdb": "tt0052654"
+},
+"n": 32
+},
+"sophie-scholl-the-final-days": {
+"q": "Q311626",
+"creator": "Q67266",
+"ty": [
+"film"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"de": "Sophie Scholl – Die letzten Tage"
+},
+"ids": {
+"imdb": "tt0426578"
+},
+"n": 33
+},
+"nowhere-in-africa": {
+"q": "Q316018",
+"creator": "Q62956",
+"ty": [
+"film"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"de": "Nirgendwo in Afrika"
+},
+"ids": {
+"imdb": "tt0161860"
+},
+"n": 33
+},
+"the-counterfeiters-ruzowitzky": {
+"q": "Q167411",
+"creator": "Q93833",
+"ty": [
+"film"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"nb": "Falskmyntnerne i Sachsenhausen",
+"de": "Die Fälscher"
+},
+"ids": {
+"imdb": "tt0813547"
+},
+"n": 38
+},
+"funny-games": {
+"q": "Q696928",
+"creator": "Q84199",
+"ty": [
+"film"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"en": "Funny Games"
+},
+"ids": {
+"imdb": "tt0119167"
+},
+"n": 32
+},
+"bagdad-cafe": {
+"q": "Q513716",
+"creator": "Q61128",
+"ty": [
+"film"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"en": "Bagdad Café"
+},
+"ids": {
+"imdb": "tt0095801"
+},
+"n": 29
+},
+"kana": {
+"q": "Q94792",
+"creator": "Q106685",
+"ty": [
+"film"
+],
+"years": [
+1956,
+1957,
+1958,
+1959
+],
+"d": 0,
+"titles": {
+"pl": "Kanał"
+},
+"ids": {
+"imdb": "tt0050585"
+},
+"n": 33
+},
+"the-tenant": {
+"q": "Q129873",
+"creator": "Q51552",
+"ty": [
+"film"
+],
+"years": [
+1976,
+1977
+],
+"d": 0,
+"titles": {
+"fr": "Le Locataire"
+},
+"ids": {
+"imdb": "tt0074811"
+},
+"n": 33
+},
+"repulsion": {
+"q": "Q954816",
+"creator": "Q51552",
+"ty": [
+"film"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"en": "Repulsion"
+},
+"ids": {
+"imdb": "tt0059646"
+},
+"n": 31
+},
+"carnage": {
+"q": "Q169564",
+"creator": "Q51552",
+"ty": [
+"film"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"en": "Carnage"
+},
+"ids": {
+"imdb": "tt1692486"
+},
+"n": 38
+},
+"loves-of-a-blonde": {
+"q": "Q1214524",
+"creator": "Q51525",
+"ty": [
+"film"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"cs": "Lásky jedné plavovlásky"
+},
+"ids": {
+"imdb": "tt0059415"
+},
+"n": 34
+},
+"kolya": {
+"q": "Q1141186",
+"creator": "Q504463",
+"ty": [
+"film"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"cs": "Kolja"
+},
+"ids": {
+"imdb": "tt0116790"
+},
+"n": 42
+},
+"before-the-rain": {
+"q": "Q911013",
+"creator": "Q558481",
+"ty": [
+"film"
+],
+"years": [
+1994,
+1995
+],
+"d": 0,
+"titles": {
+"en": "Before the Rain"
+},
+"ids": {
+"imdb": "tt0110882"
+},
+"n": 34
+},
+"grbavica": {
+"q": "Q116171",
+"creator": "Q83487",
+"ty": [
+"film"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"bs": "Grbavica"
+},
+"ids": {
+"imdb": "tt0464029"
+},
+"n": 33
+},
+"quo-vadis-aida": {
+"q": "Q97765712",
+"creator": "Q83487",
+"ty": [
+"film"
+],
+"years": [
+2020,
+2021
+],
+"d": 0,
+"titles": {
+"en": "Quo Vadis, Aida?"
+},
+"ids": {
+"imdb": "tt8633462"
+},
+"n": 34
+},
+"mother-pudovkin": {
+"q": "Q1214957",
+"creator": "Q55195",
+"ty": [
+"film"
+],
+"years": [
+1926
+],
+"d": 0,
+"titles": {
+"ru": "Мать"
+},
+"ids": {
+"imdb": "tt0017128"
+},
+"n": 32
+},
+"october-eisenstein": {
+"q": "Q1156836",
+"creator": "Q8003",
+"ty": [
+"film"
+],
+"years": [
+1927
+],
+"d": 1,
+"titles": {
+"ru": "Октябрь"
+},
+"ids": {
+"imdb": "tt0018217"
+},
+"n": 38
+},
+"aelita": {
+"q": "Q380803",
+"creator": "Q503219",
+"ty": [
+"film"
+],
+"years": [
+1924
+],
+"d": 0,
+"titles": {
+"ru": "Аэлита"
+},
+"ids": {
+"imdb": "tt0014646"
+},
+"n": 32
+},
+"the-ascent": {
+"q": "Q760053",
+"creator": "Q138477",
+"ty": [
+"film"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"ru": "Восхождение"
+},
+"ids": {
+"imdb": "tt0075404"
+},
+"n": 28
+},
+"the-dawns-here-are-quiet": {
+"q": "Q714531",
+"creator": "Q734925",
+"ty": [
+"film"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"ru": "А зори здесь тихие"
+},
+"ids": {
+"imdb": "tt0068161"
+},
+"n": 34
+},
+"white-sun-of-the-desert": {
+"q": "Q2306068",
+"creator": "Q1927433",
+"ty": [
+"film"
+],
+"years": [
+1969,
+1970
+],
+"d": 0,
+"titles": {
+"ru": "Белое солнце пустыни"
+},
+"ids": {
+"imdb": "tt0066565"
+},
+"n": 41
+},
+"kidnapping-caucasian-style": {
+"q": "Q1953944",
+"creator": "Q312480",
+"ty": [
+"film"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"ru": "Кавказская пленница, или Новые приключения Шурика"
+},
+"ids": {
+"imdb": "tt0060584"
+},
+"n": 40
+},
+"office-romance": {
+"q": "Q2528155",
+"creator": "Q381944",
+"ty": [
+"film"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"ru": "Служебный роман"
+},
+"ids": {
+"imdb": "tt0076727",
+"musicbrainz": "cbd56f13-2783-3d32-8650-3fbc94677e11"
+},
+"n": 34
+},
+"mimino": {
+"q": "Q1519753",
+"creator": "Q380252",
+"ty": [
+"film"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"ru": "Мимино"
+},
+"ids": {
+"imdb": "tt0076391"
+},
+"n": 31
+},
+"kin-dza-dza": {
+"q": "Q1415194",
+"creator": "Q380252",
+"ty": [
+"film"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"ru": "Кин-дза-дза!"
+},
+"ids": {
+"imdb": "tt0091341"
+},
+"n": 32
+},
+"russian-ark": {
+"q": "Q59721",
+"creator": "Q55172",
+"ty": [
+"film"
+],
+"years": [
+2002,
+2003
+],
+"d": 0,
+"titles": {
+"ru": "Русский ковчег"
+},
+"ids": {
+"imdb": "tt0318034"
+},
+"n": 33
+},
+"the-return": {
+"q": "Q385494",
+"creator": "Q122425",
+"ty": [
+"film"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"ru": "Возвращение"
+},
+"ids": {
+"imdb": "tt0376968"
+},
+"n": 40
+},
+"brother": {
+"q": "Q1192679",
+"creator": "Q557323",
+"ty": [
+"film"
+],
+"years": [
+1997,
+1998
+],
+"d": 0,
+"titles": {
+"ru": "Брат"
+},
+"ids": {
+"imdb": "tt0118767"
+},
+"n": 34
+},
+"the-death-of-stalin": {
+"q": "Q24905490",
+"creator": "Q646929",
+"ty": [
+"film"
+],
+"years": [
+2017,
+2018
+],
+"d": 0,
+"titles": {
+"en": "The Death of Stalin"
+},
+"ids": {
+"imdb": "tt4686844"
+},
+"n": 40
+},
+"merry-christmas-mr-lawrence": {
+"q": "Q696855",
+"creator": "Q55403",
+"ty": [
+"film"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "Merry Christmas, Mr. Lawrence"
+},
+"ids": {
+"imdb": "tt0085933"
+},
+"n": 32
+},
+"red-beard": {
+"q": "Q847709",
+"creator": "Q8006",
+"ty": [
+"film"
+],
+"years": [
+1965,
+1968
+],
+"d": 0,
+"titles": {
+"ja": "赤ひげ"
+},
+"ids": {
+"imdb": "tt0058888"
+},
+"n": 32
+},
+"drunken-angel": {
+"q": "Q1341875",
+"creator": "Q8006",
+"ty": [
+"film"
+],
+"years": [
+1948
+],
+"d": 0,
+"titles": {
+"ja": "醉いどれ天使"
+},
+"ids": {
+"imdb": "tt0040979"
+},
+"n": 34
+},
+"gate-of-hell": {
+"q": "Q862708",
+"creator": "Q723042",
+"ty": [
+"film"
+],
+"years": [
+1953,
+1954
+],
+"d": 0,
+"titles": {
+"ja": "地獄門"
+},
+"ids": {
+"imdb": "tt0045935"
+},
+"n": 34
+},
+"the-host": {
+"q": "Q488222",
+"creator": "Q495980",
+"ty": [
+"film"
+],
+"years": [
+2006,
+2007
+],
+"d": 0,
+"titles": {
+"ko": "괴물"
+},
+"ids": {
+"imdb": "tt0468492"
+},
+"n": 32
+},
+"barfi": {
+"q": "Q2558109",
+"creator": "Q2857813",
+"ty": [
+"film"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"hi": "बर्फी!"
+},
+"ids": {
+"imdb": "tt2082197"
+},
+"n": 33
+},
+"apur-sansar": {
+"q": "Q622376",
+"creator": "Q8873",
+"ty": [
+"film"
+],
+"years": [
+1959,
+1960
+],
+"d": 0,
+"titles": {
+"bn": "অপুর সংসার"
+},
+"ids": {
+"imdb": "tt0052572"
+},
+"n": 31
+},
+"the-past": {
+"q": "Q6357059",
+"creator": "Q334242",
+"ty": [
+"film"
+],
+"years": [
+2013,
+2014
+],
+"d": 0,
+"titles": {
+"fr": "Le Passé"
+},
+"ids": {
+"imdb": "tt2404461"
+},
+"n": 32
+},
+"the-message": {
+"q": "Q588464",
+"creator": "Q380471",
+"ty": [
+"film"
+],
+"years": [
+1976,
+1977,
+1978,
+1979,
+1986
+],
+"d": 0,
+"titles": {
+"en": "The Message"
+},
+"ids": {
+"imdb": "tt0074896"
+},
+"n": 38
+},
+"el-mariachi": {
+"q": "Q840297",
+"creator": "Q47284",
+"ty": [
+"film"
+],
+"years": [
+1992,
+1993
+],
+"d": 0,
+"titles": {
+"es": "El Mariachi"
+},
+"ids": {
+"imdb": "tt0104815"
+},
+"n": 34
+},
+"bad-education": {
+"q": "Q844819",
+"creator": "Q55171",
+"ty": [
+"film"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"es": "La mala educación"
+},
+"ids": {
+"imdb": "tt0275491"
+},
+"n": 42
+},
+"law-of-desire": {
+"q": "Q478076",
+"creator": "Q55171",
+"ty": [
+"film"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"es": "La ley del deseo"
+},
+"ids": {
+"imdb": "tt0093412"
+},
+"n": 29
+},
+"high-heels": {
+"q": "Q650043",
+"creator": "Q55171",
+"ty": [
+"film"
+],
+"years": [
+1991,
+1992
+],
+"d": 0,
+"titles": {
+"es": "Tacones lejanos"
+},
+"ids": {
+"imdb": "tt0103030"
+},
+"n": 28
+},
+"belle-epoque": {
+"q": "Q1675466",
+"creator": "Q381934",
+"ty": [
+"film"
+],
+"years": [
+1992,
+1993
+],
+"d": 0,
+"titles": {
+"es": "Belle Époque"
+},
+"ids": {
+"imdb": "tt0103791"
+},
+"n": 30
+},
+"rec": {
+"q": "Q754474",
+"creator": "Q471000",
+"ty": [
+"film"
+],
+"years": [
+2007,
+2008
+],
+"d": 0,
+"titles": {
+"es": "REC"
+},
+"ids": {
+"imdb": "tt1038988"
+},
+"n": 32
+},
+"the-platform": {
+"q": "Q67628998",
+"creator": "Q68079608",
+"ty": [
+"film"
+],
+"years": [
+2019,
+2020
+],
+"d": 0,
+"titles": {
+"es": "El hoyo"
+},
+"ids": {
+"imdb": "tt8228288"
+},
+"n": 34
+},
+"landscape-in-the-mist": {
+"q": "Q1803756",
+"creator": "Q55168",
+"ty": [
+"film"
+],
+"years": [
+1988,
+1989,
+1990
+],
+"d": 0,
+"titles": {
+"el": "Τοπίο στην Ομίχλη"
+},
+"ids": {
+"imdb": "tt0096288"
+},
+"n": 31
+},
+"never-on-sunday": {
+"q": "Q1423540",
+"creator": "Q260969",
+"ty": [
+"film"
+],
+"years": [
+1960
+],
+"d": 0,
+"titles": {
+"el": "Ποτέ την Κυριακή"
+},
+"ids": {
+"imdb": "tt0054198",
+"musicbrainz": "f0b44a7f-7e9c-3146-bda4-83be24844e16"
+},
+"n": 29
+},
+"monsieur-hulots-holiday": {
+"q": "Q532006",
+"creator": "Q51549",
+"ty": [
+"film"
+],
+"years": [
+1953,
+1955
+],
+"d": 0,
+"titles": {
+"fr": "Les Vacances de monsieur Hulot"
+},
+"ids": {
+"imdb": "tt0046487"
+},
+"n": 31
+},
+"sundays-and-cybele": {
+"q": "Q776623",
+"creator": "Q1384343",
+"ty": [
+"film"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"fr": "Les Dimanches de Ville d'Avray"
+},
+"ids": {
+"imdb": "tt0055910"
+},
+"n": 30
+},
+"monsieur-klein": {
+"q": "Q648168",
+"creator": "Q269357",
+"ty": [
+"film"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"fr": "Monsieur Klein"
+},
+"ids": {
+"imdb": "tt0074916"
+},
+"n": 29
+},
+"betty-blue": {
+"q": "Q850338",
+"creator": "Q505626",
+"ty": [
+"film"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"fr": "37°2 le matin"
+},
+"ids": {
+"imdb": "tt0090563"
+},
+"n": 32
+},
+"the-big-blue": {
+"q": "Q517239",
+"creator": "Q484779",
+"ty": [
+"film"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"fr": "Le Grand Bleu"
+},
+"ids": {
+"imdb": "tt0095250"
+},
+"n": 33
+},
+"jean-de-florette": {
+"q": "Q1315577",
+"creator": "Q298905",
+"ty": [
+"film"
+],
+"years": [
+1986,
+1987
+],
+"d": 0,
+"titles": {
+"fr": "Jean de Florette"
+},
+"ids": {
+"imdb": "tt0091288"
+},
+"n": 33
+},
+"queen-margot": {
+"q": "Q508766",
+"creator": "Q366057",
+"ty": [
+"film"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"fr": "La Reine Margot"
+},
+"ids": {
+"imdb": "tt0110963"
+},
+"n": 30
+},
+"cyrano-de-bergerac-rappeneau": {
+"q": "Q128982",
+"creator": "Q709973",
+"ty": [
+"film"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"fr": "Cyrano de Bergerac"
+},
+"ids": {
+"imdb": "tt0099334"
+},
+"n": 40
+},
+"8-women": {
+"q": "Q274895",
+"creator": "Q266535",
+"ty": [
+"film"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"fr": "Huit Femmes"
+},
+"ids": {
+"imdb": "tt0283832"
+},
+"n": 41
+},
+"rust-and-bone": {
+"q": "Q73803",
+"creator": "Q382389",
+"ty": [
+"film"
+],
+"years": [
+2012,
+2013
+],
+"d": 0,
+"titles": {
+"fr": "De rouille et d'os"
+},
+"ids": {
+"imdb": "tt2053425"
+},
+"n": 33
+},
+"dheepan": {
+"q": "Q19816574",
+"creator": "Q382389",
+"ty": [
+"film"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "Dheepan"
+},
+"ids": {
+"imdb": "tt4082068"
+},
+"n": 38
+},
+"bpm-beats-per-minute": {
+"q": "Q29378617",
+"creator": "Q3437047",
+"ty": [
+"film"
+],
+"years": [
+2017,
+2018,
+2019
+],
+"d": 0,
+"titles": {
+"fr": "120 battements par minute"
+},
+"ids": {
+"imdb": "tt6135348"
+},
+"n": 34
+},
+"the-lover": {
+"q": "Q602927",
+"creator": "Q154490",
+"ty": [
+"film"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"en": "The Lover"
+},
+"ids": {
+"imdb": "tt0101316"
+},
+"n": 32
+},
+"quest-for-fire": {
+"q": "Q451196",
+"creator": "Q154490",
+"ty": [
+"film"
+],
+"years": [
+1981,
+1982
+],
+"d": 0,
+"titles": {
+"fr": "La Guerre du feu"
+},
+"ids": {
+"imdb": "tt0082484"
+},
+"n": 29
+},
+"march-of-the-penguins": {
+"q": "Q330113",
+"creator": "Q940393",
+"ty": [
+"film"
+],
+"years": [
+2005,
+2006,
+2007
+],
+"d": 0,
+"titles": {
+"fr": "La Marche de l'empereur"
+},
+"ids": {
+"imdb": "tt0428803"
+},
+"n": 40
+},
+"joyeux-noel": {
+"q": "Q72090",
+"creator": "Q766656",
+"ty": [
+"film"
+],
+"years": [
+2005,
+2006
+],
+"d": 0,
+"titles": {
+"fr": "Joyeux Noël",
+"ko": "메리 크리스마스"
+},
+"ids": {
+"imdb": "tt0424205"
+},
+"n": 43
+},
+"all-quiet-on-the-western-front-berger": {
+"q": "Q108837349",
+"creator": "Q1291686",
+"ty": [
+"film"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"de": "Im Westen nichts Neues",
+"en": "All Quiet on the Western Front"
+},
+"ids": {
+"imdb": "tt1016150"
+},
+"n": 42
+},
+"the-wave": {
+"q": "Q157973",
+"creator": "Q60766",
+"ty": [
+"film"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"de": "Die Welle"
+},
+"ids": {
+"imdb": "tt1063669"
+},
+"n": 38
+},
+"the-neverending-story-petersen": {
+"q": "Q316555",
+"creator": "Q65321",
+"ty": [
+"film"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"de": "Die unendliche Geschichte"
+},
+"ids": {
+"imdb": "tt0088323"
+},
+"n": 38
 }
 }
