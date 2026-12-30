@@ -47705,5 +47705,279 @@
 "titles": {},
 "ids": {},
 "n": 4
+},
+"justine-durrell": {
+"q": "Q2749203",
+"creator": "Q219784",
+"ty": [
+"literary work"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {
+"en": "Justine"
+},
+"ids": {
+"openlibrary": "OL48302W"
+},
+"n": 7
+},
+"my-family-and-other-animals": {
+"q": "Q1394009",
+"creator": "Q310400",
+"ty": [
+"written work"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {
+"en": "My Family and Other Animals"
+},
+"ids": {
+"openlibrary": "OL10509141W"
+},
+"n": 15
+},
+"the-forsyte-saga": {
+"q": "Q735319",
+"creator": "Q82248",
+"ty": [
+"novel series",
+"written work"
+],
+"years": [
+1906
+],
+"d": 16,
+"titles": {
+"en": "The Forsyte Saga"
+},
+"ids": {
+"openlibrary": "OL879088W"
+},
+"n": 23
+},
+"the-accursed-kings": {
+"q": "Q684593",
+"creator": "Q223949",
+"ty": [
+"novel series"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {
+"fr": "Les Rois maudits"
+},
+"ids": {},
+"n": 22
+},
+"little-house-on-the-prairie": {
+"q": "Q687432",
+"creator": "Q237514",
+"ty": [
+"written work"
+],
+"years": [
+1935
+],
+"d": 0,
+"titles": {
+"en": "Little House on the Prairie"
+},
+"ids": {
+"openlibrary": "OL1719792W"
+},
+"n": 16
+},
+"how-to-train-your-dragon-cowell": {
+"q": "Q857000",
+"creator": "Q456616",
+"ty": [
+"novel series"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 18
+},
+"inkheart": {
+"q": "Q1458903",
+"creator": "Q57971",
+"ty": [
+"literary work"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"de": "Tintenherz"
+},
+"ids": {
+"openlibrary": "OL941669W"
+},
+"n": 21
+},
+"the-clan-of-the-cave-bear": {
+"q": "Q2328959",
+"creator": "Q229996",
+"ty": [
+"literary work"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"en": "The Clan of the Cave Bear"
+},
+"ids": {
+"openlibrary": "OL2746369W"
+},
+"n": 13
+},
+"the-eye-of-the-world": {
+"q": "Q477994",
+"creator": "Q166351",
+"ty": [
+"literary work"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"en": "The Eye of the World"
+},
+"ids": {
+"openlibrary": "OL7924103W"
+},
+"n": 18
+},
+"mistborn-the-final-empire": {
+"q": "Q2778373",
+"creator": "Q457608",
+"ty": [
+"literary work"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "Mistborn: The Final Empire"
+},
+"ids": {
+"openlibrary": "OL5738148W"
+},
+"n": 17
+},
+"the-book-of-three": {
+"q": "Q1989821",
+"creator": "Q366643",
+"ty": [
+"literary work"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {
+"en": "The Book of Three"
+},
+"ids": {
+"openlibrary": "OL270887W"
+},
+"n": 7
+},
+"the-amulet-of-samarkand": {
+"q": "Q2089703",
+"creator": "Q358178",
+"ty": [
+"literary work"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "The Amulet of Samarkand"
+},
+"ids": {
+"openlibrary": "OL15132847W"
+},
+"n": 16
+},
+"the-illuminatus-trilogy": {
+"q": "Q1460253",
+"creator": "Q967627",
+"ty": [
+"literary trilogy",
+"novel series"
+],
+"years": [
+1969,
+1975
+],
+"d": 0,
+"titles": {
+"en": "The Illuminatus! Trilogy"
+},
+"ids": {},
+"n": 18
+},
+"the-twelve-kingdoms": {
+"q": "Q696965",
+"creator": "Q1207530",
+"ty": [
+"novel series"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"ja-hani": "十二国記"
+},
+"ids": {},
+"n": 19
+},
+"shiki": {
+"q": "Q1193200",
+"creator": "Q1207530",
+"ty": [
+"literary work",
+"novel series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "屍鬼"
+},
+"ids": {},
+"n": 19
+},
+"legend-of-the-galactic-heroes": {
+"q": "Q701383",
+"creator": "Q1196609",
+"ty": [
+"novel series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "銀河英雄伝説"
+},
+"ids": {},
+"n": 28
 }
 }

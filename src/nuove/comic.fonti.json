@@ -9757,5 +9757,410 @@
 "openlibrary": "OL5137687W"
 },
 "n": 7
+},
+"the-drifting-classroom": {
+"q": "Q710584",
+"creator": "Q1141948",
+"ty": [
+"manga series"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"ja": "漂流教室"
+},
+"ids": {},
+"n": 7
+},
+"the-legend-of-kamui": {
+"q": "Q3276142",
+"creator": "Q1358489",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "カムイ伝"
+},
+"ids": {},
+"n": 9
+},
+"showa-a-history-of-japan": {
+"q": "Q11302544",
+"creator": "Q669049",
+"ty": [
+"manga series"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"dr-slump": {
+"q": "Q18008936",
+"creator": "Q208582",
+"ty": [
+"media franchise"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "Dr.スランプ"
+},
+"ids": {},
+"n": 31
+},
+"oishinbo": {
+"q": "Q713966",
+"creator": "Q3985315",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "美味しんぼ"
+},
+"ids": {},
+"n": 11
+},
+"biomega": {
+"q": "Q1161512",
+"creator": "Q504482",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "BIOMEGA"
+},
+"ids": {},
+"n": 9
+},
+"blood-on-the-tracks": {
+"q": "Q55526248",
+"creator": "Q11497712",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "血の轍"
+},
+"ids": {},
+"n": 10
+},
+"dead-dead-demons-dededede-destruction": {
+"q": "Q22126280",
+"creator": "Q600217",
+"ty": [
+"manga series"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"ja": "デッドデッドデーモンズデデデデデストラクション"
+},
+"ids": {},
+"n": 13
+},
+"sunny": {
+"q": "Q18154676",
+"creator": "Q1504165",
+"ty": [
+"manga series"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"ja": "Sunny"
+},
+"ids": {},
+"n": 9
+},
+"historie": {
+"q": "Q1192726",
+"creator": "Q1191638",
+"ty": [
+"manga series"
+],
+"years": [
+2003,
+2004
+],
+"d": 0,
+"titles": {
+"ja": "ヒストリエ"
+},
+"ids": {},
+"n": 12
+},
+"blank-canvas": {
+"q": "Q16364167",
+"creator": "Q1049596",
+"ty": [
+"manga series"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"ja": "かくかくしかじか"
+},
+"ids": {},
+"n": 9
+},
+"what-did-you-eat-yesterday": {
+"q": "Q5362533",
+"creator": "Q1065383",
+"ty": [
+"manga series"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"ja": "きのう何食べた?"
+},
+"ids": {},
+"n": 9
+},
+"antique-bakery": {
+"q": "Q485480",
+"creator": "Q1065383",
+"ty": [
+"manga series"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"ja": "西洋骨董洋菓子店"
+},
+"ids": {
+"openlibrary": "OL12516237W"
+},
+"n": 11
+},
+"asadora": {
+"q": "Q102231027",
+"creator": "Q348436",
+"ty": [
+"manga series"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"ja": "連続漫画小説 あさドラ!"
+},
+"ids": {},
+"n": 8
+},
+"new-treasure-island": {
+"q": "Q3211164",
+"creator": "Q193300",
+"ty": [
+"manga series"
+],
+"years": [
+1947
+],
+"d": 0,
+"titles": {
+"ja": "新宝島"
+},
+"ids": {},
+"n": 12
+},
+"gasoline-alley": {
+"q": "Q1137794",
+"creator": "Q1443884",
+"ty": [
+"comic strip"
+],
+"years": [
+1918
+],
+"d": 0,
+"titles": {
+"en": "Gasoline Alley"
+},
+"ids": {
+"openlibrary": "OL6717719W"
+},
+"n": 8
+},
+"signor-bonaventura": {
+"q": "Q1074181",
+"creator": "Q982381",
+"ty": [
+"comic strip"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"silent-sam": {
+"q": "Q4383654",
+"creator": "Q357738",
+"ty": [
+"comic strip"
+],
+"years": [
+1920
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"ally-sloper": {
+"q": "Q2838747",
+"creator": "Q2959347",
+"ty": [
+"comic book series",
+"comics character",
+"conflation"
+],
+"years": [
+1867
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"mutts": {
+"q": "Q1869303",
+"creator": "Q1382202",
+"ty": [
+"comic strip"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"the-wizard-of-id": {
+"q": "Q1852953",
+"creator": "Q898875",
+"ty": [
+"comic strip"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"cybersix": {
+"q": "Q57312467",
+"creator": "Q969372",
+"ty": [
+"comic book series"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"the-goon": {
+"q": "Q3521088",
+"creator": "Q3056386",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"slaine": {
+"q": "Q2067237",
+"creator": "Q4762476",
+"ty": [
+"comic book series"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"batman-white-knight": {
+"q": "Q55075070",
+"creator": "Q3476767",
+"ty": [
+"comic book series"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "Batman: White Knight"
+},
+"ids": {},
+"n": 7
+},
+"lost-girls": {
+"q": "Q2553829",
+"creator": "Q205739",
+"ty": [
+"literary work"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "Lost Girls"
+},
+"ids": {
+"openlibrary": "OL2544809W"
+},
+"n": 7
+},
+"top-10": {
+"q": "Q1091891",
+"creator": "Q205739",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 5
 }
 }
