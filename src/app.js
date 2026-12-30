@@ -2,7 +2,7 @@
 const $ = s => document.querySelector(s), S0 = STR[LANG];
 const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const t = (s, v = {}) => s.replace(/\{(\w+)\}/g, (m, k) => v[k] ?? m);
-const CAT = JSON.parse($('#cat').textContent), LAB = JSON.parse($('#lab').textContent), CTX = JSON.parse($('#ctx').textContent), DOVE = JSON.parse($('#dove').textContent), E = makeEngine(CAT, LAB);
+const CAT = unpack(JSON.parse($('#cat').textContent)), LAB = JSON.parse($('#lab').textContent), DOVE = JSON.parse($('#dove').textContent), E = makeEngine(CAT, LAB);
 const L = o => o[LANG] || o.it, ent = id => E.byId[id], lab = k => L(E.label[k]), low = s => s.charAt(0).toLowerCase() + s.slice(1);
 const T = e => L(e.title), lowLab = k => /^(method|theme|tone|sensation|goal|genre)/.test(k) ? low(lab(k)) : lab(k), names = ks => ks.map(lowLab).join(S0.and);
 const KEY = 'goodnose.v1', SKEY = 'goodnose.s';
@@ -83,9 +83,16 @@ function reasonsUI(id) {
 
 /* ---------- schermate ---------- */
 /* Contesto: il testo scritto per la scheda o, se manca, quello generale di epoca e movimento */
+let CTX = null;
+const ctxReady = () => { // i testi stanno in fondo alla pagina, dopo il programma: possono arrivare più tardi
+  if (!CTX && document.readyState !== 'loading') try { CTX = JSON.parse($('#ctx-' + LANG).textContent); } catch { CTX = {}; }
+  return CTX;
+};
+addEventListener('DOMContentLoaded', () => document.querySelectorAll('[data-ctx]').forEach(x => { x.outerHTML = background(ent(x.dataset.ctx)); }));
 const background = e => {
+  if (!ctxReady()) return `<section class="card ctx" data-ctx="${e.id}"><h2 style="margin-bottom:8px">${S0.ctx}</h2><p>${S0.ctxWait}</p></section>`;
   const own = CTX[e.id], gen = own ? [] : ['context', 'movement'].flatMap(f => E.arr(e[f]).map(x => f + ':' + x)).filter(k => CTX[k]).slice(0, 2);
-  return own || gen.length ? `<section class="card ctx"><h2 style="margin-bottom:8px">${S0.ctx}</h2>${own ? `<p>${esc(L(own))}</p>` : gen.map(k => `<p><b>${esc(lab(k))}.</b> ${esc(L(CTX[k]))}</p>`).join('')}</section>` : '';
+  return own || gen.length ? `<section class="card ctx"><h2 style="margin-bottom:8px">${S0.ctx}</h2>${own ? `<p>${esc(own)}</p>` : gen.map(k => `<p><b>${esc(lab(k))}.</b> ${esc(CTX[k])}</p>`).join('')}</section>` : '';
 };
 const V = {
   home() {

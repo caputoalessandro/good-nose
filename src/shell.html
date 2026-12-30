@@ -17,13 +17,13 @@
 <a class="skip" href="#home"></a>
 <nav></nav>
 <div id="warn" role="status"></div>
-<main></main>
+<main><div id="splash" role="status"><b>Good Nose</b><span>One moment…</span></div></main>
+<script>try { if (localStorage.getItem('goodnose.lang') === 'it') document.querySelector('#splash span').textContent = 'Un momento…'; } catch {}</script>
 <div id="bar" class="bar" hidden></div>
 <div id="toast" class="toast" role="status"></div>
 <dialog aria-labelledby="dT" aria-describedby="dP"></dialog>
 <script type="application/json" id="cat">/*CAT*/</script>
 <script type="application/json" id="lab">/*LAB*/</script>
-<script type="application/json" id="ctx">/*CTX*/</script>
 <script type="application/json" id="dove">/*DOVE*/</script>
 <script type="application/json" id="geo">/*GEO*/</script>
 <script type="application/json" id="rooms">/*ROOMS*/</script>
@@ -32,6 +32,9 @@
 /*JS*/
 }
 </script>
+<!-- I testi di contesto, la parte più lunga, arrivano dopo che l'app è già partita -->
+<script type="application/json" id="ctx-en">/*CTXEN*/</script>
+<script type="application/json" id="ctx-it">/*CTXIT*/</script>
 <!-- Contatore visite. Il titolo è fisso, così non si vede quale scheda è aperta -->
 <script>window.goatcounter = { title: 'Good Nose' }</script>
 <script data-goatcounter="https://brodev-ale.goatcounter.com/count"

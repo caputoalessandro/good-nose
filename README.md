@@ -16,6 +16,8 @@ A web app that recommends art across books, comics, films, music, painting, phot
 node build.mjs
 ```
 
+`build.mjs` scrive il catalogo in forma compatta (`src/pack.js`: ogni frase, etichetta e autore una volta sola) e si ferma se la rilettura non è identica a `src/catalogue.json`. L'avvio è diviso: prima un titolo, poi il programma col catalogo, per ultimi i testi di contesto (`ctx-en`, `ctx-it`, si legge solo la lingua scelta). L'indice di ricerca si prepara alla prima ricerca.
+
 Test (il terzo richiede Playwright): `node test/engine.test.cjs`, `node test/contrast.cjs`, `node test/e2e.cjs`.
 
 ## Come sceglie

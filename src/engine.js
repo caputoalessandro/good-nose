@@ -15,10 +15,11 @@ function makeEngine(CAT, LAB) {
 
   // in ogni famiglia la prima etichetta è la principale: le altre contano meno
   const POS = [1, .8, .65];
-  const tags = {}, tw = {}, df = {};
+  const tags = {}, tw = {}, df = {}, key = Object.fromEntries(Object.keys(FW).map(f => [f, new Map()]));
+  const keyOf = (f, t) => { let k = key[f].get(t); if (!k) key[f].set(t, k = f + ':' + t); return k; };
   for (const e of CAT) {
     const w = tw[e.id] = {};
-    tags[e.id] = Object.keys(FW).flatMap(f => arr(e[f]).map((t, i) => (w[f + ':' + t] = POS[Math.min(i, 2)], f + ':' + t)));
+    tags[e.id] = Object.keys(FW).flatMap(f => arr(e[f]).map((t, i) => { const k = keyOf(f, t); w[k] = POS[Math.min(i, 2)]; return k; }));
     for (const k of tags[e.id]) df[k] = (df[k] || 0) + 1;
   }
   // i tag rari pesano di più; quelli usati in modo vago (LAB.clarity, calcolata da tools/aggiungi.mjs) di meno
@@ -343,7 +344,8 @@ function makeEngine(CAT, LAB) {
   const MAP = { ø: 'o', ł: 'l', đ: 'd', ß: 'ss', æ: 'ae', œ: 'oe', ı: 'i' };
   const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[øłđßæœı]/g, c => MAP[c]).replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
   const label = {}; for (const f in LAB.tags) LAB.tags[f].forEach(t => label[f + ':' + t.id] = t);
-  const idx = CAT.map(e => {
+  let index; // si prepara alla prima ricerca: all'avvio costerebbe troppo
+  const idx = () => index ||= CAT.map(e => {
     const title = norm([e.title.it, e.title.en, e.title.original].join(' ')), who = norm(e.creator?.name || '');
     const tg = norm([...tags[e.id], 'art:' + e.art, 'time:' + e.time].map(k => label[k] ? label[k].it + ' ' + label[k].en : '').join(' ') + ' ' + (e.year_label ? e.year_label.it + ' ' + e.year_label.en : e.year || ''));
     return { e, title: ' ' + title, who: ' ' + who, tg: ' ' + tg };
@@ -351,11 +353,11 @@ function makeEngine(CAT, LAB) {
   const hit = (hay, w) => hay.includes(' ' + w) || (/[^\u0000-\u024f]/.test(w) && hay.includes(w));
   function search(query, { art, time, feel } = {}) {
     const ws = norm(query || '').split(' ').filter(Boolean);
-    return idx.filter(x => fits(x.e, art, time) && (!feel || feels(x.e, feel)) && ws.every(w => hit(x.title, w) || hit(x.who, w) || hit(x.tg, w)))
+    return idx().filter(x => fits(x.e, art, time) && (!feel || feels(x.e, feel)) && ws.every(w => hit(x.title, w) || hit(x.who, w) || hit(x.tg, w)))
       .map((x, i) => ({ e: x.e, i, r: ws.length ? ws.reduce((a, w) => a + (hit(x.title, w) ? 3 : hit(x.who, w) ? 2 : 0), 0) : 0 }))
       .sort((a, b) => b.r - a.r || a.i - b.i).map(x => x.e);
   }
-  const findWork = q => { const ws = norm(q).split(' ').filter(Boolean); return !ws.length ? [] : idx.filter(x => ws.every(w => hit(x.title, w) || hit(x.who, w))).map(x => x.e); };
+  const findWork = q => { const ws = norm(q).split(' ').filter(Boolean); return !ws.length ? [] : idx().filter(x => ws.every(w => hit(x.title, w) || hit(x.who, w))).map(x => x.e); };
 
   /* Copia di sicurezza: o è tutta valida, o non si tocca niente */
   const MAXNOTE = 5000;
