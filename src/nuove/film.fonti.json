@@ -38769,5 +38769,6161 @@
 "imdb": "tt10366206"
 },
 "n": 50
+},
+"the-man-who-shot-liberty-valance": {
+"q": "Q555687",
+"creator": "Q51114",
+"ty": [
+"film"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"en": "The Man Who Shot Liberty Valance"
+},
+"ids": {
+"imdb": "tt0056217"
+},
+"n": 41
+},
+"fort-apache": {
+"q": "Q773276",
+"creator": "Q51114",
+"ty": [
+"film"
+],
+"years": [
+1948
+],
+"d": 0,
+"titles": {
+"en": "Fort Apache"
+},
+"ids": {
+"imdb": "tt0040369"
+},
+"n": 33
+},
+"young-mr-lincoln": {
+"q": "Q279284",
+"creator": "Q51114",
+"ty": [
+"film"
+],
+"years": [
+1939
+],
+"d": 0,
+"titles": {
+"en": "Young Mr. Lincoln"
+},
+"ids": {
+"imdb": "tt0032155"
+},
+"n": 30
+},
+"his-girl-friday": {
+"q": "Q1066714",
+"creator": "Q51581",
+"ty": [
+"film"
+],
+"years": [
+1940
+],
+"d": 0,
+"titles": {
+"en": "His Girl Friday"
+},
+"ids": {
+"imdb": "tt0032599"
+},
+"n": 39
+},
+"red-river": {
+"q": "Q1133647",
+"creator": "Q51581",
+"ty": [
+"film"
+],
+"years": [
+1948
+],
+"d": 0,
+"titles": {
+"en": "Red River"
+},
+"ids": {
+"imdb": "tt0040724"
+},
+"n": 39
+},
+"only-angels-have-wings": {
+"q": "Q1501765",
+"creator": "Q51581",
+"ty": [
+"film"
+],
+"years": [
+1939
+],
+"d": 0,
+"titles": {
+"en": "Only Angels Have Wings"
+},
+"ids": {
+"imdb": "tt0031762"
+},
+"n": 31
+},
+"to-have-and-have-not-hawks": {
+"q": "Q786996",
+"creator": "Q51581",
+"ty": [
+"film"
+],
+"years": [
+1944
+],
+"d": 0,
+"titles": {
+"en": "To Have and Have Not"
+},
+"ids": {
+"imdb": "tt0037382"
+},
+"n": 40
+},
+"ball-of-fire": {
+"q": "Q391452",
+"creator": "Q51581",
+"ty": [
+"film"
+],
+"years": [
+1941,
+1942
+],
+"d": 0,
+"titles": {
+"en": "Ball of Fire"
+},
+"ids": {
+"imdb": "tt0033373"
+},
+"n": 29
+},
+"sabrina-wilder": {
+"q": "Q152493",
+"creator": "Q51547",
+"ty": [
+"film"
+],
+"years": [
+1954
+],
+"d": 0,
+"titles": {
+"en": "Sabrina"
+},
+"ids": {
+"imdb": "tt0047437"
+},
+"n": 53
+},
+"avanti": {
+"q": "Q790207",
+"creator": "Q51547",
+"ty": [
+"film"
+],
+"years": [
+1972,
+1973
+],
+"d": 0,
+"titles": {
+"en": "Avanti!"
+},
+"ids": {
+"imdb": "tt0068240"
+},
+"n": 33
+},
+"a-foreign-affair": {
+"q": "Q173945",
+"creator": "Q51547",
+"ty": [
+"film"
+],
+"years": [
+1948
+],
+"d": 0,
+"titles": {
+"en": "A Foreign Affair"
+},
+"ids": {
+"imdb": "tt0040367"
+},
+"n": 24
+},
+"the-private-life-of-sherlock-holmes": {
+"q": "Q604180",
+"creator": "Q51547",
+"ty": [
+"film"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"en": "The Private Life of Sherlock Holmes"
+},
+"ids": {
+"imdb": "tt0066249"
+},
+"n": 24
+},
+"trouble-in-paradise": {
+"q": "Q256416",
+"creator": "Q51562",
+"ty": [
+"film"
+],
+"years": [
+1932
+],
+"d": 0,
+"titles": {
+"en": "Trouble in Paradise"
+},
+"ids": {
+"imdb": "tt0023622"
+},
+"n": 28
+},
+"heaven-can-wait": {
+"q": "Q1305546",
+"creator": "Q51562",
+"ty": [
+"film"
+],
+"years": [
+1943
+],
+"d": 0,
+"titles": {
+"en": "Heaven Can Wait"
+},
+"ids": {
+"imdb": "tt0035979"
+},
+"n": 27
+},
+"design-for-living": {
+"q": "Q1808904",
+"creator": "Q51562",
+"ty": [
+"film"
+],
+"years": [
+1933
+],
+"d": 0,
+"titles": {
+"en": "Design for Living"
+},
+"ids": {
+"imdb": "tt0023940"
+},
+"n": 20
+},
+"scarlet-street": {
+"q": "Q128930",
+"creator": "Q19504",
+"ty": [
+"film"
+],
+"years": [
+1945
+],
+"d": 0,
+"titles": {
+"en": "Scarlet Street"
+},
+"ids": {
+"imdb": "tt0038057"
+},
+"n": 31
+},
+"the-woman-in-the-window": {
+"q": "Q1498122",
+"creator": "Q19504",
+"ty": [
+"film"
+],
+"years": [
+1944,
+1945
+],
+"d": 0,
+"titles": {
+"en": "The Woman in the Window"
+},
+"ids": {
+"imdb": "tt0037469"
+},
+"n": 29
+},
+"the-testament-of-dr-mabuse": {
+"q": "Q701551",
+"creator": "Q19504",
+"ty": [
+"film"
+],
+"years": [
+1933,
+1943
+],
+"d": 0,
+"titles": {
+"de": "Das Testament des Dr. Mabuse"
+},
+"ids": {
+"imdb": "tt0023563"
+},
+"n": 24
+},
+"destiny-lang": {
+"q": "Q1199484",
+"creator": "Q19504",
+"ty": [
+"film"
+],
+"years": [
+1921
+],
+"d": 0,
+"titles": {
+"de": "Der müde Tod"
+},
+"ids": {
+"imdb": "tt0012494"
+},
+"n": 27
+},
+"woman-in-the-moon": {
+"q": "Q701584",
+"creator": "Q19504",
+"ty": [
+"film"
+],
+"years": [
+1929,
+1931
+],
+"d": 0,
+"titles": {
+"de": "Frau im Mond"
+},
+"ids": {
+"imdb": "tt0019901"
+},
+"n": 27
+},
+"you-only-live-once": {
+"q": "Q2345379",
+"creator": "Q19504",
+"ty": [
+"film"
+],
+"years": [
+1937
+],
+"d": 0,
+"titles": {
+"en": "You Only Live Once"
+},
+"ids": {
+"imdb": "tt0029808"
+},
+"n": 24
+},
+"faust-murnau": {
+"q": "Q672480",
+"creator": "Q55412",
+"ty": [
+"film"
+],
+"years": [
+1926
+],
+"d": 0,
+"titles": {
+"de": "Faust – eine deutsche Volkssage"
+},
+"ids": {
+"imdb": "tt0016847"
+},
+"n": 31
+},
+"tabu-a-story-of-the-south-seas": {
+"q": "Q587579",
+"creator": "Q55412",
+"ty": [
+"film"
+],
+"years": [
+1931
+],
+"d": 0,
+"titles": {
+"en": "Tabu"
+},
+"ids": {
+"imdb": "tt0022458"
+},
+"n": 23
+},
+"la-bete-humaine-renoir": {
+"q": "Q830558",
+"creator": "Q50713",
+"ty": [
+"film"
+],
+"years": [
+1938
+],
+"d": 0,
+"titles": {
+"fr": "La Bête Humaine"
+},
+"ids": {
+"imdb": "tt0029957"
+},
+"n": 27
+},
+"la-chienne": {
+"q": "Q2603395",
+"creator": "Q50713",
+"ty": [
+"film"
+],
+"years": [
+1931
+],
+"d": 0,
+"titles": {
+"fr": "La Chienne"
+},
+"ids": {
+"imdb": "tt0021739"
+},
+"n": 22
+},
+"the-river": {
+"q": "Q919673",
+"creator": "Q50713",
+"ty": [
+"film"
+],
+"years": [
+1951
+],
+"d": 0,
+"titles": {
+"fr": "Le Fleuve"
+},
+"ids": {
+"imdb": "tt0043972"
+},
+"n": 22
+},
+"the-crime-of-monsieur-lange": {
+"q": "Q686900",
+"creator": "Q50713",
+"ty": [
+"film"
+],
+"years": [
+1935
+],
+"d": 1,
+"titles": {
+"fr": "Le Crime de monsieur Lange"
+},
+"ids": {
+"imdb": "tt0027478"
+},
+"n": 18
+},
+"french-cancan": {
+"q": "Q723416",
+"creator": "Q50713",
+"ty": [
+"film"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {
+"fr": "French Cancan"
+},
+"ids": {
+"imdb": "tt0046998"
+},
+"n": 20
+},
+"le-jour-se-leve": {
+"q": "Q1197293",
+"creator": "Q52409",
+"ty": [
+"film"
+],
+"years": [
+1939
+],
+"d": 0,
+"titles": {
+"fr": "Le jour se lève"
+},
+"ids": {
+"imdb": "tt0031514"
+},
+"n": 27
+},
+"hotel-du-nord": {
+"q": "Q1643166",
+"creator": "Q52409",
+"ty": [
+"film"
+],
+"years": [
+1938
+],
+"d": 0,
+"titles": {
+"fr": "hôtel du Nord"
+},
+"ids": {
+"imdb": "tt0030252"
+},
+"n": 21
+},
+"zero-for-conduct": {
+"q": "Q613216",
+"creator": "Q55395",
+"ty": [
+"film",
+"short film"
+],
+"years": [
+1933
+],
+"d": 0,
+"titles": {
+"fr": "Zéro de conduite"
+},
+"ids": {
+"imdb": "tt0024803"
+},
+"n": 23
+},
+"a-propos-de-nice": {
+"q": "Q261817",
+"creator": "Q55395",
+"ty": [
+"film",
+"short film"
+],
+"years": [
+1930
+],
+"d": 0,
+"titles": {
+"fr": "À propos de Nice : Point de vue documenté"
+},
+"ids": {
+"imdb": "tt0021576"
+},
+"n": 17
+},
+"a-man-escaped": {
+"q": "Q2385009",
+"creator": "Q55391",
+"ty": [
+"film"
+],
+"years": [
+1956,
+1957
+],
+"d": 0,
+"titles": {
+"fr": "Un condamné à mort s'est échappé"
+},
+"ids": {
+"imdb": "tt0049902"
+},
+"n": 26
+},
+"diary-of-a-country-priest": {
+"q": "Q1159262",
+"creator": "Q55391",
+"ty": [
+"film"
+],
+"years": [
+1951
+],
+"d": 0,
+"titles": {
+"fr": "Journal d'un curé de campagne"
+},
+"ids": {
+"imdb": "tt0042619"
+},
+"n": 22
+},
+"mouchette": {
+"q": "Q522032",
+"creator": "Q55391",
+"ty": [
+"film"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"fr": "Mouchette"
+},
+"ids": {
+"imdb": "tt0061996"
+},
+"n": 22
+},
+"largent": {
+"q": "Q2621769",
+"creator": "Q55391",
+"ty": [
+"film"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"fr": "L'Argent"
+},
+"ids": {
+"imdb": "tt0085180"
+},
+"n": 21
+},
+"lancelot-of-the-lake": {
+"q": "Q2723413",
+"creator": "Q55391",
+"ty": [
+"film"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {
+"fr": "Lancelot du Lac"
+},
+"ids": {
+"imdb": "tt0071737"
+},
+"n": 18
+},
+"jour-de-fete": {
+"q": "Q29867",
+"creator": "Q51549",
+"ty": [
+"film"
+],
+"years": [
+1949
+],
+"d": 0,
+"titles": {
+"fr": "Jour de fête"
+},
+"ids": {
+"imdb": "tt0040497"
+},
+"n": 25
+},
+"trafic": {
+"q": "Q2633475",
+"creator": "Q51549",
+"ty": [
+"film"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"en": "Trafic"
+},
+"ids": {
+"imdb": "tt0069400"
+},
+"n": 19
+},
+"leon-morin-priest": {
+"q": "Q773816",
+"creator": "Q168693",
+"ty": [
+"film"
+],
+"years": [
+1961
+],
+"d": 0,
+"titles": {
+"fr": "Léon Morin, prêtre"
+},
+"ids": {
+"imdb": "tt0055082"
+},
+"n": 23
+},
+"le-doulos": {
+"q": "Q2656984",
+"creator": "Q168693",
+"ty": [
+"film"
+],
+"years": [
+1962,
+1963,
+1964
+],
+"d": 0,
+"titles": {
+"fr": "Le Doulos"
+},
+"ids": {
+"imdb": "tt0054821"
+},
+"n": 23
+},
+"bob-le-flambeur": {
+"q": "Q1257189",
+"creator": "Q168693",
+"ty": [
+"film"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {
+"fr": "Bob le flambeur"
+},
+"ids": {
+"imdb": "tt0047892"
+},
+"n": 17
+},
+"le-silence-de-la-mer": {
+"q": "Q3227188",
+"creator": "Q168693",
+"ty": [
+"film"
+],
+"years": [
+1947
+],
+"d": 2,
+"titles": {
+"fr": "Le Silence de la mer"
+},
+"ids": {
+"imdb": "tt0039822"
+},
+"n": 16
+},
+"bande-a-part": {
+"q": "Q1211216",
+"creator": "Q53001",
+"ty": [
+"film"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {
+"fr": "Bande à part"
+},
+"ids": {
+"imdb": "tt0057869"
+},
+"n": 27
+},
+"weekend": {
+"q": "Q1812267",
+"creator": "Q53001",
+"ty": [
+"film"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"fr": "Week-end"
+},
+"ids": {
+"imdb": "tt0062480"
+},
+"n": 27
+},
+"masculin-feminin": {
+"q": "Q195593",
+"creator": "Q53001",
+"ty": [
+"film"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"fr": "Masculin féminin"
+},
+"ids": {
+"imdb": "tt0060675"
+},
+"n": 24
+},
+"la-chinoise": {
+"q": "Q2478879",
+"creator": "Q53001",
+"ty": [
+"film"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"fr": "La Chinoise"
+},
+"ids": {
+"imdb": "tt0061473"
+},
+"n": 22
+},
+"le-petit-soldat": {
+"q": "Q1199284",
+"creator": "Q53001",
+"ty": [
+"film"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"fr": "Le Petit Soldat"
+},
+"ids": {
+"imdb": "tt0054177"
+},
+"n": 19
+},
+"shoot-the-piano-player": {
+"q": "Q476439",
+"creator": "Q53002",
+"ty": [
+"film"
+],
+"years": [
+1960,
+1962
+],
+"d": 0,
+"titles": {
+"fr": "Tirez sur le pianiste"
+},
+"ids": {
+"imdb": "tt0054389"
+},
+"n": 29
+},
+"the-soft-skin": {
+"q": "Q1219569",
+"creator": "Q53002",
+"ty": [
+"film"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {
+"fr": "La Peau douce"
+},
+"ids": {
+"imdb": "tt0058458"
+},
+"n": 24
+},
+"the-story-of-adele-h": {
+"q": "Q920218",
+"creator": "Q53002",
+"ty": [
+"film"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"fr": "L'Histoire d'Adèle H."
+},
+"ids": {
+"imdb": "tt0073114"
+},
+"n": 26
+},
+"the-woman-next-door": {
+"q": "Q1117460",
+"creator": "Q53002",
+"ty": [
+"film"
+],
+"years": [
+1981,
+1982
+],
+"d": 0,
+"titles": {
+"fr": "La Femme d'à côté"
+},
+"ids": {
+"imdb": "tt0082370"
+},
+"n": 26
+},
+"two-english-girls": {
+"q": "Q232091",
+"creator": "Q53002",
+"ty": [
+"film"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"fr": "Les Deux Anglaises et le Continent"
+},
+"ids": {
+"imdb": "tt0066989"
+},
+"n": 28
+},
+"my-night-at-mauds": {
+"q": "Q542527",
+"creator": "Q50764",
+"ty": [
+"film"
+],
+"years": [
+1969,
+1970
+],
+"d": 0,
+"titles": {
+"fr": "Ma nuit chez Maud"
+},
+"ids": {
+"imdb": "tt0064612"
+},
+"n": 31
+},
+"claires-knee": {
+"q": "Q1094852",
+"creator": "Q50764",
+"ty": [
+"film"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"fr": "Le Genou de Claire"
+},
+"ids": {
+"imdb": "tt0065772"
+},
+"n": 25
+},
+"the-green-ray-rohmer": {
+"q": "Q1171334",
+"creator": "Q50764",
+"ty": [
+"film"
+],
+"years": [
+1986,
+1987
+],
+"d": 0,
+"titles": {
+"fr": "Le Rayon vert"
+},
+"ids": {
+"imdb": "tt0091830"
+},
+"n": 25
+},
+"a-summers-tale": {
+"q": "Q1779486",
+"creator": "Q50764",
+"ty": [
+"film"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"fr": "Conte d'été"
+},
+"ids": {
+"imdb": "tt0115940"
+},
+"n": 20
+},
+"pauline-at-the-beach": {
+"q": "Q1848742",
+"creator": "Q50764",
+"ty": [
+"film"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"fr": "Pauline à la plage"
+},
+"ids": {
+"imdb": "tt0086087"
+},
+"n": 17
+},
+"la-belle-noiseuse": {
+"q": "Q527880",
+"creator": "Q167475",
+"ty": [
+"film"
+],
+"years": [
+1991,
+1992
+],
+"d": 0,
+"titles": {
+"fr": "La Belle Noiseuse"
+},
+"ids": {
+"imdb": "tt0101428"
+},
+"n": 24
+},
+"celine-and-julie-go-boating": {
+"q": "Q734672",
+"creator": "Q167475",
+"ty": [
+"film"
+],
+"years": [
+1974,
+1975,
+1976,
+1977,
+1978,
+1993
+],
+"d": 0,
+"titles": {
+"fr": "Céline et Julie vont en bateau"
+},
+"ids": {
+"imdb": "tt0071381"
+},
+"n": 19
+},
+"la-ceremonie": {
+"q": "Q858216",
+"creator": "Q55375",
+"ty": [
+"film"
+],
+"years": [
+1995,
+1996,
+1997
+],
+"d": 0,
+"titles": {
+"fr": "La Cérémonie"
+},
+"ids": {
+"imdb": "tt0112769"
+},
+"n": 26
+},
+"the-butcher": {
+"q": "Q1196689",
+"creator": "Q55375",
+"ty": [
+"film"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"fr": "Le Boucher"
+},
+"ids": {
+"imdb": "tt0064106"
+},
+"n": 23
+},
+"le-beau-serge": {
+"q": "Q1212205",
+"creator": "Q55375",
+"ty": [
+"film"
+],
+"years": [
+1958
+],
+"d": 0,
+"titles": {
+"fr": "Le Beau Serge"
+},
+"ids": {
+"imdb": "tt0051404"
+},
+"n": 22
+},
+"the-cousins": {
+"q": "Q141557",
+"creator": "Q55375",
+"ty": [
+"film"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"fr": "Les Cousins"
+},
+"ids": {
+"imdb": "tt0052708"
+},
+"n": 26
+},
+"a-short-film-about-love": {
+"q": "Q80660",
+"creator": "Q55165",
+"ty": [
+"film"
+],
+"years": [
+1988,
+1989
+],
+"d": 0,
+"titles": {
+"pl": "Krótki film o miłości"
+},
+"ids": {
+"imdb": "tt0095467"
+},
+"n": 29
+},
+"blind-chance": {
+"q": "Q1198219",
+"creator": "Q55165",
+"ty": [
+"film"
+],
+"years": [
+1987,
+1990
+],
+"d": 0,
+"titles": {
+"pl": "Przypadek"
+},
+"ids": {
+"imdb": "tt0084549"
+},
+"n": 27
+},
+"camera-buff": {
+"q": "Q2417978",
+"creator": "Q55165",
+"ty": [
+"film"
+],
+"years": [
+1979,
+1983
+],
+"d": 0,
+"titles": {
+"pl": "Amator"
+},
+"ids": {
+"imdb": "tt0078763"
+},
+"n": 19
+},
+"the-promised-land": {
+"q": "Q1171197",
+"creator": "Q106685",
+"ty": [
+"film"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"pl": "Ziemia obiecana"
+},
+"ids": {
+"imdb": "tt0072446"
+},
+"n": 29
+},
+"danton": {
+"q": "Q1165071",
+"creator": "Q106685",
+"ty": [
+"film"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"fr": "Danton"
+},
+"ids": {
+"imdb": "tt0083789"
+},
+"n": 28
+},
+"man-of-marble": {
+"q": "Q1195506",
+"creator": "Q106685",
+"ty": [
+"film"
+],
+"years": [
+1977,
+1978,
+1979,
+1980,
+1981
+],
+"d": 0,
+"titles": {
+"pl": "Człowiek z marmuru"
+},
+"ids": {
+"imdb": "tt0075902"
+},
+"n": 27
+},
+"a-generation": {
+"q": "Q1306396",
+"creator": "Q106685",
+"ty": [
+"film"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {
+"pl": "Pokolenie"
+},
+"ids": {
+"imdb": "tt0048500"
+},
+"n": 19
+},
+"the-fearless-vampire-killers": {
+"q": "Q834530",
+"creator": "Q51552",
+"ty": [
+"film"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"en": "The Fearless Vampire Killers"
+},
+"ids": {
+"imdb": "tt0061655"
+},
+"n": 32
+},
+"cul-de-sac": {
+"q": "Q1637787",
+"creator": "Q51552",
+"ty": [
+"film"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"en": "Cul-de-sac"
+},
+"ids": {
+"imdb": "tt0060268"
+},
+"n": 26
+},
+"macbeth-polanski": {
+"q": "Q929582",
+"creator": "Q51552",
+"ty": [
+"film"
+],
+"years": [
+1971,
+1972,
+1973,
+1974
+],
+"d": 0,
+"titles": {
+"en": "Macbeth"
+},
+"ids": {
+"imdb": "tt0067372"
+},
+"n": 21
+},
+"death-and-the-maiden": {
+"q": "Q466265",
+"creator": "Q51552",
+"ty": [
+"film"
+],
+"years": [
+1994,
+1995
+],
+"d": 0,
+"titles": {
+"it": "La morte e la fanciulla",
+"en": "Death and the Maiden"
+},
+"ids": {
+"imdb": "tt0109579"
+},
+"n": 26
+},
+"deep-end": {
+"q": "Q570929",
+"creator": "Q51530",
+"ty": [
+"film"
+],
+"years": [
+1970,
+1971
+],
+"d": 0,
+"titles": {
+"en": "Deep End"
+},
+"ids": {
+"imdb": "tt0066122"
+},
+"n": 19
+},
+"eo": {
+"q": "Q111601259",
+"creator": "Q51530",
+"ty": [
+"film"
+],
+"years": [
+2022,
+2023
+],
+"d": 0,
+"titles": {
+"pl": "IO"
+},
+"ids": {
+"imdb": "tt19652910"
+},
+"n": 24
+},
+"possession-zu-awski": {
+"q": "Q1773078",
+"creator": "Q515904",
+"ty": [
+"film"
+],
+"years": [
+1981,
+1983
+],
+"d": 0,
+"titles": {
+"en": "Possession"
+},
+"ids": {
+"imdb": "tt0082933"
+},
+"n": 24
+},
+"on-the-silver-globe": {
+"q": "Q1988165",
+"creator": "Q515904",
+"ty": [
+"film"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"pl": "Na srebrnym globie"
+},
+"ids": {
+"imdb": "tt0093593"
+},
+"n": 17
+},
+"the-turin-horse": {
+"q": "Q1336326",
+"creator": null,
+"ty": [
+"film"
+],
+"years": [
+2011,
+2012
+],
+"d": 0,
+"titles": {
+"hu": "A torinói ló"
+},
+"ids": {
+"imdb": "tt1316540"
+},
+"n": 23
+},
+"damnation": {
+"q": "Q1475728",
+"creator": "Q312944",
+"ty": [
+"film"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"hu": "Kárhozat"
+},
+"ids": {
+"imdb": "tt0095475"
+},
+"n": 7
+},
+"the-round-up": {
+"q": "Q531109",
+"creator": "Q259240",
+"ty": [
+"film"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"hu": "Szegénylegények"
+},
+"ids": {
+"imdb": "tt0059776"
+},
+"n": 25
+},
+"the-red-and-the-white": {
+"q": "Q873313",
+"creator": "Q259240",
+"ty": [
+"film"
+],
+"years": [
+1967,
+1968
+],
+"d": 0,
+"titles": {
+"hu": "Csillagosok, katonák"
+},
+"ids": {
+"imdb": "tt0061537"
+},
+"n": 20
+},
+"red-psalm": {
+"q": "Q371945",
+"creator": "Q259240",
+"ty": [
+"film"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"hu": "Még kér a nép"
+},
+"ids": {
+"imdb": "tt0067467"
+},
+"n": 16
+},
+"colonel-redl": {
+"q": "Q594649",
+"creator": "Q55218",
+"ty": [
+"film"
+],
+"years": [
+1985
+],
+"d": 0,
+"titles": {
+"de": "Oberst Redl"
+},
+"ids": {
+"imdb": "tt0089716"
+},
+"n": 25
+},
+"the-people-vs-larry-flynt": {
+"q": "Q750077",
+"creator": "Q51525",
+"ty": [
+"film"
+],
+"years": [
+1996,
+1997
+],
+"d": 0,
+"titles": {
+"en": "The People vs. Larry Flynt"
+},
+"ids": {
+"imdb": "tt0117318"
+},
+"n": 42
+},
+"hair": {
+"q": "Q757156",
+"creator": "Q51525",
+"ty": [
+"film"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {
+"en": "Hair"
+},
+"ids": {
+"imdb": "tt0079261"
+},
+"n": 34
+},
+"the-firemens-ball": {
+"q": "Q1193389",
+"creator": "Q51525",
+"ty": [
+"film"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"cs": "Hoří, má panenko"
+},
+"ids": {
+"imdb": "tt0061781"
+},
+"n": 29
+},
+"ragtime-forman": {
+"q": "Q2604288",
+"creator": "Q51525",
+"ty": [
+"film"
+],
+"years": [
+1981,
+1982
+],
+"d": 0,
+"titles": {
+"en": "Ragtime"
+},
+"ids": {
+"imdb": "tt0082970"
+},
+"n": 25
+},
+"my-sweet-little-village": {
+"q": "Q1595568",
+"creator": "Q352030",
+"ty": [
+"film"
+],
+"years": [
+1985
+],
+"d": 0,
+"titles": {
+"cs": "Vesničko má středisková"
+},
+"ids": {
+"imdb": "tt0090257"
+},
+"n": 25
+},
+"larks-on-a-string": {
+"q": "Q2303863",
+"creator": "Q352030",
+"ty": [
+"film"
+],
+"years": [
+1990,
+1991
+],
+"d": 0,
+"titles": {
+"cs": "Skřivánci na niti"
+},
+"ids": {
+"imdb": "tt0064994"
+},
+"n": 22
+},
+"alice-svankmajer": {
+"q": "Q1283391",
+"creator": "Q316165",
+"ty": [
+"live-action/animated film"
+],
+"years": [
+1988,
+1990
+],
+"d": 0,
+"titles": {
+"cs": "Něco z Alenky"
+},
+"ids": {
+"imdb": "tt0095715"
+},
+"n": 16
+},
+"little-otik": {
+"q": "Q2631320",
+"creator": "Q316165",
+"ty": [
+"film"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"cs": "Otesánek"
+},
+"ids": {
+"imdb": "tt0228687"
+},
+"n": 13
+},
+"dimensions-of-dialogue": {
+"q": "Q939929",
+"creator": "Q316165",
+"ty": [
+"short film"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"cs": "Možnosti dialogu"
+},
+"ids": {
+"imdb": "tt0084362"
+},
+"n": 7
+},
+"marketa-lazarova": {
+"q": "Q614960",
+"creator": "Q706451",
+"ty": [
+"film"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"cs": "Marketa Lazarová"
+},
+"ids": {
+"imdb": "tt0063278"
+},
+"n": 28
+},
+"life-is-a-miracle": {
+"q": "Q585821",
+"creator": "Q94882",
+"ty": [
+"film"
+],
+"years": [
+2004,
+2005
+],
+"d": 0,
+"titles": {
+"sr": "Живот је чудо"
+},
+"ids": {
+"imdb": "tt0322420"
+},
+"n": 31
+},
+"do-you-remember-dolly-bell": {
+"q": "Q432986",
+"creator": "Q94882",
+"ty": [
+"film"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"sh": "Sjećaš li se Dolly Bell?"
+},
+"ids": {
+"imdb": "tt0083089"
+},
+"n": 22
+},
+"the-confession": {
+"q": "Q1754723",
+"creator": "Q296698",
+"ty": [
+"film"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"fr": "L'Aveu"
+},
+"ids": {
+"imdb": "tt0065439"
+},
+"n": 19
+},
+"state-of-siege": {
+"q": "Q1199755",
+"creator": "Q296698",
+"ty": [
+"film"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"fr": "État de siège"
+},
+"ids": {
+"imdb": "tt0070959"
+},
+"n": 21
+},
+"dogtooth": {
+"q": "Q1075918",
+"creator": "Q975410",
+"ty": [
+"film"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"el": "Κυνόδοντας"
+},
+"ids": {
+"imdb": "tt1379182"
+},
+"n": 32
+},
+"kinds-of-kindness": {
+"q": "Q114345051",
+"creator": "Q975410",
+"ty": [
+"film"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en": "Kinds of Kindness"
+},
+"ids": {
+"imdb": "tt22408160"
+},
+"n": 33
+},
+"the-marriage-of-maria-braun": {
+"q": "Q699490",
+"creator": "Q44426",
+"ty": [
+"film"
+],
+"years": [
+1979,
+1980,
+1981,
+1982
+],
+"d": 0,
+"titles": {
+"de": "Die Ehe der Maria Braun"
+},
+"ids": {
+"imdb": "tt0079095"
+},
+"n": 30
+},
+"veronika-voss": {
+"q": "Q703188",
+"creator": "Q44426",
+"ty": [
+"film"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {
+"de": "Die Sehnsucht der Veronika Voss"
+},
+"ids": {
+"imdb": "tt0084654"
+},
+"n": 28
+},
+"the-bitter-tears-of-petra-von-kant": {
+"q": "Q689300",
+"creator": "Q44426",
+"ty": [
+"film"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"de": "Die bitteren Tränen der Petra von Kant",
+"es": "Las amargas lágrimas de Petra von Kant"
+},
+"ids": {
+"imdb": "tt0068278"
+},
+"n": 27
+},
+"the-merchant-of-four-seasons": {
+"q": "Q688962",
+"creator": "Q44426",
+"ty": [
+"film"
+],
+"years": [
+1972,
+1973,
+1974
+],
+"d": 0,
+"titles": {
+"de": "Händler der vier Jahreszeiten"
+},
+"ids": {
+"imdb": "tt0067227"
+},
+"n": 21
+},
+"stroszek": {
+"q": "Q587566",
+"creator": "Q44131",
+"ty": [
+"film"
+],
+"years": [
+1977,
+1978,
+1979,
+1980,
+1982,
+2002
+],
+"d": 0,
+"titles": {
+"de": "Stroszek"
+},
+"ids": {
+"imdb": "tt0075276"
+},
+"n": 19
+},
+"my-best-fiend": {
+"q": "Q592300",
+"creator": "Q44131",
+"ty": [
+"film"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"de": "Mein liebster Feind"
+},
+"ids": {
+"imdb": "tt0200849"
+},
+"n": 17
+},
+"even-dwarfs-started-small": {
+"q": "Q688329",
+"creator": "Q44131",
+"ty": [
+"film"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"de": "Auch Zwerge haben klein angefangen"
+},
+"ids": {
+"imdb": "tt0065436"
+},
+"n": 17
+},
+"alice-in-the-cities": {
+"q": "Q694770",
+"creator": "Q55411",
+"ty": [
+"film"
+],
+"years": [
+1974,
+1975,
+1977
+],
+"d": 0,
+"titles": {
+"de": "Alice in den Städten"
+},
+"ids": {
+"imdb": "tt0069687"
+},
+"n": 29
+},
+"kings-of-the-road": {
+"q": "Q706444",
+"creator": "Q55411",
+"ty": [
+"film"
+],
+"years": [
+1976,
+1977
+],
+"d": 0,
+"titles": {
+"de": "Im Lauf der Zeit"
+},
+"ids": {
+"imdb": "tt0073152"
+},
+"n": 22
+},
+"the-american-friend": {
+"q": "Q694781",
+"creator": "Q55411",
+"ty": [
+"film"
+],
+"years": [
+1977,
+1978,
+1979
+],
+"d": 0,
+"titles": {
+"de": "Der amerikanische Freund"
+},
+"ids": {
+"imdb": "tt0075675"
+},
+"n": 28
+},
+"pina": {
+"q": "Q327027",
+"creator": "Q55411",
+"ty": [
+"film"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"de": "Pina"
+},
+"ids": {
+"imdb": "tt1440266"
+},
+"n": 28
+},
+"the-lost-honour-of-katharina-blum-trotta": {
+"q": "Q707758",
+"creator": null,
+"ty": [
+"film"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"de": "Die verlorene Ehre der Katharina Blum"
+},
+"ids": {
+"imdb": "tt0073858"
+},
+"n": 21
+},
+"young-torless": {
+"q": "Q551477",
+"creator": "Q57316",
+"ty": [
+"film"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"de": "Der junge Törless"
+},
+"ids": {
+"imdb": "tt0060574"
+},
+"n": 18
+},
+"marianne-and-juliane": {
+"q": "Q703966",
+"creator": "Q55418",
+"ty": [
+"film"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"de": "Die bleierne Zeit"
+},
+"ids": {
+"imdb": "tt0082081"
+},
+"n": 22
+},
+"hannah-arendt": {
+"q": "Q1575773",
+"creator": "Q55418",
+"ty": [
+"film"
+],
+"years": [
+2012,
+2013
+],
+"d": 0,
+"titles": {
+"de": "Hannah Arendt"
+},
+"ids": {
+"imdb": "tt1674773"
+},
+"n": 22
+},
+"bennys-video": {
+"q": "Q673643",
+"creator": "Q84199",
+"ty": [
+"film"
+],
+"years": [
+1992,
+1993,
+1994,
+1996,
+1999
+],
+"d": 0,
+"titles": {
+"de": "Benny’s Video"
+},
+"ids": {
+"imdb": "tt0103793"
+},
+"n": 24
+},
+"the-seventh-continent": {
+"q": "Q542465",
+"creator": "Q84199",
+"ty": [
+"film"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {
+"de": "Der siebente Kontinent"
+},
+"ids": {
+"imdb": "tt0098327"
+},
+"n": 24
+},
+"code-unknown": {
+"q": "Q553879",
+"creator": "Q84199",
+"ty": [
+"film"
+],
+"years": [
+2000,
+2001
+],
+"d": 0,
+"titles": {
+"fr": "Code inconnu: Récit incomplet de divers voyages"
+},
+"ids": {
+"imdb": "tt0216625"
+},
+"n": 23
+},
+"breaking-the-waves": {
+"q": "Q538412",
+"creator": "Q133730",
+"ty": [
+"film"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"en": "Breaking the Waves"
+},
+"ids": {
+"imdb": "tt0115751"
+},
+"n": 37
+},
+"the-idiots": {
+"q": "Q775356",
+"creator": "Q133730",
+"ty": [
+"film"
+],
+"years": [
+1998,
+1999
+],
+"d": 0,
+"titles": {
+"da": "Idioterne"
+},
+"ids": {
+"imdb": "tt0154421"
+},
+"n": 26
+},
+"europa": {
+"q": "Q666017",
+"creator": "Q133730",
+"ty": [
+"film"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"en": "Europa"
+},
+"ids": {
+"imdb": "tt0101829"
+},
+"n": 25
+},
+"fallen-leaves": {
+"q": "Q113396073",
+"creator": "Q276186",
+"ty": [
+"film"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"fi": "Kuolleet lehdet"
+},
+"ids": {
+"imdb": "tt21027780"
+},
+"n": 28
+},
+"le-havre": {
+"q": "Q736498",
+"creator": "Q276186",
+"ty": [
+"film"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"fr": "Le Havre"
+},
+"ids": {
+"imdb": "tt1508675"
+},
+"n": 25
+},
+"drifting-clouds": {
+"q": "Q2300638",
+"creator": "Q276186",
+"ty": [
+"film"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"fi": "Kauas pilvet karkaavat"
+},
+"ids": {
+"imdb": "tt0116752"
+},
+"n": 24
+},
+"the-match-factory-girl": {
+"q": "Q1169861",
+"creator": "Q276186",
+"ty": [
+"film"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"fi": "Tulitikkutehtaan tyttö"
+},
+"ids": {
+"imdb": "tt0098532"
+},
+"n": 22
+},
+"a-pigeon-sat-on-a-branch-reflecting-on-e": {
+"q": "Q10483256",
+"creator": "Q703513",
+"ty": [
+"film"
+],
+"years": [
+2014,
+2015
+],
+"d": 0,
+"titles": {
+"sv": "En duva satt på en gren och funderade på tillvaron"
+},
+"ids": {
+"imdb": "tt1883180"
+},
+"n": 24
+},
+"songs-from-the-second-floor": {
+"q": "Q2301516",
+"creator": "Q703513",
+"ty": [
+"film"
+],
+"years": [
+2000,
+2002
+],
+"d": 0,
+"titles": {
+"sv": "Sånger från andra våningen"
+},
+"ids": {
+"imdb": "tt0120263"
+},
+"n": 21
+},
+"a-swedish-love-story": {
+"q": "Q735047",
+"creator": "Q703513",
+"ty": [
+"film"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"sv": "En kärlekshistoria"
+},
+"ids": {
+"imdb": "tt0065955"
+},
+"n": 19
+},
+"elena": {
+"q": "Q678643",
+"creator": "Q122425",
+"ty": [
+"film"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"ru": "Елена"
+},
+"ids": {
+"imdb": "tt1925421"
+},
+"n": 20
+},
+"welcome-or-no-trespassing": {
+"q": "Q4163531",
+"creator": "Q516987",
+"ty": [
+"film"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {
+"ru": "Добро пожаловать или Посторонним вход воспрещён"
+},
+"ids": {
+"imdb": "tt0058022"
+},
+"n": 15
+},
+"wings-shepitko": {
+"q": "Q3230416",
+"creator": "Q138477",
+"ty": [
+"film"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"ru": "Крылья"
+},
+"ids": {
+"imdb": "tt0061196"
+},
+"n": 15
+},
+"the-steamroller-and-the-violin": {
+"q": "Q925852",
+"creator": "Q853",
+"ty": [
+"short film"
+],
+"years": [
+1961,
+1962
+],
+"d": 0,
+"titles": {
+"ru": "Каток и скрипка"
+},
+"ids": {
+"imdb": "tt0053987"
+},
+"n": 25
+},
+"que-viva-mexico": {
+"q": "Q2529345",
+"creator": "Q8003",
+"ty": [
+"conflation",
+"film",
+"unfinished or abandoned film project"
+],
+"years": [
+1932,
+1978
+],
+"d": 0,
+"titles": {
+"ru": "Да здравствует Мексика!"
+},
+"ids": {
+"imdb": "tt0079020"
+},
+"n": 20
+},
+"paisan": {
+"q": "Q1764086",
+"creator": "Q53003",
+"ty": [
+"film"
+],
+"years": [
+1946
+],
+"d": 0,
+"titles": {
+"it": "Paisà"
+},
+"ids": {
+"imdb": "tt0038823"
+},
+"n": 26
+},
+"stromboli": {
+"q": "Q1897342",
+"creator": "Q53003",
+"ty": [
+"film"
+],
+"years": [
+1950
+],
+"d": 0,
+"titles": {
+"it": "Stromboli"
+},
+"ids": {
+"imdb": "tt0041931"
+},
+"n": 24
+},
+"journey-to-italy": {
+"q": "Q385866",
+"creator": "Q53003",
+"ty": [
+"film"
+],
+"years": [
+1954,
+1955
+],
+"d": 0,
+"titles": {
+"it": "Viaggio in Italia"
+},
+"ids": {
+"imdb": "tt0046511"
+},
+"n": 23
+},
+"europe-51": {
+"q": "Q2637276",
+"creator": "Q53003",
+"ty": [
+"film"
+],
+"years": [
+1952,
+1953
+],
+"d": 0,
+"titles": {
+"it": "Europa '51"
+},
+"ids": {
+"imdb": "tt0043511"
+},
+"n": 23
+},
+"the-flowers-of-st-francis": {
+"q": "Q2636079",
+"creator": "Q53003",
+"ty": [
+"film"
+],
+"years": [
+1950,
+1952
+],
+"d": 0,
+"titles": {
+"it": "Francesco, giullare di Dio"
+},
+"ids": {
+"imdb": "tt0042477"
+},
+"n": 22
+},
+"general-della-rovere": {
+"q": "Q862713",
+"creator": "Q53003",
+"ty": [
+"film"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"it": "Il generale della Rovere"
+},
+"ids": {
+"imdb": "tt0053856"
+},
+"n": 25
+},
+"bellissima": {
+"q": "Q659099",
+"creator": "Q13888",
+"ty": [
+"film"
+],
+"years": [
+1951
+],
+"d": 0,
+"titles": {
+"it": "Bellissima"
+},
+"ids": {
+"imdb": "tt0043332"
+},
+"n": 31
+},
+"senso": {
+"q": "Q649600",
+"creator": "Q13888",
+"ty": [
+"film"
+],
+"years": [
+1954
+],
+"d": 0,
+"titles": {
+"it": "Senso"
+},
+"ids": {
+"imdb": "tt0047469"
+},
+"n": 30
+},
+"la-terra-trema": {
+"q": "Q948700",
+"creator": "Q13888",
+"ty": [
+"film"
+],
+"years": [
+1948
+],
+"d": 0,
+"titles": {
+"it": "La terra trema"
+},
+"ids": {
+"imdb": "tt0040866"
+},
+"n": 29
+},
+"white-nights-visconti": {
+"q": "Q1516405",
+"creator": "Q13888",
+"ty": [
+"film"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {
+"it": "Le notti bianche"
+},
+"ids": {
+"imdb": "tt0050782"
+},
+"n": 25
+},
+"conversation-piece": {
+"q": "Q1520302",
+"creator": "Q13888",
+"ty": [
+"film"
+],
+"years": [
+1974,
+1975,
+1976,
+1977,
+1978,
+1980
+],
+"d": 0,
+"titles": {
+"it": "Gruppo di famiglia in un interno"
+},
+"ids": {
+"imdb": "tt0071585"
+},
+"n": 28
+},
+"the-innocent": {
+"q": "Q1217069",
+"creator": "Q13888",
+"ty": [
+"film"
+],
+"years": [
+1976,
+1977,
+1978,
+1979,
+1981
+],
+"d": 0,
+"titles": {
+"it": "L'innocente"
+},
+"ids": {
+"imdb": "tt0074686"
+},
+"n": 25
+},
+"sandra": {
+"q": "Q1816145",
+"creator": "Q13888",
+"ty": [
+"film"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"it": "Vaghe stelle dell'Orsa"
+},
+"ids": {
+"imdb": "tt0059856"
+},
+"n": 24
+},
+"fellinis-casanova": {
+"q": "Q18429",
+"creator": "Q7371",
+"ty": [
+"film"
+],
+"years": [
+1976,
+1977,
+1978,
+1979,
+1980,
+1984
+],
+"d": 0,
+"titles": {
+"it": "Il Casanova di Federico Fellini"
+},
+"ids": {
+"imdb": "tt0074291"
+},
+"n": 33
+},
+"juliet-of-the-spirits": {
+"q": "Q18411",
+"creator": "Q7371",
+"ty": [
+"film"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"it": "Giulietta degli spiriti"
+},
+"ids": {
+"imdb": "tt0059229"
+},
+"n": 32
+},
+"fellini-satyricon": {
+"q": "Q18416",
+"creator": "Q7371",
+"ty": [
+"film"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"it": "Fellini Satyricon"
+},
+"ids": {
+"imdb": "tt0064940"
+},
+"n": 32
+},
+"roma": {
+"q": "Q18423",
+"creator": "Q7371",
+"ty": [
+"film"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"it": "Roma"
+},
+"ids": {
+"imdb": "tt0069191"
+},
+"n": 28
+},
+"city-of-women": {
+"q": "Q18433",
+"creator": "Q7371",
+"ty": [
+"film"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"it": "La città delle donne"
+},
+"ids": {
+"imdb": "tt0080539"
+},
+"n": 28
+},
+"the-white-sheik": {
+"q": "Q18397",
+"creator": "Q7371",
+"ty": [
+"film"
+],
+"years": [
+1952
+],
+"d": 0,
+"titles": {
+"it": "Lo sceicco bianco"
+},
+"ids": {
+"imdb": "tt0044000"
+},
+"n": 26
+},
+"il-bidone": {
+"q": "Q18403",
+"creator": "Q7371",
+"ty": [
+"film"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {
+"it": "Il bidone"
+},
+"ids": {
+"imdb": "tt0047876"
+},
+"n": 26
+},
+"variety-lights": {
+"q": "Q18395",
+"creator": null,
+"ty": [
+"film"
+],
+"years": [
+1950,
+1951,
+1954
+],
+"d": 0,
+"titles": {
+"it": "Luci del varietà"
+},
+"ids": {
+"imdb": "tt0042692"
+},
+"n": 27
+},
+"il-grido": {
+"q": "Q610594",
+"creator": "Q55433",
+"ty": [
+"film"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {
+"it": "Il grido"
+},
+"ids": {
+"imdb": "tt0050458"
+},
+"n": 21
+},
+"le-amiche": {
+"q": "Q2351289",
+"creator": "Q55433",
+"ty": [
+"film"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {
+"it": "Le amiche"
+},
+"ids": {
+"imdb": "tt0047821"
+},
+"n": 21
+},
+"story-of-a-love-affair": {
+"q": "Q2222439",
+"creator": "Q55433",
+"ty": [
+"film"
+],
+"years": [
+1950
+],
+"d": 0,
+"titles": {
+"it": "Cronaca di un amore"
+},
+"ids": {
+"imdb": "tt0042355"
+},
+"n": 17
+},
+"the-gold-of-naples": {
+"q": "Q1168571",
+"creator": "Q53004",
+"ty": [
+"film"
+],
+"years": [
+1954
+],
+"d": 0,
+"titles": {
+"it": "L'oro di Napoli"
+},
+"ids": {
+"imdb": "tt0047313"
+},
+"n": 23
+},
+"sunflower-sica": {
+"q": "Q2712854",
+"creator": "Q53004",
+"ty": [
+"film"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"it": "I girasoli"
+},
+"ids": {
+"imdb": "tt0065782",
+"musicbrainz": "b3409c19-3b79-3a2f-856a-1ef91a00400b"
+},
+"n": 33
+},
+"salo-or-the-120-days-of-sodom": {
+"q": "Q657977",
+"creator": "Q25120",
+"ty": [
+"film"
+],
+"years": [
+1975,
+1976
+],
+"d": 0,
+"titles": {
+"it": "Salò o le 120 giornate di Sodoma"
+},
+"ids": {
+"imdb": "tt0073650"
+},
+"n": 42
+},
+"theorem": {
+"q": "Q914157",
+"creator": "Q25120",
+"ty": [
+"film"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"it": "Teorema"
+},
+"ids": {
+"imdb": "tt0063678"
+},
+"n": 30
+},
+"arabian-nights": {
+"q": "Q209737",
+"creator": "Q25120",
+"ty": [
+"film"
+],
+"years": [
+1974,
+1975,
+1980,
+1986
+],
+"d": 0,
+"titles": {
+"it": "Il fiore delle Mille e una notte"
+},
+"ids": {
+"imdb": "tt0071502"
+},
+"n": 29
+},
+"mamma-roma": {
+"q": "Q641668",
+"creator": "Q25120",
+"ty": [
+"film"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"it": "Mamma Roma"
+},
+"ids": {
+"imdb": "tt0056215"
+},
+"n": 29
+},
+"medea-pasolini": {
+"q": "Q931557",
+"creator": "Q25120",
+"ty": [
+"film"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"it": "Medea"
+},
+"ids": {
+"imdb": "tt0066065"
+},
+"n": 27
+},
+"oedipus-rex-pasolini": {
+"q": "Q1086921",
+"creator": "Q25120",
+"ty": [
+"film"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"it": "Edipo re"
+},
+"ids": {
+"imdb": "tt0061613"
+},
+"n": 27
+},
+"the-hawks-and-the-sparrows": {
+"q": "Q2704717",
+"creator": "Q25120",
+"ty": [
+"film"
+],
+"years": [
+1966,
+1969
+],
+"d": 0,
+"titles": {
+"it": "Uccellacci e uccellini"
+},
+"ids": {
+"imdb": "tt0061132"
+},
+"n": 26
+},
+"little-buddha": {
+"q": "Q1141873",
+"creator": "Q53009",
+"ty": [
+"film"
+],
+"years": [
+1993,
+1994
+],
+"d": 0,
+"titles": {
+"en": "Little Buddha"
+},
+"ids": {
+"imdb": "tt0107426"
+},
+"n": 40
+},
+"the-sheltering-sky": {
+"q": "Q1619096",
+"creator": "Q53009",
+"ty": [
+"film"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"en": "The Sheltering Sky"
+},
+"ids": {
+"imdb": "tt0100594"
+},
+"n": 28
+},
+"the-spiders-stratagem": {
+"q": "Q1216528",
+"creator": "Q53009",
+"ty": [
+"television film"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"it": "Strategia del ragno"
+},
+"ids": {
+"imdb": "tt0066413"
+},
+"n": 20
+},
+"before-the-revolution": {
+"q": "Q239630",
+"creator": "Q53009",
+"ty": [
+"film"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {
+"it": "Prima della rivoluzione"
+},
+"ids": {
+"imdb": "tt0056371"
+},
+"n": 16
+},
+"my-friends": {
+"q": "Q80617",
+"creator": "Q53026",
+"ty": [
+"film"
+],
+"years": [
+1975,
+1976,
+1977,
+1978,
+1980
+],
+"d": 0,
+"titles": {
+"it": "Amici miei"
+},
+"ids": {
+"imdb": "tt0072637"
+},
+"n": 23
+},
+"for-love-and-gold": {
+"q": "Q848967",
+"creator": "Q53026",
+"ty": [
+"film"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"it": "L'armata Brancaleone"
+},
+"ids": {
+"imdb": "tt0060125"
+},
+"n": 23
+},
+"the-organizer": {
+"q": "Q1215362",
+"creator": "Q53026",
+"ty": [
+"film"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"it": "I compagni"
+},
+"ids": {
+"imdb": "tt0056945"
+},
+"n": 21
+},
+"an-average-little-man": {
+"q": "Q2246567",
+"creator": "Q53026",
+"ty": [
+"film"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"it": "Un borghese piccolo piccolo"
+},
+"ids": {
+"imdb": "tt0129794"
+},
+"n": 17
+},
+"il-sorpasso": {
+"q": "Q1787498",
+"creator": "Q53034",
+"ty": [
+"film"
+],
+"years": [
+1962,
+1963
+],
+"d": 0,
+"titles": {
+"it": "Il sorpasso"
+},
+"ids": {
+"imdb": "tt0056512"
+},
+"n": 29
+},
+"scent-of-a-woman-risi": {
+"q": "Q128504",
+"creator": "Q53034",
+"ty": [
+"film"
+],
+"years": [
+1974,
+1975,
+1976,
+1979,
+1981
+],
+"d": 0,
+"titles": {
+"it": "Profumo di donna"
+},
+"ids": {
+"imdb": "tt0072037"
+},
+"n": 28
+},
+"i-mostri": {
+"q": "Q1655330",
+"creator": "Q53034",
+"ty": [
+"film"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"it": "I mostri"
+},
+"ids": {
+"imdb": "tt0057323"
+},
+"n": 21
+},
+"a-difficult-life": {
+"q": "Q1169559",
+"creator": "Q53034",
+"ty": [
+"film"
+],
+"years": [
+1961
+],
+"d": 0,
+"titles": {
+"it": "Una vita difficile"
+},
+"ids": {
+"imdb": "tt0055602"
+},
+"n": 19
+},
+"le-bal": {
+"q": "Q1637024",
+"creator": "Q53037",
+"ty": [
+"film"
+],
+"years": [
+1983,
+1984
+],
+"d": 0,
+"titles": {
+"fr": "Le Bal"
+},
+"ids": {
+"imdb": "tt0085213"
+},
+"n": 25
+},
+"we-all-loved-each-other-so-much": {
+"q": "Q991511",
+"creator": "Q53037",
+"ty": [
+"film"
+],
+"years": [
+1974,
+1977
+],
+"d": 0,
+"titles": {
+"it": "C'eravamo tanto amati"
+},
+"ids": {
+"imdb": "tt0075793"
+},
+"n": 24
+},
+"down-and-dirty": {
+"q": "Q535295",
+"creator": "Q53037",
+"ty": [
+"film"
+],
+"years": [
+1976,
+1977,
+1978,
+1979,
+1985,
+1989,
+1991
+],
+"d": 0,
+"titles": {
+"it": "Brutti, sporchi e cattivi"
+},
+"ids": {
+"imdb": "tt0074252"
+},
+"n": 22
+},
+"the-family": {
+"q": "Q1212325",
+"creator": "Q53037",
+"ty": [
+"film"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"it": "La famiglia"
+},
+"ids": {
+"imdb": "tt0093004"
+},
+"n": 19
+},
+"illustrious-corpses": {
+"q": "Q80557",
+"creator": "Q53050",
+"ty": [
+"film"
+],
+"years": [
+1976,
+1977,
+1978,
+1981
+],
+"d": 0,
+"titles": {
+"it": "Cadaveri eccellenti"
+},
+"ids": {
+"imdb": "tt0074262"
+},
+"n": 25
+},
+"the-mattei-affair": {
+"q": "Q2755251",
+"creator": "Q53050",
+"ty": [
+"film"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"it": "Il caso Mattei"
+},
+"ids": {
+"imdb": "tt0068346"
+},
+"n": 22
+},
+"christ-stopped-at-eboli-rosi": {
+"q": "Q1087236",
+"creator": "Q53050",
+"ty": [
+"film"
+],
+"years": [
+1979,
+1980
+],
+"d": 0,
+"titles": {
+"it": "Cristo si è fermato a Eboli"
+},
+"ids": {
+"imdb": "tt0079010"
+},
+"n": 21
+},
+"hands-over-the-city": {
+"q": "Q2253732",
+"creator": "Q53050",
+"ty": [
+"film"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"it": "Le mani sulla città"
+},
+"ids": {
+"imdb": "tt0057286"
+},
+"n": 20
+},
+"salvatore-giuliano": {
+"q": "Q1783832",
+"creator": "Q53050",
+"ty": [
+"film"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"it": "Salvatore Giuliano"
+},
+"ids": {
+"imdb": "tt0055399"
+},
+"n": 20
+},
+"the-10th-victim": {
+"q": "Q1171757",
+"creator": "Q53044",
+"ty": [
+"film"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"it": "La decima vittima"
+},
+"ids": {
+"imdb": "tt0059095"
+},
+"n": 27
+},
+"the-working-class-goes-to-heaven": {
+"q": "Q1197936",
+"creator": "Q53044",
+"ty": [
+"film"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"it": "La classe operaia va in paradiso"
+},
+"ids": {
+"imdb": "tt0066919",
+"musicbrainz": "1ecae3f4-76cb-493c-80fb-28dbc9ee630d"
+},
+"n": 24
+},
+"todo-modo": {
+"q": "Q1061832",
+"creator": "Q53044",
+"ty": [
+"film"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"it": "Todo modo"
+},
+"ids": {
+"imdb": "tt0075335"
+},
+"n": 13
+},
+"dillinger-is-dead": {
+"q": "Q1225583",
+"creator": "Q53018",
+"ty": [
+"film"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"it": "Dillinger è morto"
+},
+"ids": {
+"imdb": "tt0062893"
+},
+"n": 14
+},
+"il-posto": {
+"q": "Q1962870",
+"creator": "Q114063",
+"ty": [
+"film"
+],
+"years": [
+1961
+],
+"d": 0,
+"titles": {
+"it": "Il posto"
+},
+"ids": {
+"imdb": "tt0055320"
+},
+"n": 22
+},
+"the-legend-of-the-holy-drinker-olmi": {
+"q": "Q2182637",
+"creator": "Q114063",
+"ty": [
+"film"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"it": "La leggenda del santo bevitore"
+},
+"ids": {
+"imdb": "tt0095513"
+},
+"n": 18
+},
+"the-profession-of-arms": {
+"q": "Q113428",
+"creator": "Q114063",
+"ty": [
+"film"
+],
+"years": [
+2001,
+2002
+],
+"d": 0,
+"titles": {
+"it": "Il mestiere delle armi"
+},
+"ids": {
+"imdb": "tt0245276"
+},
+"n": 16
+},
+"fists-in-the-pocket": {
+"q": "Q2704744",
+"creator": "Q53010",
+"ty": [
+"film"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"it": "I pugni in tasca"
+},
+"ids": {
+"imdb": "tt0059619"
+},
+"n": 20
+},
+"good-morning-night": {
+"q": "Q2260663",
+"creator": "Q53010",
+"ty": [
+"film"
+],
+"years": [
+2003,
+2007
+],
+"d": 0,
+"titles": {
+"it": "Buongiorno, notte"
+},
+"ids": {
+"imdb": "tt0377569"
+},
+"n": 13
+},
+"vincere": {
+"q": "Q1995296",
+"creator": "Q53010",
+"ty": [
+"film"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"it": "Vincere"
+},
+"ids": {
+"imdb": "tt1156173"
+},
+"n": 12
+},
+"the-traitor": {
+"q": "Q63213307",
+"creator": "Q53010",
+"ty": [
+"film"
+],
+"years": [
+2019,
+2020
+],
+"d": 0,
+"titles": {
+"it": "Il traditore"
+},
+"ids": {
+"imdb": "tt7736478"
+},
+"n": 15
+},
+"the-sons-room": {
+"q": "Q530812",
+"creator": "Q25100",
+"ty": [
+"film"
+],
+"years": [
+2001,
+2002
+],
+"d": 0,
+"titles": {
+"it": "La stanza del figlio"
+},
+"ids": {
+"imdb": "tt0208990"
+},
+"n": 28
+},
+"dear-diary": {
+"q": "Q949784",
+"creator": "Q25100",
+"ty": [
+"film"
+],
+"years": [
+1993,
+1994
+],
+"d": 0,
+"titles": {
+"it": "Caro diario"
+},
+"ids": {
+"imdb": "tt0109382"
+},
+"n": 20
+},
+"we-have-a-pope": {
+"q": "Q1235281",
+"creator": "Q25100",
+"ty": [
+"film"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"it": "Habemus Papam"
+},
+"ids": {
+"imdb": "tt1456472"
+},
+"n": 23
+},
+"the-music-room": {
+"q": "Q640208",
+"creator": "Q8873",
+"ty": [
+"film"
+],
+"years": [
+1958
+],
+"d": 0,
+"titles": {
+"bn": "জলসাঘর"
+},
+"ids": {
+"imdb": "tt0051792"
+},
+"n": 25
+},
+"the-chess-players": {
+"q": "Q76582",
+"creator": "Q8873",
+"ty": [
+"film"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"hi": "शतरंज के खिलाड़ी"
+},
+"ids": {
+"imdb": "tt0076696"
+},
+"n": 23
+},
+"devi": {
+"q": "Q640276",
+"creator": "Q8873",
+"ty": [
+"film"
+],
+"years": [
+1960
+],
+"d": 0,
+"titles": {
+"bn": "দেবী"
+},
+"ids": {
+"imdb": "tt0053765"
+},
+"n": 20
+},
+"distant-thunder": {
+"q": "Q715026",
+"creator": "Q8873",
+"ty": [
+"film"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"bn": "অশনি সংকেত"
+},
+"ids": {
+"imdb": "tt0069737"
+},
+"n": 20
+},
+"the-home-and-the-world": {
+"q": "Q717188",
+"creator": "Q8873",
+"ty": [
+"film"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"bn": "ঘরে বাইরে"
+},
+"ids": {
+"imdb": "tt0087328"
+},
+"n": 17
+},
+"the-stranger-ray": {
+"q": "Q390467",
+"creator": "Q8873",
+"ty": [
+"film"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"bn": "আগন্তুক"
+},
+"ids": {
+"imdb": "tt0101279"
+},
+"n": 17
+},
+"nayak": {
+"q": "Q639604",
+"creator": "Q8873",
+"ty": [
+"film"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"bn": "নায়ক"
+},
+"ids": {
+"imdb": "tt0060742"
+},
+"n": 15
+},
+"subarnarekha": {
+"q": "Q4445111",
+"creator": "Q55404",
+"ty": [
+"film"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {},
+"ids": {
+"imdb": "tt0056537"
+},
+"n": 9
+},
+"devdas-roy": {
+"q": "Q771754",
+"creator": "Q55405",
+"ty": [
+"film"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {
+"hi": "देवदास"
+},
+"ids": {
+"imdb": "tt0047990"
+},
+"n": 22
+},
+"madhumati": {
+"q": "Q3764866",
+"creator": "Q55405",
+"ty": [
+"film"
+],
+"years": [
+1958
+],
+"d": 0,
+"titles": {
+"hi": "मधुमती"
+},
+"ids": {
+"imdb": "tt0050665",
+"musicbrainz": "274602de-efc7-4a2a-ab45-36b8096d448b"
+},
+"n": 17
+},
+"mera-naam-joker": {
+"q": "Q1601060",
+"creator": "Q55407",
+"ty": [
+"film"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"hi": "मेरा नाम जोकर"
+},
+"ids": {
+"imdb": "tt0066070"
+},
+"n": 18
+},
+"bobby": {
+"q": "Q888434",
+"creator": "Q55407",
+"ty": [
+"film"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"hi": "बॉबी"
+},
+"ids": {
+"imdb": "tt0069810"
+},
+"n": 24
+},
+"where-is-the-friends-house": {
+"q": "Q2308266",
+"creator": "Q55210",
+"ty": [
+"film"
+],
+"years": [
+1987,
+1993
+],
+"d": 0,
+"titles": {
+"fa": "خانه دوست کجاست؟"
+},
+"ids": {
+"imdb": "tt0093342"
+},
+"n": 30
+},
+"and-life-goes-on": {
+"q": "Q1661151",
+"creator": "Q55210",
+"ty": [
+"film"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"fa": "زندگی و دیگر هیچ"
+},
+"ids": {
+"imdb": "tt0105888"
+},
+"n": 15
+},
+"certified-copy": {
+"q": "Q1214594",
+"creator": "Q55210",
+"ty": [
+"film"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"fa": "رونوشت برابر اصل",
+"fr": "Copie conforme"
+},
+"ids": {
+"imdb": "tt1020773"
+},
+"n": 26
+},
+"like-someone-in-love": {
+"q": "Q1059733",
+"creator": "Q55210",
+"ty": [
+"film"
+],
+"years": [
+2012,
+2014
+],
+"d": 0,
+"titles": {
+"ja": "ライク・サムワン・イン・ラブ"
+},
+"ids": {
+"imdb": "tt1843287"
+},
+"n": 16
+},
+"the-cyclist": {
+"q": "Q3056828",
+"creator": "Q55211",
+"ty": [
+"film"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"fa": "بايسيكلران"
+},
+"ids": {
+"imdb": "tt0092651"
+},
+"n": 15
+},
+"the-silence-makhmalbaf": {
+"q": "Q2589295",
+"creator": "Q55211",
+"ty": [
+"film"
+],
+"years": [
+1998,
+2000
+],
+"d": 0,
+"titles": {
+"fa": "سکوت"
+},
+"ids": {
+"imdb": "tt0152438"
+},
+"n": 13
+},
+"this-is-not-a-film": {
+"q": "Q627471",
+"creator": null,
+"ty": [
+"film"
+],
+"years": [
+2011,
+2012
+],
+"d": 0,
+"titles": {
+"fa": "این فیلم نیست"
+},
+"ids": {
+"imdb": "tt1667905"
+},
+"n": 13
+},
+"crimson-gold": {
+"q": "Q2714583",
+"creator": "Q31637",
+"ty": [
+"film"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {},
+"ids": {
+"imdb": "tt0371280"
+},
+"n": 12
+},
+"the-mirror": {
+"q": "Q608074",
+"creator": "Q31637",
+"ty": [
+"film"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {},
+"ids": {
+"imdb": "tt0117056"
+},
+"n": 12
+},
+"no-bears": {
+"q": "Q113151425",
+"creator": "Q31637",
+"ty": [
+"film"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"fa": "خرس نیست"
+},
+"ids": {
+"imdb": "tt20205236"
+},
+"n": 13
+},
+"a-hero": {
+"q": "Q105012394",
+"creator": "Q334242",
+"ty": [
+"film"
+],
+"years": [
+2021,
+2022
+],
+"d": 0,
+"titles": {
+"fa": "قهرمان"
+},
+"ids": {
+"imdb": "tt11777738"
+},
+"n": 26
+},
+"blackboards": {
+"q": "Q2399461",
+"creator": "Q432709",
+"ty": [
+"film"
+],
+"years": [
+2000,
+2002
+],
+"d": 0,
+"titles": {
+"fa": "تخته سیاه"
+},
+"ids": {
+"imdb": "tt0246266"
+},
+"n": 20
+},
+"the-herd": {
+"q": "Q3794352",
+"creator": null,
+"ty": [
+"film"
+],
+"years": [
+1979,
+1980,
+1983,
+1986
+],
+"d": 0,
+"titles": {
+"tr": "Sürü"
+},
+"ids": {
+"imdb": "tt0078355"
+},
+"n": 18
+},
+"three-monkeys": {
+"q": "Q2352649",
+"creator": "Q724172",
+"ty": [
+"film"
+],
+"years": [
+2008,
+2009,
+2011
+],
+"d": 0,
+"titles": {
+"tr": "Üç Maymun"
+},
+"ids": {
+"imdb": "tt1233381"
+},
+"n": 24
+},
+"distant": {
+"q": "Q1361018",
+"creator": "Q724172",
+"ty": [
+"film"
+],
+"years": [
+2002,
+2005
+],
+"d": 0,
+"titles": {
+"tr": "Uzak"
+},
+"ids": {
+"imdb": "tt0346094"
+},
+"n": 23
+},
+"the-wild-pear-tree": {
+"q": "Q31193168",
+"creator": "Q724172",
+"ty": [
+"film"
+],
+"years": [
+2018,
+2020
+],
+"d": 0,
+"titles": {
+"tr": "Ahlat Ağacı"
+},
+"ids": {
+"imdb": "tt6628102"
+},
+"n": 27
+},
+"the-time-that-remains": {
+"q": "Q3227617",
+"creator": "Q577569",
+"ty": [
+"film"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "The Time That Remains"
+},
+"ids": {
+"imdb": "tt1037163"
+},
+"n": 13
+},
+"it-must-be-heaven": {
+"q": "Q63226387",
+"creator": "Q577569",
+"ty": [
+"film"
+],
+"years": [
+2019,
+2020
+],
+"d": 0,
+"titles": {
+"en": "It Must Be Heaven"
+},
+"ids": {
+"imdb": "tt8359842"
+},
+"n": 11
+},
+"borom-sarret": {
+"q": "Q3642704",
+"creator": "Q314966",
+"ty": [
+"film"
+],
+"years": [
+1962,
+1963
+],
+"d": 0,
+"titles": {
+"fr": "Borom Sarret"
+},
+"ids": {
+"imdb": "tt0060183"
+},
+"n": 12
+},
+"emitai": {
+"q": "Q5372649",
+"creator": "Q314966",
+"ty": [
+"film"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"fr": "Emitaï"
+},
+"ids": {
+"imdb": "tt0067048"
+},
+"n": 13
+},
+"guelwaar": {
+"q": "Q5614809",
+"creator": "Q314966",
+"ty": [
+"film"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {
+"fr": "Guelwaar"
+},
+"ids": {
+"imdb": "tt0104373"
+},
+"n": 9
+},
+"the-little-girl-who-sold-the-sun": {
+"q": "Q5964798",
+"creator": "Q1232197",
+"ty": [
+"film"
+],
+"years": [
+1998,
+1999,
+2000
+],
+"d": 0,
+"titles": {
+"fr": "La petite vendeuse de soleil"
+},
+"ids": {
+"imdb": "tt0196848"
+},
+"n": 6
+},
+"le-franc": {
+"q": "Q11688566",
+"creator": "Q1232197",
+"ty": [
+"film"
+],
+"years": [
+1994,
+1995
+],
+"d": 0,
+"titles": {},
+"ids": {
+"imdb": "tt0109834"
+},
+"n": 8
+},
+"the-wind": {
+"q": "Q3072682",
+"creator": "Q1248110",
+"ty": [
+"film"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {
+"bm": "Finyè"
+},
+"ids": {
+"imdb": "tt0083942"
+},
+"n": 10
+},
+"life-on-earth": {
+"q": "Q4180248",
+"creator": "Q308097",
+"ty": [
+"television film"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"fr": "La Vie sur terre"
+},
+"ids": {
+"imdb": "tt0157160"
+},
+"n": 9
+},
+"the-river-ming-liang": {
+"q": "Q2059540",
+"creator": "Q698710",
+"ty": [
+"film"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"zh-tw": "河流"
+},
+"ids": {
+"imdb": "tt0119263"
+},
+"n": 7
+},
+"rebels-of-the-neon-god": {
+"q": "Q3235108",
+"creator": "Q698710",
+"ty": [
+"film"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"zh-tw": "青少年哪吒"
+},
+"ids": {
+"imdb": "tt0103935"
+},
+"n": 7
+},
+"the-wedding-banquet": {
+"q": "Q182071",
+"creator": "Q160726",
+"ty": [
+"film"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {
+"zh-tw": "囍宴",
+"en": "The Wedding Banquet"
+},
+"ids": {
+"imdb": "tt0107156"
+},
+"n": 28
+},
+"sense-and-sensibility-lee": {
+"q": "Q643263",
+"creator": "Q160726",
+"ty": [
+"film"
+],
+"years": [
+1995,
+1996
+],
+"d": 0,
+"titles": {
+"en": "Sense and Sensibility"
+},
+"ids": {
+"imdb": "tt0114388"
+},
+"n": 50
+},
+"the-ice-storm": {
+"q": "Q1193138",
+"creator": "Q160726",
+"ty": [
+"film"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"en": "The Ice Storm"
+},
+"ids": {
+"imdb": "tt0119349"
+},
+"n": 31
+},
+"shanghai-triad": {
+"q": "Q2276999",
+"creator": "Q55430",
+"ty": [
+"film"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {},
+"ids": {
+"imdb": "tt0115012"
+},
+"n": 16
+},
+"the-emperor-and-the-assassin": {
+"q": "Q1361789",
+"creator": "Q202597",
+"ty": [
+"film"
+],
+"years": [
+1998,
+1999
+],
+"d": 0,
+"titles": {
+"lzh": "Jing Ke ci Qin Wang"
+},
+"ids": {
+"imdb": "tt0162866"
+},
+"n": 17
+},
+"mountains-may-depart": {
+"q": "Q19573090",
+"creator": "Q461079",
+"ty": [
+"film"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"zh": "山河故人"
+},
+"ids": {
+"imdb": "tt3740778"
+},
+"n": 15
+},
+"the-world": {
+"q": "Q2085736",
+"creator": "Q461079",
+"ty": [
+"film"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {},
+"ids": {
+"imdb": "tt0423176"
+},
+"n": 8
+},
+"xiao-wu": {
+"q": "Q3570966",
+"creator": "Q461079",
+"ty": [
+"film"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {},
+"ids": {
+"imdb": "tt0144020"
+},
+"n": 9
+},
+"red-cliff": {
+"q": "Q815606",
+"creator": "Q55432",
+"ty": [
+"film series"
+],
+"years": [
+2008,
+2009
+],
+"d": 0,
+"titles": {
+"zh": "赤壁"
+},
+"ids": {},
+"n": 27
+},
+"raining-in-the-mountain": {
+"q": "Q377767",
+"creator": "Q667128",
+"ty": [
+"film"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {
+"zh-tw": "空山靈雨"
+},
+"ids": {
+"imdb": "tt0192213"
+},
+"n": 9
+},
+"the-holy-mountain": {
+"q": "Q1640076",
+"creator": "Q263730",
+"ty": [
+"film"
+],
+"years": [
+1973,
+1974,
+1975
+],
+"d": 0,
+"titles": {
+"en": "The Holy Mountain"
+},
+"ids": {
+"imdb": "tt0071615"
+},
+"n": 30
+},
+"el-topo": {
+"q": "Q477782",
+"creator": "Q263730",
+"ty": [
+"film"
+],
+"years": [
+1970,
+1971,
+1975
+],
+"d": 0,
+"titles": {
+"es": "El topo"
+},
+"ids": {
+"imdb": "tt0067866",
+"musicbrainz": "f676fbdd-4740-3853-b628-79dce9b36083"
+},
+"n": 25
+},
+"the-pearl-fernandez": {
+"q": "Q2144746",
+"creator": "Q458612",
+"ty": [
+"film"
+],
+"years": [
+1947,
+1948
+],
+"d": 0,
+"titles": {
+"en": "La perla"
+},
+"ids": {
+"imdb": "tt0037981"
+},
+"n": 16
+},
+"death-of-a-bureaucrat": {
+"q": "Q6466264",
+"creator": "Q722461",
+"ty": [
+"film"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"es": "Muerte de un burócrata"
+},
+"ids": {
+"imdb": "tt0060722"
+},
+"n": 8
+},
+"the-last-supper-alea": {
+"q": "Q7746083",
+"creator": "Q722461",
+"ty": [
+"film"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"es": "La última cena"
+},
+"ids": {
+"imdb": "tt0075363"
+},
+"n": 8
+},
+"the-devils-backbone": {
+"q": "Q1350521",
+"creator": "Q219124",
+"ty": [
+"film"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"es": "El espinazo del diablo"
+},
+"ids": {
+"imdb": "tt0256009"
+},
+"n": 27
+},
+"guillermo-del-toros-pinocchio": {
+"q": "Q73895818",
+"creator": null,
+"ty": [
+"animated film"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Pinocchio"
+},
+"ids": {
+"imdb": "tt1488589"
+},
+"n": 41
+},
+"spencer": {
+"q": "Q105100020",
+"creator": "Q1985090",
+"ty": [
+"film"
+],
+"years": [
+2021,
+2022
+],
+"d": 0,
+"titles": {
+"en": "Spencer"
+},
+"ids": {
+"imdb": "tt12536294"
+},
+"n": 31
+},
+"the-club": {
+"q": "Q18959440",
+"creator": "Q1985090",
+"ty": [
+"film"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"es": "El club"
+},
+"ids": {
+"imdb": "tt4375438"
+},
+"n": 25
+},
+"neruda": {
+"q": "Q23924670",
+"creator": "Q1985090",
+"ty": [
+"film"
+],
+"years": [
+2016,
+2017
+],
+"d": 0,
+"titles": {
+"es": "Neruda"
+},
+"ids": {
+"imdb": "tt4698584"
+},
+"n": 17
+},
+"the-secret-agent-filho": {
+"q": "Q132531438",
+"creator": "Q14940022",
+"ty": [
+"film"
+],
+"years": [
+2025,
+2026
+],
+"d": 0,
+"titles": {
+"pt-br": "O Agente Secreto"
+},
+"ids": {
+"imdb": "tt27847051"
+},
+"n": 30
+},
+"how-tasty-was-my-little-frenchman": {
+"q": "Q2615028",
+"creator": "Q737762",
+"ty": [
+"film"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"pt": "Como Era Gostoso o Meu Francês"
+},
+"ids": {
+"imdb": "tt0066936"
+},
+"n": 12
+},
+"behind-the-sun": {
+"q": "Q688570",
+"creator": "Q458696",
+"ty": [
+"film"
+],
+"years": [
+2001,
+2002
+],
+"d": 0,
+"titles": {
+"pt": "Abril Despedaçado"
+},
+"ids": {
+"imdb": "tt0291003"
+},
+"n": 20
+},
+"time-regained": {
+"q": "Q509605",
+"creator": "Q459299",
+"ty": [
+"film"
+],
+"years": [
+1998,
+2001
+],
+"d": 0,
+"titles": {
+"fr": "Le Temps retrouvé"
+},
+"ids": {
+"imdb": "tt0189142"
+},
+"n": 15
+},
+"mysteries-of-lisbon": {
+"q": "Q2346467",
+"creator": "Q459299",
+"ty": [
+"film"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"fr": "Mystères de Lisbonne",
+"en": "Mysteries of Lisbon"
+},
+"ids": {
+"imdb": "tt20259142"
+},
+"n": 15
+},
+"abrahams-valley": {
+"q": "Q123259",
+"creator": "Q43264",
+"ty": [
+"film"
+],
+"years": [
+1993,
+1994
+],
+"d": 0,
+"titles": {
+"pt": "Vale Abraão"
+},
+"ids": {
+"imdb": "tt0108471"
+},
+"n": 16
+},
+"aniki-bobo": {
+"q": "Q546788",
+"creator": "Q43264",
+"ty": [
+"film"
+],
+"years": [
+1942
+],
+"d": 0,
+"titles": {
+"pt": "Aniki Bóbó"
+},
+"ids": {
+"imdb": "tt0034461"
+},
+"n": 9
+},
+"tabu": {
+"q": "Q1748666",
+"creator": "Q1890376",
+"ty": [
+"film"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"pt": "Tabu"
+},
+"ids": {
+"imdb": "tt2153963"
+},
+"n": 10
+},
+"vitalina-varela": {
+"q": "Q66501208",
+"creator": "Q1354061",
+"ty": [
+"film"
+],
+"years": [
+2019,
+2020,
+2022
+],
+"d": 0,
+"titles": {
+"fr": "Vitalina Varela",
+"pt": "Vitalina Varela"
+},
+"ids": {
+"imdb": "tt8241872"
+},
+"n": 12
+},
+"grand-tour": {
+"q": "Q124331620",
+"creator": "Q1890376",
+"ty": [
+"film"
+],
+"years": [
+2024,
+2025
+],
+"d": 0,
+"titles": {
+"en": "Grand Tour"
+},
+"ids": {
+"imdb": "tt27180099"
+},
+"n": 16
+},
+"touch-of-evil": {
+"q": "Q778161",
+"creator": "Q24829",
+"ty": [
+"film"
+],
+"years": [
+1958
+],
+"d": 0,
+"titles": {
+"en": "Touch of Evil"
+},
+"ids": {
+"imdb": "tt0052311",
+"musicbrainz": "e3f8a230-97b5-3f50-ae9d-dc138179c492"
+},
+"n": 40
+},
+"the-magnificent-ambersons": {
+"q": "Q628664",
+"creator": "Q24829",
+"ty": [
+"film"
+],
+"years": [
+1942
+],
+"d": 0,
+"titles": {
+"en": "The Magnificent Ambersons"
+},
+"ids": {
+"imdb": "tt0035015"
+},
+"n": 34
+},
+"the-stranger-welles": {
+"q": "Q978770",
+"creator": "Q24829",
+"ty": [
+"film"
+],
+"years": [
+1946
+],
+"d": 0,
+"titles": {
+"en": "The Stranger"
+},
+"ids": {
+"imdb": "tt0038991"
+},
+"n": 29
+},
+"the-trial-welles": {
+"q": "Q822426",
+"creator": "Q24829",
+"ty": [
+"film"
+],
+"years": [
+1962,
+1963
+],
+"d": 0,
+"titles": {
+"en": "The Trial"
+},
+"ids": {
+"imdb": "tt0057427"
+},
+"n": 28
+},
+"chimes-at-midnight": {
+"q": "Q2529482",
+"creator": "Q24829",
+"ty": [
+"film"
+],
+"years": [
+1965,
+1966,
+1967
+],
+"d": 0,
+"titles": {
+"en": "Chimes at Midnight"
+},
+"ids": {
+"imdb": "tt0059012"
+},
+"n": 24
+},
+"othello-welles": {
+"q": "Q2704454",
+"creator": "Q24829",
+"ty": [
+"film"
+],
+"years": [
+1951,
+1955
+],
+"d": 0,
+"titles": {
+"en": "Othello"
+},
+"ids": {
+"imdb": "tt0045251"
+},
+"n": 24
+},
+"f-for-fake": {
+"q": "Q2251852",
+"creator": "Q24829",
+"ty": [
+"film"
+],
+"years": [
+1973,
+1975,
+1976,
+1977
+],
+"d": 0,
+"titles": {
+"fr": "Vérités et Mensonges",
+"en": "F for Fake"
+},
+"ids": {
+"imdb": "tt0072962"
+},
+"n": 19
+},
+"silence-scorsese": {
+"q": "Q18811634",
+"creator": "Q41148",
+"ty": [
+"film"
+],
+"years": [
+2016,
+2017
+],
+"d": 0,
+"titles": {
+"en": "Silence"
+},
+"ids": {
+"imdb": "tt0490215",
+"musicbrainz": "df383dfa-5b63-4935-a577-8f9564f64ab8"
+},
+"n": 47
+},
+"alice-doesnt-live-here-anymore": {
+"q": "Q916431",
+"creator": "Q41148",
+"ty": [
+"film"
+],
+"years": [
+1974,
+1975
+],
+"d": 0,
+"titles": {
+"en": "Alice Doesn't Live Here Anymore"
+},
+"ids": {
+"imdb": "tt0071115"
+},
+"n": 42
+},
+"after-hours-scorsese": {
+"q": "Q846209",
+"creator": "Q41148",
+"ty": [
+"film"
+],
+"years": [
+1985,
+1986
+],
+"d": 0,
+"titles": {
+"en": "After Hours"
+},
+"ids": {
+"imdb": "tt0088680"
+},
+"n": 39
+},
+"new-york-new-york": {
+"q": "Q743367",
+"creator": "Q41148",
+"ty": [
+"film"
+],
+"years": [
+1977,
+1978,
+1979
+],
+"d": 0,
+"titles": {
+"en": "New York, New York"
+},
+"ids": {
+"imdb": "tt0076451"
+},
+"n": 40
+},
+"kundun": {
+"q": "Q944291",
+"creator": "Q41148",
+"ty": [
+"film"
+],
+"years": [
+1997,
+1998
+],
+"d": 0,
+"titles": {
+"en": "Kundun"
+},
+"ids": {
+"imdb": "tt0119485"
+},
+"n": 32
+},
+"rumble-fish": {
+"q": "Q845102",
+"creator": "Q56094",
+"ty": [
+"film"
+],
+"years": [
+1983,
+1984
+],
+"d": 0,
+"titles": {
+"en": "Rumble Fish"
+},
+"ids": {
+"imdb": "tt0086216"
+},
+"n": 29
+},
+"the-outsiders": {
+"q": "Q1055332",
+"creator": "Q56094",
+"ty": [
+"film"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "The Outsiders"
+},
+"ids": {
+"imdb": "tt0086066"
+},
+"n": 30
+},
+"the-cotton-club": {
+"q": "Q639387",
+"creator": "Q56094",
+"ty": [
+"film"
+],
+"years": [
+1984,
+1985
+],
+"d": 0,
+"titles": {
+"en": "The Cotton Club"
+},
+"ids": {
+"imdb": "tt0087089"
+},
+"n": 29
+},
+"megalopolis": {
+"q": "Q115175910",
+"creator": "Q56094",
+"ty": [
+"film"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en": "Megalopolis"
+},
+"ids": {
+"imdb": "tt10128846"
+},
+"n": 31
+},
+"the-long-goodbye-altman": {
+"q": "Q1197489",
+"creator": "Q55163",
+"ty": [
+"film"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"en": "The Long Goodbye"
+},
+"ids": {
+"imdb": "tt0070334"
+},
+"n": 31
+},
+"mccabe-mrs-miller": {
+"q": "Q1423362",
+"creator": "Q55163",
+"ty": [
+"film"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"en": "McCabe & Mrs. Miller"
+},
+"ids": {
+"imdb": "tt0067411"
+},
+"n": 30
+},
+"3-women": {
+"q": "Q669622",
+"creator": "Q55163",
+"ty": [
+"film"
+],
+"years": [
+1977,
+1978,
+1979,
+1985
+],
+"d": 0,
+"titles": {
+"en": "3 Women"
+},
+"ids": {
+"imdb": "tt0075612"
+},
+"n": 21
+},
+"a-hidden-life": {
+"q": "Q27555348",
+"creator": "Q215478",
+"ty": [
+"film"
+],
+"years": [
+2019,
+2020
+],
+"d": 0,
+"titles": {
+"en": "A Hidden Life"
+},
+"ids": {
+"imdb": "tt5827916",
+"musicbrainz": "4b08dcfd-99ba-474f-a9ad-78019dd73ba9"
+},
+"n": 25
+},
+"faces": {
+"q": "Q2241601",
+"creator": "Q51488",
+"ty": [
+"film"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"en": "Faces"
+},
+"ids": {
+"imdb": "tt0062952"
+},
+"n": 24
+},
+"shadows": {
+"q": "Q1535980",
+"creator": "Q51488",
+"ty": [
+"film"
+],
+"years": [
+1958,
+1959,
+1960,
+1961,
+1962
+],
+"d": 0,
+"titles": {
+"en": "Shadows"
+},
+"ids": {
+"imdb": "tt0053270"
+},
+"n": 22
+},
+"opening-night": {
+"q": "Q1504568",
+"creator": "Q51488",
+"ty": [
+"film"
+],
+"years": [
+1977,
+1978,
+1979,
+1980,
+1990,
+1992,
+1993,
+2003
+],
+"d": 0,
+"titles": {
+"en": "Opening Night"
+},
+"ids": {
+"imdb": "tt0079672"
+},
+"n": 22
+},
+"love-streams": {
+"q": "Q2521232",
+"creator": "Q51488",
+"ty": [
+"film"
+],
+"years": [
+1984,
+1985
+],
+"d": 0,
+"titles": {
+"en": "Love Streams"
+},
+"ids": {
+"imdb": "tt0087644"
+},
+"n": 24
+},
+"gloria-cassavetes": {
+"q": "Q627942",
+"creator": "Q51488",
+"ty": [
+"film"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"en": "Gloria"
+},
+"ids": {
+"imdb": "tt0080798"
+},
+"n": 24
+},
+"the-killing-of-a-chinese-bookie": {
+"q": "Q1212252",
+"creator": "Q51488",
+"ty": [
+"film"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"en": "The Killing of a Chinese Bookie"
+},
+"ids": {
+"imdb": "tt0074749"
+},
+"n": 17
+},
+"crimes-and-misdemeanors": {
+"q": "Q181555",
+"creator": "Q25089",
+"ty": [
+"film"
+],
+"years": [
+1989,
+1990
+],
+"d": 0,
+"titles": {
+"en": "Crimes and Misdemeanors"
+},
+"ids": {
+"imdb": "tt0097123"
+},
+"n": 40
+},
+"sleeper": {
+"q": "Q750003",
+"creator": "Q25089",
+"ty": [
+"film"
+],
+"years": [
+1973,
+1974,
+1975,
+1977
+],
+"d": 0,
+"titles": {
+"en": "Sleeper"
+},
+"ids": {
+"imdb": "tt0070707"
+},
+"n": 39
+},
+"manhattan-murder-mystery": {
+"q": "Q1133277",
+"creator": "Q25089",
+"ty": [
+"film"
+],
+"years": [
+1993,
+1994
+],
+"d": 0,
+"titles": {
+"en": "Manhattan Murder Mystery"
+},
+"ids": {
+"imdb": "tt0107507"
+},
+"n": 37
+},
+"deconstructing-harry": {
+"q": "Q551762",
+"creator": "Q25089",
+"ty": [
+"film"
+],
+"years": [
+1997,
+1998
+],
+"d": 0,
+"titles": {
+"en": "Deconstructing Harry"
+},
+"ids": {
+"imdb": "tt0118954"
+},
+"n": 35
+},
+"the-pawnbroker": {
+"q": "Q1196202",
+"creator": "Q51559",
+"ty": [
+"film"
+],
+"years": [
+1964,
+1965
+],
+"d": 0,
+"titles": {
+"en": "The Pawnbroker"
+},
+"ids": {
+"imdb": "tt0059575"
+},
+"n": 29
+},
+"fail-safe": {
+"q": "Q543505",
+"creator": "Q51559",
+"ty": [
+"film"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {
+"en": "Fail-Safe"
+},
+"ids": {
+"imdb": "tt0058083"
+},
+"n": 30
+},
+"the-hill": {
+"q": "Q617874",
+"creator": "Q51559",
+"ty": [
+"film"
+],
+"years": [
+1965,
+1972
+],
+"d": 0,
+"titles": {
+"en": "The Hill"
+},
+"ids": {
+"imdb": "tt0059274"
+},
+"n": 27
+},
+"before-the-devil-knows-youre-dead": {
+"q": "Q1321503",
+"creator": "Q51559",
+"ty": [
+"film"
+],
+"years": [
+2007,
+2008
+],
+"d": 0,
+"titles": {
+"en": "Before the Devil Knows You're Dead"
+},
+"ids": {
+"imdb": "tt0292963"
+},
+"n": 31
+},
+"the-getaway": {
+"q": "Q471864",
+"creator": "Q51461",
+"ty": [
+"film"
+],
+"years": [
+1972,
+1973,
+1974,
+1976,
+1978,
+1979
+],
+"d": 0,
+"titles": {
+"en": "The Getaway"
+},
+"ids": {
+"imdb": "tt0068638"
+},
+"n": 39
+},
+"pat-garrett-and-billy-the-kid": {
+"q": "Q1169098",
+"creator": "Q51461",
+"ty": [
+"film"
+],
+"years": [
+1973,
+1974,
+1976,
+1987
+],
+"d": 0,
+"titles": {
+"en": "Pat Garrett and Billy the Kid"
+},
+"ids": {
+"imdb": "tt0070518"
+},
+"n": 26
+},
+"bring-me-the-head-of-alfredo-garcia": {
+"q": "Q917403",
+"creator": "Q51461",
+"ty": [
+"film"
+],
+"years": [
+1974,
+1975,
+1976,
+1980
+],
+"d": 0,
+"titles": {
+"en": "Bring Me the Head of Alfredo Garcia"
+},
+"ids": {
+"imdb": "tt0071249"
+},
+"n": 25
+},
+"sorcerer-friedkin": {
+"q": "Q541707",
+"creator": "Q51582",
+"ty": [
+"film"
+],
+"years": [
+1977,
+1978,
+1979,
+1980,
+1981,
+1982
+],
+"d": 0,
+"titles": {
+"en": "Sorcerer"
+},
+"ids": {
+"imdb": "tt0076740"
+},
+"n": 27
+},
+"to-live-and-die-in-l-a": {
+"q": "Q613485",
+"creator": "Q51582",
+"ty": [
+"film"
+],
+"years": [
+1985,
+1986
+],
+"d": 0,
+"titles": {
+"en": "To Live and Die in L.A."
+},
+"ids": {
+"imdb": "tt0090180"
+},
+"n": 28
+},
+"whats-up-doc": {
+"q": "Q1356241",
+"creator": "Q158250",
+"ty": [
+"film"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"en": "What's Up, Doc?"
+},
+"ids": {
+"imdb": "tt0069495"
+},
+"n": 29
+},
+"targets": {
+"q": "Q852162",
+"creator": "Q158250",
+"ty": [
+"film"
+],
+"years": [
+1968,
+1969,
+1970,
+1971,
+1972,
+1974
+],
+"d": 0,
+"titles": {
+"en": "Targets"
+},
+"ids": {
+"imdb": "tt0063671"
+},
+"n": 20
+},
+"carlitos-way": {
+"q": "Q939176",
+"creator": "Q189526",
+"ty": [
+"film"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {
+"en": "Carlito's Way"
+},
+"ids": {
+"imdb": "tt0106519"
+},
+"n": 41
+},
+"blow-out": {
+"q": "Q885488",
+"creator": "Q189526",
+"ty": [
+"film"
+],
+"years": [
+1981,
+1982
+],
+"d": 0,
+"titles": {
+"en": "Blow Out"
+},
+"ids": {
+"imdb": "tt0082085"
+},
+"n": 28
+},
+"dressed-to-kill": {
+"q": "Q980308",
+"creator": "Q189526",
+"ty": [
+"film"
+],
+"years": [
+1980,
+1981
+],
+"d": 0,
+"titles": {
+"tr": "Ölüme Kuşanmak"
+},
+"ids": {
+"imdb": "tt0080661"
+},
+"n": 33
+},
+"body-double": {
+"q": "Q1197501",
+"creator": "Q189526",
+"ty": [
+"film"
+],
+"years": [
+1984,
+1985
+],
+"d": 0,
+"titles": {
+"en": "Body Double"
+},
+"ids": {
+"imdb": "tt0086984"
+},
+"n": 26
+},
+"they-live": {
+"q": "Q72909",
+"creator": "Q95008",
+"ty": [
+"film"
+],
+"years": [
+1988,
+1989
+],
+"d": 0,
+"titles": {
+"en": "They Live"
+},
+"ids": {
+"imdb": "tt0096256"
+},
+"n": 42
+},
+"assault-on-precinct-13": {
+"q": "Q434718",
+"creator": "Q95008",
+"ty": [
+"film"
+],
+"years": [
+1976,
+1978,
+1979
+],
+"d": 0,
+"titles": {
+"en": "Assault on Precinct 13"
+},
+"ids": {
+"imdb": "tt0074156"
+},
+"n": 33
+},
+"dark-star": {
+"q": "Q506580",
+"creator": "Q95008",
+"ty": [
+"film"
+],
+"years": [
+1974,
+1975,
+1979,
+1980
+],
+"d": 0,
+"titles": {
+"en": "Dark Star"
+},
+"ids": {
+"imdb": "tt0069945"
+},
+"n": 30
+},
+"starman": {
+"q": "Q1341009",
+"creator": "Q95008",
+"ty": [
+"film"
+],
+"years": [
+1984,
+1985
+],
+"d": 0,
+"titles": {
+"en": "Starman"
+},
+"ids": {
+"imdb": "tt0088172"
+},
+"n": 30
+},
+"videodrome": {
+"q": "Q747551",
+"creator": "Q55422",
+"ty": [
+"film"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "Videodrome"
+},
+"ids": {
+"imdb": "tt0086541"
+},
+"n": 34
+},
+"the-dead-zone-cronenberg": {
+"q": "Q466792",
+"creator": "Q55422",
+"ty": [
+"film"
+],
+"years": [
+1983,
+1984
+],
+"d": 0,
+"titles": {
+"en": "The Dead Zone"
+},
+"ids": {
+"imdb": "tt0085407"
+},
+"n": 34
+},
+"crash-cronenberg": {
+"q": "Q839133",
+"creator": "Q55422",
+"ty": [
+"film"
+],
+"years": [
+1996,
+1997
+],
+"d": 0,
+"titles": {
+"en": "Crash"
+},
+"ids": {
+"imdb": "tt0115964"
+},
+"n": 28
+},
+"scanners": {
+"q": "Q551823",
+"creator": "Q55422",
+"ty": [
+"film"
+],
+"years": [
+1981,
+1982,
+1983
+],
+"d": 0,
+"titles": {
+"en": "Scanners"
+},
+"ids": {
+"imdb": "tt0081455"
+},
+"n": 27
+},
+"existenz": {
+"q": "Q1050838",
+"creator": "Q55422",
+"ty": [
+"film"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"en": "Existenz"
+},
+"ids": {
+"imdb": "tt0120907"
+},
+"n": 26
+},
+"broken-flowers": {
+"q": "Q192301",
+"creator": "Q191755",
+"ty": [
+"film"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "Broken Flowers"
+},
+"ids": {
+"imdb": "tt0412019",
+"musicbrainz": "77f01dca-dec1-3b33-913d-cc6a8f54bb7b"
+},
+"n": 33
+},
+"paterson-jarmusch": {
+"q": "Q23817035",
+"creator": "Q191755",
+"ty": [
+"film"
+],
+"years": [
+2016,
+2017
+],
+"d": 0,
+"titles": {
+"en": "Paterson"
+},
+"ids": {
+"imdb": "tt5247022"
+},
+"n": 29
+},
+"mystery-train": {
+"q": "Q614795",
+"creator": "Q191755",
+"ty": [
+"film"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {
+"en": "Mystery Train"
+},
+"ids": {
+"imdb": "tt0097940"
+},
+"n": 20
+},
+"coffee-and-cigarettes": {
+"q": "Q1106851",
+"creator": "Q191755",
+"ty": [
+"film"
+],
+"years": [
+2003,
+2004
+],
+"d": 0,
+"titles": {
+"en": "Coffee and Cigarettes"
+},
+"ids": {
+"imdb": "tt0379217"
+},
+"n": 30
 }
 }
