@@ -24321,5 +24321,625 @@
 "openlibrary": "OL17635446W"
 },
 "n": 4
+},
+"cards-on-the-table": {
+"q": "Q733639",
+"creator": "Q35064",
+"ty": [
+"literary work"
+],
+"years": [
+1936
+],
+"d": 0,
+"titles": {
+"en": "Cards on the Table"
+},
+"ids": {
+"openlibrary": "OL471637W"
+},
+"n": 31
+},
+"appointment-with-death": {
+"q": "Q752439",
+"creator": "Q35064",
+"ty": [
+"literary work"
+],
+"years": [
+1938
+],
+"d": 0,
+"titles": {
+"en": "Appointment with Death"
+},
+"ids": {
+"openlibrary": "OL471549W"
+},
+"n": 31
+},
+"sad-cypress": {
+"q": "Q1138330",
+"creator": "Q35064",
+"ty": [
+"literary work"
+],
+"years": [
+1940
+],
+"d": 0,
+"titles": {
+"en": "Sad Cypress"
+},
+"ids": {
+"openlibrary": "OL471870W"
+},
+"n": 31
+},
+"three-act-tragedy": {
+"q": "Q726535",
+"creator": "Q35064",
+"ty": [
+"literary work"
+],
+"years": [
+1934
+],
+"d": 0,
+"titles": {
+"en": "Murder in Three Acts",
+"pt": "Tragédia em Três Actos"
+},
+"ids": {
+"openlibrary": "OL471765W"
+},
+"n": 29
+},
+"the-mirror-crackd-from-side-to-side": {
+"q": "Q588531",
+"creator": "Q35064",
+"ty": [
+"literary work"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"en": "The Mirror Crack'd",
+"en-gb": "The Mirror Crack'd from Side to Side",
+"nl": "De spiegel barstte",
+"pt": "Espelho Quebrado"
+},
+"ids": {
+"openlibrary": "OL13942791M"
+},
+"n": 29
+},
+"peril-at-end-house": {
+"q": "Q957248",
+"creator": "Q35064",
+"ty": [
+"literary work"
+],
+"years": [
+1932
+],
+"d": 0,
+"titles": {
+"en": "Peril at End House",
+"pt": "A diabólica casa isolada"
+},
+"ids": {
+"openlibrary": "OL472165W"
+},
+"n": 28
+},
+"an-essay-on-the-principle-of-population": {
+"q": "Q851988",
+"creator": "Q13526",
+"ty": [
+"literary work"
+],
+"years": [
+1798
+],
+"d": 0,
+"titles": {
+"en": "An Essay on the Principle of Population"
+},
+"ids": {},
+"n": 27
+},
+"economic-and-philosophic-manuscripts-of": {
+"q": "Q295347",
+"creator": "Q9061",
+"ty": [
+"written work"
+],
+"years": [
+1932
+],
+"d": 0,
+"titles": {
+"de": "Ökonomisch-philosophischen Manuskripte aus dem Jahre 1844"
+},
+"ids": {
+"openlibrary": "OL628927W"
+},
+"n": 28
+},
+"monadology": {
+"q": "Q1211539",
+"creator": "Q9047",
+"ty": [
+"literary work"
+],
+"years": [
+1720
+],
+"d": 0,
+"titles": {
+"fr": "La Monadologie"
+},
+"ids": {
+"openlibrary": "OL1146806W"
+},
+"n": 28
+},
+"human-all-too-human": {
+"q": "Q1364539",
+"creator": "Q9358",
+"ty": [
+"literary work"
+],
+"years": [
+1878
+],
+"d": 0,
+"titles": {
+"de": "Menschliches, Allzumenschliches",
+"en": "Human, All Too Human",
+"ja": "人間的、あまりに人間的"
+},
+"ids": {
+"openlibrary": "OL98166W"
+},
+"n": 28
+},
+"rights-of-man": {
+"q": "Q979108",
+"creator": "Q126462",
+"ty": [
+"literary work"
+],
+"years": [
+1791
+],
+"d": 0,
+"titles": {
+"en": "Rights of Man"
+},
+"ids": {
+"openlibrary": "OL60359W"
+},
+"n": 24
+},
+"the-revolt-of-the-masses": {
+"q": "Q968914",
+"creator": "Q153020",
+"ty": [
+"literary work",
+"news article",
+"series of creative works"
+],
+"years": [
+1929
+],
+"d": 1,
+"titles": {
+"es": "La rebelión de las masas"
+},
+"ids": {
+"openlibrary": "OL35072154W"
+},
+"n": 24
+},
+"heroides": {
+"q": "Q1236672",
+"creator": "Q7198",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"la": "Heroides"
+},
+"ids": {
+"openlibrary": "OL16752749W"
+},
+"n": 25
+},
+"ars-poetica": {
+"q": "Q677997",
+"creator": "Q6197",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"la": "Ars Poetica"
+},
+"ids": {},
+"n": 24
+},
+"enneads": {
+"q": "Q1156747",
+"creator": "Q134189",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"grc": "Ἐννεάδες"
+},
+"ids": {
+"openlibrary": "OL67087W"
+},
+"n": 24
+},
+"gospel-of-truth": {
+"q": "Q734504",
+"creator": "Q309864",
+"ty": [
+"literary work"
+],
+"years": [
+200
+],
+"d": 0,
+"titles": {
+"cop": "ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲛ̄ⲧⲙⲏⲉ"
+},
+"ids": {},
+"n": 31
+},
+"chandogya-upanisad": {
+"q": "Q773328",
+"creator": "Q2818964",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"sa": "छान्दोग्योपनिषत्"
+},
+"ids": {},
+"n": 31
+},
+"sefer-yetzirah": {
+"q": "Q1147199",
+"creator": "Q76019521",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"he": "ספר יצירה"
+},
+"ids": {},
+"n": 31
+},
+"the-boscombe-valley-mystery": {
+"q": "Q1192541",
+"creator": "Q35610",
+"ty": [
+"literary work"
+],
+"years": [
+1899
+],
+"d": 8,
+"titles": {
+"en": "The Boscombe Valley Mystery"
+},
+"ids": {},
+"n": 30
+},
+"the-five-orange-pips": {
+"q": "Q1193379",
+"creator": "Q35610",
+"ty": [
+"literary work"
+],
+"years": [
+1891
+],
+"d": 0,
+"titles": {
+"en": "The Five Orange Pips"
+},
+"ids": {},
+"n": 30
+},
+"the-adventure-of-the-six-napoleons": {
+"q": "Q3235556",
+"creator": "Q35610",
+"ty": [
+"literary work"
+],
+"years": [
+1904
+],
+"d": 0,
+"titles": {
+"en": "The Adventure of the Six Napoleons",
+"nb": "De seks Napoleonsbystene"
+},
+"ids": {},
+"n": 30
+},
+"the-adventure-of-the-yellow-face": {
+"q": "Q1202029",
+"creator": "Q35610",
+"ty": [
+"literary work"
+],
+"years": [
+1893
+],
+"d": 0,
+"titles": {
+"en": "The Adventure of the Yellow Face"
+},
+"ids": {
+"openlibrary": "OL20571966W"
+},
+"n": 30
+},
+"the-adventure-of-the-copper-beeches": {
+"q": "Q1201451",
+"creator": "Q35610",
+"ty": [
+"literary work"
+],
+"years": [
+1892
+],
+"d": 0,
+"titles": {
+"en": "The Adventure of the Copper Beeches",
+"ja": "ブナの木館のきょうふ"
+},
+"ids": {},
+"n": 28
+},
+"the-adventure-of-charles-augustus-milver": {
+"q": "Q2718922",
+"creator": "Q35610",
+"ty": [
+"literary work"
+],
+"years": [
+1904
+],
+"d": 0,
+"titles": {
+"en": "The Adventure of Charles Augustus Milverton"
+},
+"ids": {
+"openlibrary": "OL20621973W"
+},
+"n": 27
+},
+"anthem": {
+"q": "Q2743935",
+"creator": "Q132524",
+"ty": [
+"literary work"
+],
+"years": [
+1938
+],
+"d": 0,
+"titles": {
+"fr": "Hymne",
+"it": "La vita è nostra",
+"en": "Anthem"
+},
+"ids": {
+"openlibrary": "OL731737W"
+},
+"n": 27
+},
+"seven-years-in-tibet-harrer": {
+"q": "Q1149325",
+"creator": "Q84211",
+"ty": [
+"written work"
+],
+"years": [
+1952
+],
+"d": 0,
+"titles": {
+"de": "Sieben Jahre in Tibet. Mein Leben am Hofe des Dalai Lama"
+},
+"ids": {
+"openlibrary": "OL1768988W"
+},
+"n": 24
+},
+"the-mysterious-flame-of-queen-loana": {
+"q": "Q1218385",
+"creator": "Q12807",
+"ty": [
+"literary work"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"it": "La Misteriosa fiamma della Regina Loana"
+},
+"ids": {
+"openlibrary": "OL8114989W"
+},
+"n": 24
+},
+"a-short-history-of-nearly-everything": {
+"q": "Q1306809",
+"creator": "Q310155",
+"ty": [
+"literary work"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "A Short History of Nearly Everything"
+},
+"ids": {
+"openlibrary": "OL15930819W"
+},
+"n": 24
+},
+"ship-of-fools-brant": {
+"q": "Q1169954",
+"creator": "Q60351",
+"ty": [
+"literary work"
+],
+"years": [
+1494,
+1499
+],
+"d": 0,
+"titles": {
+"de": "Daß Narrenſchyff Ad Narragoniā"
+},
+"ids": {
+"openlibrary": "OL9213025W"
+},
+"n": 24
+},
+"barnaby-rudge": {
+"q": "Q2362527",
+"creator": "Q5686",
+"ty": [
+"literary work"
+],
+"years": [
+1840
+],
+"d": 1,
+"titles": {
+"en": "Barnaby Rudge"
+},
+"ids": {
+"openlibrary": "OL8300174W"
+},
+"n": 24
+},
+"what-is-to-be-done": {
+"q": "Q2251772",
+"creator": "Q192331",
+"ty": [
+"literary work"
+],
+"years": [
+1863
+],
+"d": 0,
+"titles": {
+"ru": "Что делать?"
+},
+"ids": {
+"openlibrary": "OL1249891W"
+},
+"n": 24
+},
+"welcome-to-the-n-h-k": {
+"q": "Q482535",
+"creator": "Q907166",
+"ty": [
+"literary work"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 28
+},
+"the-perfumed-garden": {
+"q": "Q1199496",
+"creator": "Q2962111",
+"ty": [
+"literary work"
+],
+"years": [
+1450
+],
+"d": 0,
+"titles": {
+"ar": "الروض العاطر في نزهة الخاطر"
+},
+"ids": {
+"openlibrary": "OL905626W"
+},
+"n": 25
+},
+"de-monarchia": {
+"q": "Q134221",
+"creator": "Q1067",
+"ty": [
+"literary work"
+],
+"years": [
+1316
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 24
+},
+"the-premature-burial": {
+"q": "Q2086517",
+"creator": "Q16867",
+"ty": [
+"literary work"
+],
+"years": [
+1844
+],
+"d": 0,
+"titles": {
+"en": "The Premature Burial"
+},
+"ids": {},
+"n": 24
+},
+"principles-of-philosophy": {
+"q": "Q1195384",
+"creator": "Q9191",
+"ty": [
+"literary work"
+],
+"years": [
+1644
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 24
 }
 }
