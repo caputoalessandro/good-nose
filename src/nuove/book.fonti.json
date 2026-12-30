@@ -47412,5 +47412,298 @@
 "openlibrary": "OL74409W"
 },
 "n": 7
+},
+"maxims": {
+"q": "Q3454751",
+"creator": "Q273708",
+"ty": [
+"literary work"
+],
+"years": [
+1664,
+1665
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL31765988W"
+},
+"n": 12
+},
+"good-bye-to-all-that": {
+"q": "Q2356106",
+"creator": "Q201732",
+"ty": [
+"literary work"
+],
+"years": [
+1929
+],
+"d": 0,
+"titles": {
+"en": "Good-Bye to All That"
+},
+"ids": {
+"openlibrary": "OL24944460M"
+},
+"n": 9
+},
+"paris-peasant": {
+"q": "Q3225372",
+"creator": "Q4128",
+"ty": [
+"literary work"
+],
+"years": [
+1926
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL8418177W"
+},
+"n": 4
+},
+"masters-of-the-dew": {
+"q": "Q3112741",
+"creator": "Q1356852",
+"ty": [
+"literary work"
+],
+"years": [
+1944
+],
+"d": 0,
+"titles": {
+"fr": "Gouverneurs de la Rosée"
+},
+"ids": {},
+"n": 3
+},
+"if-i-forget-thee-jerusalem": {
+"q": "Q2559408",
+"creator": "Q38392",
+"ty": [
+"literary work"
+],
+"years": [
+1939
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL82923W"
+},
+"n": 10
+},
+"valis": {
+"q": "Q1320318",
+"creator": "Q171091",
+"ty": [
+"literary work"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"en": "Valis"
+},
+"ids": {
+"openlibrary": "OL28604908W"
+},
+"n": 17
+},
+"the-abyss-yourcenar": {
+"q": "Q38793",
+"creator": "Q163118",
+"ty": [
+"literary work"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"fr": "L'Œuvre au noir"
+},
+"ids": {
+"openlibrary": "OL106865W"
+},
+"n": 18
+},
+"bloodchild": {
+"q": "Q20737828",
+"creator": "Q239739",
+"ty": [
+"literary work"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"de": "Blutsbrut",
+"hr": "Dijete krvi",
+"it": "Figlio di sangue",
+"nl": "Bloedkind",
+"pt": "Filhos de sangue",
+"ru": "Мы все — одна семья...",
+"en": "Bloodchild",
+"ja": "血をわけた子供"
+},
+"ids": {},
+"n": 1
+},
+"story-of-your-life": {
+"q": "Q7620415",
+"creator": "Q503095",
+"ty": [
+"literary work"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"fr": "L’Histoire de ta vie",
+"it": "La storia della tua vita",
+"ja": "あなたの人生の物語",
+"pt": "História da sua vida",
+"sv": "Berättelsen om ditt liv",
+"vi": "Chuyện đời con",
+"en": "Story of Your Life",
+"es": "La historia de tu vida",
+"de": "Geschichte deines Lebens"
+},
+"ids": {},
+"n": 15
+},
+"exhalation": {
+"q": "Q16747517",
+"creator": "Q503095",
+"ty": [
+"literary work"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "Exhalation"
+},
+"ids": {},
+"n": 4
+},
+"a-voyage-to-arcturus": {
+"q": "Q4384270",
+"creator": "Q1175275",
+"ty": [
+"literary work"
+],
+"years": [
+1919,
+1920
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL235280W"
+},
+"n": 11
+},
+"the-worm-ouroboros": {
+"q": "Q826727",
+"creator": "Q260982",
+"ty": [
+"literary work"
+],
+"years": [
+1922
+],
+"d": 0,
+"titles": {
+"en": "The Worm Ouroboros"
+},
+"ids": {
+"openlibrary": "OL3847246W"
+},
+"n": 8
+},
+"my-sweet-orange-tree": {
+"q": "Q3177209",
+"creator": "Q1395866",
+"ty": [
+"literary work"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL286593W"
+},
+"n": 16
+},
+"easter-1916": {
+"q": "Q5329872",
+"creator": "Q40213",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"karlsson-on-the-roof": {
+"q": "Q1990880",
+"creator": "Q55767",
+"ty": [
+"literary work"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {
+"sv": "Lillebror och Karlsson på taket"
+},
+"ids": {
+"openlibrary": "OL14872870W"
+},
+"n": 10
+},
+"the-prime-minister": {
+"q": "Q7758216",
+"creator": "Q318399",
+"ty": [
+"literary work"
+],
+"years": [
+1875
+],
+"d": 1,
+"titles": {
+"en": "The Prime Minister"
+},
+"ids": {
+"openlibrary": "OL109878W"
+},
+"n": 3
+},
+"the-wild-swans-at-coole": {
+"q": "Q7774901",
+"creator": "Q40213",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 4
 }
 }
