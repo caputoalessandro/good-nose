@@ -110,3 +110,4 @@ dialog{border:0;border-radius:8px;background:var(--paper);color:var(--ink);--x:#
 .views .chip[aria-pressed=true]{background:#EBF542;color:var(--ink);border-color:#EBF542}.room .tile{border:2px solid var(--paper)}
 #splash{position:fixed;inset:0;display:grid;place-content:center;gap:10px;text-align:center;background:#285C2B;color:#FFF6E4}#splash b{font:900 min(17vw,96px)/.84 GN Titoli,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;color:#F8AFD6}
 @media(min-width:700px){.day .tile{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:20px}.day .tile .big{font-size:54px}.day .tile div{padding:22px 26px 22px 14px}.day .tile .col{margin:0;width:100%}}
+@media(max-width:480px){.day .fb .end{grid-template-columns:1fr;gap:6px;justify-items:start}.day .fb .go{width:100%;order:-1}}
