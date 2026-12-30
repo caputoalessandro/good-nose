@@ -94,6 +94,12 @@ const background = e => {
   const own = CTX[e.id], gen = own ? [] : ['context', 'movement'].flatMap(f => E.arr(e[f]).map(x => f + ':' + x)).filter(k => CTX[k]).slice(0, 2);
   return own || gen.length ? `<section class="card ctx"><h2 style="margin-bottom:8px">${S0.ctx}</h2>${own ? `<p>${esc(own)}</p>` : gen.map(k => `<p><b>${esc(lab(k))}.</b> ${esc(CTX[k])}</p>`).join('')}</section>` : '';
 };
+/* Opera del giorno: cambia a mezzanotte (ora locale), è la stessa per tutti e gira l'intero catalogo prima di ripetersi */
+function dayWork() { const l = CAT.filter(e => e.type !== 'creator'), d = Math.floor(Date.now() / 864e5 - new Date().getTimezoneOffset() / 1440); return l[(d * 7919 + 1) % l.length]; }
+const dayCard = () => {
+  const e = dayWork(), day = new Date().toLocaleDateString(LANG === 'it' ? 'it-IT' : 'en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+  return `<section class="wrap day" aria-labelledby="dayh"><h2 id="dayh">${S0.dayT}</h2><p>${esc(day[0].toUpperCase() + day.slice(1))}</p>${go2(e.id, 'tile', collage(e, E.W, 1) + `<div><span class="big">${esc(T(e))}</span><small><b>${esc(kindOf(e))}</b><br>${esc(by(e))}</small><p>${esc(L(e.hook))}</p></div>${stamp(e.id)}`, css(e))}</section>`;
+};
 const V = {
   home() {
     const last = Z.recs.find(r => r.k === Z.k && r.id), nW = CAT.filter(e => e.type !== 'creator').length.toLocaleString(LANG);
@@ -104,6 +110,7 @@ const V = {
       <button class="go" data-do="suggest" data-f="go"><span>${S0.suggest}<small>${S0.suggestS}</small></span></button>
       <div class="doors"><button class="door" style="background:${C.rosa}" data-do="vs" data-f="vs"><span class="big">${S0.this}</span><small>${S0.thisS}</small></button><button class="door" style="background:${C.arancio}" data-do="quiz" data-f="quiz"><span class="big">${S0.tailored}</span><small>${S0.tailoredS}</small></button></div>
       ${last ? `<a class="resume" href="#pick" data-do="resume" data-f="res">${esc(t(S0.homeResume, { t: T(ent(last.id)) }))}</a>` : ''}</div></div>
+      ${dayCard()}
       <section class="wrap how" id="how"><h2 tabindex="-1">${S0.howL}</h2><ol>${S0.how.map(([a, b], i) => `<li class="card"><span class="big" aria-hidden="true">${i + 1}</span><div><h3>${a}</h3><p>${b}</p></div></li>`).join('')}</ol></section>` };
   },
   q(p) {
@@ -120,13 +127,13 @@ const V = {
       body = `<div><p style="margin-bottom:16px">${S0.loveHint}</p><label class="l" for="love">${S0.loveLabel}</label><input class="field" id="love" data-f="love" data-in="love" type="search" autocomplete="off" enterkeyhint="search" value="${esc(q.txt || '')}"><div id="loveR" class="list" style="margin-top:10px">${loveList()}</div><p class="sr" id="loveC" aria-live="polite"></p></div>`;
       if (a) foot = `<button class="lnk" data-do="next">${S0.next}</button>`;
     }
-    return { g: [C.arancio, INK, INK], nonav: 1, title: S0[s + 'Q'], html: topBar(`<span>${t(S0.of, { a: p.i + 1, b: q.steps.length })}</span>`) + `<div class="wrap q">${h1(S0[s + 'Q'])}${body}<div class="foot"><button class="lnk" data-do="skipq">${S0.skipQ}</button>${foot}</div></div>` };
+    return { g: [C.arancio, INK, INK], title: S0[s + 'Q'], html: topBar(`<span>${t(S0.of, { a: p.i + 1, b: q.steps.length })}</span>`) + `<div class="wrap q">${h1(S0[s + 'Q'])}${body}<div class="foot"><button class="lnk" data-do="skipq">${S0.skipQ}</button>${foot}</div></div>` };
   },
   vs(p) {
     const v = Z.pairs; if (!v) return V.home();
     const side = id => { const e = ent(id); return `<button class="side" style="${css(e)};background:${LOOK[e.art][0]};color:${LOOK[e.art][2]}" data-do="choose" data-v="${id}" data-f="c${id}">${collage(e, E.W, 1)}<span><span class="big" style="color:${LOOK[e.art][1]};${T(e).length > 26 ? 'font-size:27px' : ''}">${esc(T(e))}</span><small><b>${esc(kindOf(e))}.</b> ${esc(L(e.hook))}</small></span></button>`; };
     const [a, b] = v.list[p.i];
-    return { g: [C.sabbia, INK, INK], nonav: 1, cls: 'vsm', title: S0.thisQ, html: topBar(`<h1 tabindex="-1" style="font-size:27px;color:inherit">${S0.thisQ}</h1><span>${t(S0.of, { a: p.i + 1, b: v.list.length })}</span>`) + `<div class="vs">${side(a)}<button class="mid" data-do="choose" data-v="" data-f="none">${S0.neither}</button>${side(b)}</div>` };
+    return { g: [C.sabbia, INK, INK], cls: 'vsm', title: S0.thisQ, html: topBar(`<h1 tabindex="-1" style="font-size:27px;color:inherit">${S0.thisQ}</h1><span>${t(S0.of, { a: p.i + 1, b: v.list.length })}</span>`) + `<div class="vs">${side(a)}<button class="mid" data-do="choose" data-v="" data-f="none">${S0.neither}</button>${side(b)}</div>` };
   },
   rec(p) {
     const r = Z.recs.find(x => x.k === p.k);
@@ -134,10 +141,10 @@ const V = {
     if (!r) return { g: [C.sabbia, INK, INK], title: S0.noRec, html: topBar() + `<div class="wrap empty">${h1(S0.noRec, size(S0.noRec))}<p>${S0.noRecS}</p><button class="go" data-do="restart">${S0.toHome}</button></div>` };
     if (r.fail) {
       const all = !r.loosen.length, T0 = r.fail === 'filters' ? S0.failFilters : S0.failAnswered;
-      return { g: [C.arancio, INK, INK], nonav: 1, title: T0, html: topBar(start) + `<div class="wrap empty">${h1(T0, size(T0))}<p>${r.fail === 'filters' ? S0.failFiltersS : all ? S0.failAll : S0.failAnsweredS}</p>${r.loosen.map(l => `<button class="go" data-do="loosen" data-v="${l.drop.join(',')}"><span>${S0.loosen[l.drop.length > 1 ? 'all' : l.drop[0]]}<br><small style="font-weight:500">${l.n === 1 ? S0.works1 : t(S0.worksN, { n: l.n })}</small></span></button>`).join('')}</div>` };
+      return { g: [C.arancio, INK, INK], title: T0, html: topBar(start) + `<div class="wrap empty">${h1(T0, size(T0))}<p>${r.fail === 'filters' ? S0.failFiltersS : all ? S0.failAll : S0.failAnsweredS}</p>${r.loosen.map(l => `<button class="go" data-do="loosen" data-v="${l.drop.join(',')}"><span>${S0.loosen[l.drop.length > 1 ? 'all' : l.drop[0]]}<br><small style="font-weight:500">${l.n === 1 ? S0.works1 : t(S0.worksN, { n: l.n })}</small></span></button>`).join('')}</div>` };
     }
     const e = ent(r.id), alts = r.alts.map(ent);
-    return { g: LOOK[e.art], nonav: 1, title: T(e), bar: answerBar(e), html: topBar(start) + `<article class="wrap"><div class="hero">${collage(e, E.W)}<div class="txt">${head(e)}${background(e)}${where(e)}${tip(e)}
+    return { g: LOOK[e.art], title: T(e), html: topBar(start) + `<article class="wrap"><div class="hero">${collage(e, E.W)}<div class="txt">${head(e)}${background(e)}${answerBar(e)}${where(e)}${tip(e)}
       ${r.notes.map(n => `<p class="note">${S0[{ feel: 'relaxFeel', dist: 'relaxDist', recent: 'relaxRecent' }[n]]}</p>`).join('')}
       <section class="card gap why" aria-labelledby="w"><h3 id="w" style="margin-bottom:9px">${S0.why}</h3><ul>${r.reasons.map(x => `<li>${reason(x, e)}</li>`).join('')}</ul></section>
       <div class="list gap"><button class="go" data-do="another" data-f="more">${S0.more}</button><button class="go" data-do="same" data-f="same"><span>${S0.same}<small>${S0.sameS}</small></span></button><a class="go line" href="#work-${e.id}" data-e="${e.id}" data-f="full">${S0.full}</a></div></div></div>
@@ -157,7 +164,7 @@ const V = {
     const s = status(e.id)?.a, ch = (a) => `<button class="chip" aria-pressed="${s === a}" data-do="set" data-v="${a}" data-id="${e.id}" data-f="s${a}">${S0.st[a]}</button>`;
     const facets = Object.keys(S0.facet).map(f => [f, E.arr(e[f])]).filter(x => x[1].length);
     return { g: LOOK[e.art], title: T(e), html: topBar() + `<article class="wrap"><div class="hero">${collage(e, E.W)}<div class="txt">${head(e, 1)}${background(e)}${where(e)}${tip(e)}
-      <section class="card gap" style="margin-top:20px"><h3 id="ya" style="margin-bottom:11px">${S0.hers}</h3><div class="sts" role="group" aria-labelledby="ya">${['totry', 'liked', 'soso', 'disliked'].map(ch).join('')}</div>${s === 'known' || s === 'notnow' ? `<p style="margin-top:9px">${S0.st[s]}</p>` : ''}<div class="fb" style="padding:0;max-height:none">${reasonsUI(e.id) ? '<div style="height:12px"></div>' + reasonsUI(e.id) : ''}</div>${s ? `<button class="lnk" data-do="unset" data-id="${e.id}" data-f="un">${S0.removeA}</button>` : ''}</section>
+      <section class="card gap" style="margin-top:20px"><h3 id="ya" style="margin-bottom:11px">${S0.hers}</h3><div class="sts" role="group" aria-labelledby="ya">${['totry', 'liked', 'soso', 'disliked'].map(ch).join('')}</div>${s === 'known' || s === 'notnow' ? `<p style="margin-top:9px">${S0.st[s]}</p>` : ''}<div class="fb">${reasonsUI(e.id) ? '<div style="height:12px"></div>' + reasonsUI(e.id) : ''}</div>${s ? `<button class="lnk" data-do="unset" data-id="${e.id}" data-f="un">${S0.removeA}</button>` : ''}</section>
       <section class="card"><h3 style="margin-bottom:9px"><label for="note">${S0.note}</label></h3><textarea class="field" id="note" data-f="note" data-in="note" data-id="${e.id}" maxlength="${E.MAXNOTE}" placeholder="${S0.noteP}" aria-describedby="nst">${esc(S.notes[e.id] || '')}</textarea><small id="nst" role="status">${S0.noteS}</small></section>
       <button class="go gap" data-do="near" data-v="${e.id}" data-f="near">${S0.near}</button></div></div>
       <section class="sec"><h2>${S0.links}</h2><div class="list cols">${e.links.map(link).join('')}</div>${relations(e)}</section>
@@ -228,8 +235,9 @@ function relations(e) {
 const scale = (k, v) => { const d = LAB.scales[k], l = d['low_' + LANG], h = d['high_' + LANG]; return `<div role="img" aria-label="${esc(t(S0.sA, { n: L(d), v, l, h }))}"><div class="h">${esc(L(d))}</div><div class="r"><span>${esc(l)}</span><span class="pips">${[1, 2, 3, 4, 5].map(i => `<i class="${i === v ? 'on' : ''}"></i>`).join('')}</span><span>${esc(h)}</span></div></div>`; };
 function answerBar(e) {
   const s = status(e.id)?.a;
-  if (!s || Z.edit === e.id) return `<div class="ans" role="group" aria-label="${S0.answer}">${Object.keys(S0.a).map(a => `<button data-do="set" data-v="${a}" data-id="${e.id}" data-f="b${a}">${ICON[a]}${S0.a[a]}</button>`).join('')}</div>`;
-  return `<div class="fb"><b id="fbT" tabindex="-1" data-f="fbT">${S0.done[s]}</b>${s === 'known' ? `<div class="chips" style="margin-top:10px">${['liked', 'soso', 'disliked'].map(a => `<button class="chip" data-do="set" data-v="${a}" data-id="${e.id}" data-f="k${a}">${S0.st[a]}</button>`).join('')}</div>` : reasonsUI(e.id)}<div class="end"><button class="lnk" data-do="edit" data-v="${e.id}" data-f="ed">${S0.change1}</button><button class="go" data-do="another" data-f="bm">${S0.more}</button></div></div>`;
+  const box = x => `<section id="bar" class="vote gap" aria-label="${S0.answer}">${x}</section>`;
+  if (!s || Z.edit === e.id) return box(`<b>${S0.voteT}</b><div class="ans" role="group" aria-label="${S0.answer}">${Object.keys(S0.a).map(a => `<button data-do="set" data-v="${a}" data-id="${e.id}" data-f="b${a}">${ICON[a]}${S0.a[a]}</button>`).join('')}</div>`);
+  return box(`<div class="fb"><b id="fbT" tabindex="-1" data-f="fbT">${S0.done[s]}</b>${s === 'known' ? `<div class="chips" style="margin-top:10px">${['liked', 'soso', 'disliked'].map(a => `<button class="chip" data-do="set" data-v="${a}" data-id="${e.id}" data-f="k${a}">${S0.st[a]}</button>`).join('')}</div>` : reasonsUI(e.id)}<div class="end"><button class="lnk" data-do="edit" data-v="${e.id}" data-f="ed">${S0.change1}</button><button class="go" data-do="another" data-f="bm">${S0.more}</button></div></div>`);
 }
 function loveList() {
   const q = Z.quiz, sel = q.a.love && ent(q.a.love);
@@ -251,14 +259,12 @@ const TABS = [['home', 'tabHome', `<svg viewBox="0 0 88 104" aria-hidden="true">
 function render(moved) {
   const v = V[cur.r](cur.p), b = document.body, m = $('main');
   const f = !moved && document.activeElement?.dataset?.f, y = moved ? Z.y[cur.i] || 0 : scrollY;
-  b.style.cssText = `--g:${v.g[0]};--t:${v.g[1]};--x:${v.g[2]}`; b.classList.toggle('hasnav', !v.nonav); $('#tc').content = v.g[0];
+  b.style.cssText = `--g:${v.g[0]};--t:${v.g[1]};--x:${v.g[2]}`; b.classList.add('hasnav'); $('#tc').content = v.g[0];
   document.title = v.title + ' · ' + S0.app;
   $('#warn').innerHTML = !storeOk || dataErr ? `<p class="warn">${!storeOk ? S0.noStore : S0.dataErr}</p>` : '';
-  m.className = (v.nonav ? 'nonav ' : '') + (v.cls || '') + (moved ? '' : ' still');
+  m.className = (v.cls || '') + (moved ? '' : ' still');
   m.innerHTML = v.html; if (v.after) v.after();
-  const nav = $('nav'); nav.hidden = !!v.nonav; nav.style.display = v.nonav ? 'none' : ''; nav.innerHTML = TABS.map(([r, k, i]) => `<a href="#${HASH[r]}" data-tab="${r}" ${cur.r === r || r === 'ex' && ['map', 'time', 'path', 'rooms'].includes(cur.r) ? 'aria-current="page"' : ''}>${i}${S0[k]}</a>`).join('');
-  $('#bar').innerHTML = v.bar || ''; $('#bar').hidden = !v.bar;
-  if (v.bar) m.style.paddingBottom = $('#bar').offsetHeight + 28 + 'px'; else m.style.paddingBottom = '';
+  const nav = $('nav'); nav.hidden = false; nav.innerHTML = TABS.map(([r, k, i]) => `<a href="#${HASH[r]}" data-tab="${r}" ${cur.r === r || r === 'home' && ['q', 'vs', 'rec'].includes(cur.r) || r === 'ex' && ['map', 'time', 'path', 'rooms'].includes(cur.r) ? 'aria-current="page"' : ''}>${i}${S0[k]}</a>`).join('');
   scrollTo(0, y);
   if (moved) $('main h1')?.focus({ preventScroll: true }); else if (f) document.querySelector(`[data-f="${CSS.escape(f)}"]`)?.focus({ preventScroll: true });
 }
@@ -320,7 +326,7 @@ const DO = {
   },
   edit(v) { Z.edit = v; render(); $('#bar button').focus({ preventScroll: true }); },
   unset(v, el) { const u = dropAnswer(el.dataset.id); render(); toast(S0.removed, u); if (document.activeElement === document.body) (cur.r === 'nb' ? $('#g-totry h2') || $('h1') : $('#ya') && document.querySelector('.sts button')).focus({ preventScroll: true }); },
-  reason(v, el) { const s = status(el.dataset.id); if (!s) return; s.r = s.r.includes(v) ? s.r.filter(x => x !== v) : [...s.r, v]; save(); const top = $('.bar .fb')?.scrollTop; render(); if (top) $('.bar .fb').scrollTop = top; },
+  reason(v, el) { const s = status(el.dataset.id); if (!s) return; s.r = s.r.includes(v) ? s.r.filter(x => x !== v) : [...s.r, v]; save(); render(); },
   fart(v) { setCat({ art: v }); document.querySelectorAll('.arts .chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v)); },
   more() { const n = Math.max(PAGE, cur.p.n || 0); patch({ n: n + PAGE }); Z.cat = { ...cur.p }; keep(); results(); document.querySelectorAll('.tile')[n]?.focus({ preventScroll: true }); },
   clear() { patch({ q: '', art: '', time: '', feel: '', n: 0 }); Z.cat = {}; render(); $('#q').focus(); },

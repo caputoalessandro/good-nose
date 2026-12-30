@@ -40,6 +40,7 @@ Ogni opera ha in media 13 etichette (metodo, temi, tono, sensazione, movimento, 
 - **Linea del tempo**: le opere di un anno, filtrabili per zona e arte; salta gli anni vuoti.
 - **Da qui a lì**: `E.path` in `src/engine.js` cerca da una a tre tappe fra due opere, scegliendo la strada in cui anche il passaggio più debole regge.
 - **Stanze** (`src/rooms.json`): mostre di otto opere scelte a mano; quella in evidenza cambia ogni settimana.
+- **Opera del giorno** (pagina iniziale, `dayWork` in `src/app.js`): cambia a mezzanotte, è la stessa per tutti e non si ripete finché non è passato l'intero catalogo.
 
 ## Il catalogo
 9648 schede. 263 vengono dal catalogo iniziale; le altre 9385 da `src/nuove/<arte>.txt`, una riga per opera.
