@@ -25485,5 +25485,693 @@
 "musicbrainz": "8026eb94-f8a6-357b-bf36-7b036c5555c3"
 },
 "n": 6
+},
+"clouds": {
+"q": "Q781732",
+"creator": "Q205721",
+"ty": [
+"album"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"en": "Clouds"
+},
+"ids": {
+"musicbrainz": "e0f5f627-ce00-3ed1-a3d4-8e19440b7acf"
+},
+"n": 11
+},
+"death-of-a-ladies-man": {
+"q": "Q1181297",
+"creator": "Q1276",
+"ty": [
+"album"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"en": "Death of a Ladies' Man"
+},
+"ids": {
+"musicbrainz": "3e5a67eb-0e18-3a82-922b-789e08c6d8d0"
+},
+"n": 17
+},
+"ten-new-songs": {
+"q": "Q1955547",
+"creator": "Q1276",
+"ty": [
+"album"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"en": "Ten New Songs"
+},
+"ids": {
+"musicbrainz": "b162cc5a-e4bb-3c65-b321-09245aea3e7a"
+},
+"n": 19
+},
+"old-ideas": {
+"q": "Q392687",
+"creator": "Q1276",
+"ty": [
+"album"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"en": "Old Ideas"
+},
+"ids": {
+"musicbrainz": "0c52f3aa-0ddc-47fe-8427-9b3d07b655f6"
+},
+"n": 20
+},
+"talking-heads-77": {
+"q": "Q1066535",
+"creator": "Q205001",
+"ty": [
+"album"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"en": "Talking Heads: 77"
+},
+"ids": {
+"musicbrainz": "d99084ee-de04-3ba1-8203-5f1a7e5355ee"
+},
+"n": 20
+},
+"adventure": {
+"q": "Q2634893",
+"creator": "Q1160206",
+"ty": [
+"album"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {
+"en": "Adventure"
+},
+"ids": {
+"musicbrainz": "f0bec009-a58e-3984-9ea5-963f4952e0ea"
+},
+"n": 11
+},
+"gone-again": {
+"q": "Q1930309",
+"creator": "Q557",
+"ty": [
+"album"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"en": "Gone Again"
+},
+"ids": {
+"musicbrainz": "498d5023-1c87-38e3-b24c-065691b8586f"
+},
+"n": 10
+},
+"monster-movie": {
+"q": "Q1952542",
+"creator": "Q170132",
+"ty": [
+"album"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "2a03875e-05c1-3b8f-8b8a-6bdc82f8f412"
+},
+"n": 16
+},
+"soon-over-babaluma": {
+"q": "Q1952699",
+"creator": "Q170132",
+"ty": [
+"album"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "225b41f4-bf87-3b99-95f6-3db2df882dd0"
+},
+"n": 10
+},
+"da-capo": {
+"q": "Q647700",
+"creator": "Q664248",
+"ty": [
+"album"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "4cc16c40-ef3a-36d9-9f96-89cbf1c61ec6"
+},
+"n": 10
+},
+"lumpy-gravy": {
+"q": "Q914620",
+"creator": "Q127330",
+"ty": [
+"album"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"en": "Lumpy Gravy"
+},
+"ids": {
+"musicbrainz": "b70fd4c3-d2f9-3322-8473-2c96f53171fc"
+},
+"n": 19
+},
+"another-music-in-a-different-kitchen": {
+"q": "Q771419",
+"creator": "Q939329",
+"ty": [
+"album"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {
+"en": "Another Music in a Different Kitchen"
+},
+"ids": {
+"musicbrainz": "7a82f652-2300-3ce6-a6ae-dd0efa8e4b15"
+},
+"n": 10
+},
+"live-at-the-witch-trials": {
+"q": "Q755360",
+"creator": "Q909916",
+"ty": [
+"album"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "26046710-088b-3188-996b-d9f654dfe0ef"
+},
+"n": 7
+},
+"porcupine": {
+"q": "Q914397",
+"creator": "Q925641",
+"ty": [
+"album"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "931e971f-eb34-369f-b6a4-f5ef7c6a1c9e"
+},
+"n": 7
+},
+"kaleidoscope": {
+"q": "Q639905",
+"creator": "Q323834",
+"ty": [
+"album"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "179b14ab-25c6-3b3b-bb03-1e894e475a1d"
+},
+"n": 11
+},
+"a-kiss-in-the-dreamhouse": {
+"q": "Q2738487",
+"creator": "Q323834",
+"ty": [
+"album"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "7b0c2e7b-c1f2-3914-8418-b92c0cb9f5d0"
+},
+"n": 11
+},
+"movement": {
+"q": "Q1933604",
+"creator": "Q214990",
+"ty": [
+"album"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"en": "Movement"
+},
+"ids": {
+"musicbrainz": "0f891855-ea0c-36f4-b851-0cbf9eeb5a95"
+},
+"n": 16
+},
+"brotherhood": {
+"q": "Q778914",
+"creator": "Q214990",
+"ty": [
+"album"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "9f46bfe6-6c91-3536-9bfc-edb3e1f8bd7b"
+},
+"n": 14
+},
+"gone-to-earth": {
+"q": "Q927231",
+"creator": "Q519273",
+"ty": [
+"album"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"en": "Gone to Earth"
+},
+"ids": {
+"musicbrainz": "e6989f15-464f-3c12-8aab-72aeffb79dc1"
+},
+"n": 5
+},
+"technodelic": {
+"q": "Q7692452",
+"creator": "Q854590",
+"ty": [
+"album"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "b09b52a0-65a2-45f0-af7b-03adf968f689"
+},
+"n": 5
+},
+"tour-de-france-soundtracks": {
+"q": "Q164742",
+"creator": "Q44892",
+"ty": [
+"album"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"en": "Tour de France Soundtracks"
+},
+"ids": {
+"musicbrainz": "e963cb1e-ec72-303d-9a3f-9fcb89188436"
+},
+"n": 17
+},
+"force-majeure": {
+"q": "Q955855",
+"creator": "Q153616",
+"ty": [
+"album"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "0dd53ff5-9b08-321c-b6c7-485e9fd0e25c"
+},
+"n": 10
+},
+"scott-3": {
+"q": "Q3476160",
+"creator": "Q488603",
+"ty": [
+"album"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"en": "Scott 3"
+},
+"ids": {
+"musicbrainz": "8aa07274-9614-3e32-9d59-79bb22a87162"
+},
+"n": 6
+},
+"soused": {
+"q": "Q17509061",
+"creator": "Q488603",
+"ty": [
+"album"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "e5e162a7-f0a4-4ed4-8592-5ca29811f675"
+},
+"n": 5
+},
+"children-of-god": {
+"q": "Q1072772",
+"creator": "Q573017",
+"ty": [
+"album"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"en": "Children of God"
+},
+"ids": {
+"musicbrainz": "f8111fc6-3fef-3482-9604-32ace0fe9d19"
+},
+"n": 8
+},
+"the-seer": {
+"q": "Q7763235",
+"creator": "Q573017",
+"ty": [
+"album"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "eedd18ba-2729-432a-b6ce-f520050f86c0"
+},
+"n": 6
+},
+"divers": {
+"q": "Q20813336",
+"creator": "Q233061",
+"ty": [
+"album"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "099da227-07ea-42fd-b46e-9e1938fe18d3"
+},
+"n": 5
+},
+"dots-and-loops": {
+"q": "Q3037397",
+"creator": "Q334652",
+"ty": [
+"album"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"en": "Dots and Loops"
+},
+"ids": {
+"musicbrainz": "dcc1e5d0-c35f-3e4a-b0d2-b53b23eb906f"
+},
+"n": 9
+},
+"lcd-soundsystem": {
+"q": "Q2660587",
+"creator": "Q45752",
+"ty": [
+"album"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "LCD Soundsystem"
+},
+"ids": {
+"musicbrainz": "0276770a-5f4b-3b0a-936c-69e295f3c5b9"
+},
+"n": 13
+},
+"american-dream": {
+"q": "Q30597800",
+"creator": "Q45752",
+"ty": [
+"album"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "American Dream"
+},
+"ids": {
+"musicbrainz": "bfedb7ca-9067-4cdb-8921-1f0cd920f2e9"
+},
+"n": 10
+},
+"just-for-a-day": {
+"q": "Q1771116",
+"creator": "Q1502037",
+"ty": [
+"album"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"en": "Just for a Day"
+},
+"ids": {
+"musicbrainz": "223866ce-e81a-3120-b215-b7ee69ebbfc7"
+},
+"n": 9
+},
+"feels": {
+"q": "Q1400975",
+"creator": "Q547272",
+"ty": [
+"album"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "Feels"
+},
+"ids": {
+"musicbrainz": "5438d2fd-1499-3daa-9f85-091a497d270b"
+},
+"n": 9
+},
+"sleep-well-beast": {
+"q": "Q30639016",
+"creator": "Q1142566",
+"ty": [
+"album"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "Sleep Well Beast"
+},
+"ids": {
+"musicbrainz": "8018fc24-6a55-45b0-8b34-19650522550a"
+},
+"n": 9
+},
+"crack-up": {
+"q": "Q30319792",
+"creator": "Q852335",
+"ty": [
+"album"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "Crack-Up"
+},
+"ids": {
+"musicbrainz": "0a35f45c-c89c-418a-93e5-e29ed1d34caf"
+},
+"n": 5
+},
+"estrangeiro": {
+"q": "Q3059042",
+"creator": "Q309983",
+"ty": [
+"album"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {
+"pt": "Estrangeiro"
+},
+"ids": {
+"musicbrainz": "443976b0-7652-3478-95ab-70f649f20f97"
+},
+"n": 6
+},
+"realce": {
+"q": "Q4251420",
+"creator": "Q221479",
+"ty": [
+"album"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "7ca654fb-0fa8-353e-b1a2-ca301c84b81d"
+},
+"n": 5
+},
+"orizzonti-perduti": {
+"q": "Q3885911",
+"creator": "Q25147",
+"ty": [
+"album"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "939d8a65-88b9-3ab8-8fee-1e2731ac1a14"
+},
+"n": 5
+},
+"stillmatic": {
+"q": "Q762653",
+"creator": "Q194220",
+"ty": [
+"album"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "f6893893-e58c-3224-83d9-fe30c3938cd1"
+},
+"n": 13
+},
+"call-me-if-you-get-lost": {
+"q": "Q107278084",
+"creator": "Q167635",
+"ty": [
+"album"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "Call Me If You Get Lost"
+},
+"ids": {
+"musicbrainz": "c65de046-7a48-4269-b4e5-4db0ed328f47"
+},
+"n": 19
+},
+"chromakopia": {
+"q": "Q130550178",
+"creator": "Q167635",
+"ty": [
+"album"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en": "Chromakopia"
+},
+"ids": {
+"musicbrainz": "ae229bdd-2179-440c-bc78-acf0952914d4"
+},
+"n": 16
 }
 }
