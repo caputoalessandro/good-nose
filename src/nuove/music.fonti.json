@@ -24721,5 +24721,769 @@
 "musicbrainz": "44a7c417-f4ce-31d3-9e81-2f370126526f"
 },
 "n": 11
+},
+"another-side-of-bob-dylan": {
+"q": "Q568104",
+"creator": "Q392",
+"ty": [
+"album"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {
+"en": "Another Side of Bob Dylan"
+},
+"ids": {
+"musicbrainz": "b18ef710-0e47-3c10-ab0b-6631533549ee"
+},
+"n": 23
+},
+"modern-times-dylan": {
+"q": "Q1324012",
+"creator": "Q392",
+"ty": [
+"album"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "Modern Times"
+},
+"ids": {
+"musicbrainz": "d300b74b-02b4-33e3-998e-e4405e8e6580"
+},
+"n": 19
+},
+"new-morning": {
+"q": "Q1753076",
+"creator": "Q392",
+"ty": [
+"album"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"en": "New Morning"
+},
+"ids": {
+"musicbrainz": "4f2b915f-cc82-3c18-ac9b-05f3d4df622d"
+},
+"n": 19
+},
+"time-fades-away": {
+"q": "Q1754113",
+"creator": "Q633",
+"ty": [
+"album"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {
+"en": "Time Fades Away"
+},
+"ids": {
+"musicbrainz": "d24d0560-f58f-3f33-8009-54ef756ce245"
+},
+"n": 15
+},
+"veedon-fleece": {
+"q": "Q3141736",
+"creator": "Q272203",
+"ty": [
+"album"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {
+"en": "Veedon Fleece"
+},
+"ids": {
+"musicbrainz": "9657da29-8e8a-3de0-bbf3-0052309f3ff5"
+},
+"n": 9
+},
+"islands": {
+"q": "Q838970",
+"creator": "Q189382",
+"ty": [
+"album"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"en": "Islands"
+},
+"ids": {
+"musicbrainz": "294ffbbb-75bb-3f65-b309-94a99fa3c194"
+},
+"n": 27
+},
+"starless-and-bible-black": {
+"q": "Q928379",
+"creator": "Q189382",
+"ty": [
+"album"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {
+"en": "Starless and Bible Black"
+},
+"ids": {
+"musicbrainz": "e65ee097-180e-3116-8b68-599b177947b8"
+},
+"n": 25
+},
+"a-trick-of-the-tail": {
+"q": "Q300605",
+"creator": "Q151012",
+"ty": [
+"album"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"en": "A Trick of the Tail"
+},
+"ids": {
+"musicbrainz": "adcc32d7-cb30-3201-84fa-488e35c9c9ed"
+},
+"n": 22
+},
+"relayer": {
+"q": "Q784261",
+"creator": "Q184386",
+"ty": [
+"album"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "db835afa-72f9-39d0-ae1b-067836ec5152"
+},
+"n": 23
+},
+"the-who-by-numbers": {
+"q": "Q1543160",
+"creator": "Q93346",
+"ty": [
+"album"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"en": "The Who by Numbers"
+},
+"ids": {
+"musicbrainz": "60f9782d-f382-3136-88e8-5088df5be69e"
+},
+"n": 17
+},
+"arthur-or-the-decline-and-fall-of-the-br": {
+"q": "Q672782",
+"creator": "Q188713",
+"ty": [
+"album"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "cd27ba91-162e-3d8a-8042-9451b84aa78e"
+},
+"n": 16
+},
+"something-else-by-the-kinks": {
+"q": "Q535579",
+"creator": "Q188713",
+"ty": [
+"album"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "ab0ea2d3-a273-3d7f-855b-f9930a1395cf"
+},
+"n": 15
+},
+"the-notorious-byrd-brothers": {
+"q": "Q1077979",
+"creator": "Q211526",
+"ty": [
+"album"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "5f8c3b00-bdfe-38ea-8a5d-61dc7e50882e"
+},
+"n": 16
+},
+"turn-turn-turn": {
+"q": "Q629234",
+"creator": "Q211526",
+"ty": [
+"album"
+],
+"years": [
+1965
+],
+"d": 0,
+"titles": {
+"en": "Turn! Turn! Turn!"
+},
+"ids": {
+"musicbrainz": "309d7e2e-d5a4-30ce-8b44-a3db97266cfc"
+},
+"n": 14
+},
+"live-dead": {
+"q": "Q557654",
+"creator": "Q212533",
+"ty": [
+"album"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"en": "Live/Dead"
+},
+"ids": {
+"musicbrainz": "4c442102-c2d2-33ca-8c11-80db9e569420"
+},
+"n": 13
+},
+"europe-72": {
+"q": "Q1376298",
+"creator": "Q212533",
+"ty": [
+"album"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {
+"en": "Europe '72"
+},
+"ids": {
+"musicbrainz": "d716a4c9-f22c-40d5-9008-749863f61da3"
+},
+"n": 10
+},
+"weasels-ripped-my-flesh": {
+"q": "Q1340979",
+"creator": "Q530362",
+"ty": [
+"album"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "40f3b855-0408-3a28-8abe-0fca7240e934"
+},
+"n": 19
+},
+"doc-at-the-radar-station": {
+"q": "Q1093333",
+"creator": "Q312264",
+"ty": [
+"album"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "d7e00c52-d84e-3390-acb4-90ed8d94b8d8"
+},
+"n": 8
+},
+"loaded": {
+"q": "Q1634439",
+"creator": "Q103550",
+"ty": [
+"album"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"en": "Loaded"
+},
+"ids": {
+"musicbrainz": "4be9d91f-6ed7-34b8-aa5e-45be79819273"
+},
+"n": 21
+},
+"magic-and-loss": {
+"q": "Q383485",
+"creator": "Q189080",
+"ty": [
+"album"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "dc2c5ff6-b0a1-3fbf-8c70-91619cd59304"
+},
+"n": 12
+},
+"music-for-a-new-society": {
+"q": "Q209103",
+"creator": "Q45909",
+"ty": [
+"album"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {
+"en": "Music for a New Society"
+},
+"ids": {
+"musicbrainz": "47c1fff3-132b-3a5d-bc48-29ed40546a6e"
+},
+"n": 10
+},
+"chelsea-girl": {
+"q": "Q588331",
+"creator": "Q44634",
+"ty": [
+"album"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {
+"en": "Chelsea Girl"
+},
+"ids": {
+"musicbrainz": "ffa420fb-1bb3-3b67-8577-165429008835"
+},
+"n": 12
+},
+"desertshore": {
+"q": "Q1931520",
+"creator": "Q44634",
+"ty": [
+"album"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "8c6a8264-be71-33ea-b94f-02c6f83dc6f9"
+},
+"n": 10
+},
+"heathen": {
+"q": "Q1753566",
+"creator": "Q5383",
+"ty": [
+"album"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "fed49206-4869-307d-9bfa-08109424cb73"
+},
+"n": 23
+},
+"earthling": {
+"q": "Q583658",
+"creator": "Q5383",
+"ty": [
+"album"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"en": "Earthling"
+},
+"ids": {
+"musicbrainz": "9a723e6e-2ede-371b-88bf-396cc362d77b"
+},
+"n": 23
+},
+"country-life": {
+"q": "Q734776",
+"creator": "Q334648",
+"ty": [
+"album"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {
+"en": "Country Life"
+},
+"ids": {
+"musicbrainz": "b2d10ce6-bf86-3091-8c71-3e8330f4b748"
+},
+"n": 16
+},
+"taking-tiger-mountain-by-strategy": {
+"q": "Q2473691",
+"creator": "Q569003",
+"ty": [
+"album"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "bdde0830-6795-3a52-aaff-a5daf64184c8"
+},
+"n": 14
+},
+"before-and-after-science": {
+"q": "Q676884",
+"creator": "Q569003",
+"ty": [
+"album"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {
+"en": "Before and After Science"
+},
+"ids": {
+"musicbrainz": "6f9e2641-f79b-32f2-a752-f7212e9040e4"
+},
+"n": 11
+},
+"ambient-4-on-land": {
+"q": "Q958618",
+"creator": "Q569003",
+"ty": [
+"album"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {
+"en": "Ambient 4"
+},
+"ids": {
+"musicbrainz": "dc8ebaf6-2524-3c62-9c11-9155fa460f42"
+},
+"n": 9
+},
+"neu-75": {
+"q": "Q1065671",
+"creator": "Q181874",
+"ty": [
+"album"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "34ec11b1-07d4-3a25-a5bf-d43097a91f35"
+},
+"n": 13
+},
+"ricochet": {
+"q": "Q971006",
+"creator": "Q153616",
+"ty": [
+"album"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"en": "Ricochet"
+},
+"ids": {
+"musicbrainz": "59974d77-ed49-353b-ab87-6a541c1340cd"
+},
+"n": 10
+},
+"sandinista": {
+"q": "Q1142897",
+"creator": "Q125603",
+"ty": [
+"album"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"en": "Sandinista!"
+},
+"ids": {
+"musicbrainz": "ff729e76-b7c5-3877-bf7d-bbad4fde43cb"
+},
+"n": 21
+},
+"combat-rock": {
+"q": "Q845432",
+"creator": "Q125603",
+"ty": [
+"album"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {
+"en": "Combat Rock"
+},
+"ids": {
+"musicbrainz": "b1907b62-6aaf-3ea4-9895-b71234a0e5c1"
+},
+"n": 21
+},
+"154": {
+"q": "Q258434",
+"creator": "Q1135620",
+"ty": [
+"album"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "30e3a3dc-f544-3bc0-b574-c680cfeb64fe"
+},
+"n": 10
+},
+"seventeen-seconds": {
+"q": "Q853423",
+"creator": "Q484427",
+"ty": [
+"album"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"en": "Seventeen Seconds"
+},
+"ids": {
+"musicbrainz": "7cd31244-186e-36bb-966f-fd6a90c0832c"
+},
+"n": 21
+},
+"the-head-on-the-door": {
+"q": "Q1931734",
+"creator": "Q484427",
+"ty": [
+"album"
+],
+"years": [
+1985
+],
+"d": 0,
+"titles": {
+"en": "The Head on the Door"
+},
+"ids": {
+"musicbrainz": "cf5d6187-e43b-3848-ba51-8ec1df3d97e3"
+},
+"n": 18
+},
+"songs-of-a-lost-world": {
+"q": "Q130356724",
+"creator": "Q484427",
+"ty": [
+"album"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en": "Songs of a Lost World"
+},
+"ids": {
+"musicbrainz": "97650540-f489-40e1-957c-6fd67baa739d"
+},
+"n": 17
+},
+"the-smiths": {
+"q": "Q974045",
+"creator": "Q180598",
+"ty": [
+"album"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"en": "The Smiths"
+},
+"ids": {
+"musicbrainz": "91811b68-aa6e-35b3-a5e1-6a2733eb6ae9"
+},
+"n": 21
+},
+"hatful-of-hollow": {
+"q": "Q1753988",
+"creator": "Q180598",
+"ty": [
+"album"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"en": "Hatful of Hollow"
+},
+"ids": {
+"musicbrainz": "f81500a3-d01a-30e7-8ec9-75f672e9a775"
+},
+"n": 18
+},
+"heaven-up-here": {
+"q": "Q1091357",
+"creator": "Q925641",
+"ty": [
+"album"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {
+"en": "Heaven Up Here"
+},
+"ids": {
+"musicbrainz": "b313023b-a7f4-3eec-acb5-f4d4ea1d1a12"
+},
+"n": 9
+},
+"head-over-heels": {
+"q": "Q1752767",
+"creator": "Q588820",
+"ty": [
+"album"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "Head over Heels"
+},
+"ids": {
+"musicbrainz": "91962b6e-34d3-4d3e-87fa-f30c3344a19b"
+},
+"n": 10
+},
+"soundtracks-for-the-blind": {
+"q": "Q2304155",
+"creator": "Q573017",
+"ty": [
+"album"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"en": "Soundtracks for the Blind"
+},
+"ids": {
+"musicbrainz": "213bce2d-6499-3abd-8a58-af2ba83a2344"
+},
+"n": 10
+},
+"scott-2": {
+"q": "Q755164",
+"creator": "Q488603",
+"ty": [
+"album"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "e14cb590-dbcb-34fe-9860-881e1a0a1bda"
+},
+"n": 9
+},
+"tilt": {
+"q": "Q3528550",
+"creator": "Q488603",
+"ty": [
+"album"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "8026eb94-f8a6-357b-bf36-7b036c5555c3"
+},
+"n": 6
 }
 }
