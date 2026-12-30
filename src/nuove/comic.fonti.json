@@ -8512,5 +8512,640 @@
 "titles": {},
 "ids": {},
 "n": 9
+},
+"yokohama-kaidashi-kiko": {
+"q": "Q1321644",
+"creator": "Q1621194",
+"ty": [
+"conflation",
+"manga series",
+"original video animation"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "ヨコハマ買い出し紀行"
+},
+"ids": {},
+"n": 15
+},
+"kaiji": {
+"q": "Q1365044",
+"creator": "Q1195859",
+"ty": [
+"manga series"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"ja": "賭博黙示録カイジ"
+},
+"ids": {},
+"n": 15
+},
+"real": {
+"q": "Q547895",
+"creator": "Q459911",
+"ty": [
+"manga series"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {
+"ja-kana": "リアル"
+},
+"ids": {},
+"n": 13
+},
+"homunculus": {
+"q": "Q670780",
+"creator": "Q605735",
+"ty": [
+"manga series"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"ja": "ホムンクルス"
+},
+"ids": {},
+"n": 13
+},
+"ping-pong": {
+"q": "Q837883",
+"creator": "Q1504165",
+"ty": [
+"manga series"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"ja": "ピンポン"
+},
+"ids": {},
+"n": 13
+},
+"tekkonkinkreet": {
+"q": "Q111988774",
+"creator": "Q1504165",
+"ty": [
+"manga series"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {
+"ja": "鉄コン筋クリート"
+},
+"ids": {},
+"n": 14
+},
+"bokurano": {
+"q": "Q891237",
+"creator": "Q1937859",
+"ty": [
+"manga series"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"ja": "ぼくらの"
+},
+"ids": {},
+"n": 13
+},
+"the-flowers-of-evil": {
+"q": "Q182662",
+"creator": "Q11497712",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "惡の華"
+},
+"ids": {},
+"n": 15
+},
+"wandering-son": {
+"q": "Q482872",
+"creator": "Q1134575",
+"ty": [
+"manga series"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"ja": "放浪息子"
+},
+"ids": {},
+"n": 14
+},
+"a-brides-story": {
+"q": "Q1072982",
+"creator": "Q433255",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "乙嫁語り"
+},
+"ids": {
+"openlibrary": "OL20053714W"
+},
+"n": 14
+},
+"princess-jellyfish": {
+"q": "Q1360690",
+"creator": "Q1049596",
+"ty": [
+"manga series"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"ja": "海月姫"
+},
+"ids": {},
+"n": 14
+},
+"saint-young-men": {
+"q": "Q2701621",
+"creator": "Q3135502",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "聖☆おにいさん"
+},
+"ids": {},
+"n": 14
+},
+"fire-punch": {
+"q": "Q28682711",
+"creator": "Q24864023",
+"ty": [
+"manga series"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"ja": "ファイアパンチ"
+},
+"ids": {},
+"n": 14
+},
+"orb-on-the-movements-of-the-earth": {
+"q": "Q106575066",
+"creator": "Q105259987",
+"ty": [
+"manga series"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"ja": "チ。-地球の運動について-"
+},
+"ids": {},
+"n": 15
+},
+"princess-knight": {
+"q": "Q2004363",
+"creator": "Q193300",
+"ty": [
+"manga series"
+],
+"years": [
+1953
+],
+"d": 0,
+"titles": {
+"ja": "リボンの騎士"
+},
+"ids": {},
+"n": 15
+},
+"basara": {
+"q": "Q809789",
+"creator": "Q2235128",
+"ty": [
+"manga series"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"ja": "BASARA"
+},
+"ids": {},
+"n": 13
+},
+"neighborhood-story": {
+"q": "Q787081",
+"creator": "Q234425",
+"ty": [
+"manga series"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {
+"ja": "ご近所物語"
+},
+"ids": {},
+"n": 13
+},
+"kodocha": {
+"q": "Q786101",
+"creator": "Q435321",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "こどものおもちゃ"
+},
+"ids": {},
+"n": 13
+},
+"zipang": {
+"q": "Q715240",
+"creator": "Q1721423",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "ジパング"
+},
+"ids": {},
+"n": 13
+},
+"jin": {
+"q": "Q1202742",
+"creator": "Q1036246",
+"ty": [
+"manga series"
+],
+"years": [
+2009
+],
+"d": 9,
+"titles": {
+"ja": "JIN-仁-"
+},
+"ids": {},
+"n": 13
+},
+"old-boy": {
+"q": "Q1648035",
+"creator": "Q2077268",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "オールド・ボーイ"
+},
+"ids": {},
+"n": 14
+},
+"steel-ball-run": {
+"q": "Q2738699",
+"creator": "Q719354",
+"ty": [
+"manga series"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"ja-kana": "スティール・ボール・ラン"
+},
+"ids": {},
+"n": 15
+},
+"mermaid-saga": {
+"q": "Q1156108",
+"creator": "Q219948",
+"ty": [
+"manga series"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"ja": "人魚シリーズ"
+},
+"ids": {},
+"n": 15
+},
+"gyo": {
+"q": "Q1060045",
+"creator": "Q744237",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "ギョ"
+},
+"ids": {},
+"n": 14
+},
+"tiger-mask": {
+"q": "Q1211572",
+"creator": "Q11638086",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "タイガーマスク"
+},
+"ids": {},
+"n": 14
+},
+"sally-the-witch": {
+"q": "Q632755",
+"creator": "Q471133",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "魔法使いサリー"
+},
+"ids": {},
+"n": 14
+},
+"yawara": {
+"q": "Q528619",
+"creator": "Q348436",
+"ty": [
+"manga series"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"ja": "YAWARA!"
+},
+"ids": {},
+"n": 14
+},
+"kinnikuman": {
+"q": "Q2412868",
+"creator": "Q2642117",
+"ty": [
+"manga series"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {
+"ja": "キン肉マン"
+},
+"ids": {},
+"n": 14
+},
+"saiyuki": {
+"q": "Q699760",
+"creator": "Q445265",
+"ty": [
+"manga series"
+],
+"years": [
+1999
+],
+"d": 2,
+"titles": {
+"ja": "最遊記"
+},
+"ids": {},
+"n": 15
+},
+"marmalade-boy": {
+"q": "Q697479",
+"creator": "Q266996",
+"ty": [
+"manga series"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {
+"ja": "ママレード・ボーイ"
+},
+"ids": {},
+"n": 14
+},
+"ghost-in-the-shell": {
+"q": "Q92582",
+"creator": "Q442602",
+"ty": [
+"manga series"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {
+"ja": "攻殻機動隊"
+},
+"ids": {},
+"n": 13
+},
+"patlabor": {
+"q": "Q702520",
+"creator": "Q1207548",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 13
+},
+"moyasimon-tales-of-agriculture": {
+"q": "Q2555837",
+"creator": "Q11586417",
+"ty": [
+"manga series"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"ja": "もやしもん"
+},
+"ids": {},
+"n": 13
+},
+"cromartie-high-school": {
+"q": "Q1140823",
+"creator": "Q11645030",
+"ty": [
+"manga series"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {
+"ja": "魁!!クロマティ高校"
+},
+"ids": {},
+"n": 13
+},
+"ikigami-the-ultimate-limit": {
+"q": "Q960347",
+"creator": "Q11655444",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "イキガミ"
+},
+"ids": {},
+"n": 13
+},
+"silver-fang": {
+"q": "Q1148439",
+"creator": "Q4348970",
+"ty": [
+"manga series"
+],
+"years": [
+1983,
+1986
+],
+"d": 0,
+"titles": {
+"ja": "銀牙 -流れ星 銀-"
+},
+"ids": {},
+"n": 14
+},
+"we-were-there": {
+"q": "Q891236",
+"creator": "Q6142167",
+"ty": [
+"manga series"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {
+"ja": "僕等がいた"
+},
+"ids": {},
+"n": 15
+},
+"level-e": {
+"q": "Q483557",
+"creator": "Q550311",
+"ty": [
+"manga series"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {
+"ja": "レベルE"
+},
+"ids": {},
+"n": 14
+},
+"hi-score-girl": {
+"q": "Q181357",
+"creator": "Q9020026",
+"ty": [
+"manga series"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"ja": "ハイスコアガール"
+},
+"ids": {},
+"n": 15
+},
+"dance-dance-danseur": {
+"q": "Q106462991",
+"creator": "Q3101401",
+"ty": [
+"manga series"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"ja": "ダンス・ダンス・ダンスール"
+},
+"ids": {},
+"n": 13
+},
+"bartender": {
+"q": "Q2400443",
+"creator": "Q135889416",
+"ty": [
+"manga series"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"ja": "バーテンダー"
+},
+"ids": {},
+"n": 14
 }
 }

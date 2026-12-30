@@ -31888,5 +31888,951 @@
 "imdb": "tt0040009"
 },
 "n": 11
+},
+"the-holy-girl": {
+"q": "Q1405016",
+"creator": "Q254152",
+"ty": [
+"film"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"es": "La niña santa"
+},
+"ids": {
+"imdb": "tt0300270"
+},
+"n": 12
+},
+"argentina-1985": {
+"q": "Q113450389",
+"creator": "Q6121032",
+"ty": [
+"film"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"es": "Argentina, 1985"
+},
+"ids": {
+"imdb": "tt15301048"
+},
+"n": 22
+},
+"man-facing-southeast": {
+"q": "Q6746181",
+"creator": "Q951683",
+"ty": [
+"film"
+],
+"years": [
+1986,
+1988
+],
+"d": 0,
+"titles": {
+"es": "Hombre mirando al sudeste"
+},
+"ids": {
+"imdb": "tt0091214"
+},
+"n": 13
+},
+"xxy": {
+"q": "Q770670",
+"creator": "Q459541",
+"ty": [
+"film"
+],
+"years": [
+2007,
+2008
+],
+"d": 0,
+"titles": {
+"es": "XXY"
+},
+"ids": {
+"imdb": "tt0995829"
+},
+"n": 19
+},
+"tangos-the-exile-of-gardel": {
+"q": "Q518485",
+"creator": "Q508497",
+"ty": [
+"film"
+],
+"years": [
+1985,
+1987
+],
+"d": 0,
+"titles": {
+"es": "El exilio de Gardel (Tangos)"
+},
+"ids": {
+"imdb": "tt0090125"
+},
+"n": 15
+},
+"bolivia": {
+"q": "Q4939509",
+"creator": "Q377755",
+"ty": [
+"film"
+],
+"years": [
+2001,
+2002
+],
+"d": 0,
+"titles": {
+"es": "Bolivia"
+},
+"ids": {
+"imdb": "tt0301050"
+},
+"n": 4
+},
+"the-dark-side-of-the-heart": {
+"q": "Q8773893",
+"creator": "Q951683",
+"ty": [
+"film"
+],
+"years": [
+1992,
+1998
+],
+"d": 0,
+"titles": {
+"es": "El lado oscuro del corazón"
+},
+"ids": {
+"imdb": "tt0104662"
+},
+"n": 13
+},
+"antonio-das-mortes": {
+"q": "Q2435697",
+"creator": "Q55426",
+"ty": [
+"film"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"pt": "O Dragão da Maldade contra o Santo Guerreiro"
+},
+"ids": {
+"imdb": "tt0064256"
+},
+"n": 11
+},
+"macunaima-andrade": {
+"q": "Q1576347",
+"creator": "Q2519043",
+"ty": [
+"film"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"pt": "Macunaíma"
+},
+"ids": {
+"imdb": "tt0064616"
+},
+"n": 10
+},
+"bye-bye-brasil": {
+"q": "Q3283322",
+"creator": "Q961416",
+"ty": [
+"film"
+],
+"years": [
+1979,
+1982
+],
+"d": 1,
+"titles": {
+"pt": "Bye Bye Brasil"
+},
+"ids": {
+"imdb": "tt0080482"
+},
+"n": 10
+},
+"hour-of-the-star": {
+"q": "Q3283192",
+"creator": "Q4347551",
+"ty": [
+"film"
+],
+"years": [
+1985
+],
+"d": 0,
+"titles": {
+"pt": "A Hora da Estrela"
+},
+"ids": {
+"imdb": "tt0089297"
+},
+"n": 9
+},
+"neighboring-sounds": {
+"q": "Q4414346",
+"creator": "Q14940022",
+"ty": [
+"film"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"pt": "O Som ao Redor"
+},
+"ids": {
+"imdb": "tt2190367"
+},
+"n": 9
+},
+"elite-squad": {
+"q": "Q282781",
+"creator": "Q1332810",
+"ty": [
+"film"
+],
+"years": [
+2007,
+2009
+],
+"d": 0,
+"titles": {
+"pt": "Tropa de Elite"
+},
+"ids": {
+"imdb": "tt0861739"
+},
+"n": 32
+},
+"the-second-mother": {
+"q": "Q18703886",
+"creator": "Q8200132",
+"ty": [
+"film"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"pt": "Que Horas Ela Volta?"
+},
+"ids": {
+"imdb": "tt3742378"
+},
+"n": 15
+},
+"maria-candelaria": {
+"q": "Q2578176",
+"creator": "Q458612",
+"ty": [
+"film"
+],
+"years": [
+1944
+],
+"d": 0,
+"titles": {
+"es": "María Candelaria"
+},
+"ids": {
+"imdb": "tt0037054"
+},
+"n": 21
+},
+"enamorada": {
+"q": "Q4263270",
+"creator": "Q458612",
+"ty": [
+"film"
+],
+"years": [
+1946
+],
+"d": 0,
+"titles": {
+"es": "Enamorada"
+},
+"ids": {
+"imdb": "tt0038510"
+},
+"n": 8
+},
+"macario": {
+"q": "Q13422016",
+"creator": "Q2630433",
+"ty": [
+"film"
+],
+"years": [
+1960
+],
+"d": 0,
+"titles": {
+"es": "Macario"
+},
+"ids": {
+"imdb": "tt0054042"
+},
+"n": 17
+},
+"canoa-a-shameful-memory": {
+"q": "Q2893808",
+"creator": "Q3068124",
+"ty": [
+"film"
+],
+"years": [
+1975,
+1976
+],
+"d": 0,
+"titles": {
+"es": "Canoa"
+},
+"ids": {
+"imdb": "tt0131335"
+},
+"n": 7
+},
+"deep-crimson": {
+"q": "Q2939655",
+"creator": "Q715461",
+"ty": [
+"film"
+],
+"years": [
+1996,
+1997
+],
+"d": 0,
+"titles": {
+"es": "Profundo Carmesí"
+},
+"ids": {
+"imdb": "tt0117394"
+},
+"n": 7
+},
+"like-water-for-chocolate": {
+"q": "Q5196238",
+"creator": "Q920072",
+"ty": [
+"film"
+],
+"years": [
+1991,
+1992,
+1993
+],
+"d": 0,
+"titles": {
+"es": "Como agua para chocolate"
+},
+"ids": {
+"imdb": "tt0103994"
+},
+"n": 25
+},
+"cronos": {
+"q": "Q1140945",
+"creator": "Q219124",
+"ty": [
+"film"
+],
+"years": [
+1992
+],
+"d": 1,
+"titles": {
+"en": "Cronos"
+},
+"ids": {
+"imdb": "tt0104029"
+},
+"n": 16
+},
+"santa-sangre": {
+"q": "Q612035",
+"creator": "Q263730",
+"ty": [
+"film"
+],
+"years": [
+1989,
+1990,
+1991
+],
+"d": 0,
+"titles": {
+"es": "Santa sangre"
+},
+"ids": {
+"imdb": "tt0098253"
+},
+"n": 17
+},
+"japon": {
+"q": "Q1072282",
+"creator": "Q388328",
+"ty": [
+"film"
+],
+"years": [
+2002,
+2003
+],
+"d": 0,
+"titles": {
+"es": "Japón"
+},
+"ids": {
+"imdb": "tt0322824"
+},
+"n": 9
+},
+"silent-light": {
+"q": "Q494306",
+"creator": "Q388328",
+"ty": [
+"film"
+],
+"years": [
+2007,
+2009
+],
+"d": 0,
+"titles": {
+"pdt": "Stellet Licht"
+},
+"ids": {
+"imdb": "tt0841925"
+},
+"n": 19
+},
+"post-tenebras-lux": {
+"q": "Q2705961",
+"creator": "Q388328",
+"ty": [
+"film"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"es": "Post Tenebras Lux"
+},
+"ids": {
+"imdb": "tt1754367"
+},
+"n": 12
+},
+"gueros": {
+"q": "Q16864731",
+"creator": "Q25050884",
+"ty": [
+"film"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"es": "Güeros"
+},
+"ids": {
+"imdb": "tt3499048"
+},
+"n": 8
+},
+"sin-nombre": {
+"q": "Q1667482",
+"creator": "Q512103",
+"ty": [
+"film"
+],
+"years": [
+2009,
+2010
+],
+"d": 0,
+"titles": {
+"es": "Sin nombre"
+},
+"ids": {
+"imdb": "tt1127715"
+},
+"n": 18
+},
+"gloria": {
+"q": "Q5013909",
+"creator": "Q4250213",
+"ty": [
+"film"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {
+"es": "Gloria"
+},
+"ids": {
+"imdb": "tt2425486"
+},
+"n": 21
+},
+"monos": {
+"q": "Q63386137",
+"creator": "Q26435742",
+"ty": [
+"film"
+],
+"years": [
+2019,
+2020
+],
+"d": 0,
+"titles": {
+"es": "Monos"
+},
+"ids": {
+"imdb": "tt6062774"
+},
+"n": 18
+},
+"song-without-a-name": {
+"q": "Q63828961",
+"creator": "Q79867858",
+"ty": [
+"film"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"es": "Canción sin nombre"
+},
+"ids": {
+"imdb": "tt1824932"
+},
+"n": 7
+},
+"whisky": {
+"q": "Q2633011",
+"creator": "Q3302146",
+"ty": [
+"film"
+],
+"years": [
+2004,
+2005
+],
+"d": 0,
+"titles": {
+"es": "Whisky"
+},
+"ids": {
+"imdb": "tt0331370"
+},
+"n": 12
+},
+"utama": {
+"q": "Q111382986",
+"creator": "Q111382976",
+"ty": [
+"film"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"fr": "Utama : La Terre oubliée",
+"mul": "Utama"
+},
+"ids": {
+"imdb": "tt10984580"
+},
+"n": 7
+},
+"leviathan-zvyagintsev": {
+"q": "Q15972383",
+"creator": "Q122425",
+"ty": [
+"film"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"ru": "Левиафан"
+},
+"ids": {
+"imdb": "tt2802154"
+},
+"n": 45
+},
+"whos-afraid-of-virginia-woolf-nichols": {
+"q": "Q325643",
+"creator": "Q51537",
+"ty": [
+"film"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"en": "Who's Afraid of Virginia Woolf?"
+},
+"ids": {
+"imdb": "tt0061184"
+},
+"n": 46
+},
+"the-big-sleep-hawks": {
+"q": "Q1137931",
+"creator": "Q51581",
+"ty": [
+"film"
+],
+"years": [
+1946,
+1967
+],
+"d": 0,
+"titles": {
+"en": "The Big Sleep"
+},
+"ids": {
+"imdb": "tt0038355"
+},
+"n": 45
+},
+"east-of-eden-kazan": {
+"q": "Q1129778",
+"creator": "Q72717",
+"ty": [
+"film"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {
+"en": "East of Eden"
+},
+"ids": {
+"imdb": "tt0048028"
+},
+"n": 45
+},
+"the-birth-of-a-nation": {
+"q": "Q220394",
+"creator": "Q51123",
+"ty": [
+"film"
+],
+"years": [
+1915
+],
+"d": 0,
+"titles": {
+"en": "The Birth of a Nation"
+},
+"ids": {
+"imdb": "tt0004972"
+},
+"n": 58
+},
+"the-notebook-cassavetes": {
+"q": "Q223374",
+"creator": "Q431191",
+"ty": [
+"film"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {
+"en": "The Notebook"
+},
+"ids": {
+"imdb": "tt0332280"
+},
+"n": 58
+},
+"a-quiet-place": {
+"q": "Q39070473",
+"creator": "Q313039",
+"ty": [
+"film"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "A Quiet Place"
+},
+"ids": {
+"imdb": "tt6644200",
+"musicbrainz": "f75c347b-ab9d-433a-9fc8-14c8f2e9628b"
+},
+"n": 46
+},
+"paranormal-activity": {
+"q": "Q381028",
+"creator": "Q716282",
+"ty": [
+"film"
+],
+"years": [
+2007,
+2009
+],
+"d": 0,
+"titles": {
+"en": "Paranormal Activity"
+},
+"ids": {
+"imdb": "tt1179904"
+},
+"n": 45
+},
+"cloverfield": {
+"q": "Q123742",
+"creator": "Q931613",
+"ty": [
+"film"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "Cloverfield"
+},
+"ids": {
+"imdb": "tt1060277"
+},
+"n": 45
+},
+"superbad": {
+"q": "Q679611",
+"creator": "Q1356738",
+"ty": [
+"film"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"en": "Superbad"
+},
+"ids": {
+"imdb": "tt0829482"
+},
+"n": 47
+},
+"source-code": {
+"q": "Q266209",
+"creator": "Q552731",
+"ty": [
+"film"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"en": "Source Code"
+},
+"ids": {
+"imdb": "tt0945513",
+"musicbrainz": "0dec310e-a9db-42e1-8bc7-fca85eaa606e"
+},
+"n": 46
+},
+"from-russia-with-love-young": {
+"q": "Q106571",
+"creator": "Q314882",
+"ty": [
+"film"
+],
+"years": [
+1963,
+1964
+],
+"d": 0,
+"titles": {
+"en": "From Russia with Love"
+},
+"ids": {
+"imdb": "tt0057076"
+},
+"n": 64
+},
+"the-mitchells-vs-the-machines": {
+"q": "Q54021143",
+"creator": "Q104835180",
+"ty": [
+"film"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "The Mitchells vs. The Machines"
+},
+"ids": {
+"imdb": "tt7979580"
+},
+"n": 58
+},
+"the-ninth-gate": {
+"q": "Q19405",
+"creator": "Q51552",
+"ty": [
+"film"
+],
+"years": [
+1999,
+2000
+],
+"d": 0,
+"titles": {
+"en": "The Ninth Gate"
+},
+"ids": {
+"imdb": "tt0142688"
+},
+"n": 46
+},
+"hamlet-olivier": {
+"q": "Q27178",
+"creator": "Q55245",
+"ty": [
+"film"
+],
+"years": [
+1948
+],
+"d": 0,
+"titles": {
+"en": "Hamlet"
+},
+"ids": {
+"imdb": "tt0040416"
+},
+"n": 46
+},
+"brooklyn": {
+"q": "Q16954098",
+"creator": "Q6227781",
+"ty": [
+"film"
+],
+"years": [
+2015,
+2016
+],
+"d": 0,
+"titles": {
+"en": "Brooklyn"
+},
+"ids": {
+"imdb": "tt2381111"
+},
+"n": 47
+},
+"the-bodyguard": {
+"q": "Q725946",
+"creator": "Q703492",
+"ty": [
+"film"
+],
+"years": [
+1992,
+1993
+],
+"d": 0,
+"titles": {
+"en": "The Bodyguard"
+},
+"ids": {
+"imdb": "tt0103855"
+},
+"n": 45
+},
+"hook": {
+"q": "Q646389",
+"creator": "Q8877",
+"ty": [
+"film"
+],
+"years": [
+1991,
+1992
+],
+"d": 0,
+"titles": {
+"en": "Hook"
+},
+"ids": {
+"imdb": "tt0102057"
+},
+"n": 47
+},
+"charlie-and-the-chocolate-factory-burton": {
+"q": "Q218235",
+"creator": "Q56008",
+"ty": [
+"film"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "Charlie and the Chocolate Factory"
+},
+"ids": {
+"imdb": "tt0367594"
+},
+"n": 66
 }
 }
