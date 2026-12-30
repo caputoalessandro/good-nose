@@ -9558,5 +9558,204 @@
 "titles": {},
 "ids": {},
 "n": 4
+},
+"ayako": {
+"q": "Q2462148",
+"creator": "Q193300",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "奇子"
+},
+"ids": {},
+"n": 11
+},
+"mw": {
+"q": "Q2478890",
+"creator": "Q193300",
+"ty": [
+"manga series"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"ja": "MW"
+},
+"ids": {},
+"n": 11
+},
+"metropolis-tezuka": {
+"q": "Q2067551",
+"creator": "Q193300",
+"ty": [
+"manga series"
+],
+"years": [
+1949
+],
+"d": 0,
+"titles": {
+"ja": "メトロポリス"
+},
+"ids": {},
+"n": 10
+},
+"the-summit-of-the-gods": {
+"q": "Q1526490",
+"creator": "Q723853",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "神々の山嶺"
+},
+"ids": {},
+"n": 8
+},
+"a-zoo-in-winter": {
+"q": "Q4660879",
+"creator": "Q723853",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"billy-bat": {
+"q": "Q594758",
+"creator": "Q348436",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "BILLY BAT"
+},
+"ids": {},
+"n": 12
+},
+"master-keaton": {
+"q": "Q1185624",
+"creator": "Q348436",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "MASTERキートン"
+},
+"ids": {},
+"n": 11
+},
+"promethea": {
+"q": "Q2251736",
+"creator": "Q1676330",
+"ty": [
+"comic book series"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"providence-moore": {
+"q": "Q23419133",
+"creator": "Q205739",
+"ty": [
+"limited series"
+],
+"years": [
+2015,
+2017
+],
+"d": 0,
+"titles": {
+"en": "Providence"
+},
+"ids": {
+"openlibrary": "OL19724825W"
+},
+"n": 6
+},
+"fable-of-venice": {
+"q": "Q3063776",
+"creator": "Q12113",
+"ty": [
+"comic book album"
+],
+"years": [
+1979
+],
+"d": 2,
+"titles": {
+"it": "Favola di Venezia"
+},
+"ids": {
+"openlibrary": "OL29244541W"
+},
+"n": 6
+},
+"indian-summer-pratt": {
+"q": "Q18745523",
+"creator": "Q505666",
+"ty": [
+"comic book album"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL25081723W"
+},
+"n": 5
+},
+"the-nikopol-trilogy": {
+"q": "Q1124453",
+"creator": "Q333668",
+"ty": [
+"literary trilogy",
+"novel series"
+],
+"years": [
+1995
+],
+"d": 15,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"the-hunting-party": {
+"q": "Q431768",
+"creator": "Q333668",
+"ty": [
+"comic book album"
+],
+"years": [
+1981,
+1983
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL5137687W"
+},
+"n": 7
 }
 }

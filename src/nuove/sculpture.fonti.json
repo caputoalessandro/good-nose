@@ -8171,5 +8171,482 @@
 "titles": {},
 "ids": {},
 "n": 5
+},
+"fountain-of-the-four-rivers": {
+"q": "Q655470",
+"creator": "Q160538",
+"ty": [
+"fountain"
+],
+"years": [
+1640
+],
+"d": 11,
+"titles": {
+"it": "Fontana dei Quattro Fiumi"
+},
+"ids": {},
+"n": 36
+},
+"the-age-of-bronze": {
+"q": "Q526178",
+"creator": "Q30755",
+"ty": [
+"group of casts"
+],
+"years": [
+1877
+],
+"d": 0,
+"titles": {
+"fr": "Le Vaincu"
+},
+"ids": {},
+"n": 14
+},
+"monument-to-balzac": {
+"q": "Q2770535",
+"creator": "Q30755",
+"ty": [
+"group of casts"
+],
+"years": [
+1890,
+1895
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"the-three-graces-canova": {
+"q": "Q1058055",
+"creator": "Q5547",
+"ty": [
+"group of sculptures",
+"work with multiple executions"
+],
+"years": [
+1814
+],
+"d": 0,
+"titles": {
+"en": "The Three Graces"
+},
+"ids": {},
+"n": 10
+},
+"the-penitent-magdalene": {
+"q": "Q3842294",
+"creator": "Q5547",
+"ty": [
+"statue"
+],
+"years": [
+1793
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"hebe": {
+"q": "Q3717843",
+"creator": "Q5547",
+"ty": [
+"sculpture"
+],
+"years": [
+1796
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"hercules-and-lichas": {
+"q": "Q3731231",
+"creator": "Q5547",
+"ty": [
+"sculpture"
+],
+"years": [
+1795
+],
+"d": 20,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"aeneas-anchises-and-ascanius": {
+"q": "Q3725175",
+"creator": "Q160538",
+"ty": [
+"marble sculpture"
+],
+"years": [
+1619
+],
+"d": 0,
+"titles": {
+"it": "Enea, Anchise e Ascanio"
+},
+"ids": {},
+"n": 9
+},
+"bust-of-costanza-bonarelli": {
+"q": "Q5002064",
+"creator": "Q160538",
+"ty": [
+"bust",
+"marble sculpture"
+],
+"years": [
+1636
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"bust-of-louis-xiv": {
+"q": "Q2928781",
+"creator": "Q160538",
+"ty": [
+"bust"
+],
+"years": [
+1665
+],
+"d": 0,
+"titles": {
+"en": "Bust of Louis XIV",
+"fr": "Louis XIV, roi de France"
+},
+"ids": {},
+"n": 9
+},
+"bust-of-pope-paul-v": {
+"q": "Q5002073",
+"creator": "Q160538",
+"ty": [
+"bust"
+],
+"years": [
+1618
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"the-feast-of-herod": {
+"q": "Q2326860",
+"creator": "Q37562",
+"ty": [
+"bronze sculpture",
+"relief sculpture"
+],
+"years": [
+1427
+],
+"d": 0,
+"titles": {
+"en": "The Feast of Herod"
+},
+"ids": {},
+"n": 11
+},
+"pazzi-madonna": {
+"q": "Q2356619",
+"creator": "Q37562",
+"ty": [
+"relief sculpture"
+],
+"years": [
+1420
+],
+"d": 0,
+"titles": {
+"it": "Madonna Pazzi"
+},
+"ids": {},
+"n": 12
+},
+"perseus-and-the-gorgon": {
+"q": "Q3376130",
+"creator": "Q120582",
+"ty": [
+"sculpture"
+],
+"years": [
+1902
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"the-wave-claudel": {
+"q": "Q106265262",
+"creator": "Q120582",
+"ty": [
+"sculpture"
+],
+"years": [
+1900
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"clotho": {
+"q": "Q106314799",
+"creator": "Q120582",
+"ty": [
+"sculpture"
+],
+"years": [
+1893
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"princess-x": {
+"q": "Q7244866",
+"creator": "Q153048",
+"ty": [
+"sculpture"
+],
+"years": [
+1916
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"mademoiselle-pogany": {
+"q": "Q9076685",
+"creator": "Q153048",
+"ty": [
+"sculpture"
+],
+"years": [
+1913
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"sleeping-muse": {
+"q": "Q17035475",
+"creator": "Q153048",
+"ty": [
+"sculpture"
+],
+"years": [
+1910
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"man-pointing": {
+"q": "Q19904229",
+"creator": "Q157194",
+"ty": [
+"sculpture"
+],
+"years": [
+1947
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"nuclear-energy": {
+"q": "Q4355111",
+"creator": "Q151097",
+"ty": [
+"sculpture"
+],
+"years": [
+1967
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"mercury-fountain": {
+"q": "Q1586452",
+"creator": "Q151580",
+"ty": [
+"sculpture"
+],
+"years": [
+1937
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"action-enchained": {
+"q": "Q521447",
+"creator": "Q153920",
+"ty": [
+"statue"
+],
+"years": [
+1905
+],
+"d": 1,
+"titles": {
+"fr": "L'Action enchaînée"
+},
+"ids": {},
+"n": 6
+},
+"the-river-maillol": {
+"q": "Q3212334",
+"creator": "Q153920",
+"ty": [
+"sculpture",
+"statue"
+],
+"years": [
+1938,
+1939
+],
+"d": 4,
+"titles": {
+"fr": "La Rivière"
+},
+"ids": {},
+"n": 6
+},
+"the-floating-one": {
+"q": "Q1196796",
+"creator": "Q156890",
+"ty": [
+"sculpture"
+],
+"years": [
+1927
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"antigraceful": {
+"q": "Q29049154",
+"creator": "Q152797",
+"ty": [
+"sculpture"
+],
+"years": [
+1912
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"the-tarot-garden": {
+"q": "Q949846",
+"creator": "Q168704",
+"ty": [
+"museum of modern art",
+"private museum",
+"sculpture garden"
+],
+"years": [
+1979
+],
+"d": 19,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"the-matter-of-time": {
+"q": "Q2840147",
+"creator": "Q321245",
+"ty": [
+"installation artwork"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {
+"en": "The Matter of Time"
+},
+"ids": {},
+"n": 4
+},
+"spoonbridge-and-cherry": {
+"q": "Q18084723",
+"creator": "Q458734",
+"ty": [
+"sculpture"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"nicolaus-copernicus-monument": {
+"q": "Q3671990",
+"creator": "Q47812",
+"ty": [
+"monument"
+],
+"years": [
+1850
+],
+"d": 20,
+"titles": {},
+"ids": {},
+"n": 14
+},
+"figure-for-landscape": {
+"q": "Q5448021",
+"creator": "Q234109",
+"ty": [
+"sculpture"
+],
+"years": [
+1965
+],
+"d": 5,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"event-horizon": {
+"q": "Q2898983",
+"creator": "Q360371",
+"ty": [
+"installation artwork"
+],
+"years": [
+2012
+],
+"d": 5,
+"titles": {},
+"ids": {},
+"n": 6
 }
 }
