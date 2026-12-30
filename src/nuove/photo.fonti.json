@@ -2651,5 +2651,128 @@
 "titles": {},
 "ids": {},
 "n": 2
+},
+"subway-art": {
+"q": "Q7632476",
+"creator": "Q448601",
+"ty": [
+"literary work"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"en": "Subway Art"
+},
+"ids": {
+"openlibrary": "OL2936421W"
+},
+"n": 2
+},
+"art-forms-in-nature": {
+"q": "Q23590678",
+"creator": "Q61848",
+"ty": [
+"photo-book"
+],
+"years": [
+1928
+],
+"d": 0,
+"titles": {
+"de": "Urformen der Kunst : photographische Pflanzenbilder"
+},
+"ids": {},
+"n": 2
+},
+"every-building-on-the-sunset-strip": {
+"q": "Q73223791",
+"creator": "Q430967",
+"ty": [
+"artist's book",
+"creative work"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"en": "Every Building on the Sunset Strip"
+},
+"ids": {},
+"n": 0
+},
+"how-the-other-half-lives": {
+"q": "Q5918393",
+"creator": "Q379211",
+"ty": [
+"literary work"
+],
+"years": [
+1890
+],
+"d": 0,
+"titles": {
+"en": "How the Other Half Lives"
+},
+"ids": {
+"openlibrary": "OL1838900W"
+},
+"n": 4
+},
+"the-north-american-indian": {
+"q": "Q3204143",
+"creator": "Q433128",
+"ty": [
+"literary work"
+],
+"years": [
+1950
+],
+"d": 43,
+"titles": {
+"en": "The North American Indian"
+},
+"ids": {
+"openlibrary": "OL16948818W"
+},
+"n": 3
+},
+"street-life-in-london": {
+"q": "Q42196007",
+"creator": "Q2824913",
+"ty": [
+"version, edition or translation",
+"written work"
+],
+"years": [
+1877
+],
+"d": 0,
+"titles": {
+"en-gb": "Street life in London : with permanent photographic illustrations taken from life expressly for this publication"
+},
+"ids": {
+"openlibrary": "OL26249035M"
+},
+"n": 2
+},
+"animal-locomotion": {
+"q": "Q10825193",
+"creator": "Q190568",
+"ty": [
+"series of images"
+],
+"years": [
+1885,
+1887
+],
+"d": 0,
+"titles": {
+"en": "Animal Locomotion: An Electro-photographic Investigation of Consecutive Phases of Animal Movements"
+},
+"ids": {},
+"n": 4
 }
 }

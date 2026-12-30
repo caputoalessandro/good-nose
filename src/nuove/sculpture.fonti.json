@@ -7854,5 +7854,322 @@
 "titles": {},
 "ids": {},
 "n": 5
+},
+"tyler-davidson-fountain": {
+"q": "Q524801",
+"creator": "Q72477",
+"ty": [
+"fountain",
+"sculpture"
+],
+"years": [
+1871
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"ecoute": {
+"q": "Q3559220",
+"creator": "Q23035978",
+"ty": [
+"sculpture"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"pediments-of-the-parthenon": {
+"q": "Q3753726",
+"creator": "Q177302",
+"ty": [
+"sculpture"
+],
+"years": [
+-439
+],
+"d": 7,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"la-nouvelle-liberte": {
+"q": "Q3211132",
+"creator": "Q3184249",
+"ty": [
+"cultural property",
+"sculpture"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {
+"fr": "La Nouvelle Liberté"
+},
+"ids": {},
+"n": 7
+},
+"blessed-soul": {
+"q": "Q16060269",
+"creator": "Q160538",
+"ty": [
+"sculpture"
+],
+"years": [
+1619
+],
+"d": 0,
+"titles": {
+"it": "Anima Beata"
+},
+"ids": {},
+"n": 7
+},
+"corpus-clock": {
+"q": "Q130187",
+"creator": "Q6260381",
+"ty": [
+"clock",
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"the-young-woman-of-amajac": {
+"q": "Q109237444",
+"creator": null,
+"ty": [
+"archaeological artefact",
+"monolith",
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"crucifix-of-santa-maria-novella": {
+"q": "Q3698247",
+"creator": "Q174330",
+"ty": [
+"crucifix",
+"sculpture"
+],
+"years": [
+1410
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"crucifix-of-santa-croce": {
+"q": "Q3698261",
+"creator": "Q37562",
+"ty": [
+"sculpture"
+],
+"years": [
+1406
+],
+"d": 2,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"medal-of-john-viii-palaiologos": {
+"q": "Q632581",
+"creator": "Q311082",
+"ty": [
+"medal",
+"sculpture"
+],
+"years": [
+1438
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"cleveland-apollo": {
+"q": "Q680075",
+"creator": "Q105290",
+"ty": [
+"sculpture",
+"statue"
+],
+"years": [
+-400,
+-349
+],
+"d": 1,
+"titles": {
+"en": "The Cleveland Apollo: Apollo Sauroktonos (Lizard-Slayer) or Apollo the Python-Slayer"
+},
+"ids": {},
+"n": 6
+},
+"way-of-human-rights": {
+"q": "Q2354270",
+"creator": "Q694726",
+"ty": [
+"sculpture"
+],
+"years": [
+1989
+],
+"d": 4,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"vaillancourt-fountain": {
+"q": "Q3076099",
+"creator": "Q2861981",
+"ty": [
+"fountain",
+"sculpture"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"hahn-cock": {
+"q": "Q14997361",
+"creator": "Q273234",
+"ty": [
+"multiple",
+"sculpture"
+],
+"years": [
+2010
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"danaid": {
+"q": "Q11855751",
+"creator": "Q30755",
+"ty": [
+"sculpture"
+],
+"years": [
+1885,
+1889
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"the-exiled": {
+"q": "Q25429796",
+"creator": "Q611418",
+"ty": [
+"sculpture"
+],
+"years": [
+1872
+],
+"d": 0,
+"titles": {
+"en": "The Exiled",
+"pt": "O Desterrado"
+},
+"ids": {},
+"n": 6
+},
+"i-am": {
+"q": "Q107036412",
+"creator": "Q16977527",
+"ty": [
+"conceptual artwork",
+"found object",
+"sculpture"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"it": "Io Sono",
+"en": "I am"
+},
+"ids": {},
+"n": 6
+},
+"beethoven": {
+"q": "Q139408293",
+"creator": "Q44252",
+"ty": [
+"sculpture"
+],
+"years": [
+1902
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"berlin-matschinsky-denninghoff": {
+"q": "Q4783389",
+"creator": "Q871395",
+"ty": [
+"sculpture"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"bussa-emancipation-statue": {
+"q": "Q5002016",
+"creator": "Q31833843",
+"ty": [
+"memorial",
+"sculpture"
+],
+"years": [
+1985
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"verity": {
+"q": "Q1428547",
+"creator": "Q294326",
+"ty": [
+"sculpture"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
 }
 }

@@ -47519,5 +47519,657 @@
 "imdb": "tt0048254"
 },
 "n": 32
+},
+"cria-cuervos": {
+"q": "Q150881",
+"creator": "Q295855",
+"ty": [
+"film"
+],
+"years": [
+1976
+],
+"d": 0,
+"titles": {
+"es": "Cría cuervos"
+},
+"ids": {
+"imdb": "tt0074360"
+},
+"n": 25
+},
+"ay-carmela": {
+"q": "Q2719268",
+"creator": "Q295855",
+"ty": [
+"film"
+],
+"years": [
+1990,
+1991
+],
+"d": 0,
+"titles": {
+"es": "¡Ay, Carmela!"
+},
+"ids": {
+"imdb": "tt0101025"
+},
+"n": 22
+},
+"night-moves": {
+"q": "Q1218655",
+"creator": "Q41136",
+"ty": [
+"film"
+],
+"years": [
+1975,
+1976,
+1977
+],
+"d": 0,
+"titles": {
+"en": "Night Moves"
+},
+"ids": {
+"imdb": "tt0073453"
+},
+"n": 22
+},
+"the-chase": {
+"q": "Q942453",
+"creator": "Q41136",
+"ty": [
+"film"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"en": "The Chase"
+},
+"ids": {
+"imdb": "tt0060232"
+},
+"n": 26
+},
+"the-train": {
+"q": "Q142751",
+"creator": "Q262820",
+"ty": [
+"film"
+],
+"years": [
+1964,
+1965
+],
+"d": 0,
+"titles": {
+"en": "The Train"
+},
+"ids": {
+"imdb": "tt0059825"
+},
+"n": 25
+},
+"ride-the-high-country": {
+"q": "Q2140150",
+"creator": "Q51461",
+"ty": [
+"film"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"en": "Ride the High Country"
+},
+"ids": {
+"imdb": "tt0056412"
+},
+"n": 26
+},
+"the-ballad-of-cable-hogue": {
+"q": "Q1856846",
+"creator": "Q51461",
+"ty": [
+"film"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"en": "The Ballad of Cable Hogue"
+},
+"ids": {
+"imdb": "tt0065446"
+},
+"n": 26
+},
+"dr-mabuse-the-gambler": {
+"q": "Q65295621",
+"creator": "Q19504",
+"ty": [
+"film"
+],
+"years": [
+1922
+],
+"d": 0,
+"titles": {
+"de": "Dr. Mabuse, der Spieler"
+},
+"ids": {
+"imdb": "tt0013086"
+},
+"n": 28
+},
+"die-nibelungen": {
+"q": "Q460163",
+"creator": "Q19504",
+"ty": [
+"dilogy",
+"film series"
+],
+"years": [
+1924
+],
+"d": 0,
+"titles": {
+"de": "Die Nibelungen"
+},
+"ids": {},
+"n": 27
+},
+"story-of-women": {
+"q": "Q1306392",
+"creator": "Q55375",
+"ty": [
+"film"
+],
+"years": [
+1988,
+1989
+],
+"d": 0,
+"titles": {
+"fr": "Une affaire de femmes"
+},
+"ids": {
+"imdb": "tt0096336"
+},
+"n": 25
+},
+"this-man-must-die": {
+"q": "Q572731",
+"creator": "Q55375",
+"ty": [
+"film"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"fr": "Que la bête meure"
+},
+"ids": {
+"imdb": "tt0064861"
+},
+"n": 23
+},
+"violette-noziere": {
+"q": "Q1746058",
+"creator": "Q55375",
+"ty": [
+"film"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {
+"fr": "Violette Nozière"
+},
+"ids": {
+"imdb": "tt0078467"
+},
+"n": 21
+},
+"tie-me-up-tie-me-down": {
+"q": "Q600176",
+"creator": "Q55171",
+"ty": [
+"film"
+],
+"years": [
+1989,
+1990,
+1991,
+1996
+],
+"d": 0,
+"titles": {
+"es": "¡Átame!"
+},
+"ids": {
+"imdb": "tt0101026"
+},
+"n": 30
+},
+"matador": {
+"q": "Q276734",
+"creator": "Q55171",
+"ty": [
+"film"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"es": "Matador"
+},
+"ids": {
+"imdb": "tt0091495"
+},
+"n": 24
+},
+"live-flesh": {
+"q": "Q1424099",
+"creator": "Q55171",
+"ty": [
+"film"
+],
+"years": [
+1997,
+1998
+],
+"d": 0,
+"titles": {
+"es": "Carne trémula"
+},
+"ids": {
+"imdb": "tt0118819"
+},
+"n": 27
+},
+"parallel-mothers": {
+"q": "Q106103421",
+"creator": "Q55171",
+"ty": [
+"film"
+],
+"years": [
+2021,
+2022
+],
+"d": 0,
+"titles": {
+"es": "Madres paralelas"
+},
+"ids": {
+"imdb": "tt12618926"
+},
+"n": 31
+},
+"the-room-next-door": {
+"q": "Q124359261",
+"creator": "Q55171",
+"ty": [
+"film"
+],
+"years": [
+2024,
+2025
+],
+"d": 0,
+"titles": {
+"en": "The Room Next Door",
+"es": "La habitación de al lado"
+},
+"ids": {
+"imdb": "tt29439114"
+},
+"n": 29
+},
+"about-dry-grasses": {
+"q": "Q109387468",
+"creator": "Q724172",
+"ty": [
+"film"
+],
+"years": [
+2023,
+2024
+],
+"d": 0,
+"titles": {
+"tr": "Kuru Otlar Üstüne"
+},
+"ids": {
+"imdb": "tt13231544"
+},
+"n": 20
+},
+"you-the-living": {
+"q": "Q387727",
+"creator": "Q703513",
+"ty": [
+"film"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"sv": "Du levande"
+},
+"ids": {
+"imdb": "tt0445336"
+},
+"n": 21
+},
+"the-other-side-of-hope": {
+"q": "Q28059224",
+"creator": "Q276186",
+"ty": [
+"film"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"fi": "Toivon tuolla puolen"
+},
+"ids": {
+"imdb": "tt5222918"
+},
+"n": 23
+},
+"husbands": {
+"q": "Q2721763",
+"creator": "Q51488",
+"ty": [
+"film"
+],
+"years": [
+1970
+],
+"d": 0,
+"titles": {
+"en": "Husbands"
+},
+"ids": {
+"imdb": "tt0065867"
+},
+"n": 22
+},
+"pigsty": {
+"q": "Q1196179",
+"creator": "Q25120",
+"ty": [
+"film"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"it": "Porcile"
+},
+"ids": {
+"imdb": "tt0064828"
+},
+"n": 22
+},
+"the-canterbury-tales-pasolini": {
+"q": "Q858047",
+"creator": "Q25120",
+"ty": [
+"film"
+],
+"years": [
+1972,
+1973,
+1975,
+1977
+],
+"d": 0,
+"titles": {
+"it": "I racconti di Canterbury"
+},
+"ids": {
+"imdb": "tt0067647"
+},
+"n": 27
+},
+"the-trial-of-joan-of-arc": {
+"q": "Q2657806",
+"creator": "Q55391",
+"ty": [
+"film"
+],
+"years": [
+1962,
+1963
+],
+"d": 0,
+"titles": {
+"fr": "Procès de Jeanne d'Arc"
+},
+"ids": {
+"imdb": "tt0059616"
+},
+"n": 20
+},
+"the-bride-wore-black": {
+"q": "Q1211737",
+"creator": "Q53002",
+"ty": [
+"film"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"fr": "La mariée était en noir"
+},
+"ids": {
+"imdb": "tt0061955"
+},
+"n": 26
+},
+"un-flic": {
+"q": "Q974876",
+"creator": "Q168693",
+"ty": [
+"film"
+],
+"years": [
+1972,
+1973,
+1974
+],
+"d": 0,
+"titles": {
+"fr": "Un flic"
+},
+"ids": {
+"imdb": "tt0067900"
+},
+"n": 28
+},
+"the-love-parade": {
+"q": "Q1581723",
+"creator": "Q51562",
+"ty": [
+"film"
+],
+"years": [
+1929
+],
+"d": 0,
+"titles": {
+"en": "The Love Parade"
+},
+"ids": {
+"imdb": "tt0020112"
+},
+"n": 27
+},
+"the-southerner": {
+"q": "Q1195531",
+"creator": "Q50713",
+"ty": [
+"film"
+],
+"years": [
+1945
+],
+"d": 0,
+"titles": {
+"en": "The Southerner"
+},
+"ids": {
+"imdb": "tt0038107"
+},
+"n": 21
+},
+"the-thing-from-another-world": {
+"q": "Q1138425",
+"creator": "Q366703",
+"ty": [
+"film"
+],
+"years": [
+1951
+],
+"d": 0,
+"titles": {
+"en": "The Thing from Another World"
+},
+"ids": {
+"imdb": "tt0044121"
+},
+"n": 28
+},
+"the-salt-of-the-earth": {
+"q": "Q16736285",
+"creator": "Q55411",
+"ty": [
+"film"
+],
+"years": [
+2014,
+2015
+],
+"d": 0,
+"titles": {
+"en": "The Salt of the Earth"
+},
+"ids": {
+"imdb": "tt3674140"
+},
+"n": 23
+},
+"rescue-dawn": {
+"q": "Q180706",
+"creator": "Q44131",
+"ty": [
+"film"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"en": "Rescue Dawn"
+},
+"ids": {
+"imdb": "tt0462504",
+"musicbrainz": "ef875683-e625-3c07-b475-52b164879e7c"
+},
+"n": 29
+},
+"cobra-verde": {
+"q": "Q563723",
+"creator": "Q44131",
+"ty": [
+"film"
+],
+"years": [
+1987
+],
+"d": 0,
+"titles": {
+"es": "Cobra Verde"
+},
+"ids": {
+"imdb": "tt0094888"
+},
+"n": 20
+},
+"boiling-point": {
+"q": "Q301823",
+"creator": "Q26372",
+"ty": [
+"film"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {
+"ja": "3-4X10月"
+},
+"ids": {
+"imdb": "tt0098967"
+},
+"n": 20
+},
+"pepi-luci-bom": {
+"q": "Q53669",
+"creator": "Q55171",
+"ty": [
+"film"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"es": "Pepi, Luci, Bom y otras chicas del montón"
+},
+"ids": {
+"imdb": "tt0081323"
+},
+"n": 25
+},
+"that-most-important-thing-love": {
+"q": "Q1359224",
+"creator": "Q515904",
+"ty": [
+"film"
+],
+"years": [
+1975,
+1976,
+1977
+],
+"d": 0,
+"titles": {
+"fr": "L'important c'est d'aimer"
+},
+"ids": {
+"imdb": "tt0073155"
+},
+"n": 20
 }
 }

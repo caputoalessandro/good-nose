@@ -9514,5 +9514,49 @@
 },
 "ids": {},
 "n": 16
+},
+"hellboy-mignola": {
+"q": "Q16025051",
+"creator": "Q544975",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "Hellboy"
+},
+"ids": {},
+"n": 1
+},
+"trigun": {
+"q": "Q18575642",
+"creator": "Q1335515",
+"ty": [
+"manga series"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {
+"ja": "トライガン"
+},
+"ids": {},
+"n": 0
+},
+"boogie-el-aceitoso": {
+"q": "Q4942830",
+"creator": "Q1394068",
+"ty": [
+"comics character"
+],
+"years": [
+1972
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
 }
 }
