@@ -31,7 +31,7 @@ const keep = () => { try { sessionStorage.setItem(SKEY, JSON.stringify(Z)); } ca
 
 /* ---------- navigazione ---------- */
 let cur = { i: 0, r: 'home', p: {} };
-const HASH = { home: 'home', q: 'questions', vs: 'choices', rec: 'pick', cat: 'catalogue', nb: 'notebook' };
+const HASH = { home: 'home', q: 'questions', vs: 'choices', rec: 'pick', cat: 'catalogue', nb: 'notebook', ex: 'explore', map: 'map', time: 'timeline', path: 'path', rooms: 'rooms' };
 const hashOf = c => '#' + (c.r === 'e' ? 'work-' + c.p.id : HASH[c.r]);
 function parse() {
   const h = location.hash.slice(1); if (h.startsWith('work-')) return { r: 'e', p: { id: h.slice(5) } };
@@ -240,7 +240,7 @@ function results() {
 const setCat = p => { patch({ ...p, n: 0 }); Z.cat = { ...cur.p }; keep(); results(); };
 
 /* ---------- disegno ---------- */
-const TABS = [['home', 'tabHome', `<svg viewBox="0 0 88 104" aria-hidden="true"><path d="${NOSE}"/></svg>`], ['cat', 'tabCat', '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z"/></svg>'], ['nb', 'tabNote', '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h14v20l-7-5-7 5z"/></svg>']];
+const TABS = [['home', 'tabHome', `<svg viewBox="0 0 88 104" aria-hidden="true"><path d="${NOSE}"/></svg>`], ['cat', 'tabCat', '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z"/></svg>'], ['ex', 'tabEx', '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21zM17.5 6.5l-3.6 7.4-7.4 3.6 3.6-7.4z"/></svg>'], ['nb', 'tabNote', '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h14v20l-7-5-7 5z"/></svg>']];
 function render(moved) {
   const v = V[cur.r](cur.p), b = document.body, m = $('main');
   const f = !moved && document.activeElement?.dataset?.f, y = moved ? Z.y[cur.i] || 0 : scrollY;
@@ -249,7 +249,7 @@ function render(moved) {
   $('#warn').innerHTML = !storeOk || dataErr ? `<p class="warn">${!storeOk ? S0.noStore : S0.dataErr}</p>` : '';
   m.className = (v.nonav ? 'nonav ' : '') + (v.cls || '') + (moved ? '' : ' still');
   m.innerHTML = v.html; if (v.after) v.after();
-  const nav = $('nav'); nav.hidden = !!v.nonav; nav.style.display = v.nonav ? 'none' : ''; nav.innerHTML = TABS.map(([r, k, i]) => `<a href="#${HASH[r]}" data-tab="${r}" ${cur.r === r ? 'aria-current="page"' : ''}>${i}${S0[k]}</a>`).join('');
+  const nav = $('nav'); nav.hidden = !!v.nonav; nav.style.display = v.nonav ? 'none' : ''; nav.innerHTML = TABS.map(([r, k, i]) => `<a href="#${HASH[r]}" data-tab="${r}" ${cur.r === r || r === 'ex' && ['map', 'time', 'path', 'rooms'].includes(cur.r) ? 'aria-current="page"' : ''}>${i}${S0[k]}</a>`).join('');
   $('#bar').innerHTML = v.bar || ''; $('#bar').hidden = !v.bar;
   if (v.bar) m.style.paddingBottom = $('#bar').offsetHeight + 28 + 'px'; else m.style.paddingBottom = '';
   scrollTo(0, y);
@@ -355,6 +355,9 @@ addEventListener('storage', ev => { if (ev.key === KEY || ev.key === null) { S =
 
 document.documentElement.lang = LANG; $('.skip').textContent = S0.skip; $('nav').setAttribute('aria-label', S0.nav);
 $('.skip').onclick = ev => { ev.preventDefault(); $('main h1').focus(); };
+// parte per ultimo, quando anche explore.js ha aggiunto le sue schermate
+function boot() {
 if (history.state?.r) cur = history.state; else { cur = { i: 0, ...parse() }; Z.y = {}; hist('replaceState', cur); }
 render(true);
+}
 if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(() => {});

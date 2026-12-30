@@ -7,6 +7,6 @@ const json = f => JSON.stringify(JSON.parse(R(f))).replace(/</g, '\\u003c');
 const CTX = {}; for (const f of fs.readdirSync(new URL('src/contesto/', import.meta.url)).sort()) for (const l of (R('contesto/' + f) + '').split('\n').filter(Boolean)) {
   const [id, en, it, x] = l.split('|'); if (!en || !it || x || CTX[id] || en.length > 330 || it.length > 330) throw Error('contesto ' + f + ': ' + id + ' ' + en?.length + ' ' + it?.length); CTX[id] = { en, it };
 }
-const put = { FONTS: [['GN Titoli', 'titoli'], ['GN Testo', 'testo']].map(([n, f]) => face(n, f + '.woff2', lat) + face(n, f + '-ext.woff2', ext)).join('\n'), CSS: R('style.css') + '', CAT: json('catalogue.json'), LAB: json('labels.json'), DOVE: json('dove.json'), CTX: JSON.stringify(CTX).replace(/</g, '\\u003c'), JS: ['strings.js', 'engine.js', 'collage.js', 'app.js'].map(f => R(f) + '').join('\n') };
+const put = { FONTS: [['GN Titoli', 'titoli'], ['GN Testo', 'testo']].map(([n, f]) => face(n, f + '.woff2', lat) + face(n, f + '-ext.woff2', ext)).join('\n'), CSS: R('style.css') + '', CAT: json('catalogue.json'), LAB: json('labels.json'), DOVE: json('dove.json'), GEO: json('map.json'), ROOMS: json('rooms.json'), CTX: JSON.stringify(CTX).replace(/</g, '\\u003c'), JS: ['strings.js', 'engine.js', 'collage.js', 'app.js', 'explore.js'].map(f => R(f) + '').join('\n') };
 let h = R('shell.html') + ''; for (const k in put) h = h.replace(`/*${k}*/`, () => put[k]);
 fs.writeFileSync(new URL('index.html', import.meta.url), h); console.log('index.html', (h.length / 1024 | 0) + ' KB');

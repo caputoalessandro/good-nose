@@ -55,6 +55,30 @@ function makeEngine(CAT, LAB) {
   const sim = (a, b) => cos(tw[a.id], b, own[a.id]);
   const shared = (a, b) => { const s = new Set(tags[b.id]); const v = k => W[k] * tw[a.id][k] * tw[b.id][k]; return tags[a.id].filter(k => s.has(k)).sort((x, y) => v(y) - v(x)); };
 
+  /* Da un'opera all'altra: la strada più corta (una, due o tre tappe) in cui anche il passaggio più debole regge.
+     Le tappe sono opere abbastanza note, di arti possibilmente diverse; avoid: tappe già mostrate. */
+  const keys = {}, titleKey = e => keys[e.id] ??= norm(e.title.en).replace(/ /g, '');
+  function path(a, b, avoid = []) {
+    const A = byId[a], B = byId[b], no = new Set([a, b, ...avoid]), TOP = 16;
+    const mid = []; CAT.forEach((e, i) => { if (e.type === 'work' && e.scales.fame >= 3 && !no.has(e.id) && titleKey(e) !== titleKey(A) && titleKey(e) !== titleKey(B)) mid.push(i); });
+    // un passaggio vale di più se cambia arte e autore
+    const adj = (x, y, v) => titleKey(x) === titleKey(y) ? 0 : v * (x.art === y.art ? .8 : 1) * (x.creator && y.creator && x.creator.name === y.creator.name ? .7 : 1);
+    const all = e => { const v = cosAll(tw[e.id], own[e.id]), o = new Float64Array(N); for (const i of mid) o[i] = adj(e, CAT[i], v[i]); return o; };
+    const sa = all(A), sb = all(B), best = (s, n) => mid.slice().sort((x, y) => s[y] - s[x]).slice(0, n), P = [];
+    // forza = passaggio più debole, con un po' di peso alla media
+    const put = (n, ids, ...v) => { const f = Math.min(...v) * .8 + v.reduce((x, y) => x + y) / v.length * .2; if (!P[n] || f > P[n].f) P[n] = { f, ids: [a, ...ids.map(i => CAT[i].id), b] }; };
+    for (const i of mid) put(0, [i], sa[i], sb[i]);
+    const X = best(sa, TOP), Y = best(sb, TOP), rx = X.map(i => all(CAT[i])), ry = Y.map(i => all(CAT[i]));
+    X.forEach((x, i) => Y.forEach((y, j) => {
+      if (x === y) return; put(1, [x, y], sa[x], rx[i][y], sb[y]);
+      if (titleKey(CAT[x]) === titleKey(CAT[y])) return;
+      for (const m of mid) if (m !== x && m !== y) { const p = rx[i][m], q = ry[j][m]; if (P[2] && Math.min(p, q) < P[2].f * .8) continue; put(2, [x, m, y], sa[x], p, q, sb[y]); }
+    }));
+    // una tappa in più solo se la strada migliora davvero
+    let r = P[0]; for (const p of [P[1], P[2]]) if (p && (!r || p.f > r.f * 1.12)) r = p;
+    return r ? r.ids : null;
+  }
+
   const reasonById = Object.fromEntries(LAB.reasons.map(r => [r.id, r]));
 
   /* Il profilo si ricalcola sempre da zero dal registro delle risposte. */
@@ -368,6 +392,6 @@ function makeEngine(CAT, LAB) {
   }
   const makeBackup = st => JSON.stringify({ app: 'goodnose', ...st }, null, 1);
 
-  return { byId, tags, weights: tw, W, FEELS, DISTANCES, SCALES, STATUSES, TIMES, MAXNOTE, label, arr, facet, taste, traits, scalePrefs, recommend, connected, pairs, search, findWork, feels, sim, shared, linkBetween, parseBackup, makeBackup, norm, fits, creatorKey };
+  return { byId, tags, weights: tw, W, FEELS, DISTANCES, SCALES, STATUSES, TIMES, MAXNOTE, label, arr, facet, taste, traits, scalePrefs, recommend, connected, pairs, search, findWork, feels, sim, shared, path, linkBetween, parseBackup, makeBackup, norm, fits, creatorKey };
 }
 if (typeof module !== 'undefined') module.exports = makeEngine;

@@ -38,6 +38,14 @@ T('stesse categorie: stessa arte, filtri rispettati, niente doppioni in 40 press
   for(let i=3;i<CAT.length;i+=40){const S=st([],{shown:[CAT[i].id]});for(let k=0;k<3;k++){const r=E.recommend({same:CAT[i].id},S,rnd);S.shown.push(r.id);tot++;if(E.byId[r.id].rare)rare++}}
   const c=CAT.filter(e=>e.rare).length/CAT.length;console.log('  di rado:',Math.round(rare/tot*100)+'%, nel catalogo',Math.round(c*100)+'%');A(rare/tot>c*1.2)});
 T('dove vederle: ogni indirizzo appartiene a un\'opera e ha la forma giusta',()=>{const D=require('../src/dove.json'),F={img:/^[^\/<>|]+\.\w{3,4}$/,yt:/^[\w-]{11}$/,sp:/^[A-Za-z0-9]{22}$/,gut:/^\d+$/};for(const i in D){A(E.byId[i],i);for(const k in D[i])A(F[k].test(D[i][k]),i+' '+k+' '+D[i][k])}A(Object.keys(D).length>2000)});
+T('da un\'opera all\'altra: strada corta, senza ripetizioni, ogni passaggio regge, un\'altra strada è davvero un\'altra',()=>{const W=CAT.filter(e=>e.type==='work');let t=0,n=0,weak=0,hops=0;
+  for(let i=0;i<40;i++){const a=W[rnd()*W.length|0].id,b=W[rnd()*W.length|0].id;if(a===b)continue;const t0=Date.now(),p=E.path(a,b);t+=Date.now()-t0;n++;A(p,a+' '+b);A.equal(p[0],a);A.equal(p.at(-1),b);A(p.length>=3&&p.length<=5);A.equal(new Set(p).size,p.length);
+    p.slice(1).forEach((x,k)=>{hops++;const v=E.sim(E.byId[p[k]],E.byId[x]);A(v>.1,p[k]+' '+x+' '+v);if(v<.25)weak++;A(E.shared(E.byId[p[k]],E.byId[x]).length,p[k]+x)});
+    const q=E.path(a,b,p.slice(1,-1));A(q);A(!q.slice(1,-1).some(x=>p.slice(1,-1).includes(x)))}
+  console.log('  '+Math.round(t/n)+' ms a strada, passaggi deboli',weak,'su',hops);A(weak/hops<.15)});
+T('stanze e cartina: opere esistenti, almeno quattro arti, due lingue; ogni zona del catalogo è disegnata',()=>{const R=require('../src/rooms.json'),M=require('../src/map.json');A(R.length>=12);A.equal(new Set(R.map(r=>r.id)).size,R.length);
+  for(const r of R){A.equal(r.o.length,8,r.id);A.equal(new Set(r.o).size,8);for(const i of r.o)A(E.byId[i]&&E.byId[i].type==='work',i);A(new Set(r.o.map(i=>E.byId[i].art)).size>=4,r.id);for(const l of ['en','it'])A(r.t[l]&&r.s[l])}
+  const z=new Set(CAT.flatMap(e=>E.arr(e.scene)));A.deepEqual([...z].filter(x=>!M.G[x]),[]);A.deepEqual(Object.keys(M.G).filter(x=>!z.has(x)),[])});
 T('coppie',()=>{for(let i=0;i<50;i++){const p=E.pairs(st(),rnd);A.equal(p.length,6);A.equal(new Set(p.flat()).size,12);p.forEach(([a,b])=>A(E.byId[a].art!==E.byId[b].art))}});
 T('ricerca',()=>{const q=(x,f)=>E.search(x,f).map(e=>e.id);A(q('JETEE marker').includes('la-jetee'));{const w=CAT.filter(e=>e.creator&&/Brâncuși/.test(e.creator.name)).map(e=>e.id);A(w.length>=3);A.deepEqual(q('brancusi').sort(),w.sort())};A(q('la jetée')[0]==='la-jetee');A.equal(q('zzzz').length,0);A.equal(q('').length,CAT.length);A(q('memoria film').length>0);A(q('Тарковский').includes('tarkovsky'));A(q('giappone',{art:'photo'}).every(i=>E.byId[i].art==='photo'))});
 T('schede doppie unite: voti e note passano su quella rimasta, il resto non cambia',()=>{
