@@ -522,10 +522,22 @@
 "It comes from La Jetée, Chris Marker’s 28 minutes of still photographs."
 ],
 [
+"speed",
+"die-hard",
+"De Bont, operatore olandese, aveva fotografato «Trappola di cristallo».",
+"De Bont, a Dutch cameraman, had shot Die Hard."
+],
+[
 "logan",
 "shane",
 "Alla tv danno «Il cavaliere della valle solitaria», e alla fine quelle parole tornano.",
 "On television there’s Shane, the western, and at the end its words come back."
+],
+[
+"the-mask-russell",
+"dumb-and-dumber",
+"Nello stesso 1994 Carrey fece anche «Ace Ventura» e «Scemo & più scemo»: tre film, ed era una stella.",
+"With Ace Ventura and Dumb and Dumber, that same year, he was a star."
 ],
 [
 "dumbo",
@@ -630,6 +642,12 @@
 "It’s Vertigo, with ice."
 ],
 [
+"the-hateful-eight",
+"ben-hur-wyler",
+"Girato in pellicola 70 mm con le lenti di «Ben-Hur», per una storia in una stanza: una follia, e funziona.",
+"Shot on 70 mm with Ben-Hur’s lenses, for a story in one room: madness, and it works."
+],
+[
 "the-elephant-man",
 "eraserhead",
 "Lo produsse Mel Brooks, ma tolse il suo nome, perché nessuno venisse a ridere; aveva visto «Eraserhead» e abbracciato Lynch.",
@@ -682,6 +700,12 @@
 "independence-day",
 "Uscì pochi mesi dopo «Independence Day», che era serio.",
 "It came out months after Independence Day, which was serious."
+],
+[
+"john-wick",
+"the-matrix",
+"Stahelski era stato la controfigura di Keanu Reeves in «Matrix»: sa filmare una lotta intera, senza nasconderla nel montaggio.",
+"Stahelski had been Keanu Reeves’s stunt double in The Matrix: he knows how to film a fight whole, without hiding it in the cutting."
 ],
 [
 "driving-miss-daisy",
@@ -1914,6 +1938,12 @@
 "Kishimoto grew up in Okayama reading Dragon Ball and Akira; Naruto’s village resembles the places of his childhood."
 ],
 [
+"naruto",
+"akira-manga",
+"Kishimoto è cresciuto a Okayama leggendo «Dragon Ball» e «Akira»; il villaggio di Naruto somiglia ai luoghi della sua infanzia.",
+"Kishimoto grew up in Okayama reading Dragon Ball and Akira; Naruto’s village resembles the places of his childhood."
+],
+[
 "tokyo-ghoul",
 "metamorphosis",
 "I veri quartieri di Tokyo diventano terreno di caccia; «La metamorfosi» di Kafka è citata fin dalle prime pagine.",
@@ -1946,6 +1976,12 @@
 [
 "battle-angel-alita",
 "blade-runner",
+"È cyberpunk, dopo «Blade Runner» e «Akira»: una città sospesa per i ricchi e, sotto, una città che vive dei suoi rifiuti.",
+"Cyberpunk, after Blade Runner and Akira: a floating city for the rich and, below, a city that lives off its rubbish."
+],
+[
+"battle-angel-alita",
+"akira-manga",
 "È cyberpunk, dopo «Blade Runner» e «Akira»: una città sospesa per i ricchi e, sotto, una città che vive dei suoi rifiuti.",
 "Cyberpunk, after Blade Runner and Akira: a floating city for the rich and, below, a city that lives off its rubbish."
 ],
@@ -2008,6 +2044,12 @@
 "the-fifth-element",
 "Per la somiglianza con «Il quinto elemento» si finì in tribunale, inutilmente.",
 "Both believed the resemblance with The Fifth Element too strong, and went to court, in vain."
+],
+[
+"dark-knight",
+"watchmen",
+"Con «Watchmen» convinse i giornali che i fumetti non erano solo per bambini.",
+"With Watchmen it convinced newspapers that comics weren’t only for children."
 ],
 [
 "pyongyang",
@@ -2130,6 +2172,12 @@
 "Hirano, after Hellsing’s Nazi vampires, gathers people who died badly or vanished."
 ],
 [
+"speed-racer",
+"goldfinger-hamilton",
+"Yoshida, autodidatta, di Kyoto, aveva visto Elvis in «Viva Las Vegas» e la macchina di Bond in «Goldfinger».",
+"Yoshida, self-taught, from Kyoto, had seen Elvis in Viva Las Vegas and Bond’s car in Goldfinger."
+],
+[
 "one-pound-gospel",
 "ranma",
 "Takahashi ci mise vent’anni a finire quattro volumi, fra «Ranma ½» e «Inuyasha»: un capitolo quando aveva tempo.",
@@ -2160,6 +2208,12 @@
 "By then they had a small Gaul in Pilote."
 ],
 [
+"boule-et-bill",
+"spirou",
+"Dal settimanale belga «Spirou».",
+"From the Belgian weekly Spirou."
+],
+[
 "batman-the-long-halloween",
 "godfather",
 "Comincia con un matrimonio, come «Il padrino».",
@@ -2188,6 +2242,12 @@
 "logan",
 "Il film «Logan» viene da qui.",
 "The film Logan comes from here."
+],
+[
+"natacha",
+"spirou",
+"Sul settimanale «Spirou», per ragazzi, le eroine quasi non c’erano: la censura francese sorvegliava le gonne.",
+"In the children’s weekly Spirou heroines hardly existed: French censorship watched skirts."
 ],
 [
 "ronin",
@@ -2238,10 +2298,22 @@
 "Then came Comanche and Jeremiah."
 ],
 [
+"julia",
+"ken-parker",
+"Berardi, l’autore di «Ken Parker», prima di cominciare studiò a lungo criminologia, a Genova.",
+"Berardi, author of Ken Parker, studied criminology in Genoa at length before starting."
+],
+[
 "vampire-knight",
 "twilight",
 "Uscì un anno prima di «Twilight», e in Occidente li lessero le stesse ragazze.",
 "It came out a year before Twilight, and in the West they were read by the same girls."
+],
+[
+"black-clover",
+"dragon-ball",
+"Tabata non nasconde di essere cresciuto con «Dragon Ball» e «Naruto».",
+"Tabata doesn’t hide that he grew up on Dragon Ball and Naruto."
 ],
 [
 "black-clover",
@@ -2290,6 +2362,18 @@
 "elements",
 "Le uccidono la padrona per un libro, gli «Elementi» di Euclide.",
 "They kill her mistress for a book, Euclid’s Elements."
+],
+[
+"are-you-my-mother",
+"fun-home",
+"Dopo «Fun Home», sul padre, questo fu più difficile: la madre è viva, legge le bozze, e le corregge.",
+"After “Fun Home”, about her father, this one was harder: her mother’s alive, reads the drafts, and corrects them."
+],
+[
+"tamara-drewe",
+"far-from-the-madding-crowd",
+"Sotto c’è «Via dalla pazza folla» di Hardy, pecore comprese.",
+"Underneath there’s “Far from the Madding Crowd” by Hardy, sheep included."
 ],
 [
 "carnation-lily-lily-rose",
@@ -2494,6 +2578,12 @@
 "iliad",
 "Dall’«Iliade»: Achille abbraccia l’amico, la pira è alta come una casa, stanno per uccidere i prigionieri troiani, ed Ettore è trascinato da un carro.",
 "From the Iliad: Achilles holds his friend, the pyre’s as high as a house, Trojan prisoners are about to be killed, and Hector’s dragged along behind a chariot."
+],
+[
+"las-virgenes-cristianas-expuestas-al-pop",
+"spoliarium",
+"All’esposizione di Madrid del 1884 un filippino, Luna, prese l’oro con «Spoliarium», e un altro, Hidalgo, l’argento con questo.",
+"At the Madrid exhibition of 1884 a Filipino, Luna, took the gold with “Spoliarium”, and another, Hidalgo, the silver with this."
 ],
 [
 "gates-hell",

@@ -14973,5 +14973,730 @@
 "titles": {},
 "ids": {},
 "n": 9
+},
+"early-spring": {
+"q": "Q5136665",
+"creator": "Q536645",
+"ty": [
+"painting"
+],
+"years": [
+1072
+],
+"d": 0,
+"titles": {
+"en": "Early Spring",
+"zh": "早春"
+},
+"ids": {},
+"n": 7
+},
+"six-persimmons": {
+"q": "Q3485647",
+"creator": "Q3048317",
+"ty": [
+"painting"
+],
+"years": [
+1200
+],
+"d": 50,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"nymph-of-the-luo-river": {
+"q": "Q22079066",
+"creator": "Q378555",
+"ty": [
+"painting"
+],
+"years": [],
+"d": null,
+"titles": {
+"zh-hant": "洛神賦圖"
+},
+"ids": {},
+"n": 5
+},
+"auspicious-cranes": {
+"q": "Q60992034",
+"creator": "Q7486",
+"ty": [
+"painting"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"five-oxen": {
+"q": "Q10881982",
+"creator": "Q31758",
+"ty": [
+"painting"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"magpies-and-hare": {
+"q": "Q19689600",
+"creator": "Q709216",
+"ty": [
+"painting"
+],
+"years": [
+1061
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"father": {
+"q": "Q10405563",
+"creator": "Q3267624",
+"ty": [
+"painting"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"cypress-trees": {
+"q": "Q20982926",
+"creator": "Q536696",
+"ty": [
+"painting"
+],
+"years": [
+1590
+],
+"d": 0,
+"titles": {
+"en": "Cypress Trees"
+},
+"ids": {},
+"n": 6
+},
+"winter-landscape": {
+"q": "Q102832336",
+"creator": "Q48514",
+"ty": [
+"painting"
+],
+"years": [
+1470
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"lakeside": {
+"q": "Q115235589",
+"creator": "Q910913",
+"ty": [
+"painting"
+],
+"years": [
+1897
+],
+"d": 0,
+"titles": {
+"ja": "湖畔"
+},
+"ids": {},
+"n": 3
+},
+"reading": {
+"q": "Q115236835",
+"creator": "Q910913",
+"ty": [
+"painting"
+],
+"years": [
+1891
+],
+"d": 0,
+"titles": {
+"ja": "読書"
+},
+"ids": {},
+"n": 1
+},
+"salmon": {
+"q": "Q42195954",
+"creator": "Q3514137",
+"ty": [
+"painting"
+],
+"years": [
+1870
+],
+"d": 7,
+"titles": {
+"ja": "鮭"
+},
+"ids": {},
+"n": 3
+},
+"jahangir-preferring-a-sufi-shaikh-to-kin": {
+"q": "Q18683416",
+"creator": "Q856754",
+"ty": [
+"watercolor painting"
+],
+"years": [
+1615
+],
+"d": 3,
+"titles": {
+"en": "Jahangir Preferring a Sufi Shaikh to Kings, from the St. Petersburg album"
+},
+"ids": {},
+"n": 3
+},
+"shakuntala": {
+"q": "Q7487097",
+"creator": "Q333453",
+"ty": [
+"painting"
+],
+"years": [
+1898
+],
+"d": 28,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"hamsa-damayanti": {
+"q": "Q107426838",
+"creator": "Q333453",
+"ty": [
+"painting"
+],
+"years": [
+1899
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"there-comes-papa": {
+"q": "Q55373382",
+"creator": "Q333453",
+"ty": [
+"painting"
+],
+"years": [
+1893
+],
+"d": 0,
+"titles": {
+"ml": "അതാ അച്ഛൻ വരുന്നു"
+},
+"ids": {},
+"n": 4
+},
+"village-scene": {
+"q": "Q100353536",
+"creator": "Q150312",
+"ty": [
+"painting"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"the-parisian-life": {
+"q": "Q7756124",
+"creator": "Q28867",
+"ty": [
+"painting"
+],
+"years": [
+1892
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"las-virgenes-cristianas-expuestas-al-pop": {
+"q": "Q6492696",
+"creator": "Q2391230",
+"ty": [
+"painting"
+],
+"years": [
+1884
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"a-negra": {
+"q": "Q131448664",
+"creator": "Q466627",
+"ty": [
+"painting"
+],
+"years": [
+1923
+],
+"d": 0,
+"titles": {
+"pt": "A Negra"
+},
+"ids": {},
+"n": 2
+},
+"antropofagia": {
+"q": "Q131782826",
+"creator": "Q466627",
+"ty": [
+"painting"
+],
+"years": [
+1929
+],
+"d": 0,
+"titles": {
+"pt": "Antropofagia"
+},
+"ids": {},
+"n": 1
+},
+"samba": {
+"q": "Q10367229",
+"creator": "Q1793637",
+"ty": [
+"painting"
+],
+"years": [
+1925
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"independence-or-death": {
+"q": "Q10301958",
+"creator": "Q540219",
+"ty": [
+"painting"
+],
+"years": [
+1888
+],
+"d": 0,
+"titles": {
+"pt": "Independência ou Morte"
+},
+"ids": {},
+"n": 7
+},
+"sin-pan-y-sin-trabajo": {
+"q": "Q27950570",
+"creator": "Q5394280",
+"ty": [
+"painting"
+],
+"years": [
+1894
+],
+"d": 0,
+"titles": {
+"en": "Sin pan y sin trabajo"
+},
+"ids": {},
+"n": 3
+},
+"la-vuelta-del-malon": {
+"q": "Q17636322",
+"creator": "Q6173611",
+"ty": [
+"painting"
+],
+"years": [
+1892
+],
+"d": 0,
+"titles": {
+"en": "La vuelta del malón"
+},
+"ids": {},
+"n": 3
+},
+"america-invertida": {
+"q": "Q30675079",
+"creator": "Q520713",
+"ty": [
+"pen and ink drawing"
+],
+"years": [
+1943
+],
+"d": 0,
+"titles": {
+"es": "América Invertida"
+},
+"ids": {},
+"n": 5
+},
+"mona-lisa-age-twelve": {
+"q": "Q19887445",
+"creator": "Q272877",
+"ty": [
+"painting"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"dancing-in-colombia": {
+"q": "Q20189483",
+"creator": "Q272877",
+"ty": [
+"painting"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"en": "Dancing in Colombia"
+},
+"ids": {},
+"n": 0
+},
+"miranda-en-la-carraca": {
+"q": "Q6018086",
+"creator": "Q715363",
+"ty": [
+"painting"
+],
+"years": [
+1896
+],
+"d": 0,
+"titles": {
+"es": "Miranda en La Carraca"
+},
+"ids": {},
+"n": 4
+},
+"invasion-of-the-night": {
+"q": "Q50319942",
+"creator": "Q450236",
+"ty": [
+"painting"
+],
+"years": [
+1941
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"man-controller-of-the-universe": {
+"q": "Q105530002",
+"creator": "Q171128",
+"ty": [
+"mural",
+"painting"
+],
+"years": [
+1934
+],
+"d": 0,
+"titles": {
+"es": "El hombre controlador del universo"
+},
+"ids": {},
+"n": 4
+},
+"detroit-industry-murals": {
+"q": "Q5265945",
+"creator": "Q171128",
+"ty": [
+"fresco",
+"painting"
+],
+"years": [
+1933
+],
+"d": 0,
+"titles": {
+"en": "Detroit Industry Murals"
+},
+"ids": {},
+"n": 5
+},
+"the-flower-carrier": {
+"q": "Q50316265",
+"creator": "Q171128",
+"ty": [
+"painting"
+],
+"years": [
+1935
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"zapatistas": {
+"q": "Q19884064",
+"creator": "Q332041",
+"ty": [
+"painting"
+],
+"years": [
+1931
+],
+"d": 0,
+"titles": {
+"nl": "Zapatistas",
+"en": "Zapatistas"
+},
+"ids": {},
+"n": 0
+},
+"prometheus-orozco": {
+"q": "Q94705922",
+"creator": "Q332041",
+"ty": [
+"fresco",
+"mural"
+],
+"years": [
+1930
+],
+"d": 0,
+"titles": {
+"en": "Prometheus"
+},
+"ids": {},
+"n": 3
+},
+"the-epic-of-american-civilization": {
+"q": "Q16901524",
+"creator": "Q332041",
+"ty": [
+"mural"
+],
+"years": [
+1930
+],
+"d": 4,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"man-of-fire": {
+"q": "Q66092142",
+"creator": "Q332041",
+"ty": [
+"mural"
+],
+"years": [
+1936
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"echo-of-a-scream": {
+"q": "Q19884353",
+"creator": "Q315647",
+"ty": [
+"painting"
+],
+"years": [
+1937
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"henry-ford-hospital": {
+"q": "Q118190557",
+"creator": "Q5588",
+"ty": [
+"painting"
+],
+"years": [
+1932
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"frieda-and-diego-rivera": {
+"q": "Q43281370",
+"creator": "Q5588",
+"ty": [
+"painting"
+],
+"years": [
+1931
+],
+"d": 0,
+"titles": {
+"es": "Frieda y Diego Rivera"
+},
+"ids": {},
+"n": 8
+},
+"self-portrait-with-cropped-hair": {
+"q": "Q19884567",
+"creator": "Q5588",
+"ty": [
+"painting"
+],
+"years": [
+1940
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"the-wounded-deer": {
+"q": "Q21010270",
+"creator": "Q5588",
+"ty": [
+"painting"
+],
+"years": [
+1946
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"what-the-water-gave-me": {
+"q": "Q19898216",
+"creator": "Q5588",
+"ty": [
+"painting"
+],
+"years": [
+1938
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"animals-tamayo": {
+"q": "Q19884782",
+"creator": "Q690790",
+"ty": [
+"painting"
+],
+"years": [
+1941
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"valley-of-mexico": {
+"q": "Q52230135",
+"creator": "Q610971",
+"ty": [
+"painting"
+],
+"years": [
+1875
+],
+"d": 0,
+"titles": {
+"es": "Valle de México"
+},
+"ids": {},
+"n": 0
+},
+"the-artist-and-his-mother": {
+"q": "Q25423822",
+"creator": "Q165648",
+"ty": [
+"painting"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"actress-margarita": {
+"q": "Q142320343",
+"creator": "Q310896",
+"ty": [
+"painting"
+],
+"years": [
+1909
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"giraffe": {
+"q": "Q131317929",
+"creator": "Q310896",
+"ty": [
+"painting"
+],
+"years": [
+1905
+],
+"d": 0,
+"titles": {
+"pl": "Żyrafa"
+},
+"ids": {},
+"n": 0
+},
+"tutu": {
+"q": "Q108795198",
+"creator": "Q4885605",
+"ty": [
+"painting series"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
 }
 }

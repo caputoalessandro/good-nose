@@ -43,6 +43,15 @@ function makeEngine(CAT, LAB) {
   for (const e of CAT) own[e.id] = normOf(tw[e.id]);
   const AVG = CAT.reduce((a, e) => a + own[e.id], 0) / N;
   const cos = (p, e, n) => { let s = 0; const w = tw[e.id]; for (const k of tags[e.id]) if (p[k]) s += W[k] * p[k] * w[k]; return s / (n * own[e.id]); };
+  /* Come cos, ma per tutto il catalogo in un colpo: per ogni etichetta l'elenco delle opere che la portano. */
+  const num = Object.fromEntries(CAT.map((e, i) => [e.id, i])); let post;
+  const cosAll = (p, n) => {
+    if (!post) { post = {}; CAT.forEach((e, i) => { for (const k of tags[e.id]) (post[k] ||= []).push(i, W[k] * tw[e.id][k]); }); }
+    const s = new Float64Array(N);
+    for (const k in p) { const v = p[k], l = post[k]; if (v && l) for (let j = 0; j < l.length; j += 2) s[l[j]] += v * l[j + 1]; }
+    for (let i = 0; i < N; i++) s[i] /= n * own[CAT[i].id];
+    return s;
+  };
   const sim = (a, b) => cos(tw[a.id], b, own[a.id]);
   const shared = (a, b) => { const s = new Set(tags[b.id]); const v = k => W[k] * tw[a.id][k] * tw[b.id][k]; return tags[a.id].filter(k => s.has(k)).sort((x, y) => v(y) - v(x)); };
 
@@ -101,6 +110,8 @@ function makeEngine(CAT, LAB) {
   const feelPts = (e, f) => feelKeys(e, f).reduce((a, k) => a + (/^(sensation|goal)/.test(k) ? 2 : 1), 0);
   const feels = (e, f) => feelPts(e, f) >= 2;
 
+  let back; // legami in arrivo, per opera
+  const linksTo = id => { if (!back) { back = {}; for (const e of CAT) for (const l of e.links) (back[l.to] ||= []).push({ from: e.id, to: l.to, kind: l.kind }); } return back[id] || []; };
   const linkBetween = (a, b) => { const l = a.links.find(l => l.to === b.id); return l ? { l, of: a.id } : (l2 => l2 ? { l: l2, of: b.id } : null)(b.links.find(l => l.to === a.id)); };
   const fits = (e, art, time) => (!art || e.art === art) && (!time || TIMES.indexOf(e.time) <= TIMES.indexOf(time));
 
@@ -145,20 +156,23 @@ function makeEngine(CAT, LAB) {
     const fw = refIds.map(id => anchors.includes(id) || status[id] === 'liked' ? 1 : .35);
     let fx = rnd() * fw.reduce((a, w) => a + w, 0), fi = 0; while (fi < refIds.length - 1 && (fx -= fw[fi]) > 0) fi++;
     const focus = byId[refIds[fi]];
+    const near1 = cosAll(P, nP), near2 = focus && cosAll(tw[focus.id], own[focus.id]);
+    const moved = [...SCALES, 'time'].filter(k => T.scales[k]);
+    const ties = new Map(); // opere legate a una di quelle amate, in un verso o nell'altro
+    for (const id of refIds) for (const l of [...byId[id].links, ...linksTo(id)]) { const x = l.to === id ? l.from : l.to; if (!ties.has(x)) ties.set(x, l.kind === 'reading' ? .05 : .09); }
     const memo = {}, before = new Set((st.shown || []).slice(0, -RECENT));
     const score = e => memo[e.id] ??= (() => {
       let s = 0;
-      for (const k of [...SCALES, 'time']) s += T.scales[k] * z(e, k) * .035;
+      for (const k of moved) s += T.scales[k] * z(e, k) * .035;
       if (before.has(e.id)) s -= .06; // già vista tempo fa: prima le altre
       if (req.feel) s += Math.min(feelPts(e, req.feel), 6) * .035;
-      const c = cos(P, e, nP);
+      const c = near1[num[e.id]];
       if (!informed) {
         // nessun gusto noto: si parte da opere accessibili; la distanza regola solo la stranezza
         s += c + e.scales.accessibility * .08 + e.scales.fame * .04 + (dist === 'leap' ? .1 : dist === 'step' ? .03 : -.04) * e.scales.strangeness;
         return s + rnd() * .45;
       }
-      const best = focus ? sim(focus, e) : 0, lk = refIds.map(id => linkBetween(byId[id], e)).find(Boolean);
-      const linked = !lk ? 0 : lk.l.kind === 'reading' ? .05 : .09;
+      const best = near2 ? near2[num[e.id]] : 0, linked = ties.get(e.id) || 0;
       if (dist === 'close') return s + c * .55 + best * .45 - hub(e) + linked;
       const nov = novelty(e);
       if (dist === 'step') return s + c * .45 - hub(e) * .5 + .45 * (1 - Math.min(1, Math.max(0, Math.abs(nov - .55) - .06) * 2.2)) + best * .15 + linked;
@@ -167,20 +181,20 @@ function makeEngine(CAT, LAB) {
         + (dk.some(k => facet(k) === 'method') ? .06 : 0) + (dk.length > 1 ? .1 : 0) + Math.min(nov, .8) * .25;
     })();
 
-    const shown = st.shown || [], recent = shown.slice(-RECENT), last = byId[shown[shown.length - 1]];
+    const shown = st.shown || [], recent = shown.slice(-RECENT), lately = new Set(recent), last = byId[shown[shown.length - 1]];
     const lastCreators = shown.slice(-6).map(id => creatorKey(byId[id])).filter(Boolean);
     const rule = {
       art: e => !!req.art || !last || e.art !== last.art,
       creator: e => !lastCreators.includes(creatorKey(e)),
-      dist: e => !informed || (dist === 'leap' ? changes(e).length > 0 && deepKeys(e).length > 0 : dist === 'step' ? cos(P, e, nP) > 0 : true),
+      dist: e => !informed || (dist === 'leap' ? changes(e).length > 0 && deepKeys(e).length > 0 : dist === 'step' ? near1[num[e.id]] > 0 : true),
       feel: e => !req.feel || feels(e, req.feel),
-      recent: e => !recent.includes(e.id) && !(status[e.id] === 'notnow' && now - when[e.id] < NOTNOW_MS),
+      recent: e => !lately.has(e.id) && !(status[e.id] === 'notnow' && now - when[e.id] < NOTNOW_MS),
       last: e => !last || e.id !== last.id
     };
     const steps = [[], ['art'], ['art', 'creator'], ['art', 'creator', 'dist'], ['art', 'creator', 'dist', 'recent'],
       ['art', 'creator', 'dist', 'feel'], ['art', 'creator', 'dist', 'feel', 'recent'], Object.keys(rule)];
     let cand = [], off = [];
-    for (off of steps) { cand = pool.filter(e => Object.keys(rule).every(r => off.includes(r) || rule[r](e))); if (cand.length) break; }
+    for (off of steps) { const on = Object.keys(rule).filter(r => !off.includes(r)).map(r => rule[r]); cand = pool.filter(e => on.every(f => f(e))); if (cand.length) break; }
     const age = e => recent.lastIndexOf(e.id);
     // serve solo la prima: un passaggio, senza ordinare tutto il catalogo
     const top = (l, cmp) => l.reduce((b, e) => b === undefined || cmp(e, b) < 0 ? e : b, undefined);

@@ -7936,5 +7936,581 @@
 },
 "ids": {},
 "n": 16
+},
+"la-familia-burron": {
+"q": "Q3208561",
+"creator": "Q3294624",
+"ty": [
+"comic book series"
+],
+"years": [
+1948
+],
+"d": 0,
+"titles": {
+"es": "La familia Burrón"
+},
+"ids": {},
+"n": 4
+},
+"zipi-y-zape": {
+"q": "Q2723696",
+"creator": "Q3085231",
+"ty": [
+"comic book series"
+],
+"years": [
+1948
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"13-rue-del-percebe": {
+"q": "Q976484",
+"creator": "Q981460",
+"ty": [
+"comic book series"
+],
+"years": [
+1961
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"superlopez": {
+"q": "Q1135292",
+"creator": "Q3751067",
+"ty": [
+"comic book series",
+"comics character"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"el-capitan-trueno": {
+"q": "Q3751011",
+"creator": "Q552433",
+"ty": [
+"comic book series",
+"comics character"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"daytripper": {
+"q": "Q772147",
+"creator": "Q3091351",
+"ty": [
+"comic book album",
+"limited series"
+],
+"years": [
+2011
+],
+"d": 1,
+"titles": {},
+"ids": {
+"openlibrary": "OL16096270W"
+},
+"n": 8
+},
+"tower-of-god": {
+"q": "Q487202",
+"creator": "Q16180090",
+"ty": [
+"manhwa series",
+"webtoon"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"ko": "신의 탑"
+},
+"ids": {},
+"n": 22
+},
+"the-god-of-high-school": {
+"q": "Q3521063",
+"creator": "Q12596943",
+"ty": [
+"webtoon"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"ko": "갓 오브 하이스쿨"
+},
+"ids": {},
+"n": 14
+},
+"noblesse": {
+"q": "Q493375",
+"creator": "Q12602746",
+"ty": [
+"manhwa series",
+"webtoon"
+],
+"years": [],
+"d": null,
+"titles": {
+"ko": "노블레스"
+},
+"ids": {},
+"n": 16
+},
+"true-beauty": {
+"q": "Q97236326",
+"creator": "Q107994501",
+"ty": [
+"manhwa series",
+"webtoon"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"priest": {
+"q": "Q562405",
+"creator": "Q710400",
+"ty": [
+"manhwa series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"goong": {
+"q": "Q489478",
+"creator": "Q483089",
+"ty": [
+"manhwa series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"old-master-q": {
+"q": "Q837603",
+"creator": "Q700142",
+"ty": [
+"Hong Kong manhua series",
+"manhua series"
+],
+"years": [
+1961
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"embroideries": {
+"q": "Q389593",
+"creator": "Q126633",
+"ty": [
+"comic"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"fr": "Broderies"
+},
+"ids": {
+"openlibrary": "OL5735173W"
+},
+"n": 6
+},
+"chicken-with-plums": {
+"q": "Q935999",
+"creator": "Q126633",
+"ty": [
+"comic book album"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL5735184W"
+},
+"n": 9
+},
+"trese": {
+"q": "Q7838765",
+"creator": "Q28839846",
+"ty": [
+"comic book series",
+"literary cycle"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"the-kampung-boy": {
+"q": "Q7743953",
+"creator": "Q336445",
+"ty": [
+"literary work"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"the-best-we-could-do": {
+"q": "Q106201837",
+"creator": "Q64854655",
+"ty": [
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"chacha-chaudhary": {
+"q": "Q3635511",
+"creator": "Q7238289",
+"ty": [
+"magazine"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"hi": "चाचा चौधरी"
+},
+"ids": {},
+"n": 8
+},
+"rahan": {
+"q": "Q475360",
+"creator": "Q2847530",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"cubitus": {
+"q": "Q96323298",
+"creator": "Q1401380",
+"ty": [
+"comic book series"
+],
+"years": [
+1968,
+1988
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"kiki-de-montparnasse": {
+"q": "Q110533220",
+"creator": "Q2941737",
+"ty": [
+"comic",
+"written work"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL9068770W"
+},
+"n": 1
+},
+"dykes-to-watch-out-for": {
+"q": "Q689591",
+"creator": "Q435032",
+"ty": [
+"book series",
+"comic",
+"comic strip"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "Dykes to Watch Out For"
+},
+"ids": {
+"openlibrary": "OL19121302W"
+},
+"n": 7
+},
+"are-you-my-mother": {
+"q": "Q4788432",
+"creator": "Q435032",
+"ty": [
+"literary work"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"en": "Are You My Mother?"
+},
+"ids": {
+"openlibrary": "OL16558612W"
+},
+"n": 2
+},
+"footnotes-in-gaza": {
+"q": "Q5466532",
+"creator": "Q335397",
+"ty": [
+"graphic novel",
+"written work"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"ja": "ガザ 欄外の声を求めて",
+"en": "Footnotes in Gaza",
+"es": "Notas al pie de Gaza"
+},
+"ids": {
+"openlibrary": "OL15499148W"
+},
+"n": 4
+},
+"tamara-drewe": {
+"q": "Q11896233",
+"creator": "Q877385",
+"ty": [
+"comic strip"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL2923392W"
+},
+"n": 3
+},
+"gemma-bovery": {
+"q": "Q5530701",
+"creator": "Q877385",
+"ty": [
+"comic"
+],
+"years": [
+2000
+],
+"d": 1,
+"titles": {
+"en": "Gemma Bovery"
+},
+"ids": {
+"openlibrary": "OL16025889W"
+},
+"n": 2
+},
+"when-the-wind-blows": {
+"q": "Q3088603",
+"creator": "Q2330788",
+"ty": [
+"comic book album"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {
+"en": "When the Wind Blows"
+},
+"ids": {
+"openlibrary": "OL462836W"
+},
+"n": 7
+},
+"the-snowman": {
+"q": "Q1461197",
+"creator": "Q2330788",
+"ty": [
+"literary work"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {
+"en": "The Snowman"
+},
+"ids": {
+"openlibrary": "OL15845200W"
+},
+"n": 14
+},
+"tank-girl": {
+"q": "Q2141950",
+"creator": "Q4707255",
+"ty": [
+"comics character"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"ken-parker": {
+"q": "Q137471",
+"creator": "Q1054309",
+"ty": [
+"comics character"
+],
+"years": [
+1977
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"sturmtruppen": {
+"q": "Q500912",
+"creator": "Q719104",
+"ty": [
+"comic"
+],
+"years": [],
+"d": null,
+"titles": {
+"it": "Sturmtruppen"
+},
+"ids": {},
+"n": 7
+},
+"rocky-kellerman": {
+"q": "Q3181538",
+"creator": "Q2449414",
+"ty": [
+"comic book album"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"hilda": {
+"q": "Q55613740",
+"creator": "Q14330527",
+"ty": [
+"comic book series"
+],
+"years": [
+2010,
+2018
+],
+"d": 0,
+"titles": {
+"en": "Hilda"
+},
+"ids": {},
+"n": 9
+},
+"kajko-i-kokosz": {
+"q": "Q11733392",
+"creator": "Q6156010",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"tytus-romek-i-atomek": {
+"q": "Q7861870",
+"creator": "Q55708",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"ctyrlistek": {
+"q": "Q50287889",
+"creator": "Q12023986",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"jommeke": {
+"q": "Q280516",
+"creator": "Q1395580",
+"ty": [
+"comic book series",
+"comic strip"
+],
+"years": [
+1953,
+1955
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
 }
 }
