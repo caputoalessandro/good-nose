@@ -33684,5 +33684,3277 @@
 "openlibrary": "OL19890723M"
 },
 "n": 8
+},
+"canti": {
+"q": "Q3655711",
+"creator": "Q172599",
+"ty": [
+"literary work"
+],
+"years": [
+1831
+],
+"d": 0,
+"titles": {
+"it": "Canti"
+},
+"ids": {
+"openlibrary": "OL15102116W"
+},
+"n": 12
+},
+"zibaldone": {
+"q": "Q4024389",
+"creator": "Q172599",
+"ty": [
+"diary"
+],
+"years": [
+1898
+],
+"d": 0,
+"titles": {
+"it": "Zibaldone"
+},
+"ids": {
+"openlibrary": "OL6851045M"
+},
+"n": 5
+},
+"operette-morali": {
+"q": "Q3884099",
+"creator": "Q172599",
+"ty": [
+"group of literary works"
+],
+"years": [
+1826
+],
+"d": 1,
+"titles": {
+"it": "Operette morali"
+},
+"ids": {},
+"n": 6
+},
+"the-last-letters-of-jacopo-ortis": {
+"q": "Q4003208",
+"creator": "Q166234",
+"ty": [
+"literary work"
+],
+"years": [
+1802,
+1817
+],
+"d": 0,
+"titles": {
+"it": "Ultime lettere di Jacopo Ortis"
+},
+"ids": {},
+"n": 8
+},
+"of-the-sepulchres": {
+"q": "Q51178",
+"creator": "Q166234",
+"ty": [
+"literary work"
+],
+"years": [
+1807
+],
+"d": 0,
+"titles": {
+"it": "Dei sepolcri"
+},
+"ids": {
+"openlibrary": "OL2896265M"
+},
+"n": 5
+},
+"confessions-of-an-italian": {
+"q": "Q3231688",
+"creator": "Q733342",
+"ty": [
+"literary work"
+],
+"years": [
+1861
+],
+"d": 6,
+"titles": {
+"it": "Le confessioni d'un italiano"
+},
+"ids": {},
+"n": 4
+},
+"i-malavoglia": {
+"q": "Q2356529",
+"creator": "Q271814",
+"ty": [
+"literary work"
+],
+"years": [
+1881
+],
+"d": 0,
+"titles": {
+"it": "I Malavoglia"
+},
+"ids": {
+"openlibrary": "OL479183W"
+},
+"n": 13
+},
+"mastro-don-gesualdo": {
+"q": "Q669479",
+"creator": "Q271814",
+"ty": [
+"literary work"
+],
+"years": [
+1889
+],
+"d": 0,
+"titles": {
+"it": "Mastro Don Gesualdo"
+},
+"ids": {},
+"n": 8
+},
+"life-in-the-fields": {
+"q": "Q1328015",
+"creator": "Q271814",
+"ty": [
+"literary work"
+],
+"years": [
+1880
+],
+"d": 0,
+"titles": {
+"it": "Vita dei campi"
+},
+"ids": {},
+"n": 5
+},
+"the-child-of-pleasure": {
+"q": "Q3795119",
+"creator": "Q193236",
+"ty": [
+"literary work"
+],
+"years": [
+1889
+],
+"d": 0,
+"titles": {
+"it": "Il piacere"
+},
+"ids": {
+"openlibrary": "OL9086527W"
+},
+"n": 5
+},
+"alcyone": {
+"q": "Q5641190",
+"creator": "Q193236",
+"ty": [
+"literary work"
+],
+"years": [
+1903
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"myricae": {
+"q": "Q3869127",
+"creator": "Q375998",
+"ty": [
+"literary work"
+],
+"years": [
+1891
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"the-little-world-of-the-past": {
+"q": "Q3902653",
+"creator": "Q470067",
+"ty": [
+"literary work"
+],
+"years": [
+1895
+],
+"d": 0,
+"titles": {
+"it": "Piccolo mondo antico"
+},
+"ids": {},
+"n": 6
+},
+"the-viceroys": {
+"q": "Q3236059",
+"creator": "Q2641199",
+"ty": [
+"literary work"
+],
+"years": [
+1894
+],
+"d": 0,
+"titles": {
+"it": "I Viceré"
+},
+"ids": {
+"openlibrary": "OL16598256M"
+},
+"n": 9
+},
+"the-late-mattia-pascal": {
+"q": "Q1632269",
+"creator": "Q1403",
+"ty": [
+"literary work"
+],
+"years": [
+1904,
+2001
+],
+"d": 0,
+"titles": {
+"it": "Il fu Mattia Pascal"
+},
+"ids": {
+"openlibrary": "OL28957864W"
+},
+"n": 12
+},
+"right-you-are-if-you-think-so": {
+"q": "Q628889",
+"creator": "Q1403",
+"ty": [
+"literary work"
+],
+"years": [
+1917
+],
+"d": 0,
+"titles": {
+"it": "Così è (se vi pare)"
+},
+"ids": {},
+"n": 17
+},
+"short-stories-for-a-year": {
+"q": "Q1754072",
+"creator": "Q1403",
+"ty": [
+"literary work"
+],
+"years": [
+1922
+],
+"d": 0,
+"titles": {
+"it": "Novelle per un anno"
+},
+"ids": {},
+"n": 5
+},
+"as-a-man-grows-older": {
+"q": "Q3955313",
+"creator": "Q216478",
+"ty": [
+"literary work"
+],
+"years": [
+1898
+],
+"d": 0,
+"titles": {
+"it": "Senilità"
+},
+"ids": {
+"openlibrary": "OL24089812W"
+},
+"n": 4
+},
+"a-life": {
+"q": "Q4004472",
+"creator": "Q216478",
+"ty": [
+"literary work"
+],
+"years": [
+1892
+],
+"d": 0,
+"titles": {
+"it": "Una vita"
+},
+"ids": {
+"openlibrary": "OL2276584W"
+},
+"n": 4
+},
+"a-woman": {
+"q": "Q2793957",
+"creator": "Q287741",
+"ty": [
+"literary work"
+],
+"years": [
+1906
+],
+"d": 0,
+"titles": {
+"it": "Una donna"
+},
+"ids": {
+"openlibrary": "OL11806541W"
+},
+"n": 4
+},
+"reeds-in-the-wind": {
+"q": "Q1238893",
+"creator": "Q7728",
+"ty": [
+"literary work"
+],
+"years": [
+1913
+],
+"d": 0,
+"titles": {
+"it": "Canne al vento"
+},
+"ids": {
+"openlibrary": "OL1438050W"
+},
+"n": 9
+},
+"elias-portolu": {
+"q": "Q2528617",
+"creator": "Q7728",
+"ty": [
+"literary work"
+],
+"years": [
+1900
+],
+"d": 0,
+"titles": {
+"it": "Elias Portolu"
+},
+"ids": {},
+"n": 7
+},
+"my-karst": {
+"q": "Q3794687",
+"creator": "Q1683317",
+"ty": [
+"literary work"
+],
+"years": [
+1912
+],
+"d": 0,
+"titles": {
+"it": "Il mio Carso"
+},
+"ids": {},
+"n": 2
+},
+"manifesto-of-futurism": {
+"q": "Q1983009",
+"creator": "Q216582",
+"ty": [
+"art manifesto"
+],
+"years": [
+1909,
+1996
+],
+"d": 0,
+"titles": {
+"it": "Manifesto del futurismo"
+},
+"ids": {},
+"n": 28
+},
+"zang-tumb-tumb": {
+"q": "Q1753902",
+"creator": "Q216582",
+"ty": [
+"literary work"
+],
+"years": [
+1914
+],
+"d": 0,
+"titles": {
+"it": "Zang Tumb Tumb"
+},
+"ids": {},
+"n": 5
+},
+"allegria-di-naufragi": {
+"q": "Q3612443",
+"creator": "Q311802",
+"ty": [
+"literary work"
+],
+"years": [
+1919
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"cuttlefish-bones": {
+"q": "Q3886794",
+"creator": "Q83174",
+"ty": [
+"written work"
+],
+"years": [
+1925
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"the-occasions": {
+"q": "Q3828908",
+"creator": "Q83174",
+"ty": [
+"literary work"
+],
+"years": [
+1939
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"satura": {
+"q": "Q3950814",
+"creator": "Q83174",
+"ty": [
+"literary work"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"the-songbook": {
+"q": "Q17623754",
+"creator": "Q451312",
+"ty": [
+"literary work"
+],
+"years": [
+1903,
+1921
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"and-suddenly-its-evening": {
+"q": "Q3718889",
+"creator": "Q83038",
+"ty": [
+"literary work"
+],
+"years": [
+1930
+],
+"d": 12,
+"titles": {
+"it": "Ed è subito sera"
+},
+"ids": {},
+"n": 1
+},
+"the-sisters-materassi": {
+"q": "Q3965062",
+"creator": "Q685342",
+"ty": [
+"literary work"
+],
+"years": [
+1934
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"the-time-of-indifference": {
+"q": "Q3233315",
+"creator": "Q161933",
+"ty": [
+"literary work",
+"written work"
+],
+"years": [
+1929
+],
+"d": 0,
+"titles": {
+"it": "Gli indifferenti"
+},
+"ids": {
+"openlibrary": "OL16253599W"
+},
+"n": 7
+},
+"the-conformist": {
+"q": "Q3793573",
+"creator": "Q161933",
+"ty": [
+"literary work"
+],
+"years": [
+1951
+],
+"d": 0,
+"titles": {
+"it": "Il conformista"
+},
+"ids": {
+"openlibrary": "OL14857367W"
+},
+"n": 5
+},
+"contempt-moravia": {
+"q": "Q3224952",
+"creator": "Q161933",
+"ty": [
+"literary work"
+],
+"years": [
+1954
+],
+"d": 0,
+"titles": {
+"it": "Il disprezzo"
+},
+"ids": {
+"openlibrary": "OL14857500W"
+},
+"n": 12
+},
+"boredom": {
+"q": "Q3203139",
+"creator": "Q161933",
+"ty": [
+"literary work"
+],
+"years": [
+1960
+],
+"d": 0,
+"titles": {
+"it": "La noia"
+},
+"ids": {
+"openlibrary": "OL21444687W"
+},
+"n": 5
+},
+"two-women-moravia": {
+"q": "Q3566664",
+"creator": "Q161933",
+"ty": [
+"written work"
+],
+"years": [
+1957,
+1958
+],
+"d": 0,
+"titles": {
+"it": "La ciociara"
+},
+"ids": {
+"openlibrary": "OL14857508W"
+},
+"n": 7
+},
+"roman-tales": {
+"q": "Q2202452",
+"creator": "Q161933",
+"ty": [
+"literary work"
+],
+"years": [
+1954
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL14857309W"
+},
+"n": 5
+},
+"agostino": {
+"q": "Q2827083",
+"creator": "Q161933",
+"ty": [
+"literary work"
+],
+"years": [
+1943
+],
+"d": 0,
+"titles": {
+"it": "Agostino"
+},
+"ids": {
+"openlibrary": "OL14857506W"
+},
+"n": 2
+},
+"fontamara": {
+"q": "Q1435803",
+"creator": "Q168431",
+"ty": [
+"written work"
+],
+"years": [
+1933
+],
+"d": 0,
+"titles": {
+"it": "Fontamara"
+},
+"ids": {
+"openlibrary": "OL1238073W"
+},
+"n": 9
+},
+"bread-and-wine": {
+"q": "Q4013723",
+"creator": "Q168431",
+"ty": [
+"literary work"
+],
+"years": [
+1955
+],
+"d": 18,
+"titles": {},
+"ids": {
+"openlibrary": "OL1238052W"
+},
+"n": 5
+},
+"a-soldier-on-the-southern-front": {
+"q": "Q4003675",
+"creator": "Q694799",
+"ty": [
+"written work"
+],
+"years": [
+1938
+],
+"d": 0,
+"titles": {
+"it": "Un anno sull'Altipiano"
+},
+"ids": {},
+"n": 3
+},
+"prison-letters": {
+"q": "Q3831148",
+"creator": "Q83003",
+"ty": [
+"written work"
+],
+"years": [
+1947
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL77382W"
+},
+"n": 1
+},
+"prison-notebooks": {
+"q": "Q1113267",
+"creator": "Q83003",
+"ty": [
+"book series"
+],
+"years": [
+1948
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 20
+},
+"on-crimes-and-punishments": {
+"q": "Q2755269",
+"creator": "Q223723",
+"ty": [
+"literary work"
+],
+"years": [
+1764
+],
+"d": 0,
+"titles": {
+"it": "Dei delitti e delle pene",
+"fr": "Des délits et des peines"
+},
+"ids": {},
+"n": 14
+},
+"the-new-science": {
+"q": "Q6470817",
+"creator": "Q178709",
+"ty": [
+"written work"
+],
+"years": [
+1725
+],
+"d": 0,
+"titles": {
+"it": "Principi di Scienza Nuova d'intorno alla Comune Natura delle Nazioni"
+},
+"ids": {
+"openlibrary": "OL582401W"
+},
+"n": 8
+},
+"the-tigers-of-mompracem": {
+"q": "Q1248151",
+"creator": "Q309786",
+"ty": [
+"literary work"
+],
+"years": [
+1883,
+1900
+],
+"d": 0,
+"titles": {
+"it": "Le tigri di Mompracem"
+},
+"ids": {},
+"n": 10
+},
+"the-black-corsair": {
+"q": "Q7718288",
+"creator": "Q309786",
+"ty": [
+"literary work"
+],
+"years": [
+1898
+],
+"d": 0,
+"titles": {
+"it": "Il corsaro nero"
+},
+"ids": {
+"openlibrary": "OL38532687W"
+},
+"n": 12
+},
+"marcovaldo": {
+"q": "Q1638837",
+"creator": "Q154756",
+"ty": [
+"literary work"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"it": "Marcovaldo ovvero Le stagioni in città"
+},
+"ids": {
+"openlibrary": "OL15357W"
+},
+"n": 7
+},
+"the-cloven-viscount": {
+"q": "Q389380",
+"creator": "Q154756",
+"ty": [
+"literary work"
+],
+"years": [
+1952
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL15351W"
+},
+"n": 18
+},
+"the-nonexistent-knight": {
+"q": "Q2571696",
+"creator": "Q154756",
+"ty": [
+"literary work"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"it": "Il cavaliere inesistente"
+},
+"ids": {
+"openlibrary": "OL15350W"
+},
+"n": 12
+},
+"the-path-to-the-nest-of-spiders": {
+"q": "Q1135521",
+"creator": "Q154756",
+"ty": [
+"written work"
+],
+"years": [
+1947
+],
+"d": 0,
+"titles": {
+"it": "Il sentiero dei nidi di ragno"
+},
+"ids": {
+"openlibrary": "OL15348W"
+},
+"n": 7
+},
+"mr-palomar": {
+"q": "Q3892820",
+"creator": "Q154756",
+"ty": [
+"literary work"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"it": "Palomar"
+},
+"ids": {
+"openlibrary": "OL15335W"
+},
+"n": 2
+},
+"italian-folktales": {
+"q": "Q3744324",
+"creator": "Q154756",
+"ty": [
+"literary work"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL15693815W"
+},
+"n": 7
+},
+"six-memos-for-the-next-millennium": {
+"q": "Q877418",
+"creator": "Q154756",
+"ty": [
+"monograph",
+"written work"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"it": "Lezioni americane. Sei proposte per il prossimo millennio"
+},
+"ids": {
+"openlibrary": "OL10423758W"
+},
+"n": 4
+},
+"the-castle-of-crossed-destinies": {
+"q": "Q612882",
+"creator": "Q154756",
+"ty": [
+"literary work"
+],
+"years": [
+1969
+],
+"d": 4,
+"titles": {
+"it": "Il castello dei destini incrociati"
+},
+"ids": {
+"openlibrary": "OL15693789W"
+},
+"n": 9
+},
+"the-experience-of-pain": {
+"q": "Q3821831",
+"creator": "Q378645",
+"ty": [
+"literary work"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"it": "La cognizione del dolore"
+},
+"ids": {
+"openlibrary": "OL12365846W"
+},
+"n": 4
+},
+"johnny-the-partisan": {
+"q": "Q3209720",
+"creator": "Q818632",
+"ty": [
+"literary work"
+],
+"years": [
+1968
+],
+"d": 0,
+"titles": {
+"it": "Il partigiano Johnny"
+},
+"ids": {},
+"n": 3
+},
+"a-private-affair": {
+"q": "Q4004349",
+"creator": "Q818632",
+"ty": [
+"literary work"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"it": "Una questione privata"
+},
+"ids": {
+"openlibrary": "OL15789716W"
+},
+"n": 4
+},
+"the-sergeant-in-the-snow": {
+"q": "Q3795775",
+"creator": "Q558097",
+"ty": [
+"literary work"
+],
+"years": [
+1953
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL19030984M"
+},
+"n": 2
+},
+"this-business-of-living": {
+"q": "Q3794666",
+"creator": "Q2022",
+"ty": [
+"literary work"
+],
+"years": [
+1952
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL135275W"
+},
+"n": 7
+},
+"the-house-on-the-hill": {
+"q": "Q3210444",
+"creator": "Q2022",
+"ty": [
+"literary work"
+],
+"years": [
+1947,
+1949
+],
+"d": 1,
+"titles": {
+"it": "La casa in collina"
+},
+"ids": {
+"openlibrary": "OL9138087W"
+},
+"n": 4
+},
+"dialogues-with-leuco": {
+"q": "Q3706675",
+"creator": "Q2022",
+"ty": [
+"literary work"
+],
+"years": [
+1947
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL38698581W"
+},
+"n": 2
+},
+"hard-labor": {
+"q": "Q3538152",
+"creator": "Q2022",
+"ty": [
+"written work"
+],
+"years": [
+1936
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL8837412M"
+},
+"n": 2
+},
+"the-beautiful-summer": {
+"q": "Q2311188",
+"creator": "Q2022",
+"ty": [
+"literary work"
+],
+"years": [
+1940,
+1949
+],
+"d": 0,
+"titles": {
+"it": "La bella estate"
+},
+"ids": {
+"openlibrary": "OL36433502W"
+},
+"n": 6
+},
+"the-ragazzi": {
+"q": "Q3929379",
+"creator": "Q25120",
+"ty": [
+"literary work"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {
+"it": "Ragazzi di vita"
+},
+"ids": {},
+"n": 7
+},
+"a-violent-life": {
+"q": "Q4004489",
+"creator": "Q25120",
+"ty": [
+"literary work"
+],
+"years": [
+1959
+],
+"d": 0,
+"titles": {
+"it": "Una vita violenta"
+},
+"ids": {},
+"n": 3
+},
+"the-ashes-of-gramsci": {
+"q": "Q3828598",
+"creator": "Q25120",
+"ty": [
+"literary work"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"corsair-writings": {
+"q": "Q3953089",
+"creator": "Q25120",
+"ty": [
+"written work"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"sixty-stories": {
+"q": "Q3958154",
+"creator": "Q242095",
+"ty": [
+"literary work"
+],
+"years": [
+1958
+],
+"d": 0,
+"titles": {
+"it": "Sessanta racconti"
+},
+"ids": {},
+"n": 3
+},
+"a-love-affair": {
+"q": "Q3548309",
+"creator": "Q242095",
+"ty": [
+"literary work"
+],
+"years": [
+1963
+],
+"d": 0,
+"titles": {
+"it": "Un amore"
+},
+"ids": {
+"openlibrary": "OL1437342W"
+},
+"n": 4
+},
+"the-secret-of-the-old-woods": {
+"q": "Q3227042",
+"creator": "Q242095",
+"ty": [
+"literary work"
+],
+"years": [
+1935
+],
+"d": 0,
+"titles": {
+"it": "Il segreto del Bosco Vecchio"
+},
+"ids": {
+"openlibrary": "OL1437328W"
+},
+"n": 6
+},
+"conversations-in-sicily": {
+"q": "Q584423",
+"creator": "Q468658",
+"ty": [
+"written work"
+],
+"years": [
+1941
+],
+"d": 0,
+"titles": {
+"it": "Conversazione in Sicilia"
+},
+"ids": {
+"openlibrary": "OL2237959W"
+},
+"n": 4
+},
+"men-and-not-men": {
+"q": "Q4006141",
+"creator": "Q468658",
+"ty": [
+"literary work"
+],
+"years": [
+1945
+],
+"d": 0,
+"titles": {
+"it": "Uomini e no"
+},
+"ids": {},
+"n": 2
+},
+"the-gold-rimmed-spectacles": {
+"q": "Q3772155",
+"creator": "Q318309",
+"ty": [
+"literary work"
+],
+"years": [
+1958
+],
+"d": 0,
+"titles": {
+"it": "Gli occhiali d'oro"
+},
+"ids": {
+"openlibrary": "OL136819W"
+},
+"n": 1
+},
+"within-the-walls": {
+"q": "Q3677306",
+"creator": "Q318309",
+"ty": [
+"literary work"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {
+"it": "Cinque storie ferraresi"
+},
+"ids": {
+"openlibrary": "OL136809W"
+},
+"n": 2
+},
+"a-tale-of-poor-lovers": {
+"q": "Q2966774",
+"creator": "Q558295",
+"ty": [
+"literary work"
+],
+"years": [
+1936,
+1946
+],
+"d": 1,
+"titles": {
+"it": "Cronache di poveri amanti"
+},
+"ids": {},
+"n": 3
+},
+"metello": {
+"q": "Q3855566",
+"creator": "Q558295",
+"ty": [
+"literary work"
+],
+"years": [
+1952,
+1955
+],
+"d": 0,
+"titles": {
+"it": "Metello"
+},
+"ids": {},
+"n": 2
+},
+"incubus": {
+"q": "Q3794539",
+"creator": "Q1130219",
+"ty": [
+"literary work"
+],
+"years": [
+1964
+],
+"d": 0,
+"titles": {
+"it": "Il male oscuro"
+},
+"ids": {},
+"n": 2
+},
+"house-of-liars": {
+"q": "Q19622368",
+"creator": "Q275979",
+"ty": [
+"literary work"
+],
+"years": [
+1948
+],
+"d": 0,
+"titles": {
+"it": "Menzogna e sortilegio"
+},
+"ids": {
+"openlibrary": "OL2883791W"
+},
+"n": 4
+},
+"aracoeli": {
+"q": "Q2859389",
+"creator": "Q275979",
+"ty": [
+"literary work"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {
+"it": "Aracoeli"
+},
+"ids": {
+"openlibrary": "OL2883818W"
+},
+"n": 2
+},
+"the-little-virtues": {
+"q": "Q26722838",
+"creator": "Q275985",
+"ty": [
+"literary work"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL1449790W"
+},
+"n": 3
+},
+"neapolitan-chronicles": {
+"q": "Q24940113",
+"creator": "Q1080033",
+"ty": [
+"literary work"
+],
+"years": [
+1953
+],
+"d": 0,
+"titles": {
+"it": "Il mare non bagna Napoli"
+},
+"ids": {},
+"n": 2
+},
+"the-skin": {
+"q": "Q3211420",
+"creator": "Q312637",
+"ty": [
+"literary work"
+],
+"years": [
+1949,
+1950
+],
+"d": 0,
+"titles": {
+"it": "La pelle"
+},
+"ids": {
+"openlibrary": "OL1272948W"
+},
+"n": 5
+},
+"equal-danger": {
+"q": "Q389166",
+"creator": "Q317142",
+"ty": [
+"written work"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"it": "Il contesto"
+},
+"ids": {},
+"n": 4
+},
+"one-way-or-another": {
+"q": "Q3992176",
+"creator": "Q317142",
+"ty": [
+"literary work"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {
+"it": "Todo modo"
+},
+"ids": {
+"openlibrary": "OL665694W"
+},
+"n": 3
+},
+"to-each-his-own": {
+"q": "Q2238230",
+"creator": "Q317142",
+"ty": [
+"written work"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {
+"it": "A ciascuno il suo"
+},
+"ids": {
+"openlibrary": "OL665619W"
+},
+"n": 5
+},
+"pereira-maintains": {
+"q": "Q1220988",
+"creator": "Q231781",
+"ty": [
+"literary work"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"es": "Sostiene Pereira"
+},
+"ids": {
+"openlibrary": "OL550573W"
+},
+"n": 11
+},
+"indian-nocturne": {
+"q": "Q2247431",
+"creator": "Q231781",
+"ty": [
+"written work"
+],
+"years": [
+1984
+],
+"d": 0,
+"titles": {
+"it": "Notturno indiano"
+},
+"ids": {
+"openlibrary": "OL24288878W"
+},
+"n": 8
+},
+"novecento": {
+"q": "Q1457304",
+"creator": "Q295589",
+"ty": [
+"literary work",
+"monologue",
+"written work"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL876496W"
+},
+"n": 8
+},
+"ocean-sea": {
+"q": "Q3349045",
+"creator": "Q295589",
+"ty": [
+"written work"
+],
+"years": [
+1993
+],
+"d": 0,
+"titles": {
+"it": "Oceano mare"
+},
+"ids": {
+"openlibrary": "OL876498W"
+},
+"n": 4
+},
+"im-not-scared": {
+"q": "Q924771",
+"creator": "Q251286",
+"ty": [
+"literary work"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"it": "Io non ho paura"
+},
+"ids": {
+"openlibrary": "OL24343953W"
+},
+"n": 7
+},
+"the-art-of-joy": {
+"q": "Q17354844",
+"creator": "Q1587727",
+"ty": [
+"literary work"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"it": "L'arte della gioia"
+},
+"ids": {
+"openlibrary": "OL986202W"
+},
+"n": 3
+},
+"gomorrah": {
+"q": "Q50857",
+"creator": "Q25163",
+"ty": [
+"literary work"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {
+"it": "Gomorra"
+},
+"ids": {
+"openlibrary": "OL19853191W"
+},
+"n": 17
+},
+"the-drowned-and-the-saved": {
+"q": "Q3791315",
+"creator": "Q153670",
+"ty": [
+"literary work"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"it": "I sommersi e i salvati"
+},
+"ids": {
+"openlibrary": "OL16403523M"
+},
+"n": 7
+},
+"the-wrench": {
+"q": "Q3207561",
+"creator": "Q153670",
+"ty": [
+"literary work"
+],
+"years": [
+1978
+],
+"d": 0,
+"titles": {
+"it": "La chiave a stella"
+},
+"ids": {
+"openlibrary": "OL860095W"
+},
+"n": 6
+},
+"if-not-now-when": {
+"q": "Q1443497",
+"creator": "Q153670",
+"ty": [
+"literary work"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {
+"en": "If Not Now, When?",
+"it": "Se non ora, quando?"
+},
+"ids": {
+"openlibrary": "OL860107W"
+},
+"n": 7
+},
+"natural-histories": {
+"q": "Q3974517",
+"creator": "Q153670",
+"ty": [
+"literary work"
+],
+"years": [
+1966
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"the-adventures-of-cipollino": {
+"q": "Q2411700",
+"creator": "Q193018",
+"ty": [
+"literary work"
+],
+"years": [
+1951,
+1959
+],
+"d": 0,
+"titles": {
+"it": "Le avventure di Cipollino"
+},
+"ids": {
+"openlibrary": "OL24314993W"
+},
+"n": 14
+},
+"telephone-tales": {
+"q": "Q3740480",
+"creator": "Q193018",
+"ty": [
+"literary work"
+],
+"years": [
+1962
+],
+"d": 0,
+"titles": {
+"bg": "Приказки по телефона",
+"ca": "Contes per telèfon",
+"en": "Fairy Tales Over the Phone",
+"es": "Cuentos por teléfono",
+"it": "Favole al telefono",
+"ru": "Сказки по телефону",
+"uz": "Telefonda aytilgan ertaklar"
+},
+"ids": {
+"openlibrary": "OL2284481W"
+},
+"n": 7
+},
+"the-grammar-of-fantasy": {
+"q": "Q3774269",
+"creator": "Q193018",
+"ty": [
+"written work"
+],
+"years": [
+1973
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL12879688W"
+},
+"n": 2
+},
+"rhymes-in-heaven-and-on-earth": {
+"q": "Q5394775",
+"creator": "Q193018",
+"ty": [
+"literary work"
+],
+"years": [
+1960
+],
+"d": 0,
+"titles": {
+"it": "Filastrocche in cielo e in terra"
+},
+"ids": {},
+"n": 2
+},
+"filumena-marturano": {
+"q": "Q1246987",
+"creator": "Q332632",
+"ty": [
+"literary work"
+],
+"years": [
+1946
+],
+"d": 0,
+"titles": {
+"it": "Filumena Marturano"
+},
+"ids": {},
+"n": 10
+},
+"christmas-at-the-cupiellos": {
+"q": "Q3870649",
+"creator": "Q332632",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"naples-gets-rich": {
+"q": "Q3870346",
+"creator": "Q332632",
+"ty": [
+"literary work"
+],
+"years": [
+1945
+],
+"d": 0,
+"titles": {
+"it": "Napoli milionaria!"
+},
+"ids": {},
+"n": 2
+},
+"the-solitude-of-prime-numbers": {
+"q": "Q386293",
+"creator": "Q469656",
+"ty": [
+"literary work"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"it": "La solitudine dei numeri primi"
+},
+"ids": {
+"openlibrary": "OL12437164W"
+},
+"n": 14
+},
+"the-shape-of-water-camilleri": {
+"q": "Q744835",
+"creator": "Q334219",
+"ty": [
+"literary work"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"it": "La forma dell'acqua"
+},
+"ids": {
+"openlibrary": "OL133577W"
+},
+"n": 11
+},
+"the-eight-mountains": {
+"q": "Q60848293",
+"creator": "Q3893902",
+"ty": [
+"literary work"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"it": "Le otto montagne"
+},
+"ids": {
+"openlibrary": "OL26930043M"
+},
+"n": 3
+},
+"follow-your-heart": {
+"q": "Q4007116",
+"creator": "Q234621",
+"ty": [
+"literary work"
+],
+"years": [
+1994
+],
+"d": 0,
+"titles": {
+"en": "Follow Your Heart",
+"it": "Va' dove ti porta il cuore"
+},
+"ids": {
+"openlibrary": "OL2068499W"
+},
+"n": 7
+},
+"the-plague-sower": {
+"q": "Q3706884",
+"creator": "Q1394495",
+"ty": [
+"literary work"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL24340259W"
+},
+"n": 1
+},
+"the-silent-duchess": {
+"q": "Q3822906",
+"creator": "Q286600",
+"ty": [
+"literary work"
+],
+"years": [
+1990
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL119845W"
+},
+"n": 2
+},
+"we-want-everything": {
+"q": "Q48801871",
+"creator": "Q466808",
+"ty": [
+"literary work"
+],
+"years": [
+1971
+],
+"d": 0,
+"titles": {
+"it": "Vogliamo tutto"
+},
+"ids": {
+"openlibrary": "OL16793771W"
+},
+"n": 1
+},
+"lands-of-glass": {
+"q": "Q729000",
+"creator": "Q295589",
+"ty": [
+"literary work"
+],
+"years": [
+1991
+],
+"d": 0,
+"titles": {
+"it": "Castelli di rabbia"
+},
+"ids": {
+"openlibrary": "OL876514W"
+},
+"n": 5
+},
+"a-void": {
+"q": "Q595140",
+"creator": "Q157303",
+"ty": [
+"written work"
+],
+"years": [
+1969
+],
+"d": 0,
+"titles": {
+"fr": "La Disparition"
+},
+"ids": {
+"openlibrary": "OL1715344W"
+},
+"n": 12
+},
+"w-or-the-memory-of-childhood": {
+"q": "Q3564888",
+"creator": "Q157303",
+"ty": [
+"literary work"
+],
+"years": [
+1975
+],
+"d": 0,
+"titles": {
+"fr": "W ou le souvenir d'enfance"
+},
+"ids": {
+"openlibrary": "OL1715325W"
+},
+"n": 6
+},
+"the-general-in-his-labyrinth": {
+"q": "Q1193847",
+"creator": "Q5878",
+"ty": [
+"literary work"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {
+"en": "The General in His Labyrinth",
+"es": "El general en su laberinto"
+},
+"ids": {
+"openlibrary": "OL274577W"
+},
+"n": 23
+},
+"the-key": {
+"q": "Q467971",
+"creator": "Q316213",
+"ty": [
+"literary work"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL668684W"
+},
+"n": 12
+},
+"the-sound-of-waves": {
+"q": "Q858331",
+"creator": "Q134456",
+"ty": [
+"literary work"
+],
+"years": [
+1954
+],
+"d": 0,
+"titles": {
+"ja": "潮騒",
+"en": "The Sound of Waves"
+},
+"ids": {
+"openlibrary": "OL1845332W"
+},
+"n": 12
+},
+"in-a-grove": {
+"q": "Q3015488",
+"creator": "Q186326",
+"ty": [
+"literary work"
+],
+"years": [
+1922
+],
+"d": 0,
+"titles": {
+"ja": "藪の中"
+},
+"ids": {},
+"n": 19
+},
+"hell-screen": {
+"q": "Q1041621",
+"creator": "Q186326",
+"ty": [
+"literary work"
+],
+"years": [
+1918
+],
+"d": 0,
+"titles": {
+"ja": "地獄変"
+},
+"ids": {
+"openlibrary": "OL27813083W"
+},
+"n": 11
+},
+"fires-on-the-plain-ooka": {
+"q": "Q5451950",
+"creator": "Q385747",
+"ty": [
+"creative work",
+"literary work"
+],
+"years": [
+1951
+],
+"d": 0,
+"titles": {
+"ja": "野火"
+},
+"ids": {
+"openlibrary": "OL8444573W"
+},
+"n": 6
+},
+"coin-locker-babies": {
+"q": "Q928977",
+"creator": "Q380265",
+"ty": [
+"written work"
+],
+"years": [
+1980
+],
+"d": 0,
+"titles": {
+"ja": "コインロッカー・ベイビーズ"
+},
+"ids": {
+"openlibrary": "OL7989540W"
+},
+"n": 9
+},
+"the-true-story-of-ah-q": {
+"q": "Q613121",
+"creator": "Q23114",
+"ty": [
+"literary work"
+],
+"years": [
+1921
+],
+"d": 0,
+"titles": {
+"zh": "阿Q正傳"
+},
+"ids": {},
+"n": 23
+},
+"teahouse": {
+"q": "Q5370592",
+"creator": "Q315167",
+"ty": [
+"literary work"
+],
+"years": [
+1957
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 11
+},
+"chronicle-of-a-blood-merchant": {
+"q": "Q5114035",
+"creator": "Q379520",
+"ty": [
+"literary work"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {
+"zh-cn": "许三观卖血记"
+},
+"ids": {},
+"n": 6
+},
+"big-breasts-and-wide-hips": {
+"q": "Q1769011",
+"creator": "Q8998",
+"ty": [
+"literary work"
+],
+"years": [
+1996
+],
+"d": 1,
+"titles": {
+"zh": "丰乳肥臀"
+},
+"ids": {
+"openlibrary": "OL35312543W"
+},
+"n": 14
+},
+"the-scholars": {
+"q": "Q1218689",
+"creator": "Q699365",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"zh-hant": "儒林外史"
+},
+"ids": {},
+"n": 17
+},
+"lust-caution-chang": {
+"q": "Q6705257",
+"creator": "Q197155",
+"ty": [
+"literary work"
+],
+"years": [
+1979
+],
+"d": 0,
+"titles": {
+"zh-hans": "色，戒"
+},
+"ids": {
+"openlibrary": "OL7280135W"
+},
+"n": 7
+},
+"love-in-a-fallen-city": {
+"q": "Q10888453",
+"creator": "Q197155",
+"ty": [
+"literary work"
+],
+"years": [
+1943
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL128527W"
+},
+"n": 4
+},
+"istanbul-memories-and-the-city": {
+"q": "Q557511",
+"creator": "Q241248",
+"ty": [
+"literary work"
+],
+"years": [
+2003
+],
+"d": 0,
+"titles": {
+"tr": "İstanbul"
+},
+"ids": {
+"openlibrary": "OL17406037W"
+},
+"n": 15
+},
+"shame-rushdie": {
+"q": "Q852565",
+"creator": "Q44306",
+"ty": [
+"written work"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "Shame"
+},
+"ids": {
+"openlibrary": "OL457177W"
+},
+"n": 10
+},
+"the-conservationist": {
+"q": "Q3793576",
+"creator": "Q47619",
+"ty": [
+"literary work"
+],
+"years": [
+1974
+],
+"d": 0,
+"titles": {
+"en": "The Conservationist"
+},
+"ids": {
+"openlibrary": "OL10471898W"
+},
+"n": 7
+},
+"houseboy": {
+"q": "Q3549839",
+"creator": "Q1000379",
+"ty": [
+"written work"
+],
+"years": [],
+"d": null,
+"titles": {
+"fr": "Une vie de boy"
+},
+"ids": {
+"openlibrary": "OL5281621W"
+},
+"n": 3
+},
+"decolonising-the-mind": {
+"q": "Q17006875",
+"creator": "Q302910",
+"ty": [
+"literary work"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {
+"en": "Decolonising the Mind: The Politics of Language in African Literature"
+},
+"ids": {},
+"n": 8
+},
+"henry-iv-part-1": {
+"q": "Q631855",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1597
+],
+"d": 0,
+"titles": {
+"en": "The First Part of King Henry the Fourth"
+},
+"ids": {},
+"n": 39
+},
+"henry-iv-part-2": {
+"q": "Q1232349",
+"creator": "Q692",
+"ty": [
+"dramatic work",
+"literary work"
+],
+"years": [
+1598
+],
+"d": 0,
+"titles": {
+"en": "Henry IV, Part 2"
+},
+"ids": {
+"openlibrary": "OL362697W"
+},
+"n": 32
+},
+"the-comedy-of-errors": {
+"q": "Q506505",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1594,
+1734
+],
+"d": 0,
+"titles": {
+"en": "The Comedy of Errors"
+},
+"ids": {
+"openlibrary": "OL362679W"
+},
+"n": 51
+},
+"the-merry-wives-of-windsor": {
+"q": "Q844836",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1597,
+1602
+],
+"d": 0,
+"titles": {
+"en": "The Merry Wives of Windsor"
+},
+"ids": {
+"openlibrary": "OL361595W"
+},
+"n": 44
+},
+"timon-of-athens": {
+"q": "Q284641",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1606,
+1623
+],
+"d": 0,
+"titles": {
+"en": "Timon of Athens"
+},
+"ids": {
+"openlibrary": "OL29379853W"
+},
+"n": 46
+},
+"troilus-and-cressida": {
+"q": "Q183304",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1600
+],
+"d": 2,
+"titles": {
+"en": "The Famous Historie of Troylus and Cresseid"
+},
+"ids": {
+"openlibrary": "OL17420095W"
+},
+"n": 46
+},
+"pericles-prince-of-tyre": {
+"q": "Q584729",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1608,
+1609
+],
+"d": 0,
+"titles": {
+"en": "Pericles, Prince of Tyre"
+},
+"ids": {
+"openlibrary": "OL361665W"
+},
+"n": 35
+},
+"cymbeline": {
+"q": "Q730212",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1610,
+1623
+],
+"d": 0,
+"titles": {
+"en": "Cymbeline"
+},
+"ids": {
+"openlibrary": "OL258656W"
+},
+"n": 37
+},
+"alls-well-that-ends-well": {
+"q": "Q506865",
+"creator": "Q692",
+"ty": [
+"dramatic work"
+],
+"years": [
+1605,
+1623
+],
+"d": 0,
+"titles": {
+"en": "All's Well That Ends Well"
+},
+"ids": {},
+"n": 43
+},
+"edward-ii": {
+"q": "Q195219",
+"creator": "Q28975",
+"ty": [
+"literary work"
+],
+"years": [
+1594
+],
+"d": 0,
+"titles": {
+"en": "The troubleſome raigne and lamentable death of Edward the ſecond, King of England: with the tragicall fall of proud Mortimer"
+},
+"ids": {},
+"n": 15
+},
+"tamburlaine": {
+"q": "Q1214597",
+"creator": "Q28975",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"the-jew-of-malta": {
+"q": "Q649741",
+"creator": "Q28975",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "The Famous Tragedy of the Rich Ievv of Malta"
+},
+"ids": {},
+"n": 20
+},
+"britannicus": {
+"q": "Q1196012",
+"creator": "Q742",
+"ty": [
+"literary work"
+],
+"years": [
+2026
+],
+"d": 357,
+"titles": {
+"la": "Britannicus"
+},
+"ids": {
+"openlibrary": "OL24200340W"
+},
+"n": 12
+},
+"the-trickster-of-seville": {
+"q": "Q2714218",
+"creator": "Q295598",
+"ty": [
+"literary work"
+],
+"years": [
+1630
+],
+"d": 0,
+"titles": {
+"es": "El burlador de Sevilla y convidado de piedra"
+},
+"ids": {},
+"n": 18
+},
+"the-way-of-the-world": {
+"q": "Q723947",
+"creator": "Q366805",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "The Way of the World"
+},
+"ids": {
+"openlibrary": "OL1365156W"
+},
+"n": 11
+},
+"the-beggars-opera": {
+"q": "Q1472110",
+"creator": "Q321660",
+"ty": [
+"dramatico-musical work",
+"theatrical work"
+],
+"years": [
+1727,
+1800
+],
+"d": 1,
+"titles": {
+"en": "The Beggar's Opera"
+},
+"ids": {},
+"n": 27
+},
+"she-stoops-to-conquer": {
+"q": "Q2324782",
+"creator": "Q236236",
+"ty": [
+"dramatic work"
+],
+"years": [
+1773
+],
+"d": 0,
+"titles": {
+"en": "She Stoops to Conquer"
+},
+"ids": {},
+"n": 13
+},
+"the-school-for-scandal": {
+"q": "Q471118",
+"creator": "Q352725",
+"ty": [
+"dramatic work"
+],
+"years": [
+1777
+],
+"d": 0,
+"titles": {
+"en": "The School for Scandal"
+},
+"ids": {
+"openlibrary": "OL1062586W"
+},
+"n": 19
+},
+"emilia-galotti": {
+"q": "Q782653",
+"creator": "Q34628",
+"ty": [
+"literary work"
+],
+"years": [
+1757,
+1772
+],
+"d": 0,
+"titles": {
+"de": "Emilia Galotti"
+},
+"ids": {
+"openlibrary": "OL33166513W"
+},
+"n": 18
+},
+"egmont": {
+"q": "Q1298242",
+"creator": "Q5879",
+"ty": [
+"literary work"
+],
+"years": [
+1775,
+1788
+],
+"d": 0,
+"titles": {
+"de": "Egmont"
+},
+"ids": {},
+"n": 18
+},
+"boris-godunov": {
+"q": "Q893665",
+"creator": "Q7200",
+"ty": [
+"dramatic work"
+],
+"years": [
+1825,
+1831
+],
+"d": 0,
+"titles": {
+"ru": "Борис Годунов"
+},
+"ids": {},
+"n": 25
+},
+"woe-from-wit": {
+"q": "Q15005",
+"creator": "Q15001",
+"ty": [
+"literary work"
+],
+"years": [
+1820,
+1825
+],
+"d": 0,
+"titles": {
+"ru-petr1708": "Горе отъ ума"
+},
+"ids": {},
+"n": 22
+},
+"a-month-in-the-country": {
+"q": "Q3548839",
+"creator": "Q42831",
+"ty": [
+"literary work"
+],
+"years": [
+1850,
+1855
+],
+"d": 0,
+"titles": {
+"ru": "Месяц в деревне"
+},
+"ids": {
+"openlibrary": "OL103927W"
+},
+"n": 12
+},
+"the-storm": {
+"q": "Q4150068",
+"creator": "Q171976",
+"ty": [
+"literary work"
+],
+"years": [
+1859,
+1860
+],
+"d": 0,
+"titles": {
+"ru": "Гроза"
+},
+"ids": {},
+"n": 13
+},
+"the-bedbug": {
+"q": "Q377536",
+"creator": "Q132964",
+"ty": [
+"literary work"
+],
+"years": [
+1928,
+1929
+],
+"d": 0,
+"titles": {
+"ru": "Клоп"
+},
+"ids": {
+"openlibrary": "OL32761248W"
+},
+"n": 11
+},
+"mariana-pineda": {
+"q": "Q11690969",
+"creator": "Q41408",
+"ty": [
+"literary work"
+],
+"years": [
+1927
+],
+"d": 0,
+"titles": {
+"es": "Mariana Pineda"
+},
+"ids": {
+"openlibrary": "OL722544W"
+},
+"n": 12
+},
+"the-playboy-of-the-western-world": {
+"q": "Q451517",
+"creator": "Q213447",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL27933W"
+},
+"n": 15
+},
+"riders-to-the-sea": {
+"q": "Q3742640",
+"creator": "Q213447",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "Riders to the Sea"
+},
+"ids": {},
+"n": 6
+},
+"the-plough-and-the-stars": {
+"q": "Q7757527",
+"creator": "Q315170",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "The Plough and the Stars"
+},
+"ids": {},
+"n": 4
+},
+"r-u-r": {
+"q": "Q1164094",
+"creator": "Q155855",
+"ty": [
+"dramatic work"
+],
+"years": [
+1920
+],
+"d": 0,
+"titles": {
+"cs": "R.U.R."
+},
+"ids": {
+"musicbrainz": "5b00e5b8-d41d-4dd7-a6b7-89acdf827bf7",
+"openlibrary": "OL575637W"
+},
+"n": 38
+},
+"the-dybbuk": {
+"q": "Q2915504",
+"creator": "Q713443",
+"ty": [
+"creative work",
+"literary work"
+],
+"years": [
+1922
+],
+"d": 2,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"major-barbara": {
+"q": "Q6738028",
+"creator": "Q19185",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL1066517W"
+},
+"n": 7
+},
+"man-and-superman": {
+"q": "Q725409",
+"creator": "Q19185",
+"ty": [
+"dramatic work"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "Man and Superman"
+},
+"ids": {
+"openlibrary": "OL1066526W"
+},
+"n": 12
+},
+"our-town": {
+"q": "Q1755219",
+"creator": "Q155087",
+"ty": [
+"literary work"
+],
+"years": [
+1938
+],
+"d": 0,
+"titles": {
+"en": "Our Town"
+},
+"ids": {
+"openlibrary": "OL482841W"
+},
+"n": 19
+},
+"a-raisin-in-the-sun": {
+"q": "Q300532",
+"creator": "Q461758",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "A Raisin in the Sun"
+},
+"ids": {},
+"n": 16
+},
+"the-iceman-cometh": {
+"q": "Q3521351",
+"creator": "Q93157",
+"ty": [
+"literary work"
+],
+"years": [
+1939
+],
+"d": 7,
+"titles": {},
+"ids": {
+"openlibrary": "OL8026193W"
+},
+"n": 7
+},
+"a-view-from-the-bridge": {
+"q": "Q2916798",
+"creator": "Q80596",
+"ty": [
+"literary work"
+],
+"years": [
+1955
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL66345W"
+},
+"n": 14
+},
+"the-birthday-party": {
+"q": "Q2539975",
+"creator": "Q41042",
+"ty": [
+"literary work"
+],
+"years": [
+1958
+],
+"d": 0,
+"titles": {
+"en": "The Birthday Party"
+},
+"ids": {},
+"n": 14
+},
+"the-caretaker": {
+"q": "Q1194169",
+"creator": "Q41042",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"en-gb": "The Caretaker"
+},
+"ids": {},
+"n": 15
+},
+"the-homecoming": {
+"q": "Q3226375",
+"creator": "Q41042",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "The Homecoming"
+},
+"ids": {},
+"n": 8
+},
+"betrayal": {
+"q": "Q3028771",
+"creator": "Q41042",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "Betrayal"
+},
+"ids": {},
+"n": 13
+},
+"look-back-in-anger": {
+"q": "Q884005",
+"creator": "Q313841",
+"ty": [
+"literary work"
+],
+"years": [
+1956
+],
+"d": 0,
+"titles": {
+"en": "Look Back in Anger"
+},
+"ids": {
+"openlibrary": "OL1376622W"
+},
+"n": 17
+},
+"arcadia": {
+"q": "Q672288",
+"creator": "Q294773",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "Arcadia"
+},
+"ids": {
+"openlibrary": "OL804974W"
+},
+"n": 11
+},
+"angels-in-america": {
+"q": "Q2337685",
+"creator": "Q704433",
+"ty": [
+"literary work"
+],
+"years": [
+1987,
+1990
+],
+"d": 1,
+"titles": {
+"en": "Angels in America"
+},
+"ids": {},
+"n": 20
+},
+"blasted": {
+"q": "Q191518",
+"creator": "Q231141",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL6233788W"
+},
+"n": 9
+},
+"4-48-psychosis": {
+"q": "Q1708746",
+"creator": "Q231141",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "4.48 Psychosis"
+},
+"ids": {},
+"n": 10
+},
+"the-love-suicides-at-amijima": {
+"q": "Q892307",
+"creator": "Q324986",
+"ty": [
+"bunraku play",
+"kabuki play"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "心中天網島"
+},
+"ids": {},
+"n": 7
+},
+"the-peony-pavilion": {
+"q": "Q1196332",
+"creator": "Q945333",
+"ty": [
+"literary work"
+],
+"years": [
+1598
+],
+"d": 0,
+"titles": {
+"zh": "牡丹亭"
+},
+"ids": {
+"openlibrary": "OL17075101W"
+},
+"n": 18
+},
+"a-journal-of-the-plague-year": {
+"q": "Q1215399",
+"creator": "Q40946",
+"ty": [
+"written work"
+],
+"years": [
+1722
+],
+"d": 0,
+"titles": {
+"en": "A Journal of the Plague Year: Being Observations or Memorials, Of the most Remarkable Occurrences, As well Publick as Private, which happened in London During the last Great Visitation In 1665"
+},
+"ids": {
+"openlibrary": "OL45109W"
+},
+"n": 15
+},
+"pamela-or-virtue-rewarded": {
+"q": "Q2048624",
+"creator": "Q295941",
+"ty": [
+"literary work"
+],
+"years": [
+1740
+],
+"d": 0,
+"titles": {
+"en": "Pamela; or, Virtue Rewarded"
+},
+"ids": {
+"openlibrary": "OL1150772W"
+},
+"n": 19
+},
+"clarissa": {
+"q": "Q980534",
+"creator": "Q295941",
+"ty": [
+"written work"
+],
+"years": [
+1748
+],
+"d": 0,
+"titles": {
+"pl": "Klarysa",
+"en": "Clarissa, or, the History of a Young Lady"
+},
+"ids": {
+"openlibrary": "OL1150725W"
+},
+"n": 14
+},
+"the-monk": {
+"q": "Q2659564",
+"creator": "Q121060",
+"ty": [
+"literary work"
+],
+"years": [
+1796
+],
+"d": 0,
+"titles": {
+"en": "The Monk"
+},
+"ids": {
+"openlibrary": "OL8083835W"
+},
+"n": 18
+},
+"the-mysteries-of-udolpho": {
+"q": "Q2600909",
+"creator": "Q231944",
+"ty": [
+"literary work"
+],
+"years": [
+1794
+],
+"d": 0,
+"titles": {
+"en": "The Mysteries of Udolpho"
+},
+"ids": {
+"openlibrary": "OL695211W"
+},
+"n": 21
+},
+"vathek": {
+"q": "Q54548",
+"creator": "Q361026",
+"ty": [
+"literary work"
+],
+"years": [
+1782,
+1786
+],
+"d": 0,
+"titles": {
+"fr": "Vathek"
+},
+"ids": {
+"openlibrary": "OL777848W"
+},
+"n": 16
+},
+"melmoth-the-wanderer": {
+"q": "Q1475956",
+"creator": "Q561027",
+"ty": [
+"literary work"
+],
+"years": [
+67,
+1813
+],
+"d": 7,
+"titles": {
+"en": "Melmoth the Wanderer"
+},
+"ids": {
+"openlibrary": "OL2458892W"
+},
+"n": 15
+},
+"the-private-memoirs-and-confessions-of-a": {
+"q": "Q2992437",
+"creator": "Q941810",
+"ty": [
+"literary work"
+],
+"years": [
+1824
+],
+"d": 0,
+"titles": {
+"en": "The Private Memoirs and Confessions of a Justified Sinner"
+},
+"ids": {
+"openlibrary": "OL937938W"
+},
+"n": 8
+},
+"waverley": {
+"q": "Q678251",
+"creator": "Q79025",
+"ty": [
+"literary work"
+],
+"years": [
+1814
+],
+"d": 0,
+"titles": {
+"sco": "Waverley; or, 'Tis Sixty Years Since"
+},
+"ids": {
+"openlibrary": "OL20780756W"
+},
+"n": 23
+},
+"rob-roy": {
+"q": "Q2156104",
+"creator": "Q79025",
+"ty": [
+"written work"
+],
+"years": [
+1817
+],
+"d": 0,
+"titles": {
+"en": "Rob Roy"
+},
+"ids": {
+"openlibrary": "OL863587W"
+},
+"n": 13
+},
+"watt": {
+"q": "Q1770069",
+"creator": "Q37327",
+"ty": [
+"literary work"
+],
+"years": [
+1942,
+1953
+],
+"d": 0,
+"titles": {
+"en": "Watt"
+},
+"ids": {
+"openlibrary": "OL15155734W"
+},
+"n": 7
 }
 }
