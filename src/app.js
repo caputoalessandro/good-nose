@@ -282,7 +282,7 @@ const TABS = [['home', 'tabHome', `<svg viewBox="0 0 88 104" aria-hidden="true">
 function render(moved) {
   const v = V[cur.r](cur.p), b = document.body, m = $('main');
   const f = !moved && document.activeElement?.dataset?.f, y = moved ? Z.y[cur.i] || 0 : scrollY;
-  b.style.cssText = `--g:${v.g[0]};--t:${v.g[1]};--x:${v.g[2]}`; b.classList.add('hasnav'); $('#tc').content = v.g[0];
+  b.style.cssText = `--g:${v.g[0]};--t:${v.g[1]};--x:${v.g[2]}`; b.classList.add('hasnav'); $('#tc').content = document.documentElement.style.backgroundColor = v.g[0]; // il telefono ne ricava la striscia sotto la barra
   document.title = v.title + ' · ' + S0.app;
   $('#warn').innerHTML = !storeOk || dataErr ? `<p class="warn">${!storeOk ? S0.noStore : S0.dataErr}</p>` : '';
   m.className = (v.cls || '') + (moved ? '' : ' still');

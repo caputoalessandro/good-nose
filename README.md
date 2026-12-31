@@ -37,7 +37,7 @@ Ogni opera ha in media 13 etichette (metodo, temi, tono, sensazione, movimento, 
 `src/explore.js`, quattro ingressi nel catalogo oltre alla ricerca.
 
 - **Cartina** (`src/map.json`, disegnata da `tools/mappa.mjs` con i confini di Natural Earth, pubblico dominio): le zone sono quelle dell'etichetta “Luogo”. In arancione quelle di cui la persona conosce già un'opera. L'elenco delle zone fa le stesse cose della cartina, per chi usa tastiera o lettore di schermo.
-- **Linea del tempo**: le opere di un anno, filtrabili per zona e arte; salta gli anni vuoti.
+- **Linea del tempo**: le opere di un decennio (di un secolo prima del 1800), filtrabili per zona e arte; salta i periodi vuoti.
 - **Da qui a lì**: `E.path` in `src/engine.js` cerca da una a tre tappe fra due opere, scegliendo la strada in cui anche il passaggio più debole regge.
 - **Stanze** (`src/rooms.json`): mostre di otto opere scelte a mano; quella in evidenza cambia ogni settimana.
 - **Opera del giorno** (pagina iniziale, `dayWork` in `src/app.js`): cambia a mezzanotte, è la stessa per tutti e non si ripete finché non è passato l'intero catalogo.

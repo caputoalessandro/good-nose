@@ -12,14 +12,16 @@ const inZone = z => WORKS.filter(e => E.arr(e.scene).includes(z)), zoneN = {}; f
 const ZONES = LAB.tags.scene.filter(z => zoneN[z.id]), num1 = n => n.toLocaleString(LANG), works = n => n === 1 ? S0.works1 : t(S0.worksN, { n: num1(n) });
 // zone già incontrate: dove c'è un'opera che la persona conosce
 const metZones = () => new Set(S.log.filter(x => ['liked', 'soso', 'disliked', 'known'].includes(x.a)).flatMap(x => E.arr(ent(x.id).scene)));
-const yearL = y => y < 0 ? t(X0().bc, { y: num1(-y) }) : String(y);
+/* Linea del tempo a gruppi: decenni dal 1800, secoli dal 1000, poi il primo millennio e l'avanti Cristo. Un gruppo si chiama col suo primo anno. */
+const eraOf = y => y < 0 ? -1 : y < 1000 ? 1 : y < 1800 ? Math.floor(y / 100) * 100 : Math.floor(y / 10) * 10;
+const eraL = g => g < 0 ? t(X0().bc, { y: '' }).trim() : g === 1 ? '1–999' : g < 1800 ? `${g}–${g + 99}` : `${g}–${String(g + 9).slice(2)}`;
 const exRows = (l, n) => `<ul class="list cols">${l.slice(0, n).map(e => `<li class="card">${row(e, stampTxt(e.id))}</li>`).join('')}</ul>${l.length > n ? `<button class="go line gap" data-do="exmore" data-f="exmore">${t(S0.more24, { n: Math.min(PAGE, l.length - n) })}</button>` : ''}`;
 const opts = (l, v) => l.map(([k, n]) => `<option value="${esc(k)}" ${k === v ? 'selected' : ''}>${esc(n)}</option>`).join('');
 const artSel = v => `<label>${S0.art}<select class="field" data-ch2="art" data-f="xart">${opts([['', S0.all], ...LAB.tags.art.map(x => [x.id, L(x)])], v || '')}</select></label>`;
 const byName = l => l.slice().sort((a, b) => L(a).localeCompare(L(b), LANG));
 const VIEW = { world: '0 20 1050 440', europe: '410 62 180 144', asia: '570 75 400 320', africa: '400 175 275 220', americas: '40 60 430 400' };
 const colour = { map: [C.blu, C.giallo, PAPER], time: [C.arancio, INK, INK], path: [C.rosa, C.blu, INK], rooms: [C.vino, C.sabbia, PAPER] };
-const yearsOf = p => { const l = WORKS.filter(e => (!p.zone || E.arr(e.scene).includes(p.zone)) && (!p.art || e.art === p.art)), y = [...new Set(l.map(e => e.year))].sort((a, b) => a - b); return { l, y }; };
+const yearsOf = p => { const l = WORKS.filter(e => (!p.zone || E.arr(e.scene).includes(p.zone)) && (!p.art || e.art === p.art)), y = [...new Set(l.map(e => eraOf(e.year)))].sort((a, b) => a - b); return { l, y }; };
 // l'anno scelto o, se con questi filtri non c'è, il più vicino
 const nearest = (y, v) => y.reduce((a, b) => Math.abs(b - v) < Math.abs(a - v) ? b : a, y[0]);
 const weekRoom = () => (Date.now() / 6048e5 | 0) % ROOMS.length;
@@ -43,11 +45,11 @@ Object.assign(V, {
     const { l, y } = yearsOf(p);
     const fil = `<div class="sel"><label>${X0().where}<select class="field" data-ch2="zone" data-f="xzone">${opts([['', X0().anywhere], ...byName(ZONES).map(x => [x.id, L(x)])], p.zone || '')}</select></label>${artSel(p.art)}</div>`;
     if (!y.length) return { g: colour.time, title: X0().timeT, html: topBar() + `<div class="wrap">${h1(X0().timeT, size(X0().timeT))}<p style="margin-bottom:14px">${X0().timeS}</p>${fil}<p class="xres" role="status">${X0().noneHere}</p></div>` };
-    const now = nearest(y, p.year ?? 1922), i = y.indexOf(now), w = mixed(l.filter(e => e.year === now));
+    const now = nearest(y, eraOf(p.year ?? 1922)), i = y.indexOf(now), w = mixed(l.filter(e => eraOf(e.year) === now));
     return { g: colour.time, title: X0().timeT, html: topBar() + `<div class="wrap">${h1(X0().timeT, size(X0().timeT))}<p style="margin-bottom:14px">${X0().timeS}</p>${fil}
-      <p class="yr${yearL(now).length > 5 ? ' long' : ''}" id="yr">${yearL(now)}</p><label class="sr" for="yrng">${X0().year}</label><input type="range" id="yrng" data-f="yrng" data-in="year" min="0" max="${y.length - 1}" value="${i}" aria-valuetext="${yearL(now)}">
-      <div class="yb"><button class="go plain" data-do="ystep" data-v="-1" data-f="yprev" ${i ? '' : 'disabled'}><span aria-hidden="true">← </span>${i ? yearL(y[i - 1]) : X0().start}</button><button class="go plain" data-do="ystep" data-v="1" data-f="ynext" ${i < y.length - 1 ? '' : 'disabled'}>${i < y.length - 1 ? yearL(y[i + 1]) : X0().end}<span aria-hidden="true"> →</span></button></div>
-      <section class="xres" id="yres"><p style="margin-bottom:10px" role="status"><b>${yearL(now)}: ${works(w.length)}</b></p>${exRows(w, p.n || FEW)}</section></div>` };
+      <p class="yr${eraL(now).length > 5 ? ' long' : ''}" id="yr">${eraL(now)}</p><label class="sr" for="yrng">${X0().year}</label><input type="range" id="yrng" data-f="yrng" data-in="year" min="0" max="${y.length - 1}" value="${i}" aria-valuetext="${eraL(now)}">
+      <div class="yb"><button class="go plain" data-do="ystep" data-v="-1" data-f="yprev" ${i ? '' : 'disabled'}><span aria-hidden="true">← </span>${i ? eraL(y[i - 1]) : X0().start}</button><button class="go plain" data-do="ystep" data-v="1" data-f="ynext" ${i < y.length - 1 ? '' : 'disabled'}>${i < y.length - 1 ? eraL(y[i + 1]) : X0().end}<span aria-hidden="true"> →</span></button></div>
+      <section class="xres" id="yres"><p style="margin-bottom:10px" role="status"><b>${eraL(now)}: ${works(w.length)}</b></p>${exRows(w, p.n || FEW)}</section></div>` };
   },
   path(p) {
     const slot = k => {
@@ -87,7 +89,7 @@ Object.assign(DO, {
     Z.sur = [...(Z.sur || []), q[i].id].slice(-60); go('e', { id: q[i].id });
   },
   zonetime: () => go('time', { zone: cur.p.zone, art: cur.p.art }),
-  ystep(v) { const { y } = yearsOf(cur.p), i = y.indexOf(nearest(y, cur.p.year ?? 1922)) + +v; if (y[i] == null) return; again({ year: y[i], n: 0 }); },
+  ystep(v) { const { y } = yearsOf(cur.p), i = y.indexOf(nearest(y, eraOf(cur.p.year ?? 1922))) + +v; if (y[i] == null) return; again({ year: y[i], n: 0 }); },
   slot(v, el) { again({ [el.dataset.k]: v, ids: null, seen: [] }); if (cur.p.a && cur.p.b) toRes(); else $(cur.p.a ? '#pb' : '#pa')?.focus(); },
   unslot(k) { again({ [k]: '', ids: null, seen: [] }); $('#p' + k).focus(); },
   pair() { const l = WORKS.filter(e => e.scales.fame >= 4), a = some(l), b = some(l.filter(e => e.art !== a.art)); again({ a: a.id, b: b.id, ids: null, seen: [] }); toRes(); },
@@ -100,6 +102,6 @@ let yT; document.addEventListener('input', ev => {
   const el = ev.target, k = el.dataset.in;
   if (k === 'slot') { const q = el.value, i = el.dataset.k; $('#r' + i).innerHTML = slotList(i, q); $('#c' + i).textContent = t(S0.res, { n: $('#r' + i).querySelectorAll('button').length }); }
   // mentre si trascina cambia solo il numero; l'elenco si aggiorna appena ci si ferma
-  if (k === 'year') { const { y } = yearsOf(cur.p), v = y[el.value]; $('#yr').textContent = yearL(v); $('#yr').classList.toggle('long', yearL(v).length > 5); el.setAttribute('aria-valuetext', yearL(v)); clearTimeout(yT); const c = cur.i; yT = setTimeout(() => c === cur.i && cur.r === 'time' && again({ year: v, n: 0 }), 160); }
+  if (k === 'year') { const { y } = yearsOf(cur.p), v = y[el.value]; $('#yr').textContent = eraL(v); $('#yr').classList.toggle('long', eraL(v).length > 5); el.setAttribute('aria-valuetext', eraL(v)); clearTimeout(yT); const c = cur.i; yT = setTimeout(() => c === cur.i && cur.r === 'time' && again({ year: v, n: 0 }), 160); }
 });
 boot();

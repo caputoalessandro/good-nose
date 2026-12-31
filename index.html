@@ -27,9 +27,9 @@ main{display:block;padding-bottom:calc(var(--nav) + var(--sb) + 28px);padding-to
 .top{display:flex;justify-content:space-between;align-items:center;min-height:60px;font-weight:800;padding:6px 20px;max-width:1120px;margin:0 auto}
 .top button{min-height:48px}.home-p .top{width:100%}.brand{display:flex;gap:9px;align-items:center;font-size:27px}.nose{width:23px;height:27px}
 /* barra */
-nav{position:fixed;z-index:10;left:0;right:0;bottom:0;background:#F3DEB5;color:#4d4534;display:grid;grid-template-columns:repeat(4,1fr);padding-bottom:var(--sb)}
-nav a{height:var(--nav);display:grid;place-content:center;justify-items:center;gap:3px;text-decoration:none;font-weight:800;font-size:14px;line-height:1.1;--x:#151515}
-nav a:focus-visible{outline-offset:-5px}nav a[aria-current]{color:#1D4C86}nav svg{width:24px;height:25px;fill:currentColor}
+nav{position:fixed;z-index:10;left:0;right:0;bottom:0;background:var(--g);color:var(--x);box-shadow:0 -2px color-mix(in srgb,var(--x) 28%,var(--g));display:grid;grid-template-columns:repeat(4,1fr);padding-bottom:var(--sb)}
+nav a{height:var(--nav);display:grid;place-content:center;justify-items:center;gap:3px;text-decoration:none;font-weight:800;font-size:14px;line-height:1.1}
+nav a:focus-visible{outline-offset:-5px}nav svg{box-sizing:content-box;width:24px;height:23px;padding:3px 15px;border-radius:16px;fill:currentColor}nav a[aria-current] svg{background:var(--x);fill:var(--g)}
 /* pulsanti */
 .go{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:58px;padding:8px 18px;background:var(--ink);color:var(--paper);border-radius:6px;font-weight:800;font-size:19px;line-height:1.2;text-decoration:none;transition:transform .12s}
 .go:active,.tile:active,.door:active{transform:scale(.98)}.go::after{content:"→";font-size:25px;line-height:1}.go.plain::after{content:none}.go.plain{justify-content:center}
@@ -98,7 +98,7 @@ dialog{border:0;border-radius:8px;background:var(--paper);color:var(--ink);--x:#
 @media(min-width:600px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.filters{grid-template-columns:1fr}.home-p h1,.home-p .ctl{max-width:560px}}
 @media(min-width:900px){
  :root{--nav:0px}html{scroll-padding-bottom:40px}body.hasnav main,body.hasnav .warn{margin-left:104px}
- nav{top:0;right:auto;width:104px;grid-template-columns:1fr;align-content:center;gap:10px}nav a{height:88px}nav svg{width:30px;height:32px}
+ nav{top:0;right:auto;width:104px;grid-template-columns:1fr;align-content:center;gap:10px}nav a{height:88px}nav svg{width:30px;height:28px;padding:5px 16px;border-radius:20px}nav{box-shadow:2px 0 color-mix(in srgb,var(--x) 28%,var(--g))}
  .home-p{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-rows:1fr auto auto auto 1fr;column-gap:48px;padding-bottom:0}:root .home-p h1{white-space:normal;font-size:min(11vw,150px);grid-row:2}.home-p .intro{grid-row:3;margin-top:18px}.pic{grid-column:2;grid-row:1/6;margin:0;align-self:center;height:min(76vh,620px)}.home-p .ctl{grid-row:4;margin-top:24px}main.h{padding-bottom:60px}.how ol{grid-template-columns:1fr 1fr;gap:12px}
  .home-p .top{grid-row:1;grid-column:1;align-self:start}
  .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 52px;align-items:start}.hero .col{position:sticky;top:40px;margin-top:20px}.hero .txt{margin-top:24px}
@@ -115,13 +115,13 @@ dialog{border:0;border-radius:8px;background:var(--paper);color:var(--ink);--x:#
 .xdoors{display:grid;gap:12px;margin-top:20px}.xdoor{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:center;border-radius:6px;padding:12px 14px 12px 8px;min-height:120px;text-align:left;transition:transform .12s}.xdoor:active{transform:scale(.98)}.xdoor svg{width:96px;height:96px;overflow:visible}.xdoor .big{display:block;font-size:35px;line-height:.92}.xdoor small{display:block;font-size:16px;line-height:1.3;margin-top:6px}
 .go.inv{background:var(--paper);color:var(--ink)}.xres{margin-top:22px}.xres .list{margin-top:12px}.xres .card+.card{margin:0}.card.row,.xres li.card{--x:#151515}
 #mapS{display:block;width:calc(100% + 40px);margin:0 -20px;height:auto;max-height:70vh}#mapS path{fill:#7E9CBF;cursor:pointer}#mapS .met{fill:#F78453}#mapS .on{fill:#EBF542}#mapS .b{fill:none;stroke:#1D4C86;stroke-width:1.2;vector-effect:non-scaling-stroke;pointer-events:none}
-.lgd{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px;margin-top:10px}.key i{display:inline-block;width:16px;height:16px;border-radius:3px;margin-right:7px;vertical-align:-2px}.zh{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:12px}.zh h2{color:var(--t)}.zh b{white-space:nowrap}#xh:focus{outline:0}#xh{scroll-margin-top:16px}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px;margin-top:10px}.key i{display:inline-block;width:16px;height:16px;border-radius:3px;margin-right:7px;vertical-align:-2px}.zh{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:12px}.zh h2{color:var(--t)}.zh b{white-space:nowrap}#xh:focus{outline:0}#xh{scroll-margin-top:16px}
 .yr{font:900 min(33vw,150px)/.82 GN Titoli,Impact,sans-serif;letter-spacing:-.02em;margin:26px 0 12px;white-space:nowrap}.yr.long{font-size:min(17vw,110px)}input[type=range]{display:block;width:100%;height:48px;margin:0;accent-color:#151515;touch-action:pan-y}.yb{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:4px}.yb .go{min-height:52px;font-size:17px;gap:7px}.yb .go:disabled{opacity:1;background:none;color:inherit;border:2.5px solid currentColor;cursor:default}
 .slots{display:grid;gap:14px}.chain{margin:18px 0}.chain .end b{font:900 28px/.95 GN Titoli,Impact,sans-serif;text-transform:uppercase}.chain .thu{border:2px solid var(--paper)}.hop{display:grid;grid-template-columns:72px 1fr;gap:13px}.hop i{width:5px;min-height:56px;background:#151515;margin:0 auto}.hop span{align-self:center;padding:10px 0;font-size:16px}
 .room{display:flex;gap:12px;overflow-x:auto;margin:0 -20px;padding:4px 20px 14px;scroll-snap-type:x mandatory;scroll-padding:20px}.room li{flex:0 0 min(78%,300px);scroll-snap-align:start}.room p{margin-top:9px;font-size:16px;line-height:1.35}.room .p{animation:none}
 @media(min-width:900px){.xdoors{grid-template-columns:1fr 1fr}.xdoor{min-height:190px;grid-template-columns:150px 1fr}.xdoor svg{width:150px;height:150px}.xdoor .big{font-size:56px}.slots{grid-template-columns:1fr 1fr}.chain{max-width:640px}.room{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible;margin:0;padding:4px 0 14px}#mapS{width:100%;margin:0}.yb,.xres>.go,.slots+.go{max-width:560px}}
 .views .chip[aria-pressed=true]{background:#EBF542;color:var(--ink);border-color:#EBF542}.room .tile{border:2px solid var(--paper)}
-#splash{position:fixed;inset:0;display:grid;place-content:center;gap:10px;text-align:center;background:#285C2B;color:#FFF6E4}#splash b{font:900 min(17vw,96px)/.84 GN Titoli,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;color:#F8AFD6}
+#splash{position:absolute;inset:0;display:grid;place-content:center;gap:10px;text-align:center;background:#285C2B;color:#FFF6E4}#splash b{font:900 min(17vw,96px)/.84 GN Titoli,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;color:#F8AFD6}
 @media(min-width:700px){.day .tile{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:20px}.day .tile .big{font-size:54px}.day .tile div{padding:22px 26px 22px 14px}.day .tile .col{margin:0;width:100%}}
 @media(max-width:480px){.day .fb .end{grid-template-columns:1fr;gap:6px;justify-items:start}.day .fb .go{width:100%;order:-1}}
 .face{background:#1D4C86;color:var(--paper);--x:#FFF6E4;display:grid;grid-template-columns:64px 1fr;gap:14px 16px;align-items:center}.face .say{grid-column:1/-1}.face svg{width:64px;fill:#F0602F}.face .big{font-size:40px;color:#EBF542;margin-bottom:9px;overflow-wrap:anywhere;hyphens:auto}.face p{font-size:18px;line-height:1.45}.face small{display:block;margin-top:11px;font-size:15px}
@@ -157,9 +157,9 @@ let LANG = 'en'; try { const l = localStorage.getItem(LKEY); if (LANGS.includes(
 const NAMES = { 'Autore ignoto': 'Unknown artist', 'Autori ignoti': 'Unknown artists', 'Andrej Tarkovskij': 'Andrei Tarkovsky', 'Caetano Veloso, Gilberto Gil e altri': 'Caetano Veloso, Gilberto Gil and others', 'Telescopio spaziale Hubble': 'Hubble Space Telescope', 'Equipaggio dell’Apollo 17': 'Apollo 17 crew', 'Sonda Voyager 1, NASA': 'Voyager 1 probe, NASA', 'nessuna restrizione nota': 'no known restrictions' };
 const nameL = n => LANG === 'en' && NAMES[n] || n;
 const STR = { en: {
-  tabEx: 'Explore', ex: { t: 'Explore', s: 'Four other ways in, when you don’t know what you’re looking for.', mapT: 'Map', mapS: 'Tap a part of the world and see what comes from there.', timeT: 'Timeline', timeS: 'What was being made in the same year.', pathT: 'From here to there', pathS: 'Pick two distant works: I’ll find a way from one to the other.', roomsT: 'Rooms', roomsS: 'Small exhibitions, eight works at a time.',
+  tabEx: 'Explore', ex: { t: 'Explore', s: 'Four other ways in, when you don’t know what you’re looking for.', mapT: 'Map', mapS: 'Tap a part of the world and see what comes from there.', timeT: 'Timeline', timeS: 'What was being made in the same years.', pathT: 'From here to there', pathS: 'Pick two distant works: I’ll find a way from one to the other.', roomsT: 'Rooms', roomsS: 'Small exhibitions, eight works at a time.',
     met: 'So far you’ve met works from {n} areas out of {m}.', met1: 'you know something', met0: 'still to discover', view: 'Part of the map', views: { world: 'World', europe: 'Europe', asia: 'Asia', africa: 'Africa', americas: 'Americas' }, area: 'Area', pickArea: 'Choose an area', tapArea: 'Tap the map, or choose an area from the list.', surprise: 'Surprise me from here', zoneTime: 'See it on the timeline', noneHere: 'Nothing here with these filters yet. Try another art.',
-    where: 'Where', anywhere: 'Anywhere', year: 'Year', start: 'Beginning', end: 'Today', bc: '{y} BC', a: 'From', b: 'To', slotP: 'Title or creator', change: 'Change', changeA: 'Change {t}', pair: 'Choose two for me', stops: 'Stops in between: {n}', reroute: 'Find another way', noPath: 'I can’t find a way between these two.', samePath: 'It’s the same work twice: change one of them.', close: 'Close in many small ways.', week: 'Room of the week', roomN: '{n} works, {m} arts.', nextRoom: 'Next room', allRooms: 'All the rooms' },
+    where: 'Where', anywhere: 'Anywhere', year: 'Years', start: 'Beginning', end: 'Today', bc: '{y} BC', a: 'From', b: 'To', slotP: 'Title or creator', change: 'Change', changeA: 'Change {t}', pair: 'Choose two for me', stops: 'Stops in between: {n}', reroute: 'Find another way', noPath: 'I can’t find a way between these two.', samePath: 'It’s the same work twice: change one of them.', close: 'Close in many small ways.', week: 'Room of the week', roomN: '{n} works, {m} arts.', nextRoom: 'Next room', allRooms: 'All the rooms' },
   app: 'Good Nose', skip: 'Skip to content', nav: 'Sections', tabHome: 'Picks', tabCat: 'Catalogue', tabNote: 'Notebook', back: 'Back', restart: 'Start over',
   noStore: 'This browser won’t let me save: your answers will be lost when you close it.', dataErr: 'The saved data was unreadable. I set a copy aside and started from scratch.',
   homeT: 'Follow your nose', dayT: 'Work of the day', homeResume: 'Resume: {t}', intro: 'I help you find something worth watching, reading, hearing or looking at. I know {n} works from seven arts, and I learn your taste from your answers.', howL: 'How does it work?', kindQ: 'What would you like?', suggest: 'Suggest one for me', suggestS: 'Based on what you like', tailored: 'Tailored', tailoredS: 'Mood, time, popularity', this: 'This or that', thisS: 'Six quick choices',
@@ -199,9 +199,9 @@ const STR = { en: {
   err: { empty: 'Paste the backup text first.', json: 'This isn’t a valid backup: the text is incomplete or damaged. Nothing has changed.', app: 'This text doesn’t come from Good Nose. Nothing has changed.', version: 'This backup comes from a version I don’t know. Nothing has changed.', content: 'The backup contains invalid data. Nothing has changed.' },
   erase: 'Erase everything', eraseS: 'Deletes answers, notes and taste from this device.', eraseQ: 'Erase everything?', eraseQS: 'This removes {n} answers, {m} notes and everything I’ve understood about you. It can’t be undone.', eraseY: 'Erase for good', erased: 'Everything erased.', cancel: 'Cancel'
 }, it: {
-  tabEx: 'Esplora', ex: { t: 'Esplora', s: 'Altri quattro ingressi, per quando non sai che cosa stai cercando.', mapT: 'Cartina', mapS: 'Tocca una parte del mondo e vedi che cosa viene da lì.', timeT: 'Linea del tempo', timeS: 'Che cosa nasceva nello stesso anno.', pathT: 'Da qui a lì', pathS: 'Scegli due opere lontane: trovo la strada dall’una all’altra.', roomsT: 'Stanze', roomsS: 'Piccole mostre, otto opere alla volta.',
+  tabEx: 'Esplora', ex: { t: 'Esplora', s: 'Altri quattro ingressi, per quando non sai che cosa stai cercando.', mapT: 'Cartina', mapS: 'Tocca una parte del mondo e vedi che cosa viene da lì.', timeT: 'Linea del tempo', timeS: 'Che cosa nasceva negli stessi anni.', pathT: 'Da qui a lì', pathS: 'Scegli due opere lontane: trovo la strada dall’una all’altra.', roomsT: 'Stanze', roomsS: 'Piccole mostre, otto opere alla volta.',
     met: 'Finora hai incontrato opere di {n} zone su {m}.', met1: 'conosci qualcosa', met0: 'ancora da scoprire', view: 'Parte della cartina', views: { world: 'Mondo', europe: 'Europa', asia: 'Asia', africa: 'Africa', americas: 'Americhe' }, area: 'Zona', pickArea: 'Scegli una zona', tapArea: 'Tocca la cartina, o scegli una zona dall’elenco.', surprise: 'Sorprendimi da qui', zoneTime: 'Guardala sulla linea del tempo', noneHere: 'Con questi filtri qui non c’è ancora niente. Prova un’altra arte.',
-    where: 'Dove', anywhere: 'Ovunque', year: 'Anno', start: 'Inizio', end: 'Oggi', bc: '{y} a.C.', a: 'Da', b: 'A', slotP: 'Titolo o autore', change: 'Cambia', changeA: 'Cambia {t}', pair: 'Scegline due per me', stops: 'Tappe in mezzo: {n}', reroute: 'Trova un’altra strada', noPath: 'Fra queste due non trovo una strada.', samePath: 'È la stessa opera due volte: cambiane una.', close: 'Vicine in tante piccole cose.', week: 'Stanza della settimana', roomN: '{n} opere, {m} arti.', nextRoom: 'Stanza dopo', allRooms: 'Tutte le stanze' },
+    where: 'Dove', anywhere: 'Ovunque', year: 'Anni', start: 'Inizio', end: 'Oggi', bc: '{y} a.C.', a: 'Da', b: 'A', slotP: 'Titolo o autore', change: 'Cambia', changeA: 'Cambia {t}', pair: 'Scegline due per me', stops: 'Tappe in mezzo: {n}', reroute: 'Trova un’altra strada', noPath: 'Fra queste due non trovo una strada.', samePath: 'È la stessa opera due volte: cambiane una.', close: 'Vicine in tante piccole cose.', week: 'Stanza della settimana', roomN: '{n} opere, {m} arti.', nextRoom: 'Stanza dopo', allRooms: 'Tutte le stanze' },
   app: 'Good Nose', skip: 'Vai al contenuto', nav: 'Sezioni', tabHome: 'Consigli', tabCat: 'Catalogo', tabNote: 'Taccuino', back: 'Indietro', restart: 'Ricomincia',
   noStore: 'Il browser non permette di salvare: le risposte si perderanno alla chiusura.', dataErr: 'I dati salvati erano illeggibili. Ne ho messa da parte una copia e sono ripartito da zero.',
   homeT: 'Segui il naso', dayT: 'Opera del giorno', homeResume: 'Riprendi: {t}', intro: 'Ti aiuto a trovare qualcosa che valga la pena guardare, leggere o ascoltare. Conosco {n} opere di sette arti, e imparo i tuoi gusti dalle risposte.', howL: 'Come funziona?', kindQ: 'Che cosa ti va?', suggest: 'Consigliami un’opera', suggestS: 'In base a quello che ti piace', tailored: 'Su misura', tailoredS: 'Umore, tempo, popolarità', this: 'Questo o quello', thisS: 'Sei scelte rapide',
@@ -1149,7 +1149,7 @@ const TABS = [['home', 'tabHome', `<svg viewBox="0 0 88 104" aria-hidden="true">
 function render(moved) {
   const v = V[cur.r](cur.p), b = document.body, m = $('main');
   const f = !moved && document.activeElement?.dataset?.f, y = moved ? Z.y[cur.i] || 0 : scrollY;
-  b.style.cssText = `--g:${v.g[0]};--t:${v.g[1]};--x:${v.g[2]}`; b.classList.add('hasnav'); $('#tc').content = v.g[0];
+  b.style.cssText = `--g:${v.g[0]};--t:${v.g[1]};--x:${v.g[2]}`; b.classList.add('hasnav'); $('#tc').content = document.documentElement.style.backgroundColor = v.g[0]; // il telefono ne ricava la striscia sotto la barra
   document.title = v.title + ' · ' + S0.app;
   $('#warn').innerHTML = !storeOk || dataErr ? `<p class="warn">${!storeOk ? S0.noStore : S0.dataErr}</p>` : '';
   m.className = (v.cls || '') + (moved ? '' : ' still');
@@ -1279,14 +1279,16 @@ const inZone = z => WORKS.filter(e => E.arr(e.scene).includes(z)), zoneN = {}; f
 const ZONES = LAB.tags.scene.filter(z => zoneN[z.id]), num1 = n => n.toLocaleString(LANG), works = n => n === 1 ? S0.works1 : t(S0.worksN, { n: num1(n) });
 // zone già incontrate: dove c'è un'opera che la persona conosce
 const metZones = () => new Set(S.log.filter(x => ['liked', 'soso', 'disliked', 'known'].includes(x.a)).flatMap(x => E.arr(ent(x.id).scene)));
-const yearL = y => y < 0 ? t(X0().bc, { y: num1(-y) }) : String(y);
+/* Linea del tempo a gruppi: decenni dal 1800, secoli dal 1000, poi il primo millennio e l'avanti Cristo. Un gruppo si chiama col suo primo anno. */
+const eraOf = y => y < 0 ? -1 : y < 1000 ? 1 : y < 1800 ? Math.floor(y / 100) * 100 : Math.floor(y / 10) * 10;
+const eraL = g => g < 0 ? t(X0().bc, { y: '' }).trim() : g === 1 ? '1–999' : g < 1800 ? `${g}–${g + 99}` : `${g}–${String(g + 9).slice(2)}`;
 const exRows = (l, n) => `<ul class="list cols">${l.slice(0, n).map(e => `<li class="card">${row(e, stampTxt(e.id))}</li>`).join('')}</ul>${l.length > n ? `<button class="go line gap" data-do="exmore" data-f="exmore">${t(S0.more24, { n: Math.min(PAGE, l.length - n) })}</button>` : ''}`;
 const opts = (l, v) => l.map(([k, n]) => `<option value="${esc(k)}" ${k === v ? 'selected' : ''}>${esc(n)}</option>`).join('');
 const artSel = v => `<label>${S0.art}<select class="field" data-ch2="art" data-f="xart">${opts([['', S0.all], ...LAB.tags.art.map(x => [x.id, L(x)])], v || '')}</select></label>`;
 const byName = l => l.slice().sort((a, b) => L(a).localeCompare(L(b), LANG));
 const VIEW = { world: '0 20 1050 440', europe: '410 62 180 144', asia: '570 75 400 320', africa: '400 175 275 220', americas: '40 60 430 400' };
 const colour = { map: [C.blu, C.giallo, PAPER], time: [C.arancio, INK, INK], path: [C.rosa, C.blu, INK], rooms: [C.vino, C.sabbia, PAPER] };
-const yearsOf = p => { const l = WORKS.filter(e => (!p.zone || E.arr(e.scene).includes(p.zone)) && (!p.art || e.art === p.art)), y = [...new Set(l.map(e => e.year))].sort((a, b) => a - b); return { l, y }; };
+const yearsOf = p => { const l = WORKS.filter(e => (!p.zone || E.arr(e.scene).includes(p.zone)) && (!p.art || e.art === p.art)), y = [...new Set(l.map(e => eraOf(e.year)))].sort((a, b) => a - b); return { l, y }; };
 // l'anno scelto o, se con questi filtri non c'è, il più vicino
 const nearest = (y, v) => y.reduce((a, b) => Math.abs(b - v) < Math.abs(a - v) ? b : a, y[0]);
 const weekRoom = () => (Date.now() / 6048e5 | 0) % ROOMS.length;
@@ -1310,11 +1312,11 @@ Object.assign(V, {
     const { l, y } = yearsOf(p);
     const fil = `<div class="sel"><label>${X0().where}<select class="field" data-ch2="zone" data-f="xzone">${opts([['', X0().anywhere], ...byName(ZONES).map(x => [x.id, L(x)])], p.zone || '')}</select></label>${artSel(p.art)}</div>`;
     if (!y.length) return { g: colour.time, title: X0().timeT, html: topBar() + `<div class="wrap">${h1(X0().timeT, size(X0().timeT))}<p style="margin-bottom:14px">${X0().timeS}</p>${fil}<p class="xres" role="status">${X0().noneHere}</p></div>` };
-    const now = nearest(y, p.year ?? 1922), i = y.indexOf(now), w = mixed(l.filter(e => e.year === now));
+    const now = nearest(y, eraOf(p.year ?? 1922)), i = y.indexOf(now), w = mixed(l.filter(e => eraOf(e.year) === now));
     return { g: colour.time, title: X0().timeT, html: topBar() + `<div class="wrap">${h1(X0().timeT, size(X0().timeT))}<p style="margin-bottom:14px">${X0().timeS}</p>${fil}
-      <p class="yr${yearL(now).length > 5 ? ' long' : ''}" id="yr">${yearL(now)}</p><label class="sr" for="yrng">${X0().year}</label><input type="range" id="yrng" data-f="yrng" data-in="year" min="0" max="${y.length - 1}" value="${i}" aria-valuetext="${yearL(now)}">
-      <div class="yb"><button class="go plain" data-do="ystep" data-v="-1" data-f="yprev" ${i ? '' : 'disabled'}><span aria-hidden="true">← </span>${i ? yearL(y[i - 1]) : X0().start}</button><button class="go plain" data-do="ystep" data-v="1" data-f="ynext" ${i < y.length - 1 ? '' : 'disabled'}>${i < y.length - 1 ? yearL(y[i + 1]) : X0().end}<span aria-hidden="true"> →</span></button></div>
-      <section class="xres" id="yres"><p style="margin-bottom:10px" role="status"><b>${yearL(now)}: ${works(w.length)}</b></p>${exRows(w, p.n || FEW)}</section></div>` };
+      <p class="yr${eraL(now).length > 5 ? ' long' : ''}" id="yr">${eraL(now)}</p><label class="sr" for="yrng">${X0().year}</label><input type="range" id="yrng" data-f="yrng" data-in="year" min="0" max="${y.length - 1}" value="${i}" aria-valuetext="${eraL(now)}">
+      <div class="yb"><button class="go plain" data-do="ystep" data-v="-1" data-f="yprev" ${i ? '' : 'disabled'}><span aria-hidden="true">← </span>${i ? eraL(y[i - 1]) : X0().start}</button><button class="go plain" data-do="ystep" data-v="1" data-f="ynext" ${i < y.length - 1 ? '' : 'disabled'}>${i < y.length - 1 ? eraL(y[i + 1]) : X0().end}<span aria-hidden="true"> →</span></button></div>
+      <section class="xres" id="yres"><p style="margin-bottom:10px" role="status"><b>${eraL(now)}: ${works(w.length)}</b></p>${exRows(w, p.n || FEW)}</section></div>` };
   },
   path(p) {
     const slot = k => {
@@ -1354,7 +1356,7 @@ Object.assign(DO, {
     Z.sur = [...(Z.sur || []), q[i].id].slice(-60); go('e', { id: q[i].id });
   },
   zonetime: () => go('time', { zone: cur.p.zone, art: cur.p.art }),
-  ystep(v) { const { y } = yearsOf(cur.p), i = y.indexOf(nearest(y, cur.p.year ?? 1922)) + +v; if (y[i] == null) return; again({ year: y[i], n: 0 }); },
+  ystep(v) { const { y } = yearsOf(cur.p), i = y.indexOf(nearest(y, eraOf(cur.p.year ?? 1922))) + +v; if (y[i] == null) return; again({ year: y[i], n: 0 }); },
   slot(v, el) { again({ [el.dataset.k]: v, ids: null, seen: [] }); if (cur.p.a && cur.p.b) toRes(); else $(cur.p.a ? '#pb' : '#pa')?.focus(); },
   unslot(k) { again({ [k]: '', ids: null, seen: [] }); $('#p' + k).focus(); },
   pair() { const l = WORKS.filter(e => e.scales.fame >= 4), a = some(l), b = some(l.filter(e => e.art !== a.art)); again({ a: a.id, b: b.id, ids: null, seen: [] }); toRes(); },
@@ -1367,7 +1369,7 @@ let yT; document.addEventListener('input', ev => {
   const el = ev.target, k = el.dataset.in;
   if (k === 'slot') { const q = el.value, i = el.dataset.k; $('#r' + i).innerHTML = slotList(i, q); $('#c' + i).textContent = t(S0.res, { n: $('#r' + i).querySelectorAll('button').length }); }
   // mentre si trascina cambia solo il numero; l'elenco si aggiorna appena ci si ferma
-  if (k === 'year') { const { y } = yearsOf(cur.p), v = y[el.value]; $('#yr').textContent = yearL(v); $('#yr').classList.toggle('long', yearL(v).length > 5); el.setAttribute('aria-valuetext', yearL(v)); clearTimeout(yT); const c = cur.i; yT = setTimeout(() => c === cur.i && cur.r === 'time' && again({ year: v, n: 0 }), 160); }
+  if (k === 'year') { const { y } = yearsOf(cur.p), v = y[el.value]; $('#yr').textContent = eraL(v); $('#yr').classList.toggle('long', eraL(v).length > 5); el.setAttribute('aria-valuetext', eraL(v)); clearTimeout(yT); const c = cur.i; yT = setTimeout(() => c === cur.i && cur.r === 'time' && again({ year: v, n: 0 }), 160); }
 });
 boot();
 
