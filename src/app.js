@@ -74,13 +74,21 @@ const h1 = (s, st = '') => `<h1 tabindex="-1" style="${st}">${esc(s)}</h1>`;
 function size(s, wide) { const w = Math.max(...s.split(/[\s-]+/).map(x => x.length + .35 * (m => m * (x.length > 7 || m > 1))((x.match(/[mw]/gi) || []).length) + .8 * (x.match(/[ōū]/gi) || []).length)), n = s.length, cap = n < 11 ? 112 : n < 20 ? 88 : n < 34 ? 68 : 54; return `font-size:min(${cap}px,${(wide ? 95 : 178) / Math.max(w, 4)}vw)`; }
 const kindSel = () => S.opt.art || '';
 // tipo, genere e periodo scelti nella pagina iniziale: valgono per il consiglio, le coppie e le domande
-const chosen = () => kindSel() ? { art: kindSel(), genre: S.opt.genre || undefined, age: S.opt.age || undefined } : {};
-const ageN = a => S0.ages[a] || a;
+const chosen = () => kindSel() ? { art: kindSel(), genre: S.opt.genre, age: S.opt.age } : {};
+const ageN = a => S0.ages[a] || a, genreN = g => lab('genre:' + g);
+// restano solo i generi e i periodi che insieme esistono nell'arte scelta; quello appena toccato comanda
+function prune(first = 'genre') {
+  for (const k of first === 'genre' ? ['genre', 'age'] : ['age', 'genre']) {
+    const o = k === first ? {} : S.opt, n = kindSel() ? E.narrow(kindSel(), k === 'age' ? o.genre : undefined, k === 'genre' ? o.age : undefined) : { genres: [], ages: [] };
+    const l = E.arr(S.opt[k]).filter(x => n[k + 's'].some(y => y[0] === x)); if (l.length) S.opt[k] = l; else delete S.opt[k];
+  }
+}
+let opened = {};
 function fine() {
   if (!kindSel()) return '';
-  const { genre, age } = chosen(), { genres, ages } = E.narrow(kindSel(), genre, age);
-  const sel = (k, name, any, l, v) => `<label>${name}<select class="field" data-pick="${k}" data-f="p${k}"><option value="">${any}</option>${l.map(([x, n, c]) => `<option value="${x}" ${x === v ? 'selected' : ''}>${esc(n)} (${c.toLocaleString(LANG)})</option>`).join('')}</select></label>`;
-  return `<div class="sel">${sel('genre', S0.genreQ, S0.anyGenre, genres.map(([x, c]) => [x, lab('genre:' + x), c]).sort((a, b) => a[1].localeCompare(b[1], LANG)), genre)}${sel('age', S0.ageQ, S0.anyAge, ages.map(([x, c]) => [x, ageN(x), c]), age)}</div>`;
+  const { art, genre, age } = chosen(), { genres, ages } = E.narrow(art, genre, age);
+  const set = (k, name, any, l, v) => { const on = l.filter(x => v.includes(x[0])).map(x => x[1]); return `<details class="pk" data-k="${k}" ${opened[k] ? 'open' : ''}><summary data-f="p${k}"><b>${name}</b><span>${esc(on.length ? on.join(', ') : any)}</span></summary><div class="arts" role="group" aria-label="${name}"><button class="chip${v.length ? '' : ' on'}" aria-pressed="${!v.length}" data-do="pickF" data-v="" data-k="${k}" data-f="${k}:">${any}</button>${l.map(([x, n, c]) => `<button class="chip${v.includes(x) ? ' on' : ''}" aria-pressed="${v.includes(x)}" data-do="pickF" data-v="${x}" data-k="${k}" data-f="${k}:${x}">${esc(n)} <small>${c.toLocaleString(LANG)}</small></button>`).join('')}</div></details>`; };
+  return set('genre', S0.genreQ, S0.anyGenre, genres.map(([x, c]) => [x, genreN(x), c]).sort((a, b) => a[1].localeCompare(b[1], LANG)), E.arr(genre)) + set('age', S0.ageQ, S0.anyAge, ages.map(([x, c]) => [x, ageN(x), c]), E.arr(age));
 }
 // un'immagine non è lenta né lunga: per quadri, foto e sculture alcune scale e alcuni motivi cambiano nome o spariscono
 const VISUAL = ['painting', 'photo', 'sculpture'], forArt = (d, e) => e && d.visual && VISUAL.includes(e.art) ? { ...d, ...d.visual } : d;
@@ -332,11 +340,13 @@ const DO = {
   suggest: () => recommend({ distance: 'close', ...chosen() }),
   kind(v) {
     S.opt.art = v;
-    // il genere e il periodo restano solo se nella nuova arte esistono
-    const has = (l, x) => l.some(y => y[0] === x);
-    if (!v || !has(E.narrow(v, '', '').genres, S.opt.genre)) delete S.opt.genre;
-    if (!v || !has(E.narrow(v, S.opt.genre, '').ages, S.opt.age)) delete S.opt.age;
-    save(); $('#fine').innerHTML = fine(); document.querySelectorAll('.ctl .chip').forEach(b => { b.setAttribute('aria-pressed', b.dataset.v === v); b.classList.toggle('on', b.dataset.v === v); });
+    prune();
+    save(); $('#fine').innerHTML = fine(); document.querySelectorAll('.ctl [data-do=kind]').forEach(b => { b.setAttribute('aria-pressed', b.dataset.v === v); b.classList.toggle('on', b.dataset.v === v); });
+  },
+  // genere e periodo: se ne possono accendere più d'uno; il primo pulsante li spegne tutti
+  pickF(v, el) {
+    const k = el.dataset.k, l = E.arr(S.opt[k]); S.opt[k] = !v ? [] : l.includes(v) ? l.filter(x => x !== v) : [...l, v];
+    prune(k); save(); $('#fine').innerHTML = fine(); document.querySelector(`#fine [data-f="${k}:${v}"]`)?.focus({ preventScroll: true });
   },
   how: () => go('how'),
   quiz() { Z.quiz = { a: {}, txt: '', kind: chosen(), steps: ['feel', 'time', ...(S.log.filter(x => x.a === 'liked').length >= 3 ? [] : ['love']), ...(kindSel() ? [] : ['art']), 'fame', 'distance'] }; go('q', { i: 0 }); },
@@ -394,10 +404,11 @@ document.addEventListener('click', ev => {
   const d = a.dataset; if (a.tagName === 'A') ev.preventDefault();
   if (d.do) DO[d.do](d.v, a); else if (d.e) go('e', { id: d.e }); else if (d.tab !== cur.r) go(d.tab, d.tab === 'cat' ? { ...Z.cat } : {}); else scrollTo(0, 0);
 });
+// un pannello aperto resta aperto quando la pagina si ridisegna
+document.addEventListener('toggle', ev => { const k = ev.target.dataset?.k; if (k && ev.target.isConnected) opened[k] = ev.target.open; }, true);
 document.addEventListener('change', ev => {
   const d = ev.target.dataset, v = ev.target.value;
   if (d.ch) setCat({ [d.ch]: v });
-  if (d.pick) { if (v) S.opt[d.pick] = v; else delete S.opt[d.pick]; save(); $('#fine').innerHTML = fine(); $(`#fine [data-pick=${d.pick}]`).focus({ preventScroll: true }); }
 });
 let iT; document.addEventListener('input', ev => {
   const el = ev.target, k = el.dataset.in;
