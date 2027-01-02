@@ -150,7 +150,7 @@ const V = {
   },
   vs(p) {
     const v = Z.pairs; if (!v) return V.home();
-    const side = id => { const e = ent(id); return `<button class="side" style="${css(e)};background:${LOOK[e.art][0]};color:${LOOK[e.art][2]}" data-do="choose" data-v="${id}" data-f="c${id}">${collage(e, E.W, 1)}<span><span class="big" style="color:${LOOK[e.art][1]};${T(e).length > 26 ? 'font-size:27px' : ''}">${esc(T(e))}</span><small><b>${esc(kindOf(e))}.</b> ${esc(L(e.hook))}</small></span></button>`; };
+    const side = id => { const e = ent(id); return `<button class="side" style="${css(e)};background:${LOOK[e.art][0]};color:${LOOK[e.art][2]}" data-do="choose" data-v="${id}" data-f="c${id}">${collage(e, E.W, 1)}<span><span class="big" style="color:${LOOK[e.art][1]};${T(e).length > 26 ? 'font-size:27px' : ''}">${esc(T(e))}</span><small class="who"><b>${esc(by(e))}</b></small><small>${esc(kindOf(e))}. ${esc(L(e.hook))}</small></span></button>`; };
     const [a, b] = v.list[p.i];
     return { g: [C.sabbia, INK, INK], cls: 'vsm', title: S0.thisQ, html: topBar(`<h1 tabindex="-1" style="font-size:27px;color:inherit">${S0.thisQ}</h1><span>${t(S0.of, { a: p.i + 1, b: v.list.length })}</span>`) + `<div class="vs">${side(a)}<button class="mid" data-do="choose" data-v="" data-f="none">${S0.neither}</button>${side(b)}</div>` };
   },
