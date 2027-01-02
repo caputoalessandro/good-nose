@@ -10162,5 +10162,601 @@
 "titles": {},
 "ids": {},
 "n": 5
+},
+"ducks-two-years-in-the-oil-sands": {
+"q": "Q115818130",
+"creator": "Q6375363",
+"ty": [
+"graphic novel",
+"literary work"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Ducks"
+},
+"ids": {
+"openlibrary": "OL27043624W"
+},
+"n": 5
+},
+"the-vision": {
+"q": "Q109104652",
+"creator": "Q23664009",
+"ty": [
+"limited series"
+],
+"years": [
+2016
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"mister-miracle": {
+"q": "Q109104653",
+"creator": "Q23664009",
+"ty": [
+"limited series"
+],
+"years": [
+2018
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"house-of-x-and-powers-of-x": {
+"q": "Q85767469",
+"creator": "Q3809926",
+"ty": [
+"Wikimedia article covering multiple topics"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"immortal-hulk": {
+"q": "Q127325006",
+"creator": "Q4703791",
+"ty": [
+"comic book"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"something-is-killing-the-children": {
+"q": "Q96406003",
+"creator": "Q20744752",
+"ty": [
+"ongoing series"
+],
+"years": [
+2020
+],
+"d": 1,
+"titles": {
+"en": "Something Is Killing the Children"
+},
+"ids": {},
+"n": 5
+},
+"the-department-of-truth": {
+"q": "Q137177436",
+"creator": "Q20744752",
+"ty": [
+"ongoing series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"gideon-falls": {
+"q": "Q65117116",
+"creator": "Q1686329",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "Gideon Falls"
+},
+"ids": {},
+"n": 5
+},
+"doomsday-clock": {
+"q": "Q39073232",
+"creator": "Q1376074",
+"ty": [
+"limited series"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "Doomsday Clock"
+},
+"ids": {},
+"n": 10
+},
+"new-kid": {
+"q": "Q85788534",
+"creator": "Q16195018",
+"ty": [
+"graphic novel"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "New Kid"
+},
+"ids": {
+"openlibrary": "OL20152649W"
+},
+"n": 1
+},
+"dog-man": {
+"q": "Q56302682",
+"creator": "Q2550486",
+"ty": [
+"book series"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "Dog Man"
+},
+"ids": {},
+"n": 12
+},
+"lore-olympus": {
+"q": "Q96219608",
+"creator": "Q114978764",
+"ty": [
+"webcomic"
+],
+"years": [
+2017
+],
+"d": 1,
+"titles": {
+"en": "Lore Olympus"
+},
+"ids": {},
+"n": 5
+},
+"omniscient-readers-viewpoint": {
+"q": "Q124338944",
+"creator": "Q134440379",
+"ty": [
+"novel series"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"ko": "전지적 독자 시점"
+},
+"ids": {},
+"n": 11
+},
+"sweet-home": {
+"q": "Q103820430",
+"creator": null,
+"ty": [
+"manhwa series",
+"webtoon"
+],
+"years": [
+2017,
+2018
+],
+"d": 0,
+"titles": {
+"ko": "스위트홈"
+},
+"ids": {},
+"n": 9
+},
+"goodbye-eri": {
+"q": "Q111631438",
+"creator": "Q24864023",
+"ty": [
+"one-shot manga"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"ja": "さよなら絵梨"
+},
+"ids": {
+"openlibrary": "OL34323261W"
+},
+"n": 16
+},
+"undead-unluck": {
+"q": "Q96279092",
+"creator": "Q84463403",
+"ty": [
+"manga series"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"ja": "アンデッドアンラック"
+},
+"ids": {},
+"n": 18
+},
+"wind-breaker": {
+"q": "Q107040899",
+"creator": "Q117336919",
+"ty": [
+"manga series"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"ja": "WIND BREAKER"
+},
+"ids": {},
+"n": 16
+},
+"our-dreams-at-dusk": {
+"q": "Q48746922",
+"creator": "Q2336456",
+"ty": [
+"manga series"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"ja": "しまなみ誰そ彼"
+},
+"ids": {},
+"n": 12
+},
+"akane-banashi": {
+"q": "Q111437353",
+"creator": "Q69635182",
+"ty": [
+"manga series"
+],
+"years": [
+2022,
+2023,
+2024,
+2025,
+2026
+],
+"d": 0,
+"titles": {
+"ja": "あかね噺"
+},
+"ids": {},
+"n": 14
+},
+"daemons-of-the-shadow-realm": {
+"q": "Q111944796",
+"creator": "Q230962",
+"ty": [
+"manga series"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"ja": "黄泉のツガイ"
+},
+"ids": {},
+"n": 15
+},
+"choujin-x": {
+"q": "Q106810701",
+"creator": "Q11586892",
+"ty": [
+"manga series"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"ja": "超人X"
+},
+"ids": {},
+"n": 12
+},
+"rooster-fighter": {
+"q": "Q106647301",
+"creator": null,
+"ty": [
+"manga series"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"ja": "ニワトリ・ファイター"
+},
+"ids": {},
+"n": 8
+},
+"wandance": {
+"q": "Q101955070",
+"creator": "Q117453129",
+"ty": [
+"manga series"
+],
+"years": [
+2019,
+2020,
+2021,
+2022,
+2023,
+2024
+],
+"d": 0,
+"titles": {
+"ja": "ワンダンス"
+},
+"ids": {},
+"n": 11
+},
+"bl-metamorphosis": {
+"q": "Q65243052",
+"creator": "Q63213043",
+"ty": [
+"book series"
+],
+"years": [],
+"d": null,
+"titles": {
+"ja": "メタモルフォーゼの縁側"
+},
+"ids": {},
+"n": 8
+},
+"no-5": {
+"q": "Q2745366",
+"creator": "Q1504165",
+"ty": [
+"manga series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"scheletri": {
+"q": "Q111194613",
+"creator": "Q4024265",
+"ty": [
+"graphic novel"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"it": "Scheletri"
+},
+"ids": {
+"openlibrary": "OL32265740W"
+},
+"n": 1
+},
+"macerie-prime": {
+"q": "Q47088502",
+"creator": "Q4024265",
+"ty": [
+"comic"
+],
+"years": [],
+"d": null,
+"titles": {
+"it": "Macerie prime"
+},
+"ids": {
+"openlibrary": "OL20777174W"
+},
+"n": 1
+},
+"dimentica-il-mio-nome": {
+"q": "Q18397554",
+"creator": "Q4024265",
+"ty": [
+"graphic novel"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"it": "Dimentica il mio nome"
+},
+"ids": {
+"openlibrary": "OL24346541W"
+},
+"n": 1
+},
+"la-terra-dei-figli": {
+"q": "Q65560155",
+"creator": "Q1376125",
+"ty": [
+"comic book album",
+"graphic novel"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL27063552W"
+},
+"n": 2
+},
+"lastman": {
+"q": "Q18636865",
+"creator": "Q525269",
+"ty": [
+"comic book series"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"killing-and-dying": {
+"q": "Q25395223",
+"creator": "Q374401",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "Killing and Dying"
+},
+"ids": {
+"openlibrary": "OL20010496W"
+},
+"n": 2
+},
+"monica": {
+"q": "Q124313951",
+"creator": "Q712675",
+"ty": [
+"graphic novel"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"rusty-brown": {
+"q": "Q7382573",
+"creator": "Q1077842",
+"ty": [
+"comic"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {
+"openlibrary": "OL2841437W"
+},
+"n": 1
+},
+"roaming": {
+"q": "Q126164216",
+"creator": "Q16221210",
+"ty": [
+"graphic novel"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"gender-queer-a-memoir": {
+"q": "Q109266172",
+"creator": "Q99579757",
+"ty": [
+"graphic novel",
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Gender Queer"
+},
+"ids": {
+"openlibrary": "OL21337755W"
+},
+"n": 5
+},
+"berlin-lutes": {
+"q": "Q4892381",
+"creator": "Q176182",
+"ty": [
+"comic book series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"zai-zai-zai-zai": {
+"q": "Q23685911",
+"creator": "Q3063501",
+"ty": [
+"comic book album"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL24321756W"
+},
+"n": 1
+},
+"absolute-batman": {
+"q": "Q130858129",
+"creator": "Q322415",
+"ty": [
+"comic book"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 6
 }
 }

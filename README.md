@@ -45,7 +45,7 @@ Ogni opera ha in media 13 etichette (metodo, temi, tono, sensazione, movimento, 
 - **Identikit** (taccuino, `E.portrait` in `src/engine.js`): da tre opere piaciute o attraenti in su, un ritratto a parole e tre grafici (arti, epoche, carattere rispetto alla media del catalogo). Tutto si calcola sul dispositivo; un tratto si nomina solo se torna in almeno due opere, e quelli tolti dalla persona non compaiono.
 
 ## Il catalogo
-9648 schede. 263 vengono dal catalogo iniziale; le altre 9385 da `src/nuove/<arte>.txt`, una riga per opera.
+10052 schede. 263 vengono dal catalogo iniziale; le altre 9789 da `src/nuove/<arte>.txt`, una riga per opera.
 
 1. `python3 tools/verifica-fonti.py film` cerca ogni opera su Wikidata: titolo e autore devono coincidere, e segnala le date lontane o assenti. Le corrispondenze indicate a mano stanno in `src/nuove/indicati.json`.
 2. `python3 tools/candidati.py film` propone alternative per quelle senza riscontro.
@@ -53,6 +53,6 @@ Ogni opera ha in media 13 etichette (metodo, temi, tono, sensazione, movimento, 
 
 I testi della sezione “Background / Il contesto” stanno in `src/contesto/<arte>.txt` (`id|inglese|italiano`); per le opere senza un testo proprio la scheda usa quello generale di epoca e movimento, in `comuni.txt`. `python3 tools/contesto.py <arte>` elenca le opere che non hanno ancora un testo proprio.
 
-Titoli, autori e anni sono fatti; frasi, etichette, scale e legami "Our reading" sono letture. I legami delle 9385 schede nuove sono calcolati dai tratti in comune (frasi in `tools/legami.json`).
+Titoli, autori e anni sono fatti; frasi, etichette, scale e legami "Our reading" sono letture. I legami delle 9789 schede nuove sono calcolati dai tratti in comune (frasi in `tools/legami.json`).
 
 La popolarità (sesta cifra delle scale) è misurata, non stimata: visite alle pagine Wikipedia (QRank) e numero di lingue in cui l'opera ha una voce, confrontate con tutto il catalogo e con la stessa arte. Le etichette di movimento valgono solo per il loro periodo: "New Hollywood" fino ai primi anni Ottanta, "Hollywood classica" dal sonoro al 1964, "Accademica" solo per pittura e scultura; chi non sta in nessun movimento è "Fuori dai movimenti".

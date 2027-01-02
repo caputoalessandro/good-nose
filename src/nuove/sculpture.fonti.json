@@ -8961,5 +8961,475 @@
 "titles": {},
 "ids": {},
 "n": 7
+},
+"rumors-of-war": {
+"q": "Q85798167",
+"creator": "Q329092",
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"bouquet-of-tulips": {
+"q": "Q47686171",
+"creator": "Q297525",
+"ty": [
+"sculpture"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"alison-lapper-pregnant": {
+"q": "Q28836979",
+"creator": "Q355811",
+"ty": [
+"statue"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"a-sculpture-for-mary-wollstonecraft": {
+"q": "Q101529361",
+"creator": "Q3843128",
+"ty": [
+"sculpture"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"larc-de-triomphe-wrapped": {
+"q": "Q95434613",
+"creator": "Q158477",
+"ty": [
+"work of art"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "L'Arc de Triomphe, Wrapped"
+},
+"ids": {},
+"n": 6
+},
+"the-gates": {
+"q": "Q2919149",
+"creator": "Q158477",
+"ty": [
+"creative work",
+"installation artwork"
+],
+"years": [
+1979,
+2005
+],
+"d": 0,
+"titles": {
+"en": "The Gates"
+},
+"ids": {},
+"n": 6
+},
+"the-embrace": {
+"q": "Q116200888",
+"creator": "Q5648502",
+"ty": [
+"sculpture"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"spring-temple-buddha": {
+"q": "Q924174",
+"creator": null,
+"ty": [
+"Buddharupa",
+"Chinese AAAAA-rated tourist attraction",
+"colossal statue",
+"daibutsu"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 45
+},
+"utah-monolith": {
+"q": "Q102285438",
+"creator": null,
+"ty": [
+"metal sculpture",
+"unidentified object"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"treasures-from-the-wreck-of-the-unbeliev": {
+"q": "Q56302989",
+"creator": "Q294326",
+"ty": [
+"art exhibition"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"rain-room": {
+"q": "Q56289822",
+"creator": null,
+"ty": [],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"blood-swept-lands-and-seas-of-red": {
+"q": "Q18385481",
+"creator": "Q7150053",
+"ty": [
+"installation artwork"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"seven-magic-mountains": {
+"q": "Q124059502",
+"creator": "Q599273",
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"dismaland": {
+"q": "Q20853569",
+"creator": "Q133600",
+"ty": [
+"art exhibition"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 20
+},
+"fons-americanus": {
+"q": "Q105972676",
+"creator": "Q444277",
+"ty": [
+"sculpture"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"brick-house": {
+"q": "Q86753346",
+"creator": "Q16200002",
+"ty": [
+"sculpture"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"forever-marilyn": {
+"q": "Q5469415",
+"creator": "Q3182450",
+"ty": [
+"sculpture"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"unconditional-surrender": {
+"q": "Q7882903",
+"creator": "Q3182450",
+"ty": [
+"sculpture series"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"garuda-wisnu-kencana-statue": {
+"q": "Q12498977",
+"creator": "Q3270969",
+"ty": [
+"statue"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 17
+},
+"christ-the-protector": {
+"q": "Q106504831",
+"creator": null,
+"ty": [
+"colossal statue",
+"colossal statue of Jesus",
+"pilgrimage site",
+"statue"
+],
+"years": [
+2019
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"statue-of-belief": {
+"q": "Q113070852",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+2019
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 15
+},
+"cant-help-myself": {
+"q": "Q110343765",
+"creator": "Q2071021",
+"ty": [
+"work of art"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "Can't Help Myself"
+},
+"ids": {},
+"n": 6
+},
+"dirty-corner": {
+"q": "Q20926408",
+"creator": "Q327293",
+"ty": [
+"installation artwork",
+"sculpture"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"tree": {
+"q": "Q18328151",
+"creator": "Q221732",
+"ty": [
+"destroyed artwork",
+"installation artwork",
+"sculpture"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"nelsons-ship-in-a-bottle": {
+"q": "Q57838673",
+"creator": "Q4526104",
+"ty": [
+"ship in a bottle",
+"ship model",
+"work of art"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"him": {
+"q": "Q24045493",
+"creator": "Q655398",
+"ty": [
+"sculpture"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"en": "Him"
+},
+"ids": {},
+"n": 4
+},
+"l-o-v-e": {
+"q": "Q16570025",
+"creator": "Q655398",
+"ty": [
+"monument"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"womens-rights-pioneers-monument": {
+"q": "Q104646228",
+"creator": "Q6818908",
+"ty": [
+"sculpture"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "Women's Rights Pioneers Monument"
+},
+"ids": {},
+"n": 7
+},
+"der-bevolkerung": {
+"q": "Q1192518",
+"creator": "Q657647",
+"ty": [
+"installation artwork"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"sky-mirror": {
+"q": "Q2905846",
+"creator": "Q327293",
+"ty": [
+"sculpture series"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"dream": {
+"q": "Q5306269",
+"creator": "Q1396516",
+"ty": [
+"sculpture"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"new-york-city-waterfalls": {
+"q": "Q2476049",
+"creator": "Q365691",
+"ty": [
+"installation artwork"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"knife-angel": {
+"q": "Q96386131",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
 }
 }

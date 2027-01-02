@@ -26173,5 +26173,1046 @@
 "musicbrainz": "ae229bdd-2179-440c-bc78-acf0952914d4"
 },
 "n": 16
+},
+"mr-morale-the-big-steppers": {
+"q": "Q111653455",
+"creator": "Q130798",
+"ty": [
+"album"
+],
+"years": [
+2019,
+2022
+],
+"d": 0,
+"titles": {
+"en": "Mr. Morale & the Big Steppers"
+},
+"ids": {
+"musicbrainz": "6bd70eee-bd46-4738-851a-f50c19d8d6db"
+},
+"n": 21
+},
+"gnx": {
+"q": "Q131279728",
+"creator": "Q130798",
+"ty": [
+"album"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en": "GNX"
+},
+"ids": {
+"musicbrainz": "32cb822c-a14e-49ce-a169-f209c5f31e0f"
+},
+"n": 19
+},
+"sos": {
+"q": "Q115271946",
+"creator": "Q16210722",
+"ty": [
+"album"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "SOS"
+},
+"ids": {
+"musicbrainz": "1646286a-d0ad-4288-bfab-34b0fb7b22c1"
+},
+"n": 15
+},
+"javelin": {
+"q": "Q121990054",
+"creator": "Q319502",
+"ty": [
+"album"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en": "Javelin"
+},
+"ids": {
+"musicbrainz": "56dba069-d0a1-4353-b786-db6fc8269139"
+},
+"n": 3
+},
+"the-slow-rush": {
+"q": "Q76895455",
+"creator": "Q9619",
+"ty": [
+"album"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"mul": "The Slow Rush"
+},
+"ids": {
+"musicbrainz": "c6fc678e-e987-45c5-811c-e2bd09c8b902"
+},
+"n": 11
+},
+"utopia-bjork": {
+"q": "Q40334118",
+"creator": "Q42455",
+"ty": [
+"album"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "Utopia"
+},
+"ids": {
+"musicbrainz": "c137e1f0-00bf-4bee-8d69-631664b52d1f"
+},
+"n": 16
+},
+"fossora": {
+"q": "Q113664939",
+"creator": "Q42455",
+"ty": [
+"album"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "b1977359-d45c-4e49-8ae7-1dbbb37f0811"
+},
+"n": 14
+},
+"dirty-computer": {
+"q": "Q52213432",
+"creator": "Q234356",
+"ty": [
+"album"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "Dirty Computer"
+},
+"ids": {
+"musicbrainz": "c3b6435c-2698-4909-9879-d80439e180fe"
+},
+"n": 8
+},
+"be-the-cowboy": {
+"q": "Q55080282",
+"creator": "Q23761694",
+"ty": [
+"album"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "Be the Cowby"
+},
+"ids": {
+"musicbrainz": "18564a20-d557-4f7c-81e7-8d1d40a1be55"
+},
+"n": 8
+},
+"the-land-is-inhospitable-and-so-are-we": {
+"q": "Q121030391",
+"creator": "Q23761694",
+"ty": [
+"album"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en": "The Land Is Inhospitable and So Are We"
+},
+"ids": {
+"musicbrainz": "242741bf-182e-45d9-9276-5af8d1b31ad9"
+},
+"n": 6
+},
+"oil-of-every-pearls-un-insides": {
+"q": "Q55094184",
+"creator": "Q18161827",
+"ty": [
+"album"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "OIL OF EVERY PEARL'S UN-INSIDES"
+},
+"ids": {
+"musicbrainz": "e11aa3a6-9820-483c-98f8-603b5823178b"
+},
+"n": 8
+},
+"titanic-rising": {
+"q": "Q62515490",
+"creator": "Q26924937",
+"ty": [
+"album"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "b30447b9-8e32-4e98-a128-9c18d9378e8d"
+},
+"n": 8
+},
+"fetch-the-bolt-cutters": {
+"q": "Q89226844",
+"creator": "Q228968",
+"ty": [
+"album"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "Fetch the Bolt Cutters"
+},
+"ids": {
+"musicbrainz": "882db6d8-e28b-46ba-8a30-277e86fbddf7"
+},
+"n": 16
+},
+"punisher": {
+"q": "Q96419213",
+"creator": "Q24883319",
+"ty": [
+"album"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "Punisher"
+},
+"ids": {
+"musicbrainz": "cf75fd5a-ca84-4371-94d7-27410360f06b"
+},
+"n": 11
+},
+"the-record": {
+"q": "Q116609816",
+"creator": "Q60749106",
+"ty": [
+"album"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en": "the record"
+},
+"ids": {
+"musicbrainz": "1339f18d-220a-4405-8ae9-e52993b1ef70"
+},
+"n": 8
+},
+"rtj4": {
+"q": "Q96054303",
+"creator": "Q15052731",
+"ty": [
+"album"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "RTJ4"
+},
+"ids": {
+"musicbrainz": "46dc2b09-a6b1-4271-bf1d-01f3b3b95c23"
+},
+"n": 5
+},
+"rough-and-rowdy-ways": {
+"q": "Q93575200",
+"creator": "Q392",
+"ty": [
+"album"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "Rough and Rowdy Ways"
+},
+"ids": {
+"musicbrainz": "43b12592-d808-44de-a5df-ebd7c6b2b75c"
+},
+"n": 17
+},
+"promises": {
+"q": "Q106318794",
+"creator": "Q470617",
+"ty": [
+"album"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "Promises"
+},
+"ids": {
+"musicbrainz": "970f689d-1778-4953-b3ed-48d057625724"
+},
+"n": 4
+},
+"jubilee": {
+"q": "Q107095689",
+"creator": "Q28104185",
+"ty": [
+"album"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "Jubilee"
+},
+"ids": {
+"musicbrainz": "f4e55ff9-2fe6-417c-a631-f4cf528edc61"
+},
+"n": 6
+},
+"sometimes-i-might-be-introvert": {
+"q": "Q108395006",
+"creator": "Q6547427",
+"ty": [
+"album"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "Sometimes I Might Be Introvert"
+},
+"ids": {
+"musicbrainz": "e95de3f4-84db-4d24-8d06-fd970576a6ef"
+},
+"n": 4
+},
+"for-the-first-time": {
+"q": "Q105564108",
+"creator": "Q66759333",
+"ty": [
+"album"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "For the First Time"
+},
+"ids": {
+"musicbrainz": "968b13bb-026b-410e-831e-a7bb7418ea60"
+},
+"n": 5
+},
+"ants-from-up-there": {
+"q": "Q109570526",
+"creator": "Q66759333",
+"ty": [
+"album"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Ants from Up There"
+},
+"ids": {
+"musicbrainz": "d622ed70-ccc3-4658-8a0a-b7a2d577c28d"
+},
+"n": 8
+},
+"donda": {
+"q": "Q85771140",
+"creator": "Q15935",
+"ty": [
+"album"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "Donda"
+},
+"ids": {
+"musicbrainz": "7f4792fe-b563-4554-849a-95a89be71f84"
+},
+"n": 27
+},
+"dragon-new-warm-mountain-i-believe-in-yo": {
+"q": "Q110147318",
+"creator": "Q28228836",
+"ty": [
+"album"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Dragon New Warm Mountain I Believe in You"
+},
+"ids": {
+"musicbrainz": "d705a3ed-be7a-459c-ac74-58cddaf98576"
+},
+"n": 4
+},
+"preachers-daughter": {
+"q": "Q112980488",
+"creator": "Q105581073",
+"ty": [
+"album"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Preacher's Daughter"
+},
+"ids": {
+"musicbrainz": "5413753c-9404-4cb7-af0c-f3957a91487d"
+},
+"n": 11
+},
+"dawn-fm": {
+"q": "Q110400486",
+"creator": "Q2121062",
+"ty": [
+"album"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Dawn FM"
+},
+"ids": {
+"musicbrainz": "3344452a-3da9-4b4f-8954-ae23a86c2ecf"
+},
+"n": 27
+},
+"raven": {
+"q": "Q115634520",
+"creator": "Q17306137",
+"ty": [
+"album"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en": "Raven"
+},
+"ids": {
+"musicbrainz": "ac94c394-60af-44dd-be4e-8d8fae38ba74"
+},
+"n": 3
+},
+"desire-i-want-to-turn-into-you": {
+"q": "Q115819824",
+"creator": "Q17086369",
+"ty": [
+"album"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en": "Desire, I Want to Turn Into You"
+},
+"ids": {
+"musicbrainz": "20bbd8b3-35fa-4a29-9a94-13f4f01bf9ca"
+},
+"n": 8
+},
+"the-rise-and-fall-of-a-midwest-princess": {
+"q": "Q122955702",
+"creator": "Q110281146",
+"ty": [
+"album"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en": "The Rise and Fall of a Midwest Princess"
+},
+"ids": {
+"musicbrainz": "eda0f5d3-44eb-42cf-bcfd-5c9f93e05c7a"
+},
+"n": 16
+},
+"manana-sera-bonito": {
+"q": "Q116449029",
+"creator": "Q22001324",
+"ty": [
+"album"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"es": "Mañana será bonito"
+},
+"ids": {
+"musicbrainz": "a1ceb373-b802-4889-a20f-2039dab9c5ce"
+},
+"n": 7
+},
+"manning-fireworks": {
+"q": "Q130235483",
+"creator": "Q118994568",
+"ty": [
+"album"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en": "Manning Fireworks"
+},
+"ids": {
+"musicbrainz": "0c308741-7b98-4a36-b44e-1ba437b4e2c4"
+},
+"n": 1
+},
+"diamond-jubilee": {
+"q": "Q125688825",
+"creator": "Q97172324",
+"ty": [
+"album"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "442d3e54-f7f2-45b7-a743-61e0c2372284"
+},
+"n": 2
+},
+"debi-tirar-mas-fotos": {
+"q": "Q131564497",
+"creator": "Q44333953",
+"ty": [
+"album"
+],
+"years": [
+2025
+],
+"d": 0,
+"titles": {
+"es": "Debí tirar más fotos"
+},
+"ids": {
+"musicbrainz": "b3073a10-2d7c-484c-b387-e49ae629da3d"
+},
+"n": 19
+},
+"lux": {
+"q": "Q136542590",
+"creator": "Q28843759",
+"ty": [
+"album"
+],
+"years": [
+2025
+],
+"d": 0,
+"titles": {
+"la": "Lux"
+},
+"ids": {
+"musicbrainz": "bb3ec118-57df-4eb9-a8fe-a26a70a7dbe0"
+},
+"n": 16
+},
+"african-giant": {
+"q": "Q66005112",
+"creator": "Q17305712",
+"ty": [
+"album"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "African Giant"
+},
+"ids": {
+"musicbrainz": "84444c7d-ef0e-433e-b649-72f71c054eb6"
+},
+"n": 3
+},
+"made-in-lagos": {
+"q": "Q105062756",
+"creator": "Q16233663",
+"ty": [
+"album"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "a29e4711-741e-4576-af2d-bf00ab8a5538"
+},
+"n": 2
+},
+"afrique-victime": {
+"q": "Q110051582",
+"creator": "Q16732408",
+"ty": [
+"album"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "6dad7139-7cd5-41bc-b7fc-6bf20fc1155a"
+},
+"n": 2
+},
+"the-epic": {
+"q": "Q20648801",
+"creator": "Q16221677",
+"ty": [
+"album"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "fffaa737-94cb-42b9-b1f1-44698110ea8a"
+},
+"n": 4
+},
+"your-queen-is-a-reptile": {
+"q": "Q55389712",
+"creator": "Q17019747",
+"ty": [
+"album"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "d5f67e27-8871-4219-8c6a-2e2884c450a8"
+},
+"n": 1
+},
+"joy-as-an-act-of-resistance": {
+"q": "Q56284018",
+"creator": "Q39070668",
+"ty": [
+"album"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "45003bef-d379-441d-b246-358f0b78985c"
+},
+"n": 8
+},
+"skinty-fia": {
+"q": "Q110550819",
+"creator": "Q65056403",
+"ty": [
+"album"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "aa2f908a-5aba-40c1-a198-3d0ad4f43486"
+},
+"n": 11
+},
+"hackney-diamonds": {
+"q": "Q122066904",
+"creator": "Q11036",
+"ty": [
+"album"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en-gb": "Hackney Diamonds"
+},
+"ids": {
+"musicbrainz": "26b9191a-d4e5-4c92-a3c5-6749a5ac83a2"
+},
+"n": 23
+},
+"dynamite": {
+"q": "Q98073193",
+"creator": "Q13580495",
+"ty": [
+"audio track",
+"single"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {},
+"ids": {
+"imdb": "tt12942096",
+"musicbrainz": "d0d03eaa-d880-4c12-b3ae-3013e327ed90"
+},
+"n": 32
+},
+"drivers-license": {
+"q": "Q104774451",
+"creator": "Q63243883",
+"ty": [
+"single"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "Drivers License"
+},
+"ids": {
+"musicbrainz": "b6085650-a88d-43a3-9b63-d907a33a1cc0"
+},
+"n": 26
+},
+"blinding-lights": {
+"q": "Q76566134",
+"creator": "Q2121062",
+"ty": [
+"single"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Blinding Lights"
+},
+"ids": {
+"musicbrainz": "9b905cac-df8d-4942-bc4e-4fe0f2ed635f"
+},
+"n": 29
+},
+"old-town-road": {
+"q": "Q62587323",
+"creator": "Q62591281",
+"ty": [
+"music track with vocals",
+"single"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "Old Town Road"
+},
+"ids": {
+"musicbrainz": "9bef25bc-d7f9-4448-b6ad-40ef6209ce91"
+},
+"n": 25
+},
+"this-is-america": {
+"q": "Q52808665",
+"creator": "Q1239933",
+"ty": [
+"single"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "This Is America"
+},
+"ids": {
+"imdb": "tt8381768",
+"musicbrainz": "25672ceb-8f48-4974-ac5e-6c478ea12947"
+},
+"n": 19
+},
+"shallow": {
+"q": "Q56770393",
+"creator": "Q205707",
+"ty": [
+"single"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "Shallow"
+},
+"ids": {
+"musicbrainz": "a8dbba8b-0c37-4352-8e88-0c5a01e1fe0c"
+},
+"n": 34
+},
+"flowers": {
+"q": "Q115945493",
+"creator": null,
+"ty": [
+"single"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en": "Flowers"
+},
+"ids": {
+"musicbrainz": "95ff5306-2b74-46c4-9f7a-a9d5c439efa6"
+},
+"n": 23
+},
+"not-like-us": {
+"q": "Q125778683",
+"creator": "Q130798",
+"ty": [
+"diss",
+"single release"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en-us": "Not Like Us"
+},
+"ids": {
+"musicbrainz": "564b9cea-cde5-46b5-bc66-2eb707920ee1"
+},
+"n": 20
+},
+"apt": {
+"q": "Q130554183",
+"creator": "Q27655344",
+"ty": [
+"single"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en": "APT."
+},
+"ids": {
+"musicbrainz": "95dc0226-b92f-444e-a503-5ef844f3cff1"
+},
+"n": 21
+},
+"jerusalema": {
+"q": "Q97652493",
+"creator": "Q87368609",
+"ty": [
+"single"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"zu": "Jerusalema"
+},
+"ids": {
+"musicbrainz": "dcdb52f4-f753-4711-97ef-6f6dc0055c8b"
+},
+"n": 15
+},
+"chernobyl": {
+"q": "Q111952401",
+"creator": "Q433734",
+"ty": [
+"album"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Chernobyl"
+},
+"ids": {
+"musicbrainz": "6cc7d9a5-abc7-4dd2-a151-982b108172f4"
+},
+"n": 1
+},
+"soldi": {
+"q": "Q61641509",
+"creator": "Q60036307",
+"ty": [
+"single"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"it": "Soldi"
+},
+"ids": {
+"musicbrainz": "c60286d0-c8cf-4118-8b12-f228aca53034"
+},
+"n": 24
+},
+"stefania": {
+"q": "Q110984212",
+"creator": "Q80808767",
+"ty": [
+"single"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Stefania"
+},
+"ids": {},
+"n": 30
+},
+"shum": {
+"q": "Q105297241",
+"creator": "Q85638586",
+"ty": [
+"musical work/composition",
+"song"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"uk": "Шум"
+},
+"ids": {
+"musicbrainz": "44965ed2-80bb-4787-9996-84c5d3937870"
+},
+"n": 20
+},
+"sleep": {
+"q": "Q22908841",
+"creator": "Q714325",
+"ty": [
+"album"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "767dd41f-b7d2-44d7-8fa2-0880a59cf4dd"
+},
+"n": 4
+},
+"die": {
+"q": "Q21186640",
+"creator": "Q19365775",
+"ty": [
+"album"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "f1ff6f18-f24f-4f84-b345-5bb1ed64b5d1"
+},
+"n": 1
+},
+"ira": {
+"q": "Q106832595",
+"creator": "Q19365775",
+"ty": [
+"album"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "a01f9c0f-7ae8-421d-a3f0-1c5295cfca74"
+},
+"n": 1
 }
 }

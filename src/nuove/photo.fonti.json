@@ -2150,7 +2150,7 @@
 },
 "solway-firth-spaceman": {
 "q": "Q7559051",
-"creator": "",
+"creator": "Q7381718",
 "ty": [
 "photograph"
 ],
@@ -2788,5 +2788,134 @@
 "titles": {},
 "ids": {},
 "n": 7
+},
+"hubble-ultra-deep-field": {
+"q": "Q429670",
+"creator": null,
+"ty": [
+"astronomical survey",
+"deep field"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 37
+},
+"death-of-alan-kurdi": {
+"q": "Q20899270",
+"creator": "Q20900447",
+"ty": [
+"death"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"hair-like-mine": {
+"q": "Q97671348",
+"creator": "Q2073333",
+"ty": [
+"digital photograph"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"phantom": {
+"q": "Q19961517",
+"creator": "Q7175461",
+"ty": [
+"photograph"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"the-dress": {
+"q": "Q19362881",
+"creator": null,
+"ty": [
+"internet meme",
+"optical illusion image"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 23
+},
+"monkey-selfie": {
+"q": "Q17596101",
+"creator": null,
+"ty": [
+"legal case",
+"series of images"
+],
+"years": [
+2008
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 37
+},
+"chicago-board-of-trade-ii": {
+"q": "Q97495401",
+"creator": "Q497712",
+"ty": [],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"humans-of-new-york": {
+"q": "Q890836",
+"creator": "Q16223467",
+"ty": [
+"website"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"hubble-extreme-deep-field": {
+"q": "Q62917",
+"creator": null,
+"ty": [
+"astronomical survey"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 19
+},
+"success-kid": {
+"q": "Q21161376",
+"creator": null,
+"ty": [
+"internet meme"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 2
 }
 }

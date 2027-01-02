@@ -47979,5 +47979,1936 @@
 },
 "ids": {},
 "n": 28
+},
+"greek-lessons": {
+"q": "Q56318699",
+"creator": "Q5646626",
+"ty": [
+"literary work"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"ko": "희랍어 시간"
+},
+"ids": {},
+"n": 9
+},
+"orbital": {
+"q": "Q130581281",
+"creator": "Q7408668",
+"ty": [
+"literary work"
+],
+"years": [
+2024
+],
+"d": 1,
+"titles": {
+"ru": "Орбита",
+"en": "Orbital"
+},
+"ids": {
+"openlibrary": "OL35708581W"
+},
+"n": 14
+},
+"prophet-song": {
+"q": "Q123347158",
+"creator": "Q21100124",
+"ty": [
+"literary work"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en": "Prophet Song"
+},
+"ids": {
+"openlibrary": "OL34341539W"
+},
+"n": 12
+},
+"james": {
+"q": "Q126679110",
+"creator": "Q3375158",
+"ty": [
+"literary work"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL36506504W"
+},
+"n": 5
+},
+"the-trees": {
+"q": "Q113499454",
+"creator": "Q3375158",
+"ty": [
+"literary work"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "The Trees"
+},
+"ids": {},
+"n": 1
+},
+"erasure": {
+"q": "Q16837095",
+"creator": "Q3375158",
+"ty": [
+"literary work"
+],
+"years": [
+2001
+],
+"d": 0,
+"titles": {
+"en": "Erasure"
+},
+"ids": {},
+"n": 3
+},
+"demon-copperhead": {
+"q": "Q115526836",
+"creator": "Q1264643",
+"ty": [
+"literary work"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Demon Copperhead"
+},
+"ids": {
+"openlibrary": "OL27052926W"
+},
+"n": 9
+},
+"trust": {
+"q": "Q114761914",
+"creator": "Q100329021",
+"ty": [
+"literary work"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Trust"
+},
+"ids": {
+"openlibrary": "OL25916696W"
+},
+"n": 4
+},
+"tomorrow-and-tomorrow-and-tomorrow": {
+"q": "Q115818209",
+"creator": "Q529735",
+"ty": [
+"literary work"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Tomorrow, and Tomorrow, and Tomorrow"
+},
+"ids": {
+"openlibrary": "OL26004554W"
+},
+"n": 6
+},
+"lessons-in-chemistry": {
+"q": "Q116225249",
+"creator": "Q111828543",
+"ty": [
+"literary work"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Lessons in Chemistry"
+},
+"ids": {
+"openlibrary": "OL25344431W"
+},
+"n": 6
+},
+"yellowface": {
+"q": "Q119803356",
+"creator": "Q53411010",
+"ty": [
+"literary work"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en": "Yellowface"
+},
+"ids": {
+"openlibrary": "OL29050559W"
+},
+"n": 12
+},
+"babel-or-the-necessity-of-violence": {
+"q": "Q114310172",
+"creator": "Q53411010",
+"ty": [
+"literary work"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"pt": "Babel - Uma História Arcana",
+"en": "Babel, or, The Necessity of Violence: An Arcane History of the Oxford Translators' Revolution",
+"pl": "Babel, czyli o konieczności przemocy",
+"fr": "Babel"
+},
+"ids": {
+"openlibrary": "OL26443093W"
+},
+"n": 10
+},
+"fourth-wing": {
+"q": "Q120798796",
+"creator": "Q121091992",
+"ty": [
+"literary work"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL29226517W"
+},
+"n": 13
+},
+"the-seven-husbands-of-evelyn-hugo": {
+"q": "Q54488337",
+"creator": "Q50568231",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "The Seven Husbands of Evelyn Hugo"
+},
+"ids": {
+"openlibrary": "OL18203673W"
+},
+"n": 11
+},
+"the-midnight-library": {
+"q": "Q106814534",
+"creator": "Q926682",
+"ty": [
+"literary work"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"de": "Die Mitternachtsbibliothek",
+"en": "The Midnight Library"
+},
+"ids": {
+"openlibrary": "OL32532668M"
+},
+"n": 17
+},
+"where-the-crawdads-sing": {
+"q": "Q65063529",
+"creator": "Q62112277",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "Where the Crawdads Sing"
+},
+"ids": {
+"openlibrary": "OL18766691W"
+},
+"n": 22
+},
+"circe": {
+"q": "Q64590884",
+"creator": "Q469349",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "Circe"
+},
+"ids": {
+"openlibrary": "OL18012166W"
+},
+"n": 12
+},
+"the-song-of-achilles": {
+"q": "Q21189971",
+"creator": "Q469349",
+"ty": [
+"literary work"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {
+"en": "The Song of Achilles",
+"fr": "Le Chant d'Achille",
+"nl": "Een lied voor Achilles"
+},
+"ids": {
+"openlibrary": "OL16509148W"
+},
+"n": 18
+},
+"the-testaments": {
+"q": "Q60786692",
+"creator": "Q183492",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "The Testaments"
+},
+"ids": {
+"openlibrary": "OL20129837W"
+},
+"n": 19
+},
+"hamnet": {
+"q": "Q96380258",
+"creator": "Q3062438",
+"ty": [
+"literary work"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "Hamnet"
+},
+"ids": {
+"openlibrary": "OL20743965W"
+},
+"n": 14
+},
+"the-vanishing-half": {
+"q": "Q98476957",
+"creator": "Q27449519",
+"ty": [
+"literary work"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "The Vanishing Half"
+},
+"ids": {
+"openlibrary": "OL20799434W"
+},
+"n": 1
+},
+"the-nickel-boys": {
+"q": "Q85808003",
+"creator": "Q509662",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "The Nickel Boys"
+},
+"ids": {
+"openlibrary": "OL20892052W"
+},
+"n": 6
+},
+"on-earth-were-briefly-gorgeous": {
+"q": "Q85790651",
+"creator": "Q18355929",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "On Earth We're Briefly Gorgeous"
+},
+"ids": {
+"openlibrary": "OL20783698W"
+},
+"n": 5
+},
+"interior-chinatown": {
+"q": "Q96382194",
+"creator": "Q5083786",
+"ty": [
+"literary work"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "Interior Chinatown"
+},
+"ids": {
+"openlibrary": "OL20991105W"
+},
+"n": 1
+},
+"sea-of-tranquility": {
+"q": "Q112274439",
+"creator": "Q3052385",
+"ty": [
+"literary work"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"de": "Das Meer der endlosen Ruhe",
+"en": "Sea of Tranquility"
+},
+"ids": {
+"openlibrary": "OL24731706W"
+},
+"n": 3
+},
+"cloud-cuckoo-land": {
+"q": "Q110552625",
+"creator": "Q2754186",
+"ty": [
+"literary work"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"de": "Wolkenkuckucksland",
+"en": "Cloud Cuckoo Land"
+},
+"ids": {
+"openlibrary": "OL24164954W"
+},
+"n": 3
+},
+"all-the-light-we-cannot-see": {
+"q": "Q18109559",
+"creator": "Q2754186",
+"ty": [
+"literary work"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"en": "All the Light We Cannot See"
+},
+"ids": {
+"openlibrary": "OL16821606W"
+},
+"n": 20
+},
+"a-gentleman-in-moscow": {
+"q": "Q65048798",
+"creator": "Q11685653",
+"ty": [
+"literary work"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "A Gentleman in Moscow"
+},
+"ids": {
+"openlibrary": "OL17797130W"
+},
+"n": 9
+},
+"educated": {
+"q": "Q61064573",
+"creator": "Q50345244",
+"ty": [
+"written work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "Educated"
+},
+"ids": {
+"openlibrary": "OL18139176W"
+},
+"n": 7
+},
+"becoming": {
+"q": "Q50282028",
+"creator": "Q13133",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL17930367W"
+},
+"n": 17
+},
+"the-promise": {
+"q": "Q108687101",
+"creator": "Q510119",
+"ty": [
+"literary work"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "The Promise"
+},
+"ids": {
+"openlibrary": "OL24312436W"
+},
+"n": 8
+},
+"the-seven-moons-of-maali-almeida": {
+"q": "Q114732705",
+"creator": "Q7492831",
+"ty": [
+"literary work"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"ja": "マーリ・アルメイダの七つの月",
+"en": "The Seven Moons of Maali Almeida"
+},
+"ids": {
+"openlibrary": "OL27816355W"
+},
+"n": 11
+},
+"at-night-all-blood-is-black": {
+"q": "Q58798753",
+"creator": "Q58329491",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"fr": "Frère d’âme"
+},
+"ids": {
+"openlibrary": "OL20812009W"
+},
+"n": 12
+},
+"the-most-secret-memory-of-men": {
+"q": "Q109375803",
+"creator": "Q22212196",
+"ty": [
+"literary work"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "The Most Secret Memory of Men",
+"fr": "La Plus Secrète Mémoire des hommes"
+},
+"ids": {
+"openlibrary": "OL24607185W"
+},
+"n": 5
+},
+"the-anomaly": {
+"q": "Q99328730",
+"creator": "Q1393315",
+"ty": [
+"literary work"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"fr": "L'Anomalie"
+},
+"ids": {
+"openlibrary": "OL24210931W"
+},
+"n": 12
+},
+"the-order-of-the-day": {
+"q": "Q42748704",
+"creator": "Q3591401",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "The Order of the Day",
+"es": "El orden del día",
+"fr": "L'Ordre du jour"
+},
+"ids": {
+"openlibrary": "OL19742698W"
+},
+"n": 7
+},
+"the-discomfort-of-evening": {
+"q": "Q107140953",
+"creator": "Q26211981",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"nl": "De avond is ongemak"
+},
+"ids": {
+"openlibrary": "OL19740451W"
+},
+"n": 6
+},
+"the-empusium": {
+"q": "Q124375901",
+"creator": "Q254032",
+"ty": [
+"literary work"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "The Empusium",
+"pl": "Empuzjon"
+},
+"ids": {},
+"n": 6
+},
+"celestial-bodies": {
+"q": "Q97655720",
+"creator": "Q6269767",
+"ty": [
+"literary work"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"minor-detail": {
+"q": "Q110894372",
+"creator": "Q17070404",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"ar": "تفصيل ثانوي",
+"tr": "Küçük Bir Ayrıntı"
+},
+"ids": {
+"openlibrary": "OL37783725W"
+},
+"n": 7
+},
+"when-we-cease-to-understand-the-world": {
+"q": "Q114762016",
+"creator": "Q104036331",
+"ty": [
+"literary work"
+],
+"years": [
+2021
+],
+"d": 1,
+"titles": {
+"es": "Un verdor terrible"
+},
+"ids": {},
+"n": 1
+},
+"the-maniac": {
+"q": "Q124842367",
+"creator": "Q104036331",
+"ty": [
+"literary work"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en": "The MANIAC"
+},
+"ids": {
+"openlibrary": "OL34388805W"
+},
+"n": 1
+},
+"our-share-of-night": {
+"q": "Q105016342",
+"creator": "Q5997426",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"ja": "秘儀",
+"en": "Our Share of Night",
+"es": "Nuestra parte de noche"
+},
+"ids": {
+"openlibrary": "OL20901051W"
+},
+"n": 3
+},
+"the-dangers-of-smoking-in-bed": {
+"q": "Q110689687",
+"creator": "Q5997426",
+"ty": [
+"literary work"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"es": "Los peligros de fumar en la cama"
+},
+"ids": {
+"openlibrary": "OL17638650W"
+},
+"n": 4
+},
+"kairos": {
+"q": "Q126367283",
+"creator": "Q85361",
+"ty": [
+"written work"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL32134246W"
+},
+"n": 5
+},
+"go-went-gone": {
+"q": "Q23498389",
+"creator": "Q85361",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"de": "Gehen, ging, gegangen"
+},
+"ids": {
+"openlibrary": "OL19718462W"
+},
+"n": 3
+},
+"crossroads": {
+"q": "Q108743629",
+"creator": "Q316607",
+"ty": [
+"literary work"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "Crossroads"
+},
+"ids": {
+"openlibrary": "OL24181730W"
+},
+"n": 3
+},
+"before-the-coffee-gets-cold": {
+"q": "Q108660905",
+"creator": "Q107585585",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"ja": "コーヒーが冷めないうちに"
+},
+"ids": {
+"openlibrary": "OL27299673W"
+},
+"n": 9
+},
+"killing-commendatore": {
+"q": "Q28836534",
+"creator": "Q134798",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"ja": "騎士団長殺し"
+},
+"ids": {
+"openlibrary": "OL19744075W"
+},
+"n": 21
+},
+"the-city-and-its-uncertain-walls": {
+"q": "Q117705627",
+"creator": "Q134798",
+"ty": [
+"literary work"
+],
+"years": [
+2023,
+2024
+],
+"d": 0,
+"titles": {
+"en": "The City and Its Uncertain Walls",
+"ja": "街とその不確かな壁"
+},
+"ids": {
+"openlibrary": "OL42303000W"
+},
+"n": 9
+},
+"heaven": {
+"q": "Q11336732",
+"creator": "Q455930",
+"ty": [
+"literary work",
+"shirokuban"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "Heaven",
+"ja": "ヘヴン"
+},
+"ids": {
+"openlibrary": "OL27115723M"
+},
+"n": 5
+},
+"cursed-bunny": {
+"q": "Q114762023",
+"creator": "Q111702220",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"ko": "저주토끼"
+},
+"ids": {
+"openlibrary": "OL24520836W"
+},
+"n": 4
+},
+"deaths-end": {
+"q": "Q607511",
+"creator": "Q607588",
+"ty": [
+"literary work"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {
+"zh": "死神永生"
+},
+"ids": {
+"openlibrary": "OL19347908W"
+},
+"n": 20
+},
+"exhalation-stories": {
+"q": "Q63677209",
+"creator": "Q503095",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Exhalation: Stories"
+},
+"ids": {
+"openlibrary": "OL20149336W"
+},
+"n": 8
+},
+"a-memory-called-empire": {
+"q": "Q82566838",
+"creator": "Q58640138",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "A Memory Called Empire"
+},
+"ids": {
+"openlibrary": "OL20157046W"
+},
+"n": 9
+},
+"this-is-how-you-lose-the-time-war": {
+"q": "Q73742845",
+"creator": "Q16203004",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"pl": "Tak właśnie przegrywasz Wojnę Czasu",
+"en": "This Is How You Lose the Time War",
+"de": "Verlorene der Zeiten",
+"fr": "Les Oiseaux du temps",
+"ja": "こうしてあなたたちは時間戦争に負ける",
+"ko": "당신들은 이렇게 시간 전쟁에서 패배한다",
+"pt": "É assim que se perde a guerra do tempo",
+"uk": "Так програють війну часів"
+},
+"ids": {
+"openlibrary": "OL20639540W"
+},
+"n": 6
+},
+"all-systems-red": {
+"q": "Q53828903",
+"creator": "Q6774606",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "All Systems Red"
+},
+"ids": {
+"openlibrary": "OL17914663W"
+},
+"n": 5
+},
+"the-priory-of-the-orange-tree": {
+"q": "Q65042675",
+"creator": "Q7408727",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "The Priory of the Orange Tree"
+},
+"ids": {
+"openlibrary": "OL20793353W"
+},
+"n": 6
+},
+"children-of-time": {
+"q": "Q30131633",
+"creator": "Q4685389",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "Children of Time"
+},
+"ids": {
+"openlibrary": "OL17373843W"
+},
+"n": 11
+},
+"gideon-the-ninth": {
+"q": "Q79557367",
+"creator": "Q65969383",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Gideon the Ninth"
+},
+"ids": {
+"openlibrary": "OL20128158W"
+},
+"n": 7
+},
+"mexican-gothic": {
+"q": "Q99838669",
+"creator": "Q17386413",
+"ty": [
+"literary work"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "Mexican Gothic"
+},
+"ids": {
+"openlibrary": "OL44174827W"
+},
+"n": 4
+},
+"the-hate-u-give": {
+"q": "Q29831398",
+"creator": "Q38668384",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "The Hate U Give"
+},
+"ids": {
+"openlibrary": "OL17714701W"
+},
+"n": 12
+},
+"red-white-royal-blue": {
+"q": "Q104876272",
+"creator": "Q64148410",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Red, White & Royal Blue"
+},
+"ids": {
+"openlibrary": "OL42309809W"
+},
+"n": 8
+},
+"it-ends-with-us": {
+"q": "Q94292018",
+"creator": "Q18348293",
+"ty": [
+"literary work"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "It Ends with Us"
+},
+"ids": {
+"openlibrary": "OL18020194W"
+},
+"n": 25
+},
+"six-of-crows": {
+"q": "Q23763076",
+"creator": "Q18209683",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "Six of Crows"
+},
+"ids": {
+"openlibrary": "OL17332479W"
+},
+"n": 15
+},
+"the-silent-patient": {
+"q": "Q97516163",
+"creator": "Q62071397",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "The Silent Patient"
+},
+"ids": {
+"openlibrary": "OL19096402W"
+},
+"n": 14
+},
+"the-thursday-murder-club": {
+"q": "Q104881034",
+"creator": "Q7328202",
+"ty": [
+"literary work"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "The Thursday Murder Club"
+},
+"ids": {
+"openlibrary": "OL20878311W"
+},
+"n": 10
+},
+"little-fires-everywhere": {
+"q": "Q48977465",
+"creator": "Q18763622",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "Little Fires Everywhere"
+},
+"ids": {
+"openlibrary": "OL17821431W"
+},
+"n": 9
+},
+"conversations-with-friends": {
+"q": "Q55360330",
+"creator": "Q54861296",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "Conversations with Friends"
+},
+"ids": {
+"openlibrary": "OL17887575W"
+},
+"n": 9
+},
+"intermezzo": {
+"q": "Q131036665",
+"creator": "Q54861296",
+"ty": [
+"literary work"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en": "Intermezzo"
+},
+"ids": {
+"openlibrary": "OL37949460W"
+},
+"n": 5
+},
+"my-year-of-rest-and-relaxation": {
+"q": "Q55624271",
+"creator": "Q20707944",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "My Year of Rest and Relaxation"
+},
+"ids": {
+"openlibrary": "OL17889978W"
+},
+"n": 3
+},
+"braiding-sweetgrass": {
+"q": "Q85748689",
+"creator": "Q7352852",
+"ty": [
+"literary work"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {
+"en": "Braiding Sweetgrass"
+},
+"ids": {
+"openlibrary": "OL16819897W"
+},
+"n": 3
+},
+"the-sixth-extinction": {
+"q": "Q17105817",
+"creator": "Q5363086",
+"ty": [
+"literary work"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"en": "The Sixth Extinction"
+},
+"ids": {
+"openlibrary": "OL16820830W"
+},
+"n": 12
+},
+"the-body-keeps-the-score": {
+"q": "Q85806607",
+"creator": "Q4896407",
+"ty": [
+"literary work"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"en": "The Body Keeps the Score"
+},
+"ids": {
+"openlibrary": "OL18147687W"
+},
+"n": 5
+},
+"h-is-for-hawk": {
+"q": "Q19902675",
+"creator": "Q18921880",
+"ty": [
+"literary work"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"en": "H is for hawk"
+},
+"ids": {
+"openlibrary": "OL8868108W"
+},
+"n": 4
+},
+"killers-of-the-flower-moon-grann": {
+"q": "Q42309957",
+"creator": "Q4354395",
+"ty": [
+"written work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "Killers of the Flower Moon"
+},
+"ids": {
+"openlibrary": "OL17778665W"
+},
+"n": 15
+},
+"say-nothing": {
+"q": "Q85799870",
+"creator": "Q22087892",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "Say Nothing"
+},
+"ids": {
+"openlibrary": "OL20153382W"
+},
+"n": 4
+},
+"secondhand-time": {
+"q": "Q18449383",
+"creator": "Q274334",
+"ty": [
+"literary work"
+],
+"years": [
+2013
+],
+"d": 0,
+"titles": {
+"ru": "Время секонд хэнд"
+},
+"ids": {
+"openlibrary": "OL20364856W"
+},
+"n": 13
+},
+"the-age-of-surveillance-capitalism": {
+"q": "Q75804726",
+"creator": "Q15953956",
+"ty": [
+"monograph",
+"written work"
+],
+"years": [
+2018,
+2019
+],
+"d": 0,
+"titles": {
+"ja-hira": "監視資本主義",
+"en": "The Age of Surveillance Capitalism"
+},
+"ids": {
+"openlibrary": "OL18201749W"
+},
+"n": 9
+},
+"caste-the-origins-of-our-discontents": {
+"q": "Q100329010",
+"creator": "Q6077806",
+"ty": [
+"non-fiction literary work"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"es": "Casta: el origen de lo que nos divide"
+},
+"ids": {
+"openlibrary": "OL38864031W"
+},
+"n": 5
+},
+"crying-in-h-mart": {
+"q": "Q107143229",
+"creator": "Q44555381",
+"ty": [
+"literary work"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "Crying in H Mart"
+},
+"ids": {
+"openlibrary": "OL22448002W"
+},
+"n": 2
+},
+"im-glad-my-mom-died": {
+"q": "Q113474338",
+"creator": "Q4473",
+"ty": [
+"literary work"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en-us": "I'm Glad My Mom Died"
+},
+"ids": {
+"openlibrary": "OL26663382W"
+},
+"n": 8
+},
+"in-the-dream-house": {
+"q": "Q85769180",
+"creator": "Q29559684",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"es": "En la casa de los sueños",
+"en": "In the Dream House"
+},
+"ids": {
+"openlibrary": "OL20470143W"
+},
+"n": 1
+},
+"her-body-and-other-parties": {
+"q": "Q50379801",
+"creator": "Q29559684",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "Her Body and Other Parties"
+},
+"ids": {
+"openlibrary": "OL19636245W"
+},
+"n": 1
+},
+"the-sellout": {
+"q": "Q22075195",
+"creator": "Q3370589",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "The sellout"
+},
+"ids": {
+"openlibrary": "OL17616758W"
+},
+"n": 9
+},
+"less": {
+"q": "Q56276683",
+"creator": "Q457601",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "Less"
+},
+"ids": {
+"openlibrary": "OL19710804W"
+},
+"n": 6
+},
+"grief-is-the-thing-with-feathers": {
+"q": "Q86662312",
+"creator": "Q61876351",
+"ty": [
+"literary work"
+],
+"years": [
+2015,
+2019
+],
+"d": 0,
+"titles": {
+"en": "Grief Is the Thing with Feathers"
+},
+"ids": {
+"openlibrary": "OL20032791W"
+},
+"n": 4
+},
+"autumn": {
+"q": "Q28453459",
+"creator": "Q468523",
+"ty": [
+"literary work"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "Autumn"
+},
+"ids": {
+"openlibrary": "OL17857316W"
+},
+"n": 4
+},
+"sing-unburied-sing": {
+"q": "Q42530254",
+"creator": "Q3177574",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "Sing, Unburied, Sing"
+},
+"ids": {},
+"n": 4
+},
+"there-there": {
+"q": "Q55635667",
+"creator": "Q63341394",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "There There"
+},
+"ids": {
+"openlibrary": "OL18143930W"
+},
+"n": 4
+},
+"freshwater": {
+"q": "Q57315515",
+"creator": "Q51031523",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "Freshwater"
+},
+"ids": {
+"openlibrary": "OL19343569W"
+},
+"n": 7
+},
+"the-shadow-king": {
+"q": "Q105081971",
+"creator": "Q3841903",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "The Shadow King"
+},
+"ids": {
+"openlibrary": "OL20141429W"
+},
+"n": 1
+},
+"m-son-of-the-century": {
+"q": "Q65088542",
+"creator": "Q3620203",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"it": "M. Il figlio del secolo"
+},
+"ids": {},
+"n": 2
+},
+"the-lying-life-of-adults": {
+"q": "Q99165507",
+"creator": "Q368127",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"it": "La vita bugiarda degli adulti"
+},
+"ids": {
+"openlibrary": "OL20884629W"
+},
+"n": 5
+},
+"the-hummingbird": {
+"q": "Q85864121",
+"creator": "Q1246106",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"it": "Il colibrì"
+},
+"ids": {},
+"n": 2
+},
+"ferocity": {
+"q": "Q21031773",
+"creator": "Q3876249",
+"ty": [
+"literary work"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"it": "La ferocia"
+},
+"ids": {},
+"n": 1
+},
+"seven-brief-lessons-on-physics": {
+"q": "Q24939853",
+"creator": "Q1042470",
+"ty": [
+"literary work"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {
+"it": "Sette brevi lezioni di fisica"
+},
+"ids": {},
+"n": 7
+},
+"the-order-of-time": {
+"q": "Q56290576",
+"creator": "Q1042470",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"it": "L'ordine del tempo"
+},
+"ids": {
+"openlibrary": "OL17870579W"
+},
+"n": 5
+},
+"a-girl-returned": {
+"q": "Q48805799",
+"creator": "Q19819453",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL19716929W"
+},
+"n": 4
+},
+"the-passenger-mccarthy": {
+"q": "Q113456487",
+"creator": "Q272610",
+"ty": [
+"literary work"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "The Passenger"
+},
+"ids": {
+"openlibrary": "OL28176642W"
+},
+"n": 6
+},
+"martyr": {
+"q": "Q124465799",
+"creator": "Q28839955",
+"ty": [
+"literary work"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en": "Martyr!"
+},
+"ids": {
+"openlibrary": "OL37505411W"
+},
+"n": 4
+},
+"all-fours": {
+"q": "Q128620441",
+"creator": "Q256671",
+"ty": [
+"literary work"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en": "All Fours"
+},
+"ids": {
+"openlibrary": "OL37827700W"
+},
+"n": 1
+},
+"the-hunger-games-sunrise-on-the-reaping": {
+"q": "Q126390804",
+"creator": "Q228624",
+"ty": [
+"literary work"
+],
+"years": [
+2025
+],
+"d": 0,
+"titles": {
+"en": "Sunrise on the Reaping"
+},
+"ids": {
+"openlibrary": "OL42360848W"
+},
+"n": 21
+},
+"the-bee-sting": {
+"q": "Q123418448",
+"creator": "Q772618",
+"ty": [
+"literary work"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en": "The Bee Sting"
+},
+"ids": {
+"openlibrary": "OL37588217W"
+},
+"n": 1
+},
+"knife": {
+"q": "Q125548512",
+"creator": "Q44306",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "Knife"
+},
+"ids": {
+"openlibrary": "OL37573165W"
+},
+"n": 6
+},
+"elena-knows": {
+"q": "Q111904001",
+"creator": "Q522543",
+"ty": [
+"literary work"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"es": "Elena sabe"
+},
+"ids": {},
+"n": 2
+},
+"paradais": {
+"q": "Q114761940",
+"creator": "Q60448241",
+"ty": [
+"literary work"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"es": "Páradais"
+},
+"ids": {},
+"n": 2
+},
+"grey-bees": {
+"q": "Q111913669",
+"creator": "Q356965",
+"ty": [
+"literary work"
+],
+"years": [],
+"d": null,
+"titles": {},
+"ids": {},
+"n": 4
 }
 }

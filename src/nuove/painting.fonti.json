@@ -13808,7 +13808,7 @@
 },
 "low-marks-again": {
 "q": "Q4335602",
-"creator": "",
+"creator": "Q2528539",
 "ty": [
 "painting"
 ],
@@ -18343,5 +18343,648 @@
 },
 "ids": {},
 "n": 14
+},
+"president-barack-obama": {
+"q": "Q50303833",
+"creator": "Q329092",
+"ty": [
+"painting"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "President Barack Obama"
+},
+"ids": {},
+"n": 2
+},
+"first-lady-michelle-obama": {
+"q": "Q50304023",
+"creator": "Q29834919",
+"ty": [
+"painting"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "First Lady Michelle Obama"
+},
+"ids": {},
+"n": 5
+},
+"napoleon-leading-the-army-over-the-alps": {
+"q": "Q20745461",
+"creator": "Q329092",
+"ty": [
+"painting"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"past-times": {
+"q": "Q131161015",
+"creator": "Q832432",
+"ty": [
+"painting"
+],
+"years": [
+1997
+],
+"d": 0,
+"titles": {
+"en": "Past Times"
+},
+"ids": {},
+"n": 2
+},
+"school-of-beauty-school-of-culture": {
+"q": "Q18574980",
+"creator": "Q832432",
+"ty": [
+"painting"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"devolved-parliament": {
+"q": "Q69662656",
+"creator": "Q133600",
+"ty": [
+"painting"
+],
+"years": [
+2009
+],
+"d": 0,
+"titles": {
+"en": "Devolved Parliament"
+},
+"ids": {},
+"n": 8
+},
+"girl-with-balloon": {
+"q": "Q22000063",
+"creator": "Q133600",
+"ty": [
+"mural"
+],
+"years": [
+2002
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 21
+},
+"game-changer": {
+"q": "Q96398199",
+"creator": "Q133600",
+"ty": [
+"painting"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"slave-labour": {
+"q": "Q5829280",
+"creator": "Q133600",
+"ty": [
+"mural"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {
+"en": "Slave Labour",
+"und": "Bunting Boy"
+},
+"ids": {},
+"n": 6
+},
+"well-hung-lover": {
+"q": "Q48812496",
+"creator": "Q133600",
+"ty": [
+"mural"
+],
+"years": [
+2006
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"kissing-coppers": {
+"q": "Q85774616",
+"creator": "Q133600",
+"ty": [
+"mural"
+],
+"years": [
+2004
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"the-son-of-a-migrant-from-syria": {
+"q": "Q21775892",
+"creator": "Q133600",
+"ty": [
+"mural"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "Son of a Migrant from Syria"
+},
+"ids": {},
+"n": 10
+},
+"spy-booth": {
+"q": "Q18161895",
+"creator": "Q133600",
+"ty": [
+"two-dimensional visual artwork"
+],
+"years": [
+2013
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"flower-thrower": {
+"q": "Q62567525",
+"creator": "Q133600",
+"ty": [
+"two-dimensional visual artwork"
+],
+"years": [
+2000
+],
+"d": 3,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"the-holy-virgin-mary": {
+"q": "Q7740059",
+"creator": "Q1077608",
+"ty": [
+"painting"
+],
+"years": [
+1996
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"no-woman-no-cry": {
+"q": "Q28554204",
+"creator": "Q1077608",
+"ty": [
+"painting"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {
+"en": "No Woman, No Cry"
+},
+"ids": {},
+"n": 1
+},
+"myra": {
+"q": "Q6948087",
+"creator": "Q4495776",
+"ty": [
+"painting"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"propped": {
+"q": "Q63453733",
+"creator": "Q441461",
+"ty": [
+"painting"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"the-singing-butler": {
+"q": "Q7764407",
+"creator": "Q1325939",
+"ty": [
+"painting"
+],
+"years": [
+1992
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"bigger-trees-near-warter": {
+"q": "Q4906903",
+"creator": "Q159907",
+"ty": [
+"painting"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {
+"en": "Bigger Trees Near Warter Or/Ou Peinture Sur Le Motif Pour Le Nouvel Age Post-Photographique"
+},
+"ids": {},
+"n": 2
+},
+"a-bigger-grand-canyon": {
+"q": "Q50674163",
+"creator": "Q159907",
+"ty": [
+"painting",
+"polyptych"
+],
+"years": [
+1998
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"hm-queen-elizabeth-ii": {
+"q": "Q24952661",
+"creator": "Q154594",
+"ty": [
+"painting"
+],
+"years": [
+2000
+],
+"d": 1,
+"titles": {
+"en": "Portrait of Queen Elizabeth II"
+},
+"ids": {},
+"n": 2
+},
+"betty": {
+"q": "Q78640464",
+"creator": "Q164351",
+"ty": [
+"painting"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"en": "Betty"
+},
+"ids": {},
+"n": 1
+},
+"october-18-1977": {
+"q": "Q200272",
+"creator": "Q164351",
+"ty": [
+"installation artwork",
+"painting series"
+],
+"years": [
+1988
+],
+"d": 0,
+"titles": {
+"de": "18. Oktober 1977"
+},
+"ids": {},
+"n": 3
+},
+"cologne-cathedral-window": {
+"q": "Q2151270",
+"creator": "Q164351",
+"ty": [
+"stained glass",
+"window"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"edmond-de-belamy": {
+"q": "Q56299046",
+"creator": null,
+"ty": [
+"print"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "Edmond de Belamy"
+},
+"ids": {},
+"n": 8
+},
+"theatre-dopera-spatial": {
+"q": "Q117481190",
+"creator": "Q122318913",
+"ty": [
+"AI-generated image",
+"visual artwork"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"fr": "Théâtre D'opéra Spatial"
+},
+"ids": {},
+"n": 19
+},
+"everydays-the-first-5000-days": {
+"q": "Q105947532",
+"creator": "Q82953425",
+"ty": [
+"digital painting",
+"work of art"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "Everydays: The First 5000 Days"
+},
+"ids": {},
+"n": 12
+},
+"open-casket": {
+"q": "Q29601558",
+"creator": "Q5214826",
+"ty": [
+"painting"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"execution": {
+"q": "Q3061886",
+"creator": "Q1132877",
+"ty": [
+"painting"
+],
+"years": [
+1995
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"breonna-taylor": {
+"q": "Q116771806",
+"creator": "Q29834919",
+"ty": [
+"painting"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"irony-of-negro-policeman": {
+"q": "Q104862554",
+"creator": "Q155407",
+"ty": [
+"painting"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"hollywood-africans": {
+"q": "Q64521508",
+"creator": "Q155407",
+"ty": [
+"painting"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "Hollywood Africans"
+},
+"ids": {},
+"n": 2
+},
+"dustheads": {
+"q": "Q16889867",
+"creator": "Q155407",
+"ty": [
+"painting"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"boy-and-dog-in-a-johnnypump": {
+"q": "Q99870136",
+"creator": "Q155407",
+"ty": [
+"painting"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {
+"en": "Boy and Dog in a Johnnypump"
+},
+"ids": {},
+"n": 1
+},
+"warrior": {
+"q": "Q106609478",
+"creator": "Q155407",
+"ty": [
+"painting"
+],
+"years": [
+1982
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 0
+},
+"untitled-skull": {
+"q": "Q105320361",
+"creator": "Q155407",
+"ty": [
+"painting"
+],
+"years": [
+1981
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"charles-the-first": {
+"q": "Q105323437",
+"creator": "Q155407",
+"ty": [
+"painting"
+],
+"years": [
+1983
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 1
+},
+"tuttomondo": {
+"q": "Q4000955",
+"creator": "Q485635",
+"ty": [
+"mural"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"crack-is-wack": {
+"q": "Q85754452",
+"creator": "Q485635",
+"ty": [
+"mural"
+],
+"years": [
+1986
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 2
+},
+"my-god-help-me-to-survive-this-deadly-lo": {
+"q": "Q2410932",
+"creator": "Q1232803",
+"ty": [
+"mural"
+],
+"years": [
+1990,
+2009
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 29
+},
+"ecce-homo-martinez": {
+"q": "Q2302517",
+"creator": "Q981350",
+"ty": [
+"fresco"
+],
+"years": [
+1930
+],
+"d": 0,
+"titles": {
+"es": "Ecce Homo"
+},
+"ids": {},
+"n": 27
+},
+"blue-poles": {
+"q": "Q2907210",
+"creator": "Q37571",
+"ty": [
+"painting"
+],
+"years": [
+1952
+],
+"d": 0,
+"titles": {
+"en": "Number 11, 1952 “Blue Poles”"
+},
+"ids": {},
+"n": 6
 }
 }
