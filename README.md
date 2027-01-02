@@ -21,7 +21,7 @@ node build.mjs
 Test (il terzo richiede Playwright): `node test/engine.test.cjs`, `node test/contrast.cjs`, `node test/e2e.cjs`.
 
 ## Come sceglie
-Ogni opera ha in media 13 etichette (metodo, temi, tono, sensazione, movimento, genere…) e 6 scale. Il gusto è la somma delle etichette delle opere amate, e il motore (`src/engine.js`) misura quanto ogni opera gli somiglia.
+Ogni opera ha in media 13 etichette (metodo, temi, tono, sensazione, movimento, genere…) e 6 scale. Per quadri, foto e sculture la scala del ritmo si chiama «Dinamismo» e i motivi di rifiuto cambiano di conseguenza (`visual` in `src/labels.json`). Il gusto è la somma delle etichette delle opere amate, e il motore (`src/engine.js`) misura quanto ogni opera gli somiglia.
 
 - **Etichette**: contano di più quelle rare, la prima di ogni famiglia, e quelle usate con coerenza (`clarity` in `src/labels.json`, calcolata: se le opere con quell'etichetta non si somigliano nel resto, pesa meno).
 - **Calamite**: `hub` dice quanto un'opera somiglia un po' a tutto; chi ha un valore alto parte svantaggiato.

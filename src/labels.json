@@ -1658,7 +1658,15 @@
    "low_it": "fermo",
    "high_it": "serrato",
    "low_en": "still",
-   "high_en": "relentless"
+   "high_en": "relentless",
+   "visual": {
+    "it": "Dinamismo",
+    "en": "Dynamism",
+    "low_it": "fermo",
+    "high_it": "dinamico",
+    "low_en": "still",
+    "high_en": "dynamic"
+   }
   },
   "darkness": {
    "it": "Cupezza",
@@ -1690,6 +1698,10 @@
    "id": "too-slow",
    "it": "Troppo lento",
    "en": "Too slow",
+   "visual": {
+    "it": "Troppo statico",
+    "en": "Too static"
+   },
    "moves": {
     "pace": 1
    }
@@ -1698,6 +1710,10 @@
    "id": "too-fast",
    "it": "Troppo frenetico",
    "en": "Too frantic",
+   "visual": {
+    "it": "Troppo agitato",
+    "en": "Too restless"
+   },
    "moves": {
     "pace": -1
    }
@@ -1746,6 +1762,7 @@
    "id": "too-long",
    "it": "Troppo lungo",
    "en": "Too long",
+   "visual": false,
    "moves": {
     "time": -1
    }

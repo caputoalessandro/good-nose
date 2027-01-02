@@ -73,11 +73,13 @@ const h1 = (s, st = '') => `<h1 tabindex="-1" style="${st}">${esc(s)}</h1>`;
 // il corpo del titolo dipende da parola più lunga e lunghezza totale
 function size(s, wide) { const w = Math.max(...s.split(/[\s-]+/).map(x => x.length + .35 * (m => m * (x.length > 7 || m > 1))((x.match(/[mw]/gi) || []).length) + .8 * (x.match(/[ōū]/gi) || []).length)), n = s.length, cap = n < 11 ? 112 : n < 20 ? 88 : n < 34 ? 68 : 54; return `font-size:min(${cap}px,${(wide ? 95 : 178) / Math.max(w, 4)}vw)`; }
 const kindSel = () => S.opt.art || '';
-const chipR = (id, r) => { const on = status(id)?.r.includes(r.id); return `<button class="chip" aria-pressed="${!!on}" data-do="reason" data-v="${r.id}" data-id="${id}" data-f="r${r.id}">${esc(L(r))}</button>`; };
+// un'immagine non è lenta né lunga: per quadri, foto e sculture alcune scale e alcuni motivi cambiano nome o spariscono
+const VISUAL = ['painting', 'photo', 'sculpture'], forArt = (d, e) => e && d.visual && VISUAL.includes(e.art) ? { ...d, ...d.visual } : d;
+const chipR = (id, r) => { const on = status(id)?.r.includes(r.id); return `<button class="chip" aria-pressed="${!!on}" data-do="reason" data-v="${r.id}" data-id="${id}" data-f="r${r.id}">${esc(L(forArt(r, E.byId[id])))}</button>`; };
 const POS = LAB.reasons.filter(r => ['tone', 'theme', 'movement'].some(k => k in r.moves)), NEG = LAB.reasons.filter(r => !POS.includes(r));
 function reasonsUI(id) {
   const a = status(id)?.a; if (!['totry', 'liked', 'disliked'].includes(a)) return '';
-  return a === 'disliked' ? `<p>${S0.rNeg}</p><div class="chips">${NEG.map(r => chipR(id, r)).join('')}</div><p style="margin-top:12px">${S0.rBut}</p><div class="chips">${POS.map(r => chipR(id, r)).join('')}</div>`
+  return a === 'disliked' ? `<p>${S0.rNeg}</p><div class="chips">${NEG.filter(r => r.visual !== false || !VISUAL.includes(E.byId[id].art)).map(r => chipR(id, r)).join('')}</div><p style="margin-top:12px">${S0.rBut}</p><div class="chips">${POS.map(r => chipR(id, r)).join('')}</div>`
     : `<p>${a === 'liked' ? S0.rLiked : S0.rPos}</p><div class="chips">${POS.map(r => chipR(id, r)).join('')}</div>`;
 }
 
@@ -168,7 +170,7 @@ const V = {
       <section class="card"><h3 style="margin-bottom:9px"><label for="note">${S0.note}</label></h3><textarea class="field" id="note" data-f="note" data-in="note" data-id="${e.id}" maxlength="${E.MAXNOTE}" placeholder="${S0.noteP}" aria-describedby="nst">${esc(S.notes[e.id] || '')}</textarea><small id="nst" role="status">${S0.noteS}</small></section>
       <button class="go gap" data-do="near" data-v="${e.id}" data-f="near">${S0.near}</button></div></div>
       <section class="sec"><h2>${S0.links}</h2><div class="list cols">${e.links.map(link).join('')}</div>${relations(e)}</section>
-      <div class="cols sec"><section class="card"><h2 style="margin-bottom:16px">${S0.scales}</h2><div class="sc">${E.SCALES.map(k => scale(k, e.scales[k])).join('')}</div></section>
+      <div class="cols sec"><section class="card"><h2 style="margin-bottom:16px">${S0.scales}</h2><div class="sc">${E.SCALES.map(k => scale(k, e.scales[k], e)).join('')}</div></section>
       <section class="card"><h2 style="margin-bottom:16px">${S0.tags}</h2><div class="tg">${facets.map(([f, v]) => `<div><h3>${S0.facet[f]}</h3><div class="chips">${v.map(x => `<button class="chip" data-do="tag" data-v="${esc(lab(f + ':' + x))}" data-f="t${f + x}">${esc(lab(f + ':' + x))}</button>`).join('')}</div></div>`).join('')}</div></section></div>
       <section class="sec"><h2>${S0.source}</h2><p><a class="lnk" href="https://www.wikidata.org/wiki/${e.source.wikidata}" target="_blank" rel="noopener noreferrer">${S0.wd}</a></p>${e.image ? `<p><a class="lnk" href="${esc(e.image.page)}" target="_blank" rel="noopener noreferrer">${esc(t(S0.img, { s: e.image.source }))}</a><br>${esc(t(S0.lic, { l: nameL(e.image.licence) }))}</p>` : ''}<p style="margin-top:8px;max-width:36em">${S0.imgNote}</p></section></article>` };
   },
@@ -228,7 +230,7 @@ function reason(x, e) {
     case 'like': return from() + ' ' + esc(t(S0.common, { k: names(x.keys) }));
     case 'leap': return esc(t(S0.whyLeap, { c: x.ch.map(c => S0.change[c]).join(', ').replace(/, ([^,]*)$/, S0.and + '$1'), k: names([x.key]) }));
     case 'traits': return esc(t(S0.whyTraits, { k: names(x.keys) }));
-    case 'scale': { const d = LAB.scales[x.s]; return esc(t(S0.whyScale, { s: L(d), w: d[(x.up ? 'high_' : 'low_') + LANG] })); }
+    case 'scale': { const d = forArt(LAB.scales[x.s], e); return esc(t(S0.whyScale, { s: L(d), w: d[(x.up ? 'high_' : 'low_') + LANG] })); }
     case 'fame': return S0.whyFame[x.fame];
     case 'time': return S0.whyTime;
     default: return S0[x.y];
@@ -255,7 +257,7 @@ function relations(e) {
   const r = (e.relations || []).filter(x => x.verified); if (!r.length) return '';
   return `<div class="card gap"><h3 style="margin-bottom:10px">${S0.rel}</h3><ul class="why">${r.map(x => `<li>${esc(t(S0.relK[x.kind], { n: x.name }))}<br><small>${esc(t(S0.relS, { s: nameL(x.source) }))}</small></li>`).join('')}</ul></div>`;
 }
-const scale = (k, v) => { const d = LAB.scales[k], l = d['low_' + LANG], h = d['high_' + LANG]; return `<div role="img" aria-label="${esc(t(S0.sA, { n: L(d), v, l, h }))}"><div class="h">${esc(L(d))}</div><div class="r"><span>${esc(l)}</span><span class="pips">${[1, 2, 3, 4, 5].map(i => `<i class="${i === v ? 'on' : ''}"></i>`).join('')}</span><span>${esc(h)}</span></div></div>`; };
+const scale = (k, v, e) => { const d = forArt(LAB.scales[k], e), l = d['low_' + LANG], h = d['high_' + LANG]; return `<div role="img" aria-label="${esc(t(S0.sA, { n: L(d), v, l, h }))}"><div class="h">${esc(L(d))}</div><div class="r"><span>${esc(l)}</span><span class="pips">${[1, 2, 3, 4, 5].map(i => `<i class="${i === v ? 'on' : ''}"></i>`).join('')}</span><span>${esc(h)}</span></div></div>`; };
 function answerBar(e, day) {
   const s = status(e.id)?.a;
   const box = x => `<section id="bar" class="vote gap" aria-label="${S0.answer}">${x}</section>`;
