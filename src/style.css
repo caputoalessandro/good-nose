@@ -81,7 +81,7 @@ dialog{border:0;border-radius:8px;background:var(--paper);color:var(--ink);--x:#
 .warn{background:var(--ink);color:var(--paper);padding:12px 20px;font-weight:700}
 @media(max-width:374px){.jump{grid-template-columns:1fr 1fr}}
 @media(max-height:700px) and (max-width:899px){.pic{min-height:110px;margin-top:0}.home-p{padding-bottom:10px}.home-p .top{min-height:48px;padding-bottom:0!important}.door{padding:9px 12px;min-height:66px}}
-@media(max-width:599px){.pic{flex:none;height:84.6vw;margin-bottom:16px}}
+@media(max-width:599px){.fb .end{grid-template-columns:1fr;gap:8px}.fb .end .lnk{justify-self:start;order:1}.pic{flex:none;height:84.6vw;margin-bottom:16px}}
 @media(min-width:600px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.filters{grid-template-columns:1fr}.home-p h1,.home-p .ctl{max-width:560px}}
 @media(min-width:900px){
  :root{--nav:0px}html{scroll-padding-bottom:40px}body.hasnav main,body.hasnav .warn{margin-left:104px}
