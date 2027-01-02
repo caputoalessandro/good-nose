@@ -18986,5 +18986,223 @@
 },
 "ids": {},
 "n": 6
+},
+"wall-of-love": {
+"q": "Q10860702",
+"creator": "Q97189217",
+"ty": [
+"mural"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 18
+},
+"national-covid-memorial-wall": {
+"q": "Q106509908",
+"creator": null,
+"ty": [
+"COVID-19 memorial",
+"memorial",
+"mural"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 10
+},
+"art-buff": {
+"q": "Q18750953",
+"creator": "Q133600",
+"ty": [
+"mural"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"the-mild-mild-west": {
+"q": "Q22330073",
+"creator": "Q133600",
+"ty": [
+"mural"
+],
+"years": [
+1999
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"boy-with-apple": {
+"q": "Q56283780",
+"creator": "Q21779153",
+"ty": [
+"painting"
+],
+"years": [
+2012
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"the-next-rembrandt": {
+"q": "Q109910503",
+"creator": null,
+"ty": [
+"3D printed object",
+"AI-generated image",
+"painting"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"astronaut-cosmonaut": {
+"q": "Q18915993",
+"creator": "Q2866473",
+"ty": [
+"mural"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"make-everything-great-again": {
+"q": "Q24204627",
+"creator": "Q99489771",
+"ty": [
+"destroyed artwork",
+"mural"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"etnias": {
+"q": "Q26234737",
+"creator": "Q16802256",
+"ty": [
+"mural"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"if-you-dont-mask-you-dont-get": {
+"q": "Q97453125",
+"creator": "Q133600",
+"ty": [
+"mural"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"the-spear": {
+"q": "Q7765728",
+"creator": "Q5296683",
+"ty": [
+"painting"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 4
+},
+"hanoi-ceramic-mosaic-mural": {
+"q": "Q5649317",
+"creator": "Q86012048",
+"ty": [
+"mosaic",
+"mural"
+],
+"years": [
+2010
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"macromural-de-pachuca": {
+"q": "Q21148978",
+"creator": "Q28100721",
+"ty": [
+"mural"
+],
+"years": [
+2016
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 3
+},
+"together-we-can-stop-aids": {
+"q": "Q20106539",
+"creator": "Q485635",
+"ty": [
+"mural"
+],
+"years": [
+1989
+],
+"d": 0,
+"titles": {
+"es": "Todos juntos podemos parar el sida"
+},
+"ids": {},
+"n": 3
+},
+"sir-nicholas-serota-makes-an-acquisition": {
+"q": "Q7528381",
+"creator": "Q340159",
+"ty": [
+"painting"
+],
+"years": [
+2000
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 3
 }
 }

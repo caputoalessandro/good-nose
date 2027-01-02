@@ -27214,5 +27214,642 @@
 "musicbrainz": "a01f9c0f-7ae8-421d-a3f0-1c5295cfca74"
 },
 "n": 1
+},
+"bad-guy": {
+"q": "Q62618893",
+"creator": "Q29564107",
+"ty": [
+"single"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Bad Guy"
+},
+"ids": {
+"musicbrainz": "a101e74c-a54f-4b90-bec7-d8e3b4d627c9"
+},
+"n": 31
+},
+"what-was-i-made-for": {
+"q": "Q120638205",
+"creator": "Q29564107",
+"ty": [
+"single"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en": "What Was I Made For?"
+},
+"ids": {
+"musicbrainz": "60d1c6ed-e236-4c5a-94bc-403ba7c4fefb"
+},
+"n": 23
+},
+"as-it-was": {
+"q": "Q111397510",
+"creator": "Q3626966",
+"ty": [
+"single"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "As It Was"
+},
+"ids": {
+"musicbrainz": "b800ebe9-970a-4501-93d9-c23ba3c0284e"
+},
+"n": 23
+},
+"jesus-is-king": {
+"q": "Q66829260",
+"creator": "Q15935",
+"ty": [
+"album"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Jesus Is King"
+},
+"ids": {
+"musicbrainz": "ee26718c-2633-4278-8718-f3a45a95f20e"
+},
+"n": 23
+},
+"tranquility-base-hotel-casino": {
+"q": "Q51493371",
+"creator": "Q170599",
+"ty": [
+"album"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "Tranquility Base Hotel & Casino"
+},
+"ids": {
+"musicbrainz": "97ee3a0f-183b-4830-aa5c-45507a084d37"
+},
+"n": 21
+},
+"chemtrails-over-the-country-club": {
+"q": "Q80126984",
+"creator": "Q37150",
+"ty": [
+"album"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "Chemtrails Over the Country Club"
+},
+"ids": {
+"musicbrainz": "b76289b0-605e-495e-b9f4-80437b70c94e"
+},
+"n": 24
+},
+"love-for-sale": {
+"q": "Q107821953",
+"creator": "Q19848",
+"ty": [
+"album"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "Love for Sale"
+},
+"ids": {
+"musicbrainz": "0b890d94-75ab-40a2-a64e-47f12f79665c"
+},
+"n": 22
+},
+"dont-start-now": {
+"q": "Q72008699",
+"creator": "Q21914464",
+"ty": [
+"single"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Don't Start Now"
+},
+"ids": {
+"musicbrainz": "5ba758cb-345a-4335-bba5-71adc18e14d9"
+},
+"n": 24
+},
+"espresso": {
+"q": "Q125450571",
+"creator": "Q7396400",
+"ty": [
+"single"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en": "Espresso"
+},
+"ids": {
+"musicbrainz": "faa3efa0-150a-4394-ae76-a9ddfa13424e"
+},
+"n": 25
+},
+"die-with-a-smile": {
+"q": "Q129169212",
+"creator": "Q1450",
+"ty": [
+"single"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en": "Die with a Smile"
+},
+"ids": {
+"musicbrainz": "f6e835d9-9b01-4ad9-adeb-dc85b7f72c02"
+},
+"n": 27
+},
+"music-to-be-murdered-by": {
+"q": "Q82663017",
+"creator": "Q5608",
+"ty": [
+"album"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "Music to Be Murdered By"
+},
+"ids": {
+"musicbrainz": "bc217c64-db43-4311-9b73-fca6d25c4ac5"
+},
+"n": 28
+},
+"deutschland": {
+"q": "Q62565775",
+"creator": "Q25177",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"de": "Deutschland"
+},
+"ids": {},
+"n": 20
+},
+"glory-to-hong-kong": {
+"q": "Q67188291",
+"creator": null,
+"ty": [
+"National anthem of Hong Kong",
+"musical work/composition"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Glory to Hong Kong",
+"zh-hant": "願榮光歸香港"
+},
+"ids": {},
+"n": 24
+},
+"hatri-mun-sigra": {
+"q": "Q61947582",
+"creator": "Q61716128",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"is": "Hatrið mun sigra"
+},
+"ids": {},
+"n": 21
+},
+"in-corpore-sano": {
+"q": "Q111110067",
+"creator": "Q111109598",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"la": "In corpore sano"
+},
+"ids": {},
+"n": 21
+},
+"cha-cha-cha": {
+"q": "Q116723918",
+"creator": "Q57943893",
+"ty": [
+"musical work/composition",
+"performing arts production"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"fi": "Cha cha cha"
+},
+"ids": {},
+"n": 24
+},
+"la-noia": {
+"q": "Q124444683",
+"creator": "Q118390992",
+"ty": [
+"single"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"it": "La noia"
+},
+"ids": {
+"musicbrainz": "1ab4fa67-3ea3-4c32-b8cc-9d4a1fb64b01"
+},
+"n": 21
+},
+"brividi": {
+"q": "Q110659215",
+"creator": "Q105076439",
+"ty": [
+"single"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"it": "Brividi"
+},
+"ids": {
+"musicbrainz": "e0bbe103-2ddc-423d-826b-1a2c5250d81a"
+},
+"n": 20
+},
+"wellerman": {
+"q": "Q104837613",
+"creator": "Q105044427",
+"ty": [
+"musical work/composition"
+],
+"years": [
+1860,
+2021
+],
+"d": 0,
+"titles": {
+"en": "Soon May the Wellerman Come"
+},
+"ids": {},
+"n": 20
+},
+"wap": {
+"q": "Q98066028",
+"creator": "Q59268408",
+"ty": [
+"single"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "WAP"
+},
+"ids": {
+"musicbrainz": "49deb866-e5b1-400d-8464-45ab63191ed6"
+},
+"n": 19
+},
+"kids-see-ghosts": {
+"q": "Q54864611",
+"creator": "Q52019801",
+"ty": [
+"album"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "Kids See Ghosts"
+},
+"ids": {
+"musicbrainz": "3346a9d9-031e-49e2-84b0-3734d790d7e5"
+},
+"n": 18
+},
+"whole-lotta-red": {
+"q": "Q104461032",
+"creator": "Q27671080",
+"ty": [
+"album"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "Whole Lotta Red"
+},
+"ids": {
+"musicbrainz": "2c5de955-68c8-426b-bcc4-31f71d192e18"
+},
+"n": 19
+},
+"invasion-of-privacy": {
+"q": "Q51027746",
+"creator": "Q29033668",
+"ty": [
+"album"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "Invasion of Privacy"
+},
+"ids": {
+"musicbrainz": "45c6de75-bea5-4dd9-a912-55fb9497c3fc"
+},
+"n": 20
+},
+"memento-mori-mode": {
+"q": "Q114818748",
+"creator": "Q482964",
+"ty": [
+"album"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"la": "Memento Mori"
+},
+"ids": {
+"musicbrainz": "5db2f1f0-ae05-4de2-930d-b0d3cea31d15"
+},
+"n": 19
+},
+"everyday-life": {
+"q": "Q72087708",
+"creator": "Q45188",
+"ty": [
+"album"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Everyday Life"
+},
+"ids": {
+"musicbrainz": "e45c32be-8e8b-48b5-8bbb-60f1a3115532"
+},
+"n": 25
+},
+"cruel-summer": {
+"q": "Q67184416",
+"creator": "Q26876",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Cruel Summer"
+},
+"ids": {
+"musicbrainz": "e2a3933e-ef12-4279-bfb3-9a02b0ded904"
+},
+"n": 21
+},
+"golden": {
+"q": "Q135235062",
+"creator": "Q135921763",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2025
+],
+"d": 0,
+"titles": {
+"en": "Golden"
+},
+"ids": {},
+"n": 19
+},
+"laurel-hell": {
+"q": "Q109536693",
+"creator": "Q23761694",
+"ty": [
+"album"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Laurel Hell"
+},
+"ids": {
+"musicbrainz": "f99a6b54-900b-4f17-bdcf-451639873b5d"
+},
+"n": 5
+},
+"yhlqmdlg": {
+"q": "Q86654080",
+"creator": "Q44333953",
+"ty": [
+"album"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"es": "YHLQMDLG"
+},
+"ids": {
+"musicbrainz": "e20e0bc0-4660-461b-8ac7-14ad2459cda6"
+},
+"n": 12
+},
+"fear-inoculum": {
+"q": "Q66065198",
+"creator": "Q184827",
+"ty": [
+"album"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Fear Inoculum"
+},
+"ids": {
+"musicbrainz": "76203bd0-466b-4802-a7ca-9b0097a3f862"
+},
+"n": 20
+},
+"romance": {
+"q": "Q129662440",
+"creator": "Q65056403",
+"ty": [
+"album"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"en": "Romance"
+},
+"ids": {
+"musicbrainz": "92b095c1-3bbf-456f-9425-2078ad4e9504"
+},
+"n": 8
+},
+"water": {
+"q": "Q123169436",
+"creator": "Q118105408",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en": "Water"
+},
+"ids": {
+"musicbrainz": "44bcaf13-f6a1-48a5-bda5-e975958a37dc"
+},
+"n": 10
+},
+"heaven-and-earth": {
+"q": "Q55188495",
+"creator": "Q16221677",
+"ty": [
+"album"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {},
+"ids": {
+"musicbrainz": "88999726-f7aa-4024-adcb-429c057c5edd"
+},
+"n": 2
+},
+"source": {
+"q": "Q99292197",
+"creator": "Q58191150",
+"ty": [
+"album"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "Source"
+},
+"ids": {
+"musicbrainz": "11a8e523-e4b0-4c7b-a425-54b5e10c5569"
+},
+"n": 2
+},
+"dance-monkey": {
+"q": "Q65071242",
+"creator": "Q62887629",
+"ty": [
+"single"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Dance Monkey"
+},
+"ids": {
+"musicbrainz": "3c315606-a2e7-469e-ab5d-1eae052da008"
+},
+"n": 23
+},
+"idol": {
+"q": "Q117462019",
+"creator": "Q95688943",
+"ty": [
+"musical work/composition"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"ja": "アイドル",
+"en": "Idol"
+},
+"ids": {
+"imdb": "tt27551813"
+},
+"n": 18
 }
 }

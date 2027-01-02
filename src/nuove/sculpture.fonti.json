@@ -9431,5 +9431,258 @@
 "titles": {},
 "ids": {},
 "n": 8
+},
+"newborn": {
+"q": "Q12063972",
+"creator": "Q44161540",
+"ty": [
+"monument"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 20
+},
+"greeting-to-the-sun": {
+"q": "Q12640281",
+"creator": "Q3513589",
+"ty": [
+"monument"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 23
+},
+"metropol-parasol": {
+"q": "Q3087671",
+"creator": "Q85218",
+"ty": [
+"building",
+"monument"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 18
+},
+"medea-khmaladze": {
+"q": "Q1916045",
+"creator": null,
+"ty": [
+"monument"
+],
+"years": [
+2007
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
+},
+"prada-marfa": {
+"q": "Q3909800",
+"creator": "Q1333026",
+"ty": [
+"building",
+"installation artwork"
+],
+"years": [
+2005
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"statue-of-amy-winehouse": {
+"q": "Q20822061",
+"creator": "Q65030346",
+"ty": [
+"statue"
+],
+"years": [
+2014
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"statue-of-guan-yu": {
+"q": "Q60853885",
+"creator": "Q5646645",
+"ty": [
+"statue"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"best-friends-forever": {
+"q": "Q136396319",
+"creator": null,
+"ty": [
+"sculpture"
+],
+"years": [
+2025
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 9
+},
+"statue-of-baphomet": {
+"q": "Q55604864",
+"creator": "Q2314781",
+"ty": [
+"sculpture"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 8
+},
+"blue-mustang": {
+"q": "Q28455129",
+"creator": "Q3266727",
+"ty": [
+"statue"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "Blue Mustang"
+},
+"ids": {},
+"n": 5
+},
+"birth-of-the-new-world": {
+"q": "Q22330290",
+"creator": "Q1358703",
+"ty": [
+"sculpture",
+"statue"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"karl-marx-statue-in-trier": {
+"q": "Q52696123",
+"creator": "Q8038979",
+"ty": [
+"monument",
+"statue"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 7
+},
+"statue-of-diana-princess-of-wales": {
+"q": "Q107394352",
+"creator": "Q13637425",
+"ty": [
+"group of sculptures",
+"statue"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "Statue of Diana, Princess of Wales"
+},
+"ids": {},
+"n": 7
+},
+"the-meeting-place": {
+"q": "Q48699598",
+"creator": "Q3370992",
+"ty": [
+"sculpture"
+],
+"years": [
+2006
+],
+"d": 1,
+"titles": {},
+"ids": {},
+"n": 6
+},
+"conversazioni": {
+"q": "Q3862615",
+"creator": "Q97488289",
+"ty": [
+"monument",
+"statue"
+],
+"years": [
+2011
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"national-holocaust-names-memorial": {
+"q": "Q66023853",
+"creator": "Q154538",
+"ty": [
+"Holocaust memorial",
+"memorial wall",
+"war memorial"
+],
+"years": [
+2014,
+2021
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 5
+},
+"medusa-with-the-head-of-perseus": {
+"q": "Q104863797",
+"creator": "Q140576980",
+"ty": [
+"statue"
+],
+"years": [
+2008
+],
+"d": 0,
+"titles": {
+"en": "Medusa with the Head of Perseus"
+},
+"ids": {},
+"n": 6
 }
 }

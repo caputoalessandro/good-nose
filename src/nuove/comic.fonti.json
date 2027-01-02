@@ -10758,5 +10758,270 @@
 "titles": {},
 "ids": {},
 "n": 6
+},
+"city-arawi": {
+"q": "Q55524701",
+"creator": "Q11258601",
+"ty": [
+"manga series"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"ja": "CITY"
+},
+"ids": {},
+"n": 13
+},
+"my-lesbian-experience-with-loneliness": {
+"q": "Q28127337",
+"creator": "Q57070676",
+"ty": [
+"manga series",
+"written work"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "My Lesbian Experience With Loneliness"
+},
+"ids": {
+"openlibrary": "OL19728712W"
+},
+"n": 11
+},
+"hirayasumi": {
+"q": "Q111611202",
+"creator": "Q11583535",
+"ty": [
+"manga series"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"ja": "ひらやすみ"
+},
+"ids": {},
+"n": 12
+},
+"journal-with-witch": {
+"q": "Q119170838",
+"creator": "Q11345139",
+"ty": [
+"manga series"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"ja": "違国日記"
+},
+"ids": {},
+"n": 12
+},
+"the-darwin-incident": {
+"q": "Q110128384",
+"creator": "Q111508988",
+"ty": [
+"manga series"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"ja": "ダーウィン事変"
+},
+"ids": {},
+"n": 15
+},
+"marriagetoxin": {
+"q": "Q112114773",
+"creator": "Q115529059",
+"ty": [
+"manga series"
+],
+"years": [
+2022,
+2023,
+2024,
+2025,
+2026
+],
+"d": 0,
+"titles": {
+"ja": "マリッジトキシン"
+},
+"ids": {},
+"n": 15
+},
+"ruridragon": {
+"q": "Q112570313",
+"creator": "Q119800651",
+"ty": [
+"manga series"
+],
+"years": [
+2022,
+2024,
+2025,
+2026
+],
+"d": 0,
+"titles": {
+"ja": "ルリドラゴン"
+},
+"ids": {},
+"n": 13
+},
+"the-jojolands": {
+"q": "Q116795917",
+"creator": "Q719354",
+"ty": [
+"manga series"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"ja": "The JOJOLands"
+},
+"ids": {},
+"n": 13
+},
+"my-home-hero": {
+"q": "Q48744368",
+"creator": "Q111858599",
+"ty": [
+"manga series"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"ja": "マイホームヒーロー"
+},
+"ids": {},
+"n": 11
+},
+"aoashi": {
+"q": "Q28687464",
+"creator": "Q47465101",
+"ty": [
+"manga series"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"ja": "アオアシ"
+},
+"ids": {},
+"n": 13
+},
+"smile-down-the-runway": {
+"q": "Q48761306",
+"creator": "Q84904274",
+"ty": [
+"manga series"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"ja": "ランウェイで笑って"
+},
+"ids": {},
+"n": 12
+},
+"you-and-i-are-polar-opposites": {
+"q": "Q113450307",
+"creator": "Q134985466",
+"ty": [
+"manga series"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "You and I Are Polar Opposites",
+"ja": "正反対な君と僕"
+},
+"ids": {},
+"n": 14
+},
+"platinum-end": {
+"q": "Q21775854",
+"creator": "Q558858",
+"ty": [
+"manga series"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"ja": "プラチナエンド"
+},
+"ids": {},
+"n": 14
+},
+"somali-and-the-forest-spirit": {
+"q": "Q62271318",
+"creator": "Q132962014",
+"ty": [
+"manga series"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"ja": "ソマリと森の神様"
+},
+"ids": {},
+"n": 12
+},
+"drifting-dragons": {
+"q": "Q62072669",
+"creator": "Q100329008",
+"ty": [
+"manga series"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"ja": "空挺ドラゴンズ"
+},
+"ids": {},
+"n": 12
+},
+"mao": {
+"q": "Q63411269",
+"creator": "Q219948",
+"ty": [
+"manga series"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {},
+"ids": {},
+"n": 12
 }
 }

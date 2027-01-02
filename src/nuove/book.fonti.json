@@ -49910,5 +49910,1016 @@
 "titles": {},
 "ids": {},
 "n": 4
+},
+"the-buried-giant": {
+"q": "Q19363462",
+"creator": "Q272855",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "The Buried Giant"
+},
+"ids": {
+"openlibrary": "OL17333499W"
+},
+"n": 16
+},
+"zuleikha": {
+"q": "Q21996841",
+"creator": null,
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"ru": "Зулейха открывает глаза"
+},
+"ids": {
+"openlibrary": "OL21306646W"
+},
+"n": 17
+},
+"lullaby": {
+"q": "Q27685158",
+"creator": "Q18173445",
+"ty": [
+"literary work"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"fr": "Chanson douce"
+},
+"ids": {
+"openlibrary": "OL27231808M"
+},
+"n": 12
+},
+"4-3-2-1": {
+"q": "Q28846426",
+"creator": "Q214642",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "4 3 2 1"
+},
+"ids": {
+"openlibrary": "OL21153291W"
+},
+"n": 12
+},
+"the-ministry-of-utmost-happiness": {
+"q": "Q28127551",
+"creator": "Q212801",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "The Ministry of Utmost Happiness"
+},
+"ids": {
+"openlibrary": "OL20176996W"
+},
+"n": 13
+},
+"the-red-haired-woman": {
+"q": "Q25474980",
+"creator": "Q241248",
+"ty": [
+"literary work"
+],
+"years": [
+2015,
+2016
+],
+"d": 0,
+"titles": {
+"tr": "Kırmızı Saçlı Kadın"
+},
+"ids": {
+"openlibrary": "OL36887243W"
+},
+"n": 10
+},
+"serotonin": {
+"q": "Q60429269",
+"creator": "Q103114",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"fr": "Sérotonine"
+},
+"ids": {
+"openlibrary": "OL19793185W"
+},
+"n": 14
+},
+"the-outsider": {
+"q": "Q48816660",
+"creator": "Q39829",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "The Outsider"
+},
+"ids": {
+"openlibrary": "OL18147915W"
+},
+"n": 15
+},
+"the-institute": {
+"q": "Q65926496",
+"creator": "Q39829",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "The Institute"
+},
+"ids": {
+"openlibrary": "OL20129841W"
+},
+"n": 16
+},
+"billy-summers": {
+"q": "Q105473555",
+"creator": "Q39829",
+"ty": [
+"literary work"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "Billy Summers"
+},
+"ids": {
+"openlibrary": "OL24229351W"
+},
+"n": 13
+},
+"fairy-tale": {
+"q": "Q112072533",
+"creator": "Q39829",
+"ty": [
+"literary work"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Fairy Tale"
+},
+"ids": {
+"openlibrary": "OL27589863W"
+},
+"n": 8
+},
+"simon-vs-the-homo-sapiens-agenda": {
+"q": "Q25344686",
+"creator": "Q48471277",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "Simon vs. the Homo Sapiens Agenda"
+},
+"ids": {},
+"n": 16
+},
+"turtles-all-the-way-down": {
+"q": "Q30612665",
+"creator": "Q630446",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "Turtles All the Way Down"
+},
+"ids": {
+"openlibrary": "OL17842319W"
+},
+"n": 15
+},
+"uprooted": {
+"q": "Q20992497",
+"creator": "Q242643",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "Uprooted"
+},
+"ids": {
+"openlibrary": "OL17345493W"
+},
+"n": 10
+},
+"binti": {
+"q": "Q27887601",
+"creator": "Q3877423",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"fr": "Binti",
+"es": "Binti",
+"en": "Binti",
+"pt": "Binti",
+"de": "Binti: Allein",
+"hu": "Binti",
+"ko": "빈티 : 오치제를 바른 소녀"
+},
+"ids": {
+"openlibrary": "OL19330487W"
+},
+"n": 9
+},
+"hag-seed": {
+"q": "Q26158076",
+"creator": "Q183492",
+"ty": [
+"literary work"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL17837368W"
+},
+"n": 9
+},
+"the-power": {
+"q": "Q28135786",
+"creator": "Q6964613",
+"ty": [
+"literary work"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "The Power"
+},
+"ids": {
+"openlibrary": "OL17607742W"
+},
+"n": 8
+},
+"lonely-castle-in-the-mirror": {
+"q": "Q106103769",
+"creator": "Q7703910",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"ja": "かがみの孤城"
+},
+"ids": {
+"openlibrary": "OL26930309M"
+},
+"n": 11
+},
+"i-want-to-eat-your-pancreas": {
+"q": "Q24866523",
+"creator": "Q24866452",
+"ty": [
+"literary work",
+"written work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"ja": "君の膵臓をたべたい",
+"pl": "Chcę zjeść twoją trzustkę"
+},
+"ids": {
+"openlibrary": "OL20010923W"
+},
+"n": 22
+},
+"conclave-harris": {
+"q": "Q56301616",
+"creator": "Q313981",
+"ty": [
+"literary work"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "Conclave"
+},
+"ids": {
+"openlibrary": "OL20085470W"
+},
+"n": 9
+},
+"east-west-street": {
+"q": "Q55599333",
+"creator": "Q13221733",
+"ty": [
+"literary work"
+],
+"years": [
+2016,
+2017
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL34311235W"
+},
+"n": 9
+},
+"no-friend-but-the-mountains": {
+"q": "Q60482746",
+"creator": "Q29452528",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {},
+"ids": {
+"openlibrary": "OL20522622W"
+},
+"n": 9
+},
+"i-want-to-die-but-i-want-to-eat-tteokbok": {
+"q": "Q85985441",
+"creator": "Q112207100",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"ko": "죽고 싶지만 떡볶이는 먹고 싶어"
+},
+"ids": {
+"openlibrary": "OL32414902W"
+},
+"n": 9
+},
+"the-dawn-of-everything": {
+"q": "Q108922801",
+"creator": "Q64594136",
+"ty": [
+"literary work"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "The Dawn of Everything"
+},
+"ids": {
+"openlibrary": "OL24663287W"
+},
+"n": 10
+},
+"invisible-women": {
+"q": "Q106771034",
+"creator": "Q14945692",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Invisible Women"
+},
+"ids": {
+"openlibrary": "OL20157508W"
+},
+"n": 10
+},
+"prisoners-of-geography": {
+"q": "Q48817662",
+"creator": "Q7803896",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "Prisoners of Geography"
+},
+"ids": {
+"openlibrary": "OL20010115W"
+},
+"n": 9
+},
+"factfulness": {
+"q": "Q55611401",
+"creator": "Q588259",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "Factfulness"
+},
+"ids": {
+"openlibrary": "OL17877260W"
+},
+"n": 9
+},
+"a-day-in-the-life-of-marlon-bundo": {
+"q": "Q50807677",
+"creator": "Q50825801",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "A Day in the Life of Marlon Bundo"
+},
+"ids": {
+"openlibrary": "OL18147894W"
+},
+"n": 8
+},
+"the-boy-the-mole-the-fox-and-the-horse": {
+"q": "Q104872109",
+"creator": "Q98765685",
+"ty": [
+"literary work",
+"written work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "The Boy, The Mole, The Fox And The Horse"
+},
+"ids": {
+"openlibrary": "OL21208765W"
+},
+"n": 12
+},
+"we-should-all-be-feminists": {
+"q": "Q22121056",
+"creator": "Q230141",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 1,
+"titles": {
+"en": "We Should All Be Feminists"
+},
+"ids": {
+"openlibrary": "OL17319838W"
+},
+"n": 11
+},
+"hidden-figures-shetterly": {
+"q": "Q28464870",
+"creator": "Q25999554",
+"ty": [
+"literary work",
+"non-fiction novel"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"en": "Hidden Figures: The American Dream and the Untold Story of the Black Women Mathematicians Who Helped Win the Space Race"
+},
+"ids": {
+"openlibrary": "OL17598637W"
+},
+"n": 10
+},
+"the-last-girl": {
+"q": "Q56886127",
+"creator": "Q22007112",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "The Last Girl"
+},
+"ids": {
+"openlibrary": "OL19749442W"
+},
+"n": 11
+},
+"permanent-record": {
+"q": "Q66061138",
+"creator": "Q13424289",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "Permanent Record"
+},
+"ids": {
+"openlibrary": "OL20080323W"
+},
+"n": 11
+},
+"spare": {
+"q": "Q114892138",
+"creator": "Q152316",
+"ty": [
+"literary work"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"en": "Spare"
+},
+"ids": {
+"openlibrary": "OL29240850W"
+},
+"n": 11
+},
+"the-woman-in-me": {
+"q": "Q123142255",
+"creator": "Q11975",
+"ty": [
+"written work"
+],
+"years": [
+2023
+],
+"d": 0,
+"titles": {
+"es-419": "La mujer que soy"
+},
+"ids": {},
+"n": 10
+},
+"a-promised-land": {
+"q": "Q101438737",
+"creator": "Q76",
+"ty": [
+"literary work",
+"non-fiction literary work"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "A Promised Land"
+},
+"ids": {
+"openlibrary": "OL22235242W"
+},
+"n": 13
+},
+"until-august": {
+"q": "Q123133089",
+"creator": "Q5878",
+"ty": [
+"literary work"
+],
+"years": [
+2024
+],
+"d": 0,
+"titles": {
+"es": "En agosto nos vemos"
+},
+"ids": {
+"openlibrary": "OL44341537W"
+},
+"n": 8
+},
+"flesh": {
+"q": "Q134600232",
+"creator": "Q18294482",
+"ty": [
+"literary work"
+],
+"years": [
+2025
+],
+"d": 0,
+"titles": {
+"en": "Flesh"
+},
+"ids": {
+"openlibrary": "OL42549900W"
+},
+"n": 9
+},
+"a-psalm-for-the-wild-built": {
+"q": "Q107583553",
+"creator": "Q25298820",
+"ty": [
+"literary work"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "A Psalm for the Wild-Built"
+},
+"ids": {
+"openlibrary": "OL22561871W"
+},
+"n": 8
+},
+"the-calculating-stars": {
+"q": "Q63965925",
+"creator": "Q4225496",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"pl": "Rachunek gwiazd",
+"en": "The Calculating Stars",
+"de": "Die Berechnung der Sterne",
+"fr": "Vers les étoiles",
+"ja": "宇宙へ",
+"ro": "Calea spre stele",
+"zh": "计算群星"
+},
+"ids": {
+"openlibrary": "OL18021949W"
+},
+"n": 8
+},
+"la-belle-sauvage": {
+"q": "Q42851399",
+"creator": "Q190220",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "La Belle Sauvage"
+},
+"ids": {
+"openlibrary": "OL17827992W"
+},
+"n": 8
+},
+"they-both-die-at-the-end": {
+"q": "Q96409754",
+"creator": "Q62725487",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "They Both Die at the End"
+},
+"ids": {
+"openlibrary": "OL19713513W"
+},
+"n": 8
+},
+"a-good-girls-guide-to-murder": {
+"q": "Q108749605",
+"creator": "Q108600207",
+"ty": [
+"literary work"
+],
+"years": [
+2019
+],
+"d": 0,
+"titles": {
+"en": "A Good Girl's Guide to Murder"
+},
+"ids": {},
+"n": 10
+},
+"the-love-hypothesis": {
+"q": "Q110269198",
+"creator": "Q110229571",
+"ty": [
+"literary work"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "The Love Hypothesis"
+},
+"ids": {
+"openlibrary": "OL24178205W"
+},
+"n": 8
+},
+"pioneer-summer": {
+"q": "Q113157571",
+"creator": "Q113672389",
+"ty": [
+"literary work"
+],
+"years": [
+2016,
+2021
+],
+"d": 0,
+"titles": {
+"ru": "Лето в пионерском галстуке"
+},
+"ids": {},
+"n": 8
+},
+"the-nightingale-hannah": {
+"q": "Q25218724",
+"creator": "Q533400",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "The Nightingale"
+},
+"ids": {
+"openlibrary": "OL17116910W"
+},
+"n": 8
+},
+"the-tattooist-of-auschwitz": {
+"q": "Q65173665",
+"creator": "Q66741972",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "The Tattooist of Auschwitz"
+},
+"ids": {
+"openlibrary": "OL34849691W"
+},
+"n": 13
+},
+"everything-everything": {
+"q": "Q25212851",
+"creator": "Q37338639",
+"ty": [
+"literary work"
+],
+"years": [
+2015
+],
+"d": 0,
+"titles": {
+"en": "Everything, Everything"
+},
+"ids": {},
+"n": 8
+},
+"stay-with-me": {
+"q": "Q60296660",
+"creator": "Q29108110",
+"ty": [
+"literary work"
+],
+"years": [
+2017
+],
+"d": 0,
+"titles": {
+"en": "Stay with Me"
+},
+"ids": {
+"openlibrary": "OL19711761W"
+},
+"n": 3
+},
+"the-night-watchman": {
+"q": "Q108907129",
+"creator": "Q442679",
+"ty": [
+"literary work"
+],
+"years": [
+2020
+],
+"d": 0,
+"titles": {
+"en": "The Night Watchman"
+},
+"ids": {
+"openlibrary": "OL20649930W"
+},
+"n": 5
+},
+"the-netanyahus": {
+"q": "Q108871736",
+"creator": "Q6289738",
+"ty": [
+"literary work"
+],
+"years": [
+2021
+],
+"d": 0,
+"titles": {
+"en": "The Netanyahus"
+},
+"ids": {
+"openlibrary": "OL24347925W"
+},
+"n": 7
+},
+"the-catholic-school": {
+"q": "Q25796504",
+"creator": "Q3719524",
+"ty": [
+"literary work"
+],
+"years": [
+2016
+],
+"d": 0,
+"titles": {
+"it": "La scuola cattolica"
+},
+"ids": {
+"openlibrary": "OL28177758W"
+},
+"n": 1
+},
+"stella-maris": {
+"q": "Q113549027",
+"creator": "Q272610",
+"ty": [
+"literary work"
+],
+"years": [
+2022
+],
+"d": 0,
+"titles": {
+"en": "Stella Maris"
+},
+"ids": {
+"openlibrary": "OL28018177W"
+},
+"n": 7
+},
+"blackwater": {
+"q": "Q111841826",
+"creator": "Q276817",
+"ty": [
+"novel series"
+],
+"years": [
+1983
+],
+"d": 0,
+"titles": {
+"en": "Blackwater"
+},
+"ids": {
+"openlibrary": "OL15001384W"
+},
+"n": 3
+},
+"children-of-blood-and-bone": {
+"q": "Q53152820",
+"creator": "Q29418661",
+"ty": [
+"literary work"
+],
+"years": [
+2018
+],
+"d": 0,
+"titles": {
+"en": "Children of Blood and Bone"
+},
+"ids": {
+"openlibrary": "OL19659793W"
+},
+"n": 7
+},
+"a-court-of-thorns-and-roses": {
+"q": "Q60979203",
+"creator": "Q20640708",
+"ty": [
+"literary work",
+"novel series"
+],
+"years": [],
+"d": null,
+"titles": {
+"en": "A Court of Thorns and Roses",
+"it": "Una corte di spine e rose",
+"uk": "Двір шипів і троянд"
+},
+"ids": {},
+"n": 9
 }
 }
