@@ -161,6 +161,7 @@ function makeEngine(CAT, LAB) {
   // periodi per i filtri: [nome, primo anno, ultimo anno]. Più fini di "period", che mette insieme tutto quello che viene prima del 1800
   const AGES = [['ancient', -1e9, 499], ['medieval', 500, 1399], ['1400-1599', 1400, 1599], ['1600-1699', 1600, 1699], ['1700-1799', 1700, 1799], ['1800-1899', 1800, 1899],
     ['1900-1918', 1900, 1918], ['1919-1945', 1919, 1945], ['1946-1959', 1946, 1959], ...[1960, 1970, 1980, 1990, 2000, 2010, 2020].map(y => [`${y}-${y + 9}`, y, y + 9])];
+  const ageOf = e => AGES.find(a => e.year >= a[1] && e.year <= a[2])?.[0];
   // genere e periodo: uno solo o un elenco. Dentro un elenco ne basta uno, fra genere e periodo servono entrambi
   const inAge = (e, age) => !arr(age).length || AGES.some(a => arr(age).includes(a[0]) && e.year >= a[1] && e.year <= a[2]);
   const inGenre = (e, genre) => !arr(genre).length || arr(e.genre).some(g => arr(genre).includes(g));
@@ -431,6 +432,6 @@ function makeEngine(CAT, LAB) {
   }
   const makeBackup = st => JSON.stringify({ app: 'goodnose', ...st }, null, 1);
 
-  return { byId, tags, weights: tw, W, FEELS, DISTANCES, SCALES, STATUSES, TIMES, MAXNOTE, label, arr, facet, taste, traits, scalePrefs, portrait, recommend, connected, pairs, search, findWork, feels, sim, shared, path, linkBetween, parseBackup, makeBackup, norm, fits, narrow, creatorKey };
+  return { byId, tags, weights: tw, W, FEELS, DISTANCES, SCALES, STATUSES, TIMES, MAXNOTE, label, arr, facet, taste, traits, scalePrefs, portrait, recommend, connected, pairs, search, findWork, feels, sim, shared, path, linkBetween, parseBackup, makeBackup, norm, fits, narrow, ageOf, creatorKey };
 }
 if (typeof module !== 'undefined') module.exports = makeEngine;
