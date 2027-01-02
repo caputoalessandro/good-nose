@@ -158,9 +158,20 @@ function makeEngine(CAT, LAB) {
   const linkBetween = (a, b) => { const l = a.links.find(l => l.to === b.id); return l ? { l, of: a.id } : (l2 => l2 ? { l: l2, of: b.id } : null)(b.links.find(l => l.to === a.id)); };
   // notorietà: tre fasce della scala "fame", ciascuna con circa un terzo del catalogo
   const FAMES = { known: [4, 5], mid: [3, 3], hidden: [1, 2] };
-  const fits = (e, art, time, fame) => (!art || e.art === art) && (!time || TIMES.indexOf(e.time) <= TIMES.indexOf(time)) && (!FAMES[fame] || e.scales.fame >= FAMES[fame][0] && e.scales.fame <= FAMES[fame][1]);
+  // periodi per i filtri: [nome, primo anno, ultimo anno]. Più fini di "period", che mette insieme tutto quello che viene prima del 1800
+  const AGES = [['ancient', -1e9, 499], ['medieval', 500, 1399], ['1400-1599', 1400, 1599], ['1600-1699', 1600, 1699], ['1700-1799', 1700, 1799], ['1800-1899', 1800, 1899],
+    ['1900-1918', 1900, 1918], ['1919-1945', 1919, 1945], ['1946-1959', 1946, 1959], ...[1960, 1970, 1980, 1990, 2000, 2010, 2020].map(y => [`${y}-${y + 9}`, y, y + 9])];
+  const inAge = (e, age) => { const a = AGES.find(x => x[0] === age); return !a || e.year >= a[1] && e.year <= a[2]; };
+  /* Generi e periodi che si possono scegliere dentro un'arte, con quante opere: solo combinazioni che esistono. Un genere con meno di 5 opere non si propone. */
+  function narrow(art, genre, age) {
+    const all = CAT.filter(e => e.type !== 'creator' && e.art === art), many = {}, g = {}, a = {};
+    for (const e of all) for (const x of arr(e.genre)) { many[x] = (many[x] || 0) + 1; if (inAge(e, age)) g[x] = (g[x] || 0) + 1; }
+    for (const [x] of AGES) { const n = all.filter(e => inAge(e, x) && (!genre || arr(e.genre).includes(genre))).length; if (n) a[x] = n; }
+    return { genres: Object.entries(g).filter(x => many[x[0]] >= 5), ages: Object.entries(a) };
+  }
+  const fits = (e, art, time, fame, genre, age) => (!genre || arr(e.genre).includes(genre)) && (!age || inAge(e, age)) && (!art || e.art === art) && (!time || TIMES.indexOf(e.time) <= TIMES.indexOf(time)) && (!FAMES[fame] || e.scales.fame >= FAMES[fame][0] && e.scales.fame <= FAMES[fame][1]);
 
-  /* req: { distance, feel, time, art, fame, near, love, picks[], exclude[], force, same }
+  /* req: { distance, feel, time, art, fame, genre, age, near, love, picks[], exclude[], force, same }
      same: resta nel gruppo di quell'opera, cioè la stessa arte e le etichette più in comune */
   function recommend(req, st, rnd = Math.random, now = Date.now()) {
     const status = {}, when = {}; st.log.forEach(ev => { status[ev.id] = ev.a; when[ev.id] = ev.t; });
@@ -175,12 +186,12 @@ function makeEngine(CAT, LAB) {
     const nP = normOf(P) || 1, informed = T.positive || nq > 0;
     const dist = DISTANCES.includes(req.distance) ? req.distance : 'close';
 
-    const base = CAT.filter(e => fits(e, req.art, req.time, req.fame));
+    const base = CAT.filter(e => fits(e, req.art, req.time, req.fame, req.genre, req.age));
     const taken = e => status[e.id] && status[e.id] !== 'notnow' || e.id === req.near;
     const pool = base.filter(e => !taken(e) && !(req.exclude || []).includes(e.id));
-    const free = drop => { const v = k => drop.includes(k) ? null : req[k]; return CAT.filter(e => fits(e, v('art'), v('time'), v('fame')) && !taken(e)).length; };
+    const free = drop => { const v = k => drop.includes(k) ? null : req[k]; return CAT.filter(e => fits(e, v('art'), v('time'), v('fame'), v('genre'), v('age')) && !taken(e)).length; };
     if (!pool.length) {
-      const on = ['time', 'fame', 'art'].filter(k => req[k]), open = l => l.map(drop => ({ drop, n: free(drop) })).filter(x => x.n);
+      const on = ['time', 'fame', 'age', 'genre', 'art'].filter(k => req[k]), open = l => l.map(drop => ({ drop, n: free(drop) })).filter(x => x.n);
       let loosen = open(on.map(k => [k]));
       if (!loosen.length && on.length > 1) loosen = open([on]);
       return { fail: base.length ? 'answered' : 'filters', loosen, req };
@@ -343,8 +354,8 @@ function makeEngine(CAT, LAB) {
   function creatorKey(e) { return e.type === 'creator' ? e.source.wikidata : e.creator?.wikidata || null; }
 
   /* Sei coppie di opere molto diverse */
-  function pairs(st, rnd = Math.random, n = 6, art) {
-    const all = CAT.filter(e => fits(e, art));
+  function pairs(st, rnd = Math.random, n = 6, art, genre, age) {
+    const all = CAT.filter(e => fits(e, art, null, null, genre, age));
     const s = Object.fromEntries(st.log.map(ev => [ev.id, 1]));
     let pool = all.filter(e => !s[e.id] && e.scales.fame >= 3 && e.scales.accessibility >= 3);
     if (pool.length < n * 4) pool = all.filter(e => !s[e.id]);
@@ -411,12 +422,13 @@ function makeEngine(CAT, LAB) {
       && isObj(d.notes) && Object.entries(d.notes).every(([k, v]) => isId(k) && typeof v === 'string' && v.length <= MAXNOTE)
       && Array.isArray(d.muted) && d.muted.every(okKey)
       && Array.isArray(d.shown) && d.shown.every(isId)
-      && isObj(d.opt) && DISTANCES.includes(d.opt.distance) && (!d.opt.art || LAB.tags.art.some(x => x.id === d.opt.art));
+      && isObj(d.opt) && DISTANCES.includes(d.opt.distance) && (!d.opt.art || LAB.tags.art.some(x => x.id === d.opt.art))
+      && (!d.opt.genre || LAB.tags.genre.some(x => x.id === d.opt.genre)) && (!d.opt.age || AGES.some(x => x[0] === d.opt.age));
     if (!good) return { err: 'content' };
-    return { ok: { v: 1, log: d.log.map(({ id, a, t, r }) => ({ id, a, t, r: [...new Set(r)] })), notes: { ...d.notes }, muted: [...new Set(d.muted)], shown: d.shown.slice(-200), opt: { distance: d.opt.distance, ...(d.opt.art ? { art: d.opt.art } : {}) } } };
+    return { ok: { v: 1, log: d.log.map(({ id, a, t, r }) => ({ id, a, t, r: [...new Set(r)] })), notes: { ...d.notes }, muted: [...new Set(d.muted)], shown: d.shown.slice(-200), opt: { distance: d.opt.distance, ...Object.fromEntries(['art', 'genre', 'age'].filter(k => d.opt[k]).map(k => [k, d.opt[k]])) } } };
   }
   const makeBackup = st => JSON.stringify({ app: 'goodnose', ...st }, null, 1);
 
-  return { byId, tags, weights: tw, W, FEELS, DISTANCES, SCALES, STATUSES, TIMES, MAXNOTE, label, arr, facet, taste, traits, scalePrefs, portrait, recommend, connected, pairs, search, findWork, feels, sim, shared, path, linkBetween, parseBackup, makeBackup, norm, fits, creatorKey };
+  return { byId, tags, weights: tw, W, FEELS, DISTANCES, SCALES, STATUSES, TIMES, MAXNOTE, label, arr, facet, taste, traits, scalePrefs, portrait, recommend, connected, pairs, search, findWork, feels, sim, shared, path, linkBetween, parseBackup, makeBackup, norm, fits, narrow, creatorKey };
 }
 if (typeof module !== 'undefined') module.exports = makeEngine;

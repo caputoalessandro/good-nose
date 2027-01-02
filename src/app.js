@@ -73,6 +73,15 @@ const h1 = (s, st = '') => `<h1 tabindex="-1" style="${st}">${esc(s)}</h1>`;
 // il corpo del titolo dipende da parola più lunga e lunghezza totale
 function size(s, wide) { const w = Math.max(...s.split(/[\s-]+/).map(x => x.length + .35 * (m => m * (x.length > 7 || m > 1))((x.match(/[mw]/gi) || []).length) + .8 * (x.match(/[ōū]/gi) || []).length)), n = s.length, cap = n < 11 ? 112 : n < 20 ? 88 : n < 34 ? 68 : 54; return `font-size:min(${cap}px,${(wide ? 95 : 178) / Math.max(w, 4)}vw)`; }
 const kindSel = () => S.opt.art || '';
+// tipo, genere e periodo scelti nella pagina iniziale: valgono per il consiglio, le coppie e le domande
+const chosen = () => kindSel() ? { art: kindSel(), genre: S.opt.genre || undefined, age: S.opt.age || undefined } : {};
+const ageN = a => S0.ages[a] || a;
+function fine() {
+  if (!kindSel()) return '';
+  const { genre, age } = chosen(), { genres, ages } = E.narrow(kindSel(), genre, age);
+  const sel = (k, name, any, l, v) => `<label>${name}<select class="field" data-pick="${k}" data-f="p${k}"><option value="">${any}</option>${l.map(([x, n, c]) => `<option value="${x}" ${x === v ? 'selected' : ''}>${esc(n)} (${c.toLocaleString(LANG)})</option>`).join('')}</select></label>`;
+  return `<div class="sel">${sel('genre', S0.genreQ, S0.anyGenre, genres.map(([x, c]) => [x, lab('genre:' + x), c]).sort((a, b) => a[1].localeCompare(b[1], LANG)), genre)}${sel('age', S0.ageQ, S0.anyAge, ages.map(([x, c]) => [x, ageN(x), c]), age)}</div>`;
+}
 // un'immagine non è lenta né lunga: per quadri, foto e sculture alcune scale e alcuni motivi cambiano nome o spariscono
 const VISUAL = ['painting', 'photo', 'sculpture'], forArt = (d, e) => e && d.visual && VISUAL.includes(e.art) ? { ...d, ...d.visual } : d;
 const chipR = (id, r) => { const on = status(id)?.r.includes(r.id); return `<button class="chip" aria-pressed="${!!on}" data-do="reason" data-v="${r.id}" data-id="${id}" data-f="r${r.id}">${esc(L(forArt(r, E.byId[id])))}</button>`; };
@@ -109,7 +118,7 @@ const V = {
     return { g: [C.verde, C.rosa, PAPER], cls: 'h', title: S0.tabHome, html: `<div class="wrap home-p">${brand()}${h1(S0.homeT)}
       <p class="intro">${t(S0.intro, { n: `<b>${nW}</b>` })} <a href="#how" data-do="how" data-f="how">${S0.howL}</a></p>
       <div class="pic">${homeArt()}</div>
-      <div class="ctl"><h2 class="ask" id="kq">${S0.kindQ}</h2><div class="arts" role="group" aria-labelledby="kq">${[['', S0.anyArt], ...LAB.tags.art.map(x => [x.id, L(x)])].map(([v, n]) => `<button class="chip${kindSel() === v ? ' on' : ''}" aria-pressed="${kindSel() === v}" data-do="kind" data-v="${v}" data-f="k${v}">${esc(n)}</button>`).join('')}</div>
+      <div class="ctl"><h2 class="ask" id="kq">${S0.kindQ}</h2><div class="arts" role="group" aria-labelledby="kq">${[['', S0.anyArt], ...LAB.tags.art.map(x => [x.id, L(x)])].map(([v, n]) => `<button class="chip${kindSel() === v ? ' on' : ''}" aria-pressed="${kindSel() === v}" data-do="kind" data-v="${v}" data-f="k${v}">${esc(n)}</button>`).join('')}</div><div id="fine">${fine()}</div>
       <button class="go" data-do="suggest" data-f="go"><span>${S0.suggest}<small>${S0.suggestS}</small></span></button>
       <div class="doors"><button class="door" style="background:${C.rosa}" data-do="vs" data-f="vs"><span class="big">${S0.this}</span><small>${S0.thisS}</small></button><button class="door" style="background:${C.arancio}" data-do="quiz" data-f="quiz"><span class="big">${S0.tailored}</span><small>${S0.tailoredS}</small></button></div>
       ${last ? `<a class="resume" href="#pick" data-do="resume" data-f="res">${esc(t(S0.homeResume, { t: T(ent(last.id)) }))}</a>` : ''}</div></div>
@@ -314,24 +323,31 @@ const curRec = () => Z.recs.find(r => r.k === cur.p.k);
 function nextQ() {
   const q = Z.quiz, i = cur.p.i; if (i + 1 < q.steps.length) return go('q', { i: i + 1 });
   const a = q.a; if (a.love && status(a.love)?.a !== 'liked') setAnswer(a.love, 'liked');
-  recommend({ distance: a.distance || 'close', feel: a.feel, time: a.time, fame: a.fame || undefined, art: a.art || q.kind, love: a.love });
+  recommend({ distance: a.distance || 'close', feel: a.feel, time: a.time, fame: a.fame || undefined, ...q.kind, art: a.art || q.kind.art, love: a.love });
 }
 const DO = {
   // i testi si leggono all'avvio: si salva la scelta e si ricarica nello stesso punto
   lang() { try { localStorage.setItem(LKEY, LANG === 'en' ? 'it' : 'en'); } catch { return toast(S0.noStore); } Z.y[cur.i] = scrollY; keep(); location.reload(); },
   back, restart: () => go('home'), tocat: () => go('cat', { ...Z.cat }), resume: () => go('rec', { k: Z.k }),
-  suggest: () => recommend({ distance: 'close', art: kindSel() || undefined }),
-  kind(v) { S.opt.art = v; save(); document.querySelectorAll('.ctl .chip').forEach(b => { b.setAttribute('aria-pressed', b.dataset.v === v); b.classList.toggle('on', b.dataset.v === v); }); },
+  suggest: () => recommend({ distance: 'close', ...chosen() }),
+  kind(v) {
+    S.opt.art = v;
+    // il genere e il periodo restano solo se nella nuova arte esistono
+    const has = (l, x) => l.some(y => y[0] === x);
+    if (!v || !has(E.narrow(v, '', '').genres, S.opt.genre)) delete S.opt.genre;
+    if (!v || !has(E.narrow(v, S.opt.genre, '').ages, S.opt.age)) delete S.opt.age;
+    save(); $('#fine').innerHTML = fine(); document.querySelectorAll('.ctl .chip').forEach(b => { b.setAttribute('aria-pressed', b.dataset.v === v); b.classList.toggle('on', b.dataset.v === v); });
+  },
   how: () => go('how'),
-  quiz() { Z.quiz = { a: {}, txt: '', kind: kindSel() || undefined, steps: ['feel', 'time', ...(S.log.filter(x => x.a === 'liked').length >= 3 ? [] : ['love']), ...(kindSel() ? [] : ['art']), 'fame', 'distance'] }; go('q', { i: 0 }); },
+  quiz() { Z.quiz = { a: {}, txt: '', kind: chosen(), steps: ['feel', 'time', ...(S.log.filter(x => x.a === 'liked').length >= 3 ? [] : ['love']), ...(kindSel() ? [] : ['art']), 'fame', 'distance'] }; go('q', { i: 0 }); },
   pick(v) { const q = Z.quiz; q.a[q.steps[cur.p.i]] = v; nextQ(); },
   skipq() { const q = Z.quiz, s = q.steps[cur.p.i]; delete q.a[s]; if (s === 'love') q.txt = ''; nextQ(); }, next: nextQ,
   love(v) { Z.quiz.a.love = v; nextQ(); }, unlove() { delete Z.quiz.a.love; keep(); render(); $('#love').focus(); },
-  vs() { Z.pairs = { list: E.pairs(S, undefined, 6, kindSel()), art: kindSel() || undefined, got: [] }; go('vs', { i: 0 }); },
+  vs() { Z.pairs = { list: E.pairs(S, undefined, 6, kindSel(), chosen().genre, chosen().age), kind: chosen(), got: [] }; go('vs', { i: 0 }); },
   choose(v) {
     const z = Z.pairs, i = cur.p.i; z.got[i] = v;
     if (i + 1 < z.list.length) return go('vs', { i: i + 1 });
-    recommend({ distance: 'close', art: z.art, picks: z.got.filter(Boolean), exclude: z.list.flat() });
+    recommend({ distance: 'close', ...z.kind, picks: z.got.filter(Boolean), exclude: z.list.flat() });
   },
   another() { const { same, ...q } = curRec().req; recommend(q); },
   // resta nel gruppo dell'opera da cui si è partiti, anche premendo più volte
@@ -381,6 +397,7 @@ document.addEventListener('click', ev => {
 document.addEventListener('change', ev => {
   const d = ev.target.dataset, v = ev.target.value;
   if (d.ch) setCat({ [d.ch]: v });
+  if (d.pick) { if (v) S.opt[d.pick] = v; else delete S.opt[d.pick]; save(); $('#fine').innerHTML = fine(); $(`#fine [data-pick=${d.pick}]`).focus({ preventScroll: true }); }
 });
 let iT; document.addEventListener('input', ev => {
   const el = ev.target, k = el.dataset.in;

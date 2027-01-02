@@ -42,7 +42,7 @@ main.h{overflow-x:clip;padding-bottom:calc(var(--nav) + var(--sb) + 28px)}.home-
 .pic{flex:1;min-height:150px;position:relative;margin:4px -20px 10px;pointer-events:none}.col{display:block;width:100%;overflow:visible}.home{position:absolute;inset:0;height:100%}
 .fly{transition:transform .5s cubic-bezier(.2,1.4,.4,1);}
 .intro{font-size:17px;line-height:1.4;margin-top:12px;max-width:34em}.intro b{font-weight:800}.intro a{font-weight:800;text-underline-offset:4px;white-space:nowrap}
-.ask{font:800 18px/1.2 GN Testo,sans-serif;text-transform:none;letter-spacing:0;margin-bottom:8px}.ctl .arts{margin-bottom:12px}.ctl .arts .chip[aria-pressed=true]{background:#EBF542;color:var(--ink);border-color:#EBF542}.go small{display:block;font-weight:500;font-size:15px}
+.ask{font:800 18px/1.2 GN Testo,sans-serif;text-transform:none;letter-spacing:0;margin-bottom:8px}.ctl .arts{margin-bottom:12px}.ctl .sel{margin-bottom:14px}.ctl .sel label{min-width:0}.ctl .sel select{width:100%;padding:0 4px 0 10px;text-overflow:ellipsis}.ctl .arts .chip[aria-pressed=true]{background:#EBF542;color:var(--ink);border-color:#EBF542}.go small{display:block;font-weight:500;font-size:15px}
 .day{padding-top:34px}.day .p{animation:none}.day>p{margin:4px 0 12px;font-size:16px}.day .tile{height:auto;border:2px solid var(--paper)}.day .tile .big{font-size:38px}.day .tile small{font-size:16px}.day .tile div p{margin-top:9px;font-size:18px;line-height:1.38}
 .how h1{margin:10px 0 20px}.how ol{display:grid;gap:10px}.how li{margin:0;display:grid;grid-template-columns:38px 1fr;gap:10px}.how .card+.card{margin:0}.how .big{font-size:52px;color:#C7401A}.how h3{margin-bottom:5px}
 .doors{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.door{--x:#151515;color:var(--ink);border-radius:6px;padding:12px 13px;min-height:74px;text-decoration:none;transition:transform .12s}.door .big{display:block;font-size:min(6.5vw,28px);line-height:1;white-space:nowrap}.door small{font-size:15px;line-height:1.25;display:block;margin-top:2px}
@@ -162,7 +162,7 @@ const STR = { en: {
     where: 'Where', anywhere: 'Anywhere', year: 'Years', start: 'Beginning', end: 'Today', bc: '{y} BC', a: 'From', b: 'To', slotP: 'Title or creator', change: 'Change', changeA: 'Change {t}', pair: 'Choose two for me', stops: 'Stops in between: {n}', reroute: 'Find another way', noPath: 'I can’t find a way between these two.', samePath: 'It’s the same work twice: change one of them.', close: 'Close in many small ways.', week: 'Room of the week', roomN: '{n} works, {m} arts.', nextRoom: 'Next room', allRooms: 'All the rooms' },
   app: 'Good Nose', skip: 'Skip to content', nav: 'Sections', tabHome: 'Picks', tabCat: 'Catalogue', tabNote: 'Notebook', back: 'Back', restart: 'Start over',
   noStore: 'This browser won’t let me save: your answers will be lost when you close it.', dataErr: 'The saved data was unreadable. I set a copy aside and started from scratch.',
-  homeT: 'Follow your nose', dayT: 'Work of the day', homeResume: 'Resume: {t}', intro: 'I help you find something worth watching, reading, hearing or looking at. I know {n} works from seven arts, and I learn your taste from your answers.', howL: 'How does it work?', kindQ: 'What would you like?', suggest: 'Suggest one for me', suggestS: 'Based on what you like', tailored: 'Tailored', tailoredS: 'Mood, time, popularity', this: 'This or that', thisS: 'Six quick choices',
+  homeT: 'Follow your nose', dayT: 'Work of the day', homeResume: 'Resume: {t}', intro: 'I help you find something worth watching, reading, hearing or looking at. I know {n} works from seven arts, and I learn your taste from your answers.', howL: 'How does it work?', genreQ: 'Genre', anyGenre: 'Any genre', ageQ: 'Period', anyAge: 'Any period', ages: { ancient: 'Antiquity, up to 499', medieval: 'Middle Ages, 500-1399' }, kindQ: 'What would you like?', suggest: 'Suggest one for me', suggestS: 'Based on what you like', tailored: 'Tailored', tailoredS: 'Mood, time, popularity', this: 'This or that', thisS: 'Six quick choices',
   how: [['Choose the kind', 'A film, a book, a painting… or anything. It’s the only thing you need to pick.'], ['Ask in one of three ways', '“Suggest one for me” starts from what you like. “This or that” shows you six pairs and works out your mood. “Tailored” asks how you want to feel, how much time you have and how well known the work should be.'], ['Tell me if I got it right', 'Below each pick, answer “Tempting”, “Not for me” or “I know it”. Every answer sharpens my nose.'], ['Find it all again', 'The notebook keeps your answers and notes, only on this device, and draws your identikit. In the catalogue, mark the works you already love: I’ll start from those.']],
   dist: { close: 'Close', step: 'One step', leap: 'A leap' },
   distS: { close: 'What looks most like you', step: 'Half familiar, half new', leap: 'Almost everything changes, one thread stays' },
@@ -182,7 +182,7 @@ const STR = { en: {
   st: { totry: 'To try', liked: 'Liked it', soso: 'So-so', disliked: 'Not for me', known: 'I know it', notnow: 'Not now' },
   done: { totry: 'Added to your things to try.', liked: 'Good, you liked it.', soso: 'So-so: your profile stays the same.', disliked: 'Got it, not for you.', known: 'You know it. How was it?', notnow: 'All right, maybe another time.' },
   rPos: 'What tempts you? Optional.', rLiked: 'What did you like? Optional.', rNeg: 'What’s wrong with it? Optional.', rBut: 'Is there something you do like?', change1: 'Change answer',
-  failFilters: 'Nothing with these filters', failFiltersS: 'No work in the catalogue fits them all. Try widening them.', failAnswered: 'You’ve seen them all', failAnsweredS: 'You’ve already answered every work that fits these filters.', failAll: 'You’ve answered the whole catalogue. Remove some answers from the notebook to go on.', loosen: { time: 'Remove the time limit', fame: 'Famous or not', art: 'Any art', all: 'Remove all the filters' }, worksN: '{n} works', works1: '1 work', noRec: 'No pick open', noRecS: 'Ask for a new one from the first page.', toHome: 'Go to picks',
+  failFilters: 'Nothing with these filters', failFiltersS: 'No work in the catalogue fits them all. Try widening them.', failAnswered: 'You’ve seen them all', failAnsweredS: 'You’ve already answered every work that fits these filters.', failAll: 'You’ve answered the whole catalogue. Remove some answers from the notebook to go on.', loosen: { time: 'Remove the time limit', fame: 'Famous or not', genre: 'Any genre', age: 'Any period', art: 'Any art', all: 'Remove all the filters' }, worksN: '{n} works', works1: '1 work', noRec: 'No pick open', noRecS: 'Ask for a new one from the first page.', toHome: 'Go to picks',
   catT: 'Catalogue', search: 'Search title, creator or theme', all: 'All', art: 'Art', maxTime: 'Maximum time', anyTime: 'Any', wantFeel: 'Feeling', anyFeel: 'Any', res: '{n} results', res1: '1 result', more24: 'Show {n} more', none: 'I can’t find anything', noneS: 'Try fewer words or remove a filter.', clear: 'Clear search and filters',
   origT: 'Original title', origN: 'Original name', artist: 'Artist', stepK: { tip: 'Tip', before: 'Try this first', start: 'Where to start' }, hers: 'Your answer', removeA: 'Remove answer', note: 'Your note', noteP: 'What do you think of it?', noteS: 'Saved automatically, only on this device.', noteOk: 'Note saved.', noteMax: 'You’ve reached the maximum length.', near: 'Suggest something close',
   ctx: 'Background', ctxWait: 'One moment…', links: 'Connections', kind: { documented: 'Documented', historical: 'Historical', reading: 'Our reading', cited: 'From the background' }, rare: 'Off the beaten path', evid: 'See the evidence', years: 'close in time', shared: 'Shared traits: {k}', rel: 'Documented relationships', relK: { collaborators: 'Worked with {n}', influenced: 'Influenced {n}', influenced_by: 'Was influenced by {n}' }, relS: 'Source: Wikidata ({s})',
@@ -204,7 +204,7 @@ const STR = { en: {
     where: 'Dove', anywhere: 'Ovunque', year: 'Anni', start: 'Inizio', end: 'Oggi', bc: '{y} a.C.', a: 'Da', b: 'A', slotP: 'Titolo o autore', change: 'Cambia', changeA: 'Cambia {t}', pair: 'Scegline due per me', stops: 'Tappe in mezzo: {n}', reroute: 'Trova un’altra strada', noPath: 'Fra queste due non trovo una strada.', samePath: 'È la stessa opera due volte: cambiane una.', close: 'Vicine in tante piccole cose.', week: 'Stanza della settimana', roomN: '{n} opere, {m} arti.', nextRoom: 'Stanza dopo', allRooms: 'Tutte le stanze' },
   app: 'Good Nose', skip: 'Vai al contenuto', nav: 'Sezioni', tabHome: 'Consigli', tabCat: 'Catalogo', tabNote: 'Taccuino', back: 'Indietro', restart: 'Ricomincia',
   noStore: 'Il browser non permette di salvare: le risposte si perderanno alla chiusura.', dataErr: 'I dati salvati erano illeggibili. Ne ho messa da parte una copia e sono ripartito da zero.',
-  homeT: 'Segui il naso', dayT: 'Opera del giorno', homeResume: 'Riprendi: {t}', intro: 'Ti aiuto a trovare qualcosa che valga la pena guardare, leggere o ascoltare. Conosco {n} opere di sette arti, e imparo i tuoi gusti dalle risposte.', howL: 'Come funziona?', kindQ: 'Che cosa ti va?', suggest: 'Consigliami un’opera', suggestS: 'In base a quello che ti piace', tailored: 'Su misura', tailoredS: 'Umore, tempo, popolarità', this: 'Questo o quello', thisS: 'Sei scelte rapide',
+  homeT: 'Segui il naso', dayT: 'Opera del giorno', homeResume: 'Riprendi: {t}', intro: 'Ti aiuto a trovare qualcosa che valga la pena guardare, leggere o ascoltare. Conosco {n} opere di sette arti, e imparo i tuoi gusti dalle risposte.', howL: 'Come funziona?', genreQ: 'Genere', anyGenre: 'Tutti i generi', ageQ: 'Periodo', anyAge: 'Tutti i periodi', ages: { ancient: 'Antichità, fino al 499', medieval: 'Medioevo, 500-1399' }, kindQ: 'Che cosa ti va?', suggest: 'Consigliami un’opera', suggestS: 'In base a quello che ti piace', tailored: 'Su misura', tailoredS: 'Umore, tempo, popolarità', this: 'Questo o quello', thisS: 'Sei scelte rapide',
   how: [['Scegli il tipo', 'Un film, un libro, un quadro… o quello che capita. È l’unica cosa da decidere.'], ['Chiedi in uno dei tre modi', '«Consigliami un’opera» parte da quello che ti piace. «Questo o quello» ti mostra sei coppie e capisce che aria tira. «Su misura» ti chiede come vuoi sentirti, quanto tempo hai e quanto dev’essere famosa l’opera.'], ['Dimmi se ci ho preso', 'A ogni consiglio rispondi «Mi attira», «Non fa per me» o «La conosco». Ogni risposta mi affina il naso.'], ['Ritrova tutto', 'Il taccuino tiene risposte e note, solo su questo dispositivo, e disegna il tuo identikit. Nel catalogo segna le opere che già ami: parto da quelle.']],
   dist: { close: 'Vicino', step: 'Un passo', leap: 'Un salto' },
   distS: { close: 'Quello che ti somiglia di più', step: 'Metà conosciuto, metà nuovo', leap: 'Cambia quasi tutto, resta un filo' },
@@ -224,7 +224,7 @@ const STR = { en: {
   st: { totry: 'Da provare', liked: 'Mi è piaciuta', soso: 'Così così', disliked: 'Non fa per me', known: 'La conosco', notnow: 'Non ora' },
   done: { totry: 'Segnata tra le cose da provare.', liked: 'Bene, ti è piaciuta.', soso: 'Così così: non cambia il tuo profilo.', disliked: 'Capito, non fa per te.', known: 'La conosci. Com’è andata?', notnow: 'Va bene, magari un’altra volta.' },
   rPos: 'Che cosa ti attira? Facoltativo.', rLiked: 'Che cosa ti è piaciuto? Facoltativo.', rNeg: 'Che cosa non va? Facoltativo.', rBut: 'Qualcosa però ti piace?', change1: 'Cambia risposta',
-  failFilters: 'Niente con questi filtri', failFiltersS: 'Nel catalogo non c’è un’opera che li rispetti tutti. Prova ad allargare.', failAnswered: 'Le hai già viste tutte', failAnsweredS: 'Hai già risposto a tutte le opere che rispettano questi filtri.', failAll: 'Hai risposto a tutto il catalogo. Togli qualche risposta dal taccuino per ricominciare.', loosen: { time: 'Togli il limite di tempo', fame: 'Famosa o no', art: 'Qualsiasi arte', all: 'Togli tutti i filtri' }, worksN: '{n} opere', works1: '1 opera', noRec: 'Nessun consiglio aperto', noRecS: 'Chiedine uno nuovo dalla prima pagina.', toHome: 'Vai ai consigli',
+  failFilters: 'Niente con questi filtri', failFiltersS: 'Nel catalogo non c’è un’opera che li rispetti tutti. Prova ad allargare.', failAnswered: 'Le hai già viste tutte', failAnsweredS: 'Hai già risposto a tutte le opere che rispettano questi filtri.', failAll: 'Hai risposto a tutto il catalogo. Togli qualche risposta dal taccuino per ricominciare.', loosen: { time: 'Togli il limite di tempo', fame: 'Famosa o no', genre: 'Tutti i generi', age: 'Tutti i periodi', art: 'Qualsiasi arte', all: 'Togli tutti i filtri' }, worksN: '{n} opere', works1: '1 opera', noRec: 'Nessun consiglio aperto', noRecS: 'Chiedine uno nuovo dalla prima pagina.', toHome: 'Vai ai consigli',
   catT: 'Catalogo', search: 'Cerca titolo, autore o tema', all: 'Tutte', art: 'Arte', maxTime: 'Tempo massimo', anyTime: 'Qualsiasi', wantFeel: 'Sensazione', anyFeel: 'Qualsiasi', res: '{n} risultati', res1: '1 risultato', more24: 'Mostra altre {n}', none: 'Non trovo niente', noneS: 'Prova con meno parole o togli un filtro.', clear: 'Azzera ricerca e filtri',
   origT: 'Titolo originale', origN: 'Nome originale', artist: 'Artista', stepK: { tip: 'Consiglio', before: 'Prima, prova così', start: 'Da dove iniziare' }, hers: 'La tua risposta', removeA: 'Togli risposta', note: 'La tua nota', noteP: 'Che cosa ne pensi?', noteS: 'Si salva da sola, solo su questo dispositivo.', noteOk: 'Nota salvata.', noteMax: 'Hai raggiunto la lunghezza massima.', near: 'Consigliami qualcosa di vicino',
   ctx: 'Il contesto', ctxWait: 'Un momento…', links: 'Legami', kind: { documented: 'Documentato', historical: 'Storico', reading: 'Lettura nostra', cited: 'Dal contesto' }, rare: 'Fuori dai giri', evid: 'Vedi la prova', years: 'anni vicini', shared: 'Tratti comuni: {k}', rel: 'Rapporti documentati', relK: { collaborators: 'Ha collaborato con {n}', influenced: 'Ha influenzato {n}', influenced_by: 'Tra le sue influenze: {n}' }, relS: 'Fonte: Wikidata ({s})',
@@ -437,9 +437,20 @@ function makeEngine(CAT, LAB) {
   const linkBetween = (a, b) => { const l = a.links.find(l => l.to === b.id); return l ? { l, of: a.id } : (l2 => l2 ? { l: l2, of: b.id } : null)(b.links.find(l => l.to === a.id)); };
   // notorietà: tre fasce della scala "fame", ciascuna con circa un terzo del catalogo
   const FAMES = { known: [4, 5], mid: [3, 3], hidden: [1, 2] };
-  const fits = (e, art, time, fame) => (!art || e.art === art) && (!time || TIMES.indexOf(e.time) <= TIMES.indexOf(time)) && (!FAMES[fame] || e.scales.fame >= FAMES[fame][0] && e.scales.fame <= FAMES[fame][1]);
+  // periodi per i filtri: [nome, primo anno, ultimo anno]. Più fini di "period", che mette insieme tutto quello che viene prima del 1800
+  const AGES = [['ancient', -1e9, 499], ['medieval', 500, 1399], ['1400-1599', 1400, 1599], ['1600-1699', 1600, 1699], ['1700-1799', 1700, 1799], ['1800-1899', 1800, 1899],
+    ['1900-1918', 1900, 1918], ['1919-1945', 1919, 1945], ['1946-1959', 1946, 1959], ...[1960, 1970, 1980, 1990, 2000, 2010, 2020].map(y => [`${y}-${y + 9}`, y, y + 9])];
+  const inAge = (e, age) => { const a = AGES.find(x => x[0] === age); return !a || e.year >= a[1] && e.year <= a[2]; };
+  /* Generi e periodi che si possono scegliere dentro un'arte, con quante opere: solo combinazioni che esistono. Un genere con meno di 5 opere non si propone. */
+  function narrow(art, genre, age) {
+    const all = CAT.filter(e => e.type !== 'creator' && e.art === art), many = {}, g = {}, a = {};
+    for (const e of all) for (const x of arr(e.genre)) { many[x] = (many[x] || 0) + 1; if (inAge(e, age)) g[x] = (g[x] || 0) + 1; }
+    for (const [x] of AGES) { const n = all.filter(e => inAge(e, x) && (!genre || arr(e.genre).includes(genre))).length; if (n) a[x] = n; }
+    return { genres: Object.entries(g).filter(x => many[x[0]] >= 5), ages: Object.entries(a) };
+  }
+  const fits = (e, art, time, fame, genre, age) => (!genre || arr(e.genre).includes(genre)) && (!age || inAge(e, age)) && (!art || e.art === art) && (!time || TIMES.indexOf(e.time) <= TIMES.indexOf(time)) && (!FAMES[fame] || e.scales.fame >= FAMES[fame][0] && e.scales.fame <= FAMES[fame][1]);
 
-  /* req: { distance, feel, time, art, fame, near, love, picks[], exclude[], force, same }
+  /* req: { distance, feel, time, art, fame, genre, age, near, love, picks[], exclude[], force, same }
      same: resta nel gruppo di quell'opera, cioè la stessa arte e le etichette più in comune */
   function recommend(req, st, rnd = Math.random, now = Date.now()) {
     const status = {}, when = {}; st.log.forEach(ev => { status[ev.id] = ev.a; when[ev.id] = ev.t; });
@@ -454,12 +465,12 @@ function makeEngine(CAT, LAB) {
     const nP = normOf(P) || 1, informed = T.positive || nq > 0;
     const dist = DISTANCES.includes(req.distance) ? req.distance : 'close';
 
-    const base = CAT.filter(e => fits(e, req.art, req.time, req.fame));
+    const base = CAT.filter(e => fits(e, req.art, req.time, req.fame, req.genre, req.age));
     const taken = e => status[e.id] && status[e.id] !== 'notnow' || e.id === req.near;
     const pool = base.filter(e => !taken(e) && !(req.exclude || []).includes(e.id));
-    const free = drop => { const v = k => drop.includes(k) ? null : req[k]; return CAT.filter(e => fits(e, v('art'), v('time'), v('fame')) && !taken(e)).length; };
+    const free = drop => { const v = k => drop.includes(k) ? null : req[k]; return CAT.filter(e => fits(e, v('art'), v('time'), v('fame'), v('genre'), v('age')) && !taken(e)).length; };
     if (!pool.length) {
-      const on = ['time', 'fame', 'art'].filter(k => req[k]), open = l => l.map(drop => ({ drop, n: free(drop) })).filter(x => x.n);
+      const on = ['time', 'fame', 'age', 'genre', 'art'].filter(k => req[k]), open = l => l.map(drop => ({ drop, n: free(drop) })).filter(x => x.n);
       let loosen = open(on.map(k => [k]));
       if (!loosen.length && on.length > 1) loosen = open([on]);
       return { fail: base.length ? 'answered' : 'filters', loosen, req };
@@ -622,8 +633,8 @@ function makeEngine(CAT, LAB) {
   function creatorKey(e) { return e.type === 'creator' ? e.source.wikidata : e.creator?.wikidata || null; }
 
   /* Sei coppie di opere molto diverse */
-  function pairs(st, rnd = Math.random, n = 6, art) {
-    const all = CAT.filter(e => fits(e, art));
+  function pairs(st, rnd = Math.random, n = 6, art, genre, age) {
+    const all = CAT.filter(e => fits(e, art, null, null, genre, age));
     const s = Object.fromEntries(st.log.map(ev => [ev.id, 1]));
     let pool = all.filter(e => !s[e.id] && e.scales.fame >= 3 && e.scales.accessibility >= 3);
     if (pool.length < n * 4) pool = all.filter(e => !s[e.id]);
@@ -690,13 +701,14 @@ function makeEngine(CAT, LAB) {
       && isObj(d.notes) && Object.entries(d.notes).every(([k, v]) => isId(k) && typeof v === 'string' && v.length <= MAXNOTE)
       && Array.isArray(d.muted) && d.muted.every(okKey)
       && Array.isArray(d.shown) && d.shown.every(isId)
-      && isObj(d.opt) && DISTANCES.includes(d.opt.distance) && (!d.opt.art || LAB.tags.art.some(x => x.id === d.opt.art));
+      && isObj(d.opt) && DISTANCES.includes(d.opt.distance) && (!d.opt.art || LAB.tags.art.some(x => x.id === d.opt.art))
+      && (!d.opt.genre || LAB.tags.genre.some(x => x.id === d.opt.genre)) && (!d.opt.age || AGES.some(x => x[0] === d.opt.age));
     if (!good) return { err: 'content' };
-    return { ok: { v: 1, log: d.log.map(({ id, a, t, r }) => ({ id, a, t, r: [...new Set(r)] })), notes: { ...d.notes }, muted: [...new Set(d.muted)], shown: d.shown.slice(-200), opt: { distance: d.opt.distance, ...(d.opt.art ? { art: d.opt.art } : {}) } } };
+    return { ok: { v: 1, log: d.log.map(({ id, a, t, r }) => ({ id, a, t, r: [...new Set(r)] })), notes: { ...d.notes }, muted: [...new Set(d.muted)], shown: d.shown.slice(-200), opt: { distance: d.opt.distance, ...Object.fromEntries(['art', 'genre', 'age'].filter(k => d.opt[k]).map(k => [k, d.opt[k]])) } } };
   }
   const makeBackup = st => JSON.stringify({ app: 'goodnose', ...st }, null, 1);
 
-  return { byId, tags, weights: tw, W, FEELS, DISTANCES, SCALES, STATUSES, TIMES, MAXNOTE, label, arr, facet, taste, traits, scalePrefs, portrait, recommend, connected, pairs, search, findWork, feels, sim, shared, path, linkBetween, parseBackup, makeBackup, norm, fits, creatorKey };
+  return { byId, tags, weights: tw, W, FEELS, DISTANCES, SCALES, STATUSES, TIMES, MAXNOTE, label, arr, facet, taste, traits, scalePrefs, portrait, recommend, connected, pairs, search, findWork, feels, sim, shared, path, linkBetween, parseBackup, makeBackup, norm, fits, narrow, creatorKey };
 }
 if (typeof module !== 'undefined') module.exports = makeEngine;
 
@@ -940,6 +952,15 @@ const h1 = (s, st = '') => `<h1 tabindex="-1" style="${st}">${esc(s)}</h1>`;
 // il corpo del titolo dipende da parola più lunga e lunghezza totale
 function size(s, wide) { const w = Math.max(...s.split(/[\s-]+/).map(x => x.length + .35 * (m => m * (x.length > 7 || m > 1))((x.match(/[mw]/gi) || []).length) + .8 * (x.match(/[ōū]/gi) || []).length)), n = s.length, cap = n < 11 ? 112 : n < 20 ? 88 : n < 34 ? 68 : 54; return `font-size:min(${cap}px,${(wide ? 95 : 178) / Math.max(w, 4)}vw)`; }
 const kindSel = () => S.opt.art || '';
+// tipo, genere e periodo scelti nella pagina iniziale: valgono per il consiglio, le coppie e le domande
+const chosen = () => kindSel() ? { art: kindSel(), genre: S.opt.genre || undefined, age: S.opt.age || undefined } : {};
+const ageN = a => S0.ages[a] || a;
+function fine() {
+  if (!kindSel()) return '';
+  const { genre, age } = chosen(), { genres, ages } = E.narrow(kindSel(), genre, age);
+  const sel = (k, name, any, l, v) => `<label>${name}<select class="field" data-pick="${k}" data-f="p${k}"><option value="">${any}</option>${l.map(([x, n, c]) => `<option value="${x}" ${x === v ? 'selected' : ''}>${esc(n)} (${c.toLocaleString(LANG)})</option>`).join('')}</select></label>`;
+  return `<div class="sel">${sel('genre', S0.genreQ, S0.anyGenre, genres.map(([x, c]) => [x, lab('genre:' + x), c]).sort((a, b) => a[1].localeCompare(b[1], LANG)), genre)}${sel('age', S0.ageQ, S0.anyAge, ages.map(([x, c]) => [x, ageN(x), c]), age)}</div>`;
+}
 // un'immagine non è lenta né lunga: per quadri, foto e sculture alcune scale e alcuni motivi cambiano nome o spariscono
 const VISUAL = ['painting', 'photo', 'sculpture'], forArt = (d, e) => e && d.visual && VISUAL.includes(e.art) ? { ...d, ...d.visual } : d;
 const chipR = (id, r) => { const on = status(id)?.r.includes(r.id); return `<button class="chip" aria-pressed="${!!on}" data-do="reason" data-v="${r.id}" data-id="${id}" data-f="r${r.id}">${esc(L(forArt(r, E.byId[id])))}</button>`; };
@@ -976,7 +997,7 @@ const V = {
     return { g: [C.verde, C.rosa, PAPER], cls: 'h', title: S0.tabHome, html: `<div class="wrap home-p">${brand()}${h1(S0.homeT)}
       <p class="intro">${t(S0.intro, { n: `<b>${nW}</b>` })} <a href="#how" data-do="how" data-f="how">${S0.howL}</a></p>
       <div class="pic">${homeArt()}</div>
-      <div class="ctl"><h2 class="ask" id="kq">${S0.kindQ}</h2><div class="arts" role="group" aria-labelledby="kq">${[['', S0.anyArt], ...LAB.tags.art.map(x => [x.id, L(x)])].map(([v, n]) => `<button class="chip${kindSel() === v ? ' on' : ''}" aria-pressed="${kindSel() === v}" data-do="kind" data-v="${v}" data-f="k${v}">${esc(n)}</button>`).join('')}</div>
+      <div class="ctl"><h2 class="ask" id="kq">${S0.kindQ}</h2><div class="arts" role="group" aria-labelledby="kq">${[['', S0.anyArt], ...LAB.tags.art.map(x => [x.id, L(x)])].map(([v, n]) => `<button class="chip${kindSel() === v ? ' on' : ''}" aria-pressed="${kindSel() === v}" data-do="kind" data-v="${v}" data-f="k${v}">${esc(n)}</button>`).join('')}</div><div id="fine">${fine()}</div>
       <button class="go" data-do="suggest" data-f="go"><span>${S0.suggest}<small>${S0.suggestS}</small></span></button>
       <div class="doors"><button class="door" style="background:${C.rosa}" data-do="vs" data-f="vs"><span class="big">${S0.this}</span><small>${S0.thisS}</small></button><button class="door" style="background:${C.arancio}" data-do="quiz" data-f="quiz"><span class="big">${S0.tailored}</span><small>${S0.tailoredS}</small></button></div>
       ${last ? `<a class="resume" href="#pick" data-do="resume" data-f="res">${esc(t(S0.homeResume, { t: T(ent(last.id)) }))}</a>` : ''}</div></div>
@@ -1181,24 +1202,31 @@ const curRec = () => Z.recs.find(r => r.k === cur.p.k);
 function nextQ() {
   const q = Z.quiz, i = cur.p.i; if (i + 1 < q.steps.length) return go('q', { i: i + 1 });
   const a = q.a; if (a.love && status(a.love)?.a !== 'liked') setAnswer(a.love, 'liked');
-  recommend({ distance: a.distance || 'close', feel: a.feel, time: a.time, fame: a.fame || undefined, art: a.art || q.kind, love: a.love });
+  recommend({ distance: a.distance || 'close', feel: a.feel, time: a.time, fame: a.fame || undefined, ...q.kind, art: a.art || q.kind.art, love: a.love });
 }
 const DO = {
   // i testi si leggono all'avvio: si salva la scelta e si ricarica nello stesso punto
   lang() { try { localStorage.setItem(LKEY, LANG === 'en' ? 'it' : 'en'); } catch { return toast(S0.noStore); } Z.y[cur.i] = scrollY; keep(); location.reload(); },
   back, restart: () => go('home'), tocat: () => go('cat', { ...Z.cat }), resume: () => go('rec', { k: Z.k }),
-  suggest: () => recommend({ distance: 'close', art: kindSel() || undefined }),
-  kind(v) { S.opt.art = v; save(); document.querySelectorAll('.ctl .chip').forEach(b => { b.setAttribute('aria-pressed', b.dataset.v === v); b.classList.toggle('on', b.dataset.v === v); }); },
+  suggest: () => recommend({ distance: 'close', ...chosen() }),
+  kind(v) {
+    S.opt.art = v;
+    // il genere e il periodo restano solo se nella nuova arte esistono
+    const has = (l, x) => l.some(y => y[0] === x);
+    if (!v || !has(E.narrow(v, '', '').genres, S.opt.genre)) delete S.opt.genre;
+    if (!v || !has(E.narrow(v, S.opt.genre, '').ages, S.opt.age)) delete S.opt.age;
+    save(); $('#fine').innerHTML = fine(); document.querySelectorAll('.ctl .chip').forEach(b => { b.setAttribute('aria-pressed', b.dataset.v === v); b.classList.toggle('on', b.dataset.v === v); });
+  },
   how: () => go('how'),
-  quiz() { Z.quiz = { a: {}, txt: '', kind: kindSel() || undefined, steps: ['feel', 'time', ...(S.log.filter(x => x.a === 'liked').length >= 3 ? [] : ['love']), ...(kindSel() ? [] : ['art']), 'fame', 'distance'] }; go('q', { i: 0 }); },
+  quiz() { Z.quiz = { a: {}, txt: '', kind: chosen(), steps: ['feel', 'time', ...(S.log.filter(x => x.a === 'liked').length >= 3 ? [] : ['love']), ...(kindSel() ? [] : ['art']), 'fame', 'distance'] }; go('q', { i: 0 }); },
   pick(v) { const q = Z.quiz; q.a[q.steps[cur.p.i]] = v; nextQ(); },
   skipq() { const q = Z.quiz, s = q.steps[cur.p.i]; delete q.a[s]; if (s === 'love') q.txt = ''; nextQ(); }, next: nextQ,
   love(v) { Z.quiz.a.love = v; nextQ(); }, unlove() { delete Z.quiz.a.love; keep(); render(); $('#love').focus(); },
-  vs() { Z.pairs = { list: E.pairs(S, undefined, 6, kindSel()), art: kindSel() || undefined, got: [] }; go('vs', { i: 0 }); },
+  vs() { Z.pairs = { list: E.pairs(S, undefined, 6, kindSel(), chosen().genre, chosen().age), kind: chosen(), got: [] }; go('vs', { i: 0 }); },
   choose(v) {
     const z = Z.pairs, i = cur.p.i; z.got[i] = v;
     if (i + 1 < z.list.length) return go('vs', { i: i + 1 });
-    recommend({ distance: 'close', art: z.art, picks: z.got.filter(Boolean), exclude: z.list.flat() });
+    recommend({ distance: 'close', ...z.kind, picks: z.got.filter(Boolean), exclude: z.list.flat() });
   },
   another() { const { same, ...q } = curRec().req; recommend(q); },
   // resta nel gruppo dell'opera da cui si è partiti, anche premendo più volte
@@ -1248,6 +1276,7 @@ document.addEventListener('click', ev => {
 document.addEventListener('change', ev => {
   const d = ev.target.dataset, v = ev.target.value;
   if (d.ch) setCat({ [d.ch]: v });
+  if (d.pick) { if (v) S.opt[d.pick] = v; else delete S.opt[d.pick]; save(); $('#fine').innerHTML = fine(); $(`#fine [data-pick=${d.pick}]`).focus({ preventScroll: true }); }
 });
 let iT; document.addEventListener('input', ev => {
   const el = ev.target, k = el.dataset.in;
